@@ -1,0 +1,205 @@
+{
+ "ESSENCE": {
+  "source": "K-031 Noctural23",
+  "key": [
+   18,
+   15,
+   15,
+   18,
+   9,
+   5,
+   18
+  ],
+  "real": -4.187,
+  "where": [
+   47,
+   0,
+   false
+  ],
+  "null_max": -3.93,
+  "null_median": -4.225,
+  "n_null": 300,
+  "rank": 91
+ },
+ "ECNESSE": {
+  "source": "K-031 reversed",
+  "key": [
+   18,
+   5,
+   9,
+   18,
+   15,
+   15,
+   18
+  ],
+  "real": -4.227,
+  "where": [
+   51,
+   1,
+   false
+  ],
+  "null_max": -3.856,
+  "null_median": -4.225,
+  "n_null": 300,
+  "rank": 155
+ },
+ "CASSIOPEIA": {
+  "source": "K-033 / R-004 7he5haman",
+  "key": [
+   5,
+   24,
+   15,
+   15,
+   10,
+   3,
+   13,
+   18,
+   10,
+   24
+  ],
+  "real": -4.142,
+  "where": [
+   24,
+   1,
+   true
+  ],
+  "null_max": -3.823,
+  "null_median": -4.217,
+  "n_null": 300,
+  "rank": 48
+ },
+ "INTUS": {
+  "source": "K-003 Birdie (p0 red)",
+  "key": [
+   10,
+   9,
+   16,
+   1,
+   15
+  ],
+  "real": -4.179,
+  "where": [
+   27,
+   1,
+   false
+  ],
+  "null_max": -3.952,
+  "null_median": -4.212,
+  "n_null": 300,
+  "rank": 88
+ },
+ "GENOME": {
+  "source": "R-006 mayfly anagram",
+  "key": [
+   6,
+   18,
+   9,
+   3,
+   19,
+   18
+  ],
+  "real": -4.274,
+  "where": [
+   4,
+   0,
+   false
+  ],
+  "null_max": -3.939,
+  "null_median": -4.224,
+  "n_null": 300,
+  "rank": 234
+ },
+ "LIBERPRIMUS": {
+  "source": "F-007 solver3301 key phrase",
+  "key": [
+   20,
+   10,
+   17,
+   18,
+   4,
+   13,
+   4,
+   10,
+   19,
+   1,
+   15
+  ],
+  "real": -4.217,
+  "where": [
+   8,
+   1,
+   true
+  ],
+  "null_max": -3.964,
+  "null_median": -4.229,
+  "n_null": 300,
+  "rank": 136
+ },
+ "DEADTREE": {
+  "source": "R-011",
+  "key": [
+   23,
+   18,
+   24,
+   23,
+   16,
+   4,
+   18,
+   18
+  ],
+  "real": -4.205,
+  "where": [
+   1,
+   0,
+   false
+  ],
+  "null_max": -3.923,
+  "null_median": -4.215,
+  "n_null": 300,
+  "rank": 133
+ },
+ "FIVEDOTS": {
+  "source": "R-011",
+  "key": [
+   0,
+   10,
+   1,
+   18,
+   23,
+   3,
+   16,
+   15
+  ],
+  "real": -4.149,
+  "where": [
+   38,
+   1,
+   false
+  ],
+  "null_max": -3.927,
+  "null_median": -4.22,
+  "n_null": 300,
+  "rank": 49
+ },
+ "MAYFLY": {
+  "source": "R-011",
+  "key": [
+   19,
+   24,
+   26,
+   0,
+   20,
+   26
+  ],
+  "real": -4.097,
+  "where": [
+   53,
+   0,
+   true
+  ],
+  "null_max": -3.989,
+  "null_median": -4.218,
+  "n_null": 300,
+  "rank": 23
+ }
+}

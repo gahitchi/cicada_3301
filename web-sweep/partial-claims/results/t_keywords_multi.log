@@ -1,0 +1,11 @@
+ESSENCE {'source': 'K-031 Noctural23', 'key': [18, 15, 15, 18, 9, 5, 18], 'real': 0.248, 'where': (26, 1, False), 'null_max': 0.508, 'null_median': 0.274, 'n_null': 200, 'rank': 137}
+ECNESSE {'source': 'K-031 reversed', 'key': [18, 5, 9, 18, 15, 15, 18], 'real': 0.293, 'where': (52, 1, False), 'null_max': 0.444, 'null_median': 0.265, 'n_null': 200, 'rank': 60}
+CASSIOPEIA {'source': 'K-033 / R-004 7he5haman', 'key': [5, 24, 15, 15, 10, 3, 13, 18, 10, 24], 'real': 0.298, 'where': (15, 0, False), 'null_max': 0.51, 'null_median': 0.273, 'n_null': 200, 'rank': 67}
+INTUS {'source': 'K-003 Birdie (p0 red)', 'key': [10, 9, 16, 1, 15], 'real': 0.225, 'where': (27, 1, False), 'null_max': 0.528, 'null_median': 0.277, 'n_null': 200, 'rank': 177}
+GENOME {'source': 'R-006 mayfly anagram', 'key': [6, 18, 9, 3, 19, 18], 'real': 0.306, 'where': (48, 0, False), 'null_max': 0.494, 'null_median': 0.264, 'n_null': 200, 'rank': 46}
+LIBERPRIMUS {'source': 'F-007 solver3301 key phrase', 'key': [20, 10, 17, 18, 4, 13, 4, 10, 19, 1, 15], 'real': 0.265, 'where': (20, 1, False), 'null_max': 0.631, 'null_median': 0.262, 'n_null': 200, 'rank': 97}
+DEADTREE {'source': 'R-011', 'key': [23, 18, 24, 23, 16, 4, 18, 18], 'real': 0.258, 'where': (22, 1, True), 'null_max': 0.502, 'null_median': 0.263, 'n_null': 200, 'rank': 113}
+FIVEDOTS {'source': 'R-011', 'key': [0, 10, 1, 18, 23, 3, 16, 15], 'real': 0.374, 'where': (11, 1, True), 'null_max': 0.496, 'null_median': 0.271, 'n_null': 200, 'rank': 6}
+MAYFLY {'source': 'R-011', 'key': [19, 24, 26, 0, 20, 26], 'real': 0.25, 'where': (53, 0, True), 'null_max': 0.428, 'null_median': 0.273, 'n_null': 200, 'rank': 137}
+CASSIOPEIA(digraph) {'source': 'K-033 / R-004 7he5haman', 'key': [5, 24, 15, 15, 10, 3, 13, 18, 27], 'real': 0.222, 'where': (43, 0, False), 'null_max': 0.56, 'null_median': 0.262, 'n_null': 200, 'rank': 179}
+DEADTREE(digraph) {'source': 'R-011', 'key': [23, 28, 23, 16, 4, 18, 18], 'real': 0.239, 'where': (17, 1, False), 'null_max': 0.51, 'null_median': 0.272, 'n_null': 200, 'rank': 157}

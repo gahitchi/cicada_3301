@@ -1,0 +1,6 @@
+Verification (2026-09-30) of the jaxonkuipers claim, run on cicada-solvers/iddqd@0e3789ad liber-primus__images--full/10.jpg
+size 4240957; JPEG SOI (FFD8FF) offsets: [0, 754662, 1467395, 2170823]
+part0 754662 sha256[:16]=07910a858c17314c
+part1 712733 7bd11a2c9f5b512e == 11.jpg (712733, identical)
+part2 703428 a5b58076e169f3f5 == 12.jpg (703428, identical)
+part3 2070134 bef0fc4867c2363c == 13.jpg (2070134, identical)

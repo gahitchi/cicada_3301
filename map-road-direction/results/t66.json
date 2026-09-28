@@ -1,0 +1,92 @@
+{
+ "A_p3_bare": {
+  "obs": 4,
+  "n": 5,
+  "null_mean": 3.13,
+  "null_sd": 1.07,
+  "P": 0.38106189381061895
+ },
+ "B_p14": {
+  "obs": 11,
+  "n": 13,
+  "null_mean": 10.32,
+  "null_sd": 1.31,
+  "P": 0.47565243475652436
+ },
+ "A_matches": {
+  "272": [
+   "TELL",
+   "IMPOSE"
+  ],
+  "138": [
+   "WHEN"
+  ],
+  "131": [],
+  "151": [
+   "FIND"
+  ],
+  "18": [
+   "OR"
+  ]
+ },
+ "B_matches": {
+  "434": [
+   [
+    "REALITIES"
+   ],
+   "EACH DAY"
+  ],
+  "1311": [
+   [],
+   null
+  ],
+  "312": [
+   [],
+   "WENT TO THE"
+  ],
+  "278": [
+   [],
+   "ONLY THROUGH"
+  ],
+  "966": [
+   [],
+   "JOURNEY DEEP WITHIN AND YOU"
+  ],
+  "204": [
+   [],
+   "IS NOTHNG"
+  ],
+  "812": [
+   [],
+   "WE HAUE NOW BY LUCC AND"
+  ],
+  "934": [
+   [],
+   null
+  ],
+  "280": [
+   [
+    "INSTAR"
+   ],
+   "COULD NOT"
+  ],
+  "1071": [
+   [],
+   "FIND AN END TO ALL STRUGGLE"
+  ],
+  "626": [
+   [],
+   "SUFFERNG YOUR INNOCENCE"
+  ],
+  "620": [
+   [],
+   "AN END TO ALL"
+  ],
+  "809": [
+   [],
+   "A LESSON THE MASTER"
+  ]
+ },
+ "vocab_words": 278,
+ "phrase_sums": 953
+}

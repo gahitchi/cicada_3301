@@ -1,0 +1,313 @@
+<title>Liber Primus Decryption Schema</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Runic&display=swap">
+<style>
+:root{
+  --bg:#EDEFF1; --paper:#F7F8F9; --ink:#1B2230; --muted:#586173; --rule:#C9CFD8;
+  --red:#9B2C3B; --atb:#2F6B8A; --vig:#8A5A1F; --tot:#9B2C3B; --pln:#6F7A5A; --uns:#D3D8DF;
+  --serif:"Spectral",Georgia,"Times New Roman",serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --rune:"Noto Sans Runic","Segoe UI Historic",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark; --bg:#12161D; --paper:#1A1F28; --ink:#E2E5EB; --muted:#9AA3B2; --rule:#2F3643;
+  --red:#E07F8C; --atb:#6FB0D2; --vig:#D6A25E; --tot:#E07F8C; --pln:#A9B58E; --uns:#2C323D;}}
+:root[data-theme="dark"]{
+  color-scheme:dark; --bg:#12161D; --paper:#1A1F28; --ink:#E2E5EB; --muted:#9AA3B2; --rule:#2F3643;
+  --red:#E07F8C; --atb:#6FB0D2; --vig:#D6A25E; --tot:#E07F8C; --pln:#A9B58E; --uns:#2C323D;}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--serif);}
+.wrap{max-width:52rem;margin:0 auto;padding-inline:16px;padding-block:40px 64px;display:flex;flex-direction:column;gap:48px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,2.8rem);font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.5rem;font-weight:600;margin-bottom:12px}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+.eyebrow{font:500 .75rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.runes{font-family:var(--rune);letter-spacing:.15em;color:var(--muted);font-size:1.1rem}
+.lede{max-width:40rem;color:var(--ink)}
+.hero{display:flex;flex-direction:column;gap:14px}
+code,.mono{font-family:var(--mono);font-size:.86em}
+.strip-box{display:flex;flex-direction:column;gap:10px}
+.strip{display:flex;flex-wrap:wrap;gap:3px;align-items:end}
+.cell{width:calc((100% - 75*3px)/74);min-width:6px;height:34px;border-radius:1px;background:var(--uns)}
+.gap{width:10px}
+.cell.atb{background:var(--atb)}.cell.vig{background:var(--vig)}.cell.tot{background:var(--tot)}.cell.pln{background:var(--pln)}
+.axis{display:flex;justify-content:space-between;font:.72rem var(--mono);color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:.8rem var(--mono);color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.sec-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.sec{display:flex;flex-direction:column;gap:14px;padding-block:28px;border-bottom:1px solid var(--rule)}
+.sec-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start}
+.num{font:600 1.6rem/1 var(--serif);color:var(--muted);min-width:1.4em}
+.where{font:.8rem var(--mono);color:var(--muted);margin-top:4px}
+.tag{font:500 .72rem/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border:1px solid currentColor;border-radius:2px;white-space:nowrap}
+.tag.atb{color:var(--atb)}.tag.vig{color:var(--vig)}.tag.tot{color:var(--tot)}.tag.pln{color:var(--pln)}
+.facts{display:grid;grid-template-columns:6.5rem 1fr;gap:8px 16px;margin:0;font-size:.95rem}
+.facts dt{font:500 .72rem/1.9 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:0}
+.ok{font-family:var(--mono);font-size:.82em;color:var(--pln);font-weight:500}
+.summary{max-width:42rem}
+details summary{cursor:pointer;font:.82rem var(--mono);color:var(--muted)}
+details summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.plain{font:.82rem/1.7 var(--mono);color:var(--ink);background:var(--paper);padding:14px 16px;margin-top:10px;border:1px solid var(--rule);overflow-wrap:anywhere}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:34rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+td.n{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:.85em}
+.ladder{display:flex;flex-direction:column;gap:0;counter-reset:l}
+.rung{display:grid;grid-template-columns:7.5rem 1fr;gap:16px;padding-block:14px;border-top:1px solid var(--rule)}
+.rung b{font:600 .78rem/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.rung .r0{color:var(--pln)}.rung .r1{color:var(--atb)}.rung .r2{color:var(--vig)}.rung .r3{color:var(--tot)}.rung .r4{color:var(--muted)}
+.prose{display:flex;flex-direction:column;gap:14px;max-width:42rem}
+.callout{background:var(--paper);border:1px solid var(--rule);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.small{font-size:.85rem;color:var(--muted)}
+a{color:var(--red)}
+@media (max-width:560px){.sec-head{grid-template-columns:auto 1fr}.tag{grid-column:2;justify-self:start}.facts{grid-template-columns:1fr}.facts dt{line-height:1}.rung{grid-template-columns:1fr;gap:4px}}
+</style>
+
+<div class="wrap">
+<header class="hero">
+  <span class="eyebrow">Cicada 3301 · Liber Primus · solved sections</span>
+  <h1>How the solved pages were decrypted</h1>
+  <p class="runes" aria-hidden="true">ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ</p>
+  <p class="lede">Every solved section of the book in reading order, from the Warning on the first page to the Parable on the last. Each method was re-run on the raw rune transcription for this page, and all nine sections reproduce rune for rune. That includes finding the "literal F" positions without looking at the answer.</p>
+</header>
+
+<section class="strip-box" aria-label="Where the solved pages sit in the book">
+  <h2>The book at a glance</h2>
+  <div class="strip"><span class="cell atb" title="page 0, image 01"></span><span class="cell vig" title="page 1, image 03"></span><span class="cell vig" title="page 2, image 04"></span><span class="cell pln" title="page 3, image 05"></span><span class="cell atb" title="page 4, image 06"></span><span class="cell atb" title="page 5, image 07"></span><span class="cell atb" title="page 6, image 08"></span><span class="cell atb" title="page 7, image 09"></span><span class="cell pln" title="page 8, image 10"></span><span class="cell pln" title="page 9, image 11"></span><span class="cell pln" title="page 10, image 12"></span><span class="cell pln" title="page 11, image 13"></span><span class="cell vig" title="page 12, image 14"></span><span class="cell vig" title="page 13, image 15"></span><span class="cell pln" title="page 14, image 16"></span><span class="gap" aria-hidden="true"></span><span class="cell uns" title="page 15, image 17, LP2 file 0.jpg"></span><span class="cell uns" title="page 16, image 18, LP2 file 1.jpg"></span><span class="cell uns" title="page 17, image 19, LP2 file 2.jpg"></span><span class="cell uns" title="page 18, image 20, LP2 file 3.jpg"></span><span class="cell uns" title="page 19, image 21, LP2 file 4.jpg"></span><span class="cell uns" title="page 20, image 22, LP2 file 5.jpg"></span><span class="cell uns" title="page 21, image 23, LP2 file 6.jpg"></span><span class="cell uns" title="page 22, image 24, LP2 file 7.jpg"></span><span class="cell uns" title="page 23, image 25, LP2 file 8.jpg"></span><span class="cell uns" title="page 24, image 26, LP2 file 9.jpg"></span><span class="cell uns" title="page 25, image 27, LP2 file 10.jpg"></span><span class="cell uns" title="page 26, image 28, LP2 file 11.jpg"></span><span class="cell uns" title="page 27, image 29, LP2 file 12.jpg"></span><span class="cell uns" title="page 28, image 30, LP2 file 13.jpg"></span><span class="cell uns" title="page 29, image 31, LP2 file 14.jpg"></span><span class="cell uns" title="page 30, image 32, LP2 file 15.jpg"></span><span class="cell uns" title="page 31, image 33, LP2 file 16.jpg"></span><span class="cell uns" title="page 32, image 34, LP2 file 17.jpg"></span><span class="cell uns" title="page 33, image 35, LP2 file 18.jpg"></span><span class="cell uns" title="page 34, image 36, LP2 file 19.jpg"></span><span class="cell uns" title="page 35, image 37, LP2 file 20.jpg"></span><span class="cell uns" title="page 36, image 38, LP2 file 21.jpg"></span><span class="cell uns" title="page 37, image 39, LP2 file 22.jpg"></span><span class="cell uns" title="page 38, image 40, LP2 file 23.jpg"></span><span class="cell uns" title="page 39, image 41, LP2 file 24.jpg"></span><span class="cell uns" title="page 40, image 42, LP2 file 25.jpg"></span><span class="cell uns" title="page 41, image 43, LP2 file 26.jpg"></span><span class="cell uns" title="page 42, image 44, LP2 file 27.jpg"></span><span class="cell uns" title="page 43, image 45, LP2 file 28.jpg"></span><span class="cell uns" title="page 44, image 46, LP2 file 29.jpg"></span><span class="cell uns" title="page 45, image 47, LP2 file 30.jpg"></span><span class="cell uns" title="page 46, image 48, LP2 file 31.jpg"></span><span class="cell uns" title="page 47, image 49, LP2 file 32.jpg"></span><span class="cell uns" title="page 48, image 50, LP2 file 33.jpg"></span><span class="cell uns" title="page 49, image 51, LP2 file 34.jpg"></span><span class="cell uns" title="page 50, image 52, LP2 file 35.jpg"></span><span class="cell uns" title="page 51, image 53, LP2 file 36.jpg"></span><span class="cell uns" title="page 52, image 54, LP2 file 37.jpg"></span><span class="cell uns" title="page 53, image 55, LP2 file 38.jpg"></span><span class="cell uns" title="page 54, image 56, LP2 file 39.jpg"></span><span class="cell uns" title="page 55, image 57, LP2 file 40.jpg"></span><span class="cell uns" title="page 56, image 58, LP2 file 41.jpg"></span><span class="cell uns" title="page 57, image 59, LP2 file 42.jpg"></span><span class="cell uns" title="page 58, image 60, LP2 file 43.jpg"></span><span class="cell uns" title="page 59, image 61, LP2 file 44.jpg"></span><span class="cell uns" title="page 60, image 62, LP2 file 45.jpg"></span><span class="cell uns" title="page 61, image 63, LP2 file 46.jpg"></span><span class="cell uns" title="page 62, image 64, LP2 file 47.jpg"></span><span class="cell uns" title="page 63, image 65, LP2 file 48.jpg"></span><span class="cell uns" title="page 64, image 66, LP2 file 49.jpg"></span><span class="cell uns" title="page 65, image 67, LP2 file 50.jpg"></span><span class="cell uns" title="page 66, image 68, LP2 file 51.jpg"></span><span class="cell uns" title="page 67, image 69, LP2 file 52.jpg"></span><span class="cell uns" title="page 68, image 70, LP2 file 53.jpg"></span><span class="cell uns" title="page 69, image 71, LP2 file 54.jpg"></span><span class="cell uns" title="page 70, image 72, LP2 file 55.jpg"></span><span class="cell tot" title="page 71, image 73, LP2 file 56.jpg"></span><span class="cell pln" title="page 72, image 74, LP2 file 57.jpg"></span></div>
+  <div class="axis"><span>page 0</span><span>LP1 ends · page 14</span><span>LP2 · pages 15–72</span><span>page 72</span></div>
+  <div class="legend">
+    <span><i style="background:var(--pln)"></i>plaintext</span>
+    <span><i style="background:var(--atb)"></i>Atbash family</span>
+    <span><i style="background:var(--vig)"></i>Vigenère, word key</span>
+    <span><i style="background:var(--tot)"></i>totient stream</span>
+    <span><i style="background:var(--uns)"></i>unsolved (LP2 files 0–55)</span>
+  </div>
+  <p class="small">Numbering: transcription page p is image p+2 (page 0 is image 01; images 00 and 02 are title pages). LP2 page p is the onion file (p−15).jpg. Hover a cell for its numbers.</p>
+</section>
+
+<section>
+  <span class="eyebrow">Shared rules</span>
+  <h2>How every cipher here works</h2>
+  <div class="prose">
+    <p>Each rune has a value 0–28 in the Gematria Primus (ᚠ F = 0 … ᛠ EA = 28) and a prime (2 … 109). All arithmetic is mod 29. The keyed ciphers decrypt as <code>plain = cipher − key</code>. In the three keyed sections, <b>every</b> plaintext F is left as a bare ᚠ and skips the key. I checked this: the count of literal Fs equals the count of plaintext Fs in all three (11 of 11, 2 of 2, 1 of 1).</p>
+    <p class="small">Plaintext below keeps the book's rune spelling: one rune serves U/V and C/K, and ᛝ is ING, so you will see DIUINITY and ASCED.</p>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Book order</span>
+  <h2>The nine solved sections</h2>
+  <div class="sec-list">
+<article class="sec" id="warning">
+  <div class="sec-head">
+    <span class="num">1</span>
+    <div>
+      <h3>A Warning</h3>
+      <p class="where">Transcription page 0 · image 01 · LP1</p>
+    </div>
+    <span class="tag atb">Atbash</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>. Each rune is replaced by its mirror in the 29-rune row: <code>p = 28 − c</code> (ᚠ↔ᛠ, ᚢ↔ᛡ …).</dd>
+    <dt>Quirks</dt><dd>None. The simplest page is placed first, so the reader learns the rune alphabet and the idea of a reversed Gematria.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 184/184 runes match</span> </dd>
+  </dl>
+  <p class="summary">The book introduces itself as sacred and tamper-proof: believe nothing from it except what you know to be true, test the knowledge, find your truth, experience your death, and do not change the book or its message, "either the words or their numbers".</p>
+  <details><summary>Full plaintext (184 runes)</summary><p class="plain">A WARNING. BELIEUE NOTHING FROM THIS BOOC. EXCEPT WHAT YOU CNOW TO BE TRUE. TEST THE CNOWLEDGE. FIND YOUR TRUTH. EXPERIENCE YOUR DEATH. DO NOT EDIT OR CHANGE THIS BOOC. OR THE MESSAGE CONTAINED WITHIN. EITHER THE WORDS OR THEIR NUMBERS. FOR ALL IS SACRED.</p></details>
+</article>
+<article class="sec" id="welcome">
+  <div class="sec-head">
+    <span class="num">2</span>
+    <div>
+      <h3>Welcome · Wisdom · An Instruction</h3>
+      <p class="where">Pages 1–2 · images 03–04 · LP1 (one continuous stream)</p>
+    </div>
+    <span class="tag vig">Vigenère</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>DIVINITY</code> = ᛞᛁᚢᛁᚾᛁᛏᚣ = 23 10 1 10 9 10 16 26 (period 8). Decrypt <code>p = c − k</code> mod 29. The key runs straight across the page break; page 2 is "offset 4" only because page 1 ended mid-key.</dd>
+    <dt>Quirks</dt><dd><b>F interrupter.</b> Every plaintext F is written as a bare ᚠ and does not use up a key position. 25 ᚠ appear in the cipher; 11 are literal (indices 48, 74, 84, 132, 159, 160, 250, 421, 443, 465, 514), the other 14 are enciphered letters. The plaintext also misspells WISDOM as WIDSOM.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 515/515 runes match</span> I found the 11 literal F positions blind, with a beam search scored on English rune bigrams, without using the answer. They match the Uncovering Cicada wiki list exactly. The key used 504 positions, exactly 63 full turns of DIVINITY.</dd>
+  </dl>
+  <p class="summary">The pilgrim is welcomed to a journey "toward the end of all things": an end to struggle, suffering, innocence, illusions, certainty and reality, and finally an end to self. "Journey deep within and you will arrive outside. Like the instar, it is only through going within that we may emerge." Then: you are a being and a law unto yourself, each intelligence is holy. Instruction: command your own self.</p>
+  <details><summary>Full plaintext (515 runes)</summary><p class="plain">WELCOME. WELCOME PILGRIM TO THE GREAT JOURNEY TOWARD THE END OF ALL THINGS. IT IS NOT AN EASY TRIP BUT FOR THOSE WHO FIND THEIR WAY HERE IT IS A NECESSARY ONE. ALONG THE WAY YOU WILL FIND AN END TO ALL STRUGGLE AND SUFFERNG YOUR INNOCENCE YOUR ILLUSIONS YOUR CERTAINTY AND YOUR REALITY. ULTIMATELY YOU WILL DISCOUER AN END TO SELF. IT IS THROUGH THIS PILGRIMAGE THAT WE SHAPE OURSELUES AND OUR REALITIES. JOURNEY DEEP WITHIN AND YOU WILL ARRIUE OUTSIDE. LICE THE INSTAR IT IS ONLY THROUGH GONG WITHIN THAT WE MAY EMERGE. WIDSOM. YOU ARE A BEING UNTO YOURSELF. YOU ARE A LAW UNTO YOURSELF. EACH INTELLIGENCE IS HOLY. FOR ALL THAT LIUES IS HOLY. AN INSTRUCTION COMMAND YOUR OWN SELF.</p></details>
+</article>
+<article class="sec" id="wisdom1">
+  <div class="sec-head">
+    <span class="num">3</span>
+    <div>
+      <h3>Some Wisdom · Know This</h3>
+      <p class="where">Page 3 · image 05 · LP1</p>
+    </div>
+    <span class="tag pln">Plaintext</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>. The runes are the plaintext.</dd>
+    <dt>Quirks</dt><dd>A 5×5 square mixes numbers and words. Read each word as the sum of its rune primes and every row, column and both diagonals sum to <b>1033</b> (3301 reversed). The square is symmetric under a half turn. SHADOWS = CABAL = 341, AETHEREAL = 366, BUFFERS = MOURNFUL = 199, VOID = 130, CARNAL = ANALOG = 320, OBSCURA = 245, FORM = 91, MOBIUS = 226.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 157/157 runes match</span> </dd>
+  </dl>
+  <p class="summary">"The primes are sacred. The totient function is sacred. All things should be encrypted." This short page names, in plain text, the key that decrypts An End at the far end of the book.</p>
+  <details><summary>Full plaintext (157 runes)</summary><p class="plain">SOME WISDOM. THE PRIMES ARE SACRED. THE TOTIENT FUNCTION IS SACRED. ALL THINGS SHOULD BE ENCRYPTED. CNOW THIS. 272 138 SHADOWS 131 151AETHEREAL BUFFERS UOID CARNAL 18226 OBSCURA FORM 245 MOBIUS18 ANALOG UOID MOURNFUL AETHEREAL151 131 CABAL 138 272</p></details>
+</article>
+<article class="sec" id="koan1">
+  <div class="sec-head">
+    <span class="num">4</span>
+    <div>
+      <h3>A Koan · An Instruction</h3>
+      <p class="where">Pages 4–7 · images 06–09 · LP1</p>
+    </div>
+    <span class="tag atb">Atbash + 3</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>. Atbash, then a shift of 3: <code>p = (28 − c + 3) mod 29</code>.</dd>
+    <dt>Quirks</dt><dd>None. The Warning's method with one extra step.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 778/778 runes match</span> </dd>
+  </dl>
+  <p class="summary">A man asks a master to teach him. "Who are you who wishes to study here?" His name, his profession (a professor), his species, "a consciousness inhabiting an arbitrary body" are all rejected. When he finally cannot answer, the master says he is welcome to study. Instruction: do four unreasonable things each day.</p>
+  <details><summary>Full plaintext (778 runes)</summary><p class="plain">A COAN. A MAN DECIDED TO GO AND STUDY WITH A MASTER. HE WENT TO THE DOOR OF THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER. THE STUDENT TOLD THE MASTER HIS NAME. THAT IS NOT WHO YOU ARE THAT IS ONLY WHAT YOU ARE CALLED. WHO ARE YOU WHO WISHES TO STUDY HERE HE ASCED AGAIN. THE MAN THOUGHT FOR A MOMENT AND REPLIED I AM A PROFESSOR. THAT IS WHAT YOU DO NOT WHO YOU ARE REPLIED THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE. CONFUSED THE MAN THOUGHT SOME MORE. FINALLY HE ANSWERED I AM A HUMAN BEING. THAT IS ONLY YOUR SPECIES NOT WHO YOU ARE. WHO ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER AGAIN. AFTER A MOMENT OF THOUGHT THE PROFESSOR REPLIED I AM A CONSCIAUSNESS INHABITNG AN ARBITRARY BODY. THAT IS MERELY WHAT YOU ARE NOT WHO YOU ARE. WHO ARE YOU WHO WISHES TO STUDY HERE. THE MAN WAS GETTNG IRRITATED. I AM HE STARTED BUT HE COULD NOT THINC OF ANYTHING ELSE TO SAY SO HE TRAILED OFF. AFTER A LONG PAUSE THE MASTER REPLIED THEN YOU ARE WELCOME TO COME STUDY. AN INSTRUCTION. DO FOUR UNREASONABLE THINGS EACH DAY.</p></details>
+</article>
+<article class="sec" id="loss">
+  <div class="sec-head">
+    <span class="num">5</span>
+    <div>
+      <h3>The Loss of Divinity · Some Wisdom · An Instruction</h3>
+      <p class="where">Pages 8–11 · images 10–13 · LP1</p>
+    </div>
+    <span class="tag pln">Plaintext</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>.</dd>
+    <dt>Quirks</dt><dd>Contains the words CIRCUMFERENCE and DIVINITY, the two Vigenère keys of the book, in plain runes.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 755/755 runes match</span> </dd>
+  </dl>
+  <p class="summary">The "circumference" loses its divinity through three behaviours: consumption, preservation and adherence (following dogma or reason to belong and be right: "to belong is death"). These make us "lose our primality and thus our divinity". Wisdom: amass great wealth, never become attached to it, be prepared to destroy it. Instruction: program your mind, program reality.</p>
+  <details><summary>Full plaintext (755 runes)</summary><p class="plain">THE LOSS OF DIUINITY. THE CIRCUMFERENCE PRACTICES THREE BEHAUIARS WHICH CAUSE THE LOSS OF DIUINITY. CONSUMPTION. WE CONSUME TOO MUCH BECAUSE WE BELEIUE THE FOLLOWNG TWO ERRORS WITHIN THE DECEPTION. 1 WE DO NOT HAUE ENOUGH OR THERE IS NOT ENOUGH. 2 WE HAUE WHAT WE HAUE NOW BY LUCC AND WE WILL NOT BE STRONG ENOUGH LATER TO OBTAIN WHAT WE NEED. MOST THINGS ARE NOT WORTH CONSUMNG. PRESERUATION. WE PRESERUE THINGS BECAUSE WE BELIEUE WE ARE WEAC. IF WE LOSE THEM WE WILL NOT BE STRONG ENOUGH TO GAIN THEM AGAIN. THIS IS THE DECEPTION. MOST THINGS ARE NOT WORTH PRESERUNG. ADHERENCE. WE FOLLOW DOGMA SO THAT WE CAN BELONG AND BE RIGHT OR WE FOLLOW REASON SO WE CAN BELONG AND BE RIGHT. THERE IS NOTHING TO BE RIGHT ABOUT TO BELONG IS DEATH. IT IS THE BEHAUIARS OF CONSUMPTION PRESERUATION AND ADHERENCE THAT HAUE US LOSE OUR PRIMALITY AND THUS OUR DIUINITY. SOME WISDOM. AMASS GREAT WEALTH. NEUER BECOME ATTACHED TO WHAT YOU OWN. BE PREPARED TO DESTROY ALL THAT YOU OWN. AN INSTRUCTION. PROGRAM YOUR MIND. PROGRAM REALITY.</p></details>
+</article>
+<article class="sec" id="koan2">
+  <div class="sec-head">
+    <span class="num">6</span>
+    <div>
+      <h3>A Koan (the I)</h3>
+      <p class="where">Pages 12–13 · images 14–15 · LP1</p>
+    </div>
+    <span class="tag vig">Vigenère</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>FIRFUMFERENFE</code> = CIRCUMFERENCE with every C turned into F (period 13): 0 10 4 0 1 19 0 18 4 18 9 0 18. Decrypt <code>p = c − k</code>, continuous across the page break (page 13 is "offset 3").</dd>
+    <dt>Quirks</dt><dd><b>F interrupter</b> again: 5 ᚠ in the cipher, 2 literal (indices 49, 58). Four of the 13 key runes are F, so a quarter of the key shifts by zero and leaves the rune unchanged.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 319/319 runes match</span> Found blind as above. The wiki gives the second skip as 56; index 56 is not an F in the transcription and only 58 decrypts, so the wiki figure is a typo. 317 key positions used.</dd>
+  </dl>
+  <p class="summary">A master explains that "the I is the voice of the circumference". A student who thinks he hears no voice in his head raises his hand; the master stops him: the voice that just said you have no voice is the I. The students are enlightened.</p>
+  <details><summary>Full plaintext (319 runes)</summary><p class="plain">A COAN. DURNG A LESSON THE MASTER EXPLAINED THE I. THE I IS THE UOICE OF THE CIRCUMFERENCE HE SAID. WHEN ASCED BY A STUDENT TO EXPLAIN WHAT THAT MEANT THE MASTER SAID IT IS A UOICE INSIDE YOUR HEAD. I DONT HAUE A UOICE IN MY HEAD THOUGHT THE STUDENT AND HE RAISED HIS HAND TO TELL THE MASTER. THE MASTER STOPPED THE STUDENT AND SAID THE UOICE THAT JUST SAID YOU HAUE NO UOICE IN YOUR HEAD IS THE I. AND THE STUDENTS WERE ENLIGHTENED.</p></details>
+</article>
+<article class="sec" id="instr">
+  <div class="sec-head">
+    <span class="num">7</span>
+    <div>
+      <h3>An Instruction · Know This</h3>
+      <p class="where">Page 14 · image 16 · last page of LP1</p>
+    </div>
+    <span class="tag pln">Plaintext</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>.</dd>
+    <dt>Quirks</dt><dd>A second 5×5 square, all numbers, whose rows, columns and diagonals sum to <b>3301</b>. Also symmetric under a half turn. With page 3 it frames LP1 as 1033 … 3301.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 89/89 runes match</span> </dd>
+  </dl>
+  <p class="summary">Question all things. Discover truth inside yourself. Follow your truth. Impose nothing on others.</p>
+  <details><summary>Full plaintext (89 runes)</summary><p class="plain">AN INSTRUCTION. CWESTION ALL THINGS. DISCOUER TRUTH INSIDE YOURSELF. FOLLOW YOUR TRUTH. IMPOSE NOTHING ON OTHERS. CNOW THIS. 434 1311 312 278 966204 812 934 280 1071626 620 809 620 6261071 280 934 812 204966 278 312 1311 434</p></details>
+</article>
+<article class="sec" id="anend">
+  <div class="sec-head">
+    <span class="num">8</span>
+    <div>
+      <h3>An End</h3>
+      <p class="where">Page 71 · image 73 · LP2 file 56.jpg</p>
+    </div>
+    <span class="tag tot">Totient stream</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>k<sub>j</sub> = φ(p<sub>j</sub>) = p<sub>j</sub> − 1</code> over the primes 2, 3, 5, 7, 11 …, taken mod 29: 1, 2, 4, 6, 10, 12, 16, 18, 22, 28, 1, 7 … Decrypt <code>p = c − k</code>. No repeating period.</dd>
+    <dt>Quirks</dt><dd><b>F interrupter</b>: 5 ᚠ in the cipher, 1 literal, at index 56 (on the page filed as 56.jpg). The key runs across the hexadecimal block without restarting, and the hex itself is not enciphered. The stream uses 84 primes, ending at 433.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 85/85 runes match</span> Found blind as above.</dd>
+  </dl>
+  <p class="summary">"Within the deep web there exists a page that hashes to" a 512-bit value (128 hex digits), and "it is the duty of every pilgrim to seek out this page". The page has never been found publicly.</p>
+  <details><summary>Full plaintext (85 runes)</summary><p class="plain">AN END. WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO. 36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4 IT IS THE DUTY OF EUERY PILGRIM TO SEEC OUT THIS PAGE.</p></details>
+</article>
+<article class="sec" id="parable">
+  <div class="sec-head">
+    <span class="num">9</span>
+    <div>
+      <h3>Parable</h3>
+      <p class="where">Page 72 · image 74 · LP2 file 57.jpg, the last page of the book</p>
+    </div>
+    <span class="tag pln">Plaintext</span>
+  </div>
+  <dl class="facts">
+    <dt>Key</dt><dd><code>none</code>.</dd>
+    <dt>Quirks</dt><dd>None. The book closes in clear text, like LP1.</dd>
+    <dt>Re-run</dt><dd><span class="ok">Reproduced, 95/95 runes match</span> </dd>
+  </dl>
+  <p class="summary">"Like the instar tunneling to the surface, we must shed our own circumferences. Find the divinity within and emerge." It closes the loop with both key words, CIRCUMFERENCE and DIVINITY, and the instar image from the Welcome.</p>
+  <details><summary>Full plaintext (95 runes)</summary><p class="plain">PARABLE. LICE THE INSTAR TUNNELNG TO THE SURFACE. WE MUST SHED OUR OWN CIRCUMFERENCES. FIND THE DIUINITY WITHIN AND EMERGE.</p></details>
+</article></div>
+</section>
+
+<section>
+  <span class="eyebrow">The pattern</span>
+  <h2>How the methods progress</h2>
+  <div class="ladder">
+    <div class="rung"><b class="r0">Level 0</b><p>Plaintext. Pages 3, 8–11, 14 and 72. These pages carry the vocabulary that the ciphers later use as keys.</p></div>
+    <div class="rung"><b class="r1">Level 1</b><p>Fixed substitution with no key: Atbash (page 0), then Atbash plus a shift of 3 (pages 4–7). One step is added.</p></div>
+    <div class="rung"><b class="r2">Level 2</b><p>Repeating word keys with the F interrupter: DIVINITY, period 8 (pages 1–2); then FIRFUMFERENFE, period 13, a word deliberately corrupted C→F (pages 12–13).</p></div>
+    <div class="rung"><b class="r3">Level 3</b><p>A non-repeating key from number theory: φ(p) over the primes, again with the F interrupter (page 71, file 56.jpg).</p></div>
+    <div class="rung"><b class="r4">Unsolved</b><p>LP2 files 0–55 sit in the book between level 2 and level 3. Statistically they behave like a long non-repeating keystream, not like levels 0–2.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Key sources</span>
+  <h2>Every key was written in the book</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Key</th><th>Used on</th><th>Where the book states it in clear text</th></tr></thead>
+    <tbody>
+      <tr><td><code>28 − c</code> (Atbash)</td><td class="n">p0, p4–7</td><td>Not stated. It is the alphabet read backwards, the first guess for any reversed Gematria.</td></tr>
+      <tr><td><code>DIVINITY</code></td><td class="n">p1–2</td><td>THE LOSS OF DIVINITY (p8, plaintext); "find the divinity within" (Parable).</td></tr>
+      <tr><td><code>FIRFUMFERENFE</code></td><td class="n">p12–13</td><td>"The circumference practices three behaviours" (p8); the koan itself says "the I is the voice of the circumference".</td></tr>
+      <tr><td><code>φ(pᵢ)</code></td><td class="n">p71</td><td>"The primes are sacred. The totient function is sacred." (p3, plaintext)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="prose" style="margin-top:16px">
+    <p>This fits your view that the key is inside the book. Every key after Atbash is a word or function printed in plain runes somewhere in the book. The key is often named on a <em>different</em> page from the one it opens: DIVINITY opens pages 1–2 but only appears in clear on page 8.</p>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">For the unsolved pages</span>
+  <h2>What this schema means for LP2</h2>
+  <div class="callout">
+    <p>The obvious next steps of this ladder have already been tested on LP2 files 0–55 and came back null. See the project's research map for ranges and controls:</p>
+    <ul>
+      <li>Every book word and phrase as a Vigenère or running key, with the F rule (T25–T30, the 920-phrase list, about 200 external texts).</li>
+      <li>Any function of primes, φ(n), prime gaps, squares, triangular numbers, Fibonacci or 2ⁿ, with moduli up to 60 plus 87 and 153 and offsets up to 1000 (T11). An End's own stream at every offset is included.</li>
+      <li>Any key that restarts at a word, clause, line, page or section (T10), and every period from 1 to 2000.</li>
+    </ul>
+    <p>Two observations from this pass are logged as leads, not results. The keyword periods are 8 and 13 and the extra shift is 3, all Fibonacci numbers. A period-21 key is already excluded by the period sweep. The only literal F on An End sits at index 56 of the page filed as 56.jpg; with 5 candidate Fs this has a 1-in-5 chance, so it proves nothing.</p>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Sources and limits</span>
+  <h2>Checked, and not checked</h2>
+  <div class="prose">
+    <ul>
+      <li><b>Checked:</b> all nine methods, keys and F positions, re-run by <code>decrypt_solved.py</code> on the rtkd/iddqd master transcription and compared rune for rune with the earlier research plaintext. The two square sums were checked with <code>squares.py</code>. Scripts and outputs are in <code>/mnt/project-files/decryption-schema/</code>.</li>
+      <li><b>History (from sources, not re-checked):</b> LP1 (pages 0–14) was published through the January 2014 puzzle onions and solved by the public solving community during that round. LP2 (58 pages, files 0.jpg–57.jpg) appeared on onion 7 on 2 May 2014 (files dated 2 April 2014). Only 56.jpg and 57.jpg were solved, by the community. None of our sources name who found each key or on what date, so this page leaves that out.</li>
+      <li><b>Discrepancy:</b> the Uncovering Cicada wiki gives the koan-2 skip indices as 49 and 56. The transcription has no F at 56, and only 49 and 58 decrypt.</li>
+    </ul>
+  </div>
+</section>
+</div>

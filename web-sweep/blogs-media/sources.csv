@@ -1,0 +1,97 @@
+url,site,title,author,date,fetched,notes
+https://sizeof.life/posts/darknet-riddle/,sizeof.life,Solving the darknet riddle,unknown,2020?,yes,Not Cicada/LP: 2020 onion riddle (chaos is the key; Mersenne prime email; haystack.txt). No LP content.
+https://nahgcorp.substack.com/p/part-2-the-internets-most-beautiful,substack,Part 2: The Internet's Most Beautiful Trap,NahgCorp (no name),2025?,yes,Generic retelling; mentions '58-page dump... never authenticated' (wrong framing). No new LP facts.
+https://clevcode.org/cicada-3301/,clevcode.org,Solving Cicada 3301,Joel Eriksson,2012-01-13,yes,2012 only; comments 2014/2018; no LP content. Already in corpus (clevcode 651 hits).
+https://www.cicadasolvers.com/quickstart/,cicadasolvers.com,Liber Primus Cryptanalysis Briefing,Cicada Solvers,n.d.,yes,n-gram stats; DJUBEI dis legomenon; delimiters as LF/CR/ETB. cicadasolvers captures in corpus.
+https://steemit.com/cicada3301/@j1337/cicada-3301-liber-primus-extra-notes-to-share,steemit,Cicada 3301 Liber Primus Extra Notes to Share,j1337,~2018,yes,Five dots on pages 7/23/56; index 221 skip; 72 sum
+https://connortumbleson.com/2024/02/05/the-cicada-3301-mystery-puzzle-3-solve-part-2/,connortumbleson.com,The Cicada 3301 Mystery (Puzzle 3 Solve) - Part 2,Connor Tumbleson,2024-02-05,yes,Walkthrough of 2014 welcome pages; shift reset indices; magic square 1033
+https://www.boxentriq.com/guides/cicada-3301-liber-primus,boxentriq,Cicada 3301 Liber Primus Guide,Boxentriq,n.d.,yes,Standard summary; 56.jpg hash given
+https://zenodo.org/records/22232252,zenodo,Cryptanalytic Findings,unknown,?,blocked,WebFetch proxy 429
+https://cmbsolver.com/2025/05/12/thoughts-on-runes/,cmbsolver.com,Thoughts on Runes,cmbsolver,2025-05-12,yes,Combo-rune inconsistency observation
+https://cicada3301solvedcom.wordpress.com/2023/10/21/liber-primus-solved/,wordpress,Liber Primus SOLVED? (updated),solver3301,2023-10-21,yes,Claim: Bazeries cipher key 'liber primus' on 0-2.jpg
+https://cicada3301solvedcom.wordpress.com/,wordpress,Cicada 3301 Solved (blog index),solver3301,2023-2025,yes,13 posts; Priory of Sion theory
+https://cicada3301solvedcom.wordpress.com/2023/10/20/the-paradoxical-stagnation-in-solving-liber-primus/,wordpress,The Paradoxical Stagnation in Solving Liber Primus,solver3301,2023-10-20,yes,Argues against PGP-only rule
+https://cicada3301solvedcom.wordpress.com/2025/03/20/cicada-3301-update-march-2025/,wordpress,Cicada 3301 Update March 2025,solver3301,2025-03-20,yes,Lestat/Tafoya; no LP content
+https://cicada3301solvedcom.wordpress.com/2025/04/20/liber-primus-and-prieure-de-sion/,wordpress,Liber Primus and Prieure de Sion,solver3301,2025-04-20,yes,Thematic parallels only
+https://cmbsolver.com/,cmbsolver.com,CMBSOLVER blog index,cmbsolver,2025,yes,Posts list
+https://cmbsolver.com/2025/09/21/does-any-of-3301-media-hash-out-to-whats-on-page-56/,cmbsolver.com,Does any of 3301 media hash out to what's on page 56?,cmbsolver,2025-09-21,yes,14 hash algos negative
+https://cmbsolver.com/2025/06/07/deep-web-hash-using-the-hex-values/,cmbsolver.com,Deep Web Hash - Using the Hex Values,cmbsolver,2025-06-07,yes,negative
+https://cmbsolver.com/2025/07/27/binary-data-as-runes/,cmbsolver.com,Binary Data as Runes,cmbsolver,2025-07-27,yes,thought experiment
+https://liberprimus.webnode.page/,webnode,Liberprimus,unknown,2023-01-19,yes,Link hub only
+https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20presentations/Taiiwo%20Artorias%20Puck%20TheClockworkBird%20-%20Cracking%20Cicada%203301%20The%20Future%20of%20Collaborative%20Puzzle-Solving.pdf,defcon,Cracking Cicada 3301 (DEF CON 31 slides),Taiiwo/Artorias/Puck/TheClockworkBird,2023-08,blocked,robots fetch failed; curl 403 via proxy
+https://forum.defcon.org/node/246097,defcon forum,DEF CON 31 talk abstract,DEF CON,2023,yes,abstract + bios only
+https://www.youtube.com/watch?v=EU1ftYdZkkI,youtube,DEF CON 31 War Stories - Cracking Cicada 3301,,2023,snippet-only,video not fetched
+https://connortumbleson.com/2024/01/29/ai-cicada-3301/,connortumbleson.com,AI & Cicada 3301,Connor Tumbleson,2024-01-29,yes,LLM failed rune OCR
+https://connortumbleson.com/2024/06/03/the-cicada-3301-mystery-puzzle-3-solve-part-3/,connortumbleson.com,Puzzle 3 Solve Part 3,Connor Tumbleson,2024-06-03,yes,LP1 koan pages
+https://connortumbleson.com/2024/12/23/the-cicada-3301-mystery-puzzle-3-solve-part-4/,connortumbleson.com,Puzzle 3 Solve Part 4,Connor Tumbleson,2024-12-23,yes,firfumference; skip 65/76
+https://api.crossref.org/works?query=Cicada 3301,crossref,Crossref search,,2026-09-28,yes,2 relevant items (Martin 2014; Andjelkovic 2021)
+https://brill.com/view/journals/gnos/6/1/article-p79_4.xml,brill,The Mystery of Cicada 3301: Constructing Gnosis in Cyberspace,Filip Andjelkovic,2021,blocked,403
+https://www.academia.edu/37375348/The_Mystery_of_Cicada_3301_Constructing_Gnosis_in_Cyberspace,academia.edu,same (preprint),Filip Andjelkovic,2018/2021,yes,
+https://theconversation.com/cicada-3301-the-mystery-keeping-cryptologists-awake-at-night-21407,theconversation,Cicada 3301: the mystery keeping cryptologists awake at night,Keith Martin,2014-01,yes,fetched 2026-09-30: "inspection tells us otherwise" (no advanced crypto); pre-LP
+https://www.goodreads.com/book/show/40829272-the-complete-liber-primus,goodreads,The Complete Liber Primus,Antonio Kowatsch,2018,blocked,empty content
+https://www.barnesandnoble.com/w/the-complete-liber-primus-cicada-3301/1134684059,bn.com,The Complete Liber Primus,Antonio Kowatsch,2018,yes,"'complete Liber Primus ... additional pages from later stages ... in chronological order'; 'primarily meant for decorative purposes due to the lack of embedded metadata'"
+https://davidkushner.com/article/cicada-solving-the-webs-deepest-mystery/,davidkushner.com,Cicada: Solving the Web's Deepest Mystery (Rolling Stone),David Kushner,2015-01,yes,58 pages of runes mention only
+https://www.rollingstone.com/culture/culture-news/cicada-solving-the-webs-deepest-mystery-84394/5/,rollingstone,same p5,David Kushner,2015-01,yes,ends 2013
+https://www.archive.vtmag.vt.edu/sum15/ology.html,vtmag,Marcus Wanner: Coder creator,VT Magazine,2015,yes,no LP content
+https://www.fastcompany.com/3038719/what-its-like-to-be-on-the-inside-of-cicada-3301-the-internets-most-enigmatic-mystery,fastcompany,Inside The Cicada 3301 Cabal,Fast Company,2014-11,yes,Jung conflation
+https://malicious.life/the-mystery-of-cicada-3301/,malicious.life,The Mystery of Cicada 3301 (podcast),Malicious Life,,blocked,maintenance page
+https://hn.algolia.com/api/v1/search?query=%22Liber%20Primus%22,hn.algolia,HN search,,,yes,3 comments
+https://wondrousnet.blogspot.com/2022/11/cicada-3301-solution.html,blogspot,Cicada 3301 - solution,wondrousnet,2022-11,yes,Assange/MUPH theory; no LP
+https://embeddedsw.net/doc/Openpuff_for_experts_Cicada_3301_recruitment_puzzle_2014.pdf,embeddedsw.net,Openpuff for experts: Cicada 3301 recruitment puzzle 2014,EmbeddedSW,2014,yes,magicsquares.txt details
+https://www.listennotes.com/podcasts/dark-frontier/cicada-3301-the-liber-primus-ZD6pexzlBqr/,listennotes,Dark Frontier ep 9: Cicada 3301 & The Liber Primus,Gary and Cody,2019-06-21,yes,no LP details in notes
+https://hive.blog/shownotes/@titusfrost/show-notes-cicada-3301-the-liber-primus-rennes-le-chateau-and-the-priory-of-sion,hive.blog,Show Notes: Cicada 3301 the Liber Primus Rennes-le-Chateau and the Priory of Sion?,titusfrost,2022-05-16,yes,links only
+https://stationoneohone.substack.com/p/cicada-3301-the-internets-mystery,substack,Cicada 3301: The Internet's Biggest Mystery,Lee Nguyen,n.d.,yes,no LP mention
+https://nahgcorp.substack.com/p/part-3-the-internets-most-beautiful,substack,Part 3: The Internet's Most Beautiful Trap,NahgCorp,n.d.,yes,generic
+https://www.telegraph.co.uk/technology/internet/12103306/Cicada-3301-Who-is-behind-the-hardest-puzzle-on-the-internet.html,telegraph,Who is behind Cicada 3301?,Telegraph,2016-01,blocked,SITE_BLOCKED
+https://www.cicadasolvers.com/liber-primus/,cicadasolvers.com,Liber Primus,CicadaSolvers,n.d.,yes,LP1/LP2 index
+https://www.3301archive.com/liber-primus/,3301archive.com,Liber Primus - 3301 Archive,,,blocked,DNS does not resolve
+https://medium.com/feed/tag/cicada3301,medium,tag feed,,2026,yes,8 generic 2025-2026 posts
+https://medium.com/feed/tag/liber-primus,medium,tag feed,,2026,yes,empty
+https://medium.com/feed/@cheshire3301,medium,LEST4T feed,LEST4T,2023-2025,yes,no LP content
+https://medium.com/@gemini.humanmind/epiphany-pilgrimage-enlightenment-083035fb8628,medium,Epiphany Pilgrimage Enlightenment,Gemini Human Mind,2026-09-18,yes,generic
+https://dev.to/api/articles?tag=cicada3301,dev.to,dev.to tag API,,,yes,empty
+https://infocondb.org/con/def-con/def-con-31/cracking-cicada-3301-the-future-of-collaborative-puzzle-solving,infocondb,Cracking Cicada 3301 talk page,Taiiwo et al,2023-08-10,yes,abstract; refs Nox Populi talk and Ars 2016 Tor research
+https://securityboulevard.com/2023/12/def-con-31-war-stories-taiiwos-artorias-pucks-theclockworkbirds-cracking-cicada-3301/,securityboulevard,DEF CON 31 War Stories repost,Marc Handelman,2023-12-02,yes,embed only
+https://www.scribd.com/document/967815132/,scribd,DEF CON 31 slides mirror,,,blocked,JS only
+https://youtubetranscript.com/?server_vid2=EU1ftYdZkkI,youtubetranscript,transcript,,,blocked,YouTube blocking
+https://worklizard.com/cracking-the-code-of-cicada-3301/,worklizard,Cracking the Code of Cicada 3301 (docuseries),WorkLizard,2019-08-19,yes,Ep2 names OneCool Brother Box Shadow Walker
+https://gist.github.com/nkwgrbibtkfnsvsn/ecae0ac3acaf8e67df4087bf694b0d69,gist,NoxPopuli is not a winner of 2012,nkwgrbibtkfnsvsn,2023-01,yes,PGP key 4D390ECF671DDEB1
+https://ciphermuseum.com/ciphers/cicada-3301.html,ciphermuseum,Cicada 3301,Cipher Museum,n.d.,yes,'first 19 pages decrypted'
+https://www.theregister.com/2014/01/11/cicada_3301_2014/,theregister,Cicada 3301: The Web's Toughest Crypto-Puzzle,Chris Williams,2014-01-11,yes,Paterson quote; pre-LP
+https://books.google.com/books/about/The_Complete_Liber_Primus.html?id=4XiptQEACAAJ,google books,The Complete Liber Primus,Antonio Kowatsch,2018,yes,76 pages decorative
+https://www.amazon.co.uk/Cicada-3301-Internets-Puzzle-Codes-Unexplained/dp/B0FNW9SFJ2,amazon,Cicada 3301: Inside the Internet's Greatest Unsolved Puzzle,unknown,2025?,blocked,robots
+https://therealsamizdat.com/2019/08/30/cicada-files-ghost3301-interview/,therealsamizdat,Cicada Files: gHOST3301 Interviewed,Esteban Trujillo de Gutierrez,2019-08-30,yes,37 pages pre-encryption claim; pages 56 & 7 constellations
+https://podcasts.apple.com/by/podcast/the-worlds-hardest-puzzle/id1654508940,apple podcasts,The World's Hardest Puzzle S2,Trelawny/Anderson,2024?,yes,ep4 CicadaSolvers Discord
+https://esovitae.com/cicada-3301-deciphering-the-webs-greatest-mystery/,esovitae,Cicada 3301: Inside the Web's Greatest Crypto Puzzle,Riley Tanaka,2026-05-07,yes,generic; '58 to 74 pages'
+https://www.npr.org/transcripts/259959632,npr,Cicada 3301 segment transcript,NPR (Chris Bell),2014-01,yes,pre-LP
+https://library.oapen.org/handle/20.500.12657/52363,oapen,Chapter 3 Discussing Liber Primus (Jung),,,yes,not Cicada (Jung Red Book / Freemasonry)
+https://unc0vering-cicada.fandom.com/wiki/53cr37-layer,fandom,53cr37-layer,,,blocked,402; breezewiki captcha
+https://www.scribd.com/document/982920291/Cicada-Liber-Primus-Decryption-With-Visual,scribd,Cicada Liber Primus Decryption With Visual,,2026?,blocked,JS only
+https://zenodo.org/records/19244392,zenodo,On the Forgery of Cicada 3301 PGP Signatures via SHA-1 Collision Attacks,Kaoru Aguilera Katayama,2026-03-26,yes,SHA-1 digests forgeable
+https://zenodo.org/records/22232252,zenodo,Cryptanalytic Findings,Anis Bkakria,2026-09-01,yes,restricted; not Cicada-related apparently (earlier 429)
+https://api.openalex.org/works?search=cicada%203301%20puzzle,openalex,OpenAlex search,,2026-09-30,yes,found zenodo 19244391; other queries 429
+https://www.lemmi.no/p/cicada-3301,lemmi.no,Cicada 3301: An Internet Mystery (sources),LEMMiNO,2019,yes,LP imgur May 3 2014
+https://www.60out.com/blog/unsolved-mystery-cicada-3301-cypher,60out,Unsolved Mystery: Cicada 3301 Cypher,60out,2025,yes,generic
+https://podcasts.apple.com/us/podcast/episode-four-we-shall-await-you-there/id1654508940?i=1000645819620,apple podcasts,Ep4 We Shall Await You There,The World's Hardest Puzzle,2024-02-19,yes,notes only
+https://cmbsolver.com/liber-primus-viewer/,cmbsolver.com,Liber Primus Viewer,cmbsolver,2026,yes,11 sections list
+https://cmbsolver.com/2025/11/28/why-llms-wont-crack-hard-puzzles-and-what-theyre-actually-good-at/,cmbsolver.com,Why LLMs Won't Crack Hard Puzzles,cmbsolver,2025-11-28,yes,no LP detail
+https://cmbsolver.com/2025/10/26/list-of-skills-you-should-know/,cmbsolver.com,List of Skills You Should Know,cmbsolver,2025-10-26,yes,no LP
+https://hn.algolia.com/api/v1/search?tags=comment,author_owarida&query=cicada,hn.algolia,owarida (Joel Eriksson) comments,Joel Eriksson,2013-12-08,yes,509/503 primes
+https://www.youtube.com/watch?v=_5jCATy9Yx0,youtube,CicadaCast Ep 02: TOR the Deep Web Hash and Onion V2,CicadaCast,,snippet-only,
+https://medium.com/@rtyuio348ewqt/cicada-3301-the-internets-most-terrifying-puzzle-solved-8bd76021db01,medium,Cicada 3301: The Internet's Most Terrifying Puzzle Solved?,rtyuio348ewqt,,yes,generic
+https://connortumbleson.com/tag/cicada-3301/,connortumbleson.com,Cicada 3301 tag index,Connor Tumbleson,2019-2024,yes,no post after 2024-12-23
+https://www.uatrav.com/lifestyles/a-flyer-linked-the-uofa-to-one-of-the-internet-s-deepest-mysteries-14-years/article_28497ecb-e80d-4f33-abcd-3af8755a871b.html,uatrav.com,A flyer linked UofA to one of the internet's deepest mysteries,Arkansas Traveler,2026?,yes,Kortfelt interview
+https://harryman62979.blogspot.com/2021/05/seriously-25-truths-about-cicada-3301.html,blogspot,Seriously! 25+ Truths About Cicada 3301 Liber Primus Solved,harryman62979,2021-05,yes,spam
+https://www.goodreads.com/book/show/223288301,goodreads,Cicada 3301: internets storsta mysterium,Jonathan Lundberg,2025-01-29,yes,1M chat logs
+https://www.nyteknik.se/tech/runor-chiffer-och-andliga-manifest-fortjanat-epitetet-internets-storsta-mysterium/4326440,nyteknik.se,Runor chiffer och andliga manifest,Ny Teknik,2025,yes,Lundberg; Ymgve logs; runology professor
+https://www.lundagard.se/2025/04/08/jonathan-lundberg-graver-i-internets-storsta-mysterium/,lundagard.se,Jonathan Lundberg graver i internets storsta mysterium,Ella Kullgren,2025-04-08,yes,19 of 75 solved
+https://finance.yahoo.com/news/over-silence-mysterious-online-puzzle-220615265.html,yahoo,After over a year of silence a mysterious online puzzle has returned,(Business Insider syndication),2016-01,yes,Soulseekah/Thompson/Wanner quotes
+https://veriarch.com/cicada-3301-puzzle,veriarch,Cicada 3301 - The Puzzle No Agency Will Claim,veriarch,2025?,yes,DreamHost AS26347; FOIA; no LP
+https://people.math.harvard.edu/~knill/various/darkweb/index.html,harvard.edu,Cicada 3301 (Dark Web film math),Oliver Knill,2021-03-17,yes,repunit sum prime
+http://folklore.usc.edu/cicada-3301/,usc folklore,Cicada 3301,USC Digital Folklore Archive,,yes,no LP
+https://withthewill.net/threads/leviathan-and-cicada-3301-theory.16887/,withthewill,Leviathan and Cicada 3301 Theory,,,yes,generic
+https://boingboing.net/2026/06/11/an-anonymous-group-posted-internet-puzzles-to-recruit-code-breakers-then-vanished.html,boingboing,Cicada 3301 the internet's most elaborate puzzle,,2026-06-11,blocked,403
+https://www.researchgate.net/publication/403192960_On_the_Forgery_of_Cicada_3301_PGP_Signatures_via_SHA-1_Collision_Attacks,researchgate,same as zenodo 19244391,,2026,snippet-only,
+https://zenodo.org/records/18822795,zenodo,Liber Taninsam,Daniel Esprit,2026-03-01,yes,not Cicada (occult gematria)
+https://t.me/s/cybertopus?before=18014,telegram,CyberTopus repost of DEF CON 31 talk,,2023,yes,abstract only
+https://openaccess.uoc.edu/server/api/core/bitstreams/7ce1c21c-de7b-4cea-89c8-04d23dfef0ae/content,uoc.edu,Diseno e implementacion de un sitio web que presente retos tipo (Cicada),,,blocked,access denied

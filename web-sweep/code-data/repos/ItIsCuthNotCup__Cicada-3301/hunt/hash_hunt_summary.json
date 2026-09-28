@@ -1,0 +1,476 @@
+{
+  "target": "36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4",
+  "algorithms": [
+    "sha512",
+    "sha3_512",
+    "blake2b",
+    "whirlpool"
+  ],
+  "counts": {
+    "source_file": 790,
+    "document_variant": 636,
+    "liberprayground_image": 80,
+    "key_phrase": 456
+  },
+  "total_candidates": 1962,
+  "matches": [],
+  "wayback_hosts": [
+    "4l6uipnstbggwjyv.onion",
+    "6xyugghhjsnkwfr7.onion",
+    "auqgnxjtvdbll3pv.onion",
+    "avowyfgl5lkzfj3n.onion",
+    "cginiziglyaobyph.onion",
+    "cu343l33nqaekrnw.onion",
+    "dfcrm5ys3zbctqxx.onion",
+    "emiwp4muu2ktwknf.onion",
+    "erwfcsdvx6pm2rsk.onion",
+    "fv7lyucmeozzd5j4.onion",
+    "gbyh7znm6c7ezsmr.onion",
+    "ky2khlqdf7qdznac.onion",
+    "p7amjopgric7dfdi.onion",
+    "pklmx2eeh6fjt7zf.onion",
+    "q4utgdi2n4m4uim5.onion",
+    "q4utgdi2n4m4uim59133.onion",
+    "qmvrfc5lhpnh6vmg.onion",
+    "qw7mhchzvuq6f2mf.onion",
+    "sq6wmgv2zcsrix6t.onion",
+    "ut3qtzbrvs7dtvzp.onion",
+    "w5ka5d2atwcd4cui.onion",
+    "wzwmcwmsk5cb7gjn.onion",
+    "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion",
+    "xsxnaksict6egxkq.onion",
+    "y2wyuvrqraowagc5.onion",
+    "zhghspdsttbkbfr7.onion"
+  ],
+  "wayback_status": [
+    {
+      "host": "4l6uipnstbggwjyv.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "6xyugghhjsnkwfr7.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "auqgnxjtvdbll3pv.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "avowyfgl5lkzfj3n.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "cginiziglyaobyph.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "cu343l33nqaekrnw.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "dfcrm5ys3zbctqxx.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "emiwp4muu2ktwknf.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "erwfcsdvx6pm2rsk.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    },
+    {
+      "host": "fv7lyucmeozzd5j4.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "gbyh7znm6c7ezsmr.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "ky2khlqdf7qdznac.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "p7amjopgric7dfdi.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "pklmx2eeh6fjt7zf.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "q4utgdi2n4m4uim5.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "q4utgdi2n4m4uim59133.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "qmvrfc5lhpnh6vmg.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "qw7mhchzvuq6f2mf.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "sq6wmgv2zcsrix6t.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    },
+    {
+      "host": "ut3qtzbrvs7dtvzp.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "w5ka5d2atwcd4cui.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    },
+    {
+      "host": "wzwmcwmsk5cb7gjn.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    },
+    {
+      "host": "xsxnaksict6egxkq.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    },
+    {
+      "host": "y2wyuvrqraowagc5.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "timed out"
+    },
+    {
+      "host": "zhghspdsttbkbfr7.onion",
+      "available_status": "HTTP Error 429: Too Many Requests",
+      "cdx_status": "200"
+    }
+  ],
+  "wayback_captures": [],
+  "wayback_retry": {
+    "target": "36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4",
+    "algorithms": [
+      "sha512",
+      "sha3_512",
+      "blake2b",
+      "whirlpool"
+    ],
+    "targets": [
+      "ky2khlqdf7qdznac.onion",
+      "ky2khlqdf7qdznac.onion.to",
+      "ky2khlqdf7qdznac.onion.link",
+      "ky2khlqdf7qdznac.tor2web.org",
+      "cu343l33nqaekrnw.onion",
+      "cu343l33nqaekrnw.onion.to",
+      "cu343l33nqaekrnw.onion.link",
+      "cu343l33nqaekrnw.tor2web.org",
+      "6xyugghhjsnkwfr7.onion",
+      "6xyugghhjsnkwfr7.onion.to",
+      "6xyugghhjsnkwfr7.onion.link",
+      "6xyugghhjsnkwfr7.tor2web.org",
+      "qmvrfc5lhpnh6vmg.onion",
+      "qmvrfc5lhpnh6vmg.onion.to",
+      "qmvrfc5lhpnh6vmg.onion.link",
+      "qmvrfc5lhpnh6vmg.tor2web.org",
+      "zhghspdsttbkbfr7.onion",
+      "zhghspdsttbkbfr7.onion.to",
+      "zhghspdsttbkbfr7.onion.link",
+      "zhghspdsttbkbfr7.tor2web.org",
+      "w5ka5d2atwcd4cui.onion",
+      "w5ka5d2atwcd4cui.onion.to",
+      "w5ka5d2atwcd4cui.onion.link",
+      "w5ka5d2atwcd4cui.tor2web.org",
+      "dfcrm5ys3zbctqxx.onion",
+      "dfcrm5ys3zbctqxx.onion.to",
+      "dfcrm5ys3zbctqxx.onion.link",
+      "dfcrm5ys3zbctqxx.tor2web.org",
+      "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion",
+      "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion.to",
+      "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion.link",
+      "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.tor2web.org",
+      "erwfcsdvx6pm2rsk.onion",
+      "erwfcsdvx6pm2rsk.onion.to",
+      "erwfcsdvx6pm2rsk.onion.link",
+      "erwfcsdvx6pm2rsk.tor2web.org",
+      "sq6wmgv2zcsrix6t.onion",
+      "sq6wmgv2zcsrix6t.onion.to",
+      "sq6wmgv2zcsrix6t.onion.link",
+      "sq6wmgv2zcsrix6t.tor2web.org"
+    ],
+    "queries": [
+      {
+        "host": "ky2khlqdf7qdznac.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "ky2khlqdf7qdznac.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "ky2khlqdf7qdznac.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "ky2khlqdf7qdznac.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "cu343l33nqaekrnw.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "cu343l33nqaekrnw.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "cu343l33nqaekrnw.onion.link",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "cu343l33nqaekrnw.tor2web.org",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "6xyugghhjsnkwfr7.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "6xyugghhjsnkwfr7.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "6xyugghhjsnkwfr7.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "6xyugghhjsnkwfr7.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "qmvrfc5lhpnh6vmg.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "qmvrfc5lhpnh6vmg.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "qmvrfc5lhpnh6vmg.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "qmvrfc5lhpnh6vmg.tor2web.org",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "zhghspdsttbkbfr7.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "zhghspdsttbkbfr7.onion.to",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "zhghspdsttbkbfr7.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "zhghspdsttbkbfr7.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "w5ka5d2atwcd4cui.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "w5ka5d2atwcd4cui.onion.to",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "w5ka5d2atwcd4cui.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "w5ka5d2atwcd4cui.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "dfcrm5ys3zbctqxx.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "dfcrm5ys3zbctqxx.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "dfcrm5ys3zbctqxx.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "dfcrm5ys3zbctqxx.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "xalj7xmqa5iflsgxuxulnrykhwkfvvxddcnveltkgcamyfouhd5ukgqd.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "erwfcsdvx6pm2rsk.onion",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "erwfcsdvx6pm2rsk.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "erwfcsdvx6pm2rsk.onion.link",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "erwfcsdvx6pm2rsk.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "sq6wmgv2zcsrix6t.onion",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "sq6wmgv2zcsrix6t.onion.to",
+        "status": 200,
+        "error": "",
+        "captures": []
+      },
+      {
+        "host": "sq6wmgv2zcsrix6t.onion.link",
+        "status": null,
+        "error": "timed out",
+        "captures": []
+      },
+      {
+        "host": "sq6wmgv2zcsrix6t.tor2web.org",
+        "status": 200,
+        "error": "",
+        "captures": []
+      }
+    ],
+    "targets_with_captures": 0,
+    "captures_found": 0,
+    "bodies_hashed": 0,
+    "matches": [],
+    "captures": []
+  }
+}

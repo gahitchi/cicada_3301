@@ -1,0 +1,9 @@
+p0-2 transliteration letters 905 IoC(x26) 1.597 top freqs [0.13, 0.104, 0.069, 0.066, 0.064, 0.063, 0.059, 0.052, 0.038, 0.034]
+claimed plaintext letters 109 IoC(x26) 1.467 top freqs [0.128, 0.101, 0.092, 0.064, 0.064, 0.055, 0.055, 0.055, 0.046, 0.046]
+P(window of LP2 p0-2 has IoC >= claim) = 0.7766
+claim count profile    [14, 11, 10, 7, 7, 6, 6, 6, 5, 5, 5, 4, 3, 3, 3, 3, 3, 2, 2, 2, 1, 1]
+closest cipher prefix  [11, 11, 10, 8, 7, 7, 6, 5, 5, 5, 5, 4, 4, 3, 3, 3, 1, 1, 1, 1] n = 101 L1 distance 14
+distinct letters: claim 22 cipher prefix 20
+distinct letters in cipher prefix of 118 letters: 20 ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'M', 'N', 'O', 'P', 'S', 'T', 'U', 'W', 'X', 'Y']
+distinct letters in the whole 905-letter transliteration: 22
+VERDICT: a substitution cannot turn 20 distinct cipher letters into the claim's 22 -> the claimed plaintext cannot come from p0-2 by any Bazeries variant (author: text produced by ChatGPT).

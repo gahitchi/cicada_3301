@@ -1,0 +1,69 @@
+<title>Liber Primus Decoded Pages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a folio register. Left column = the page image as a plate, right = its entry. Red #C00000 is the book's own rubric ink. */
+:root{
+  --paper:#fbfbf9; --ink:#17171a; --muted:#5d5c62; --rule:#dddbd6; --plate:#f1f0ec;
+  --rubric:#c00000; --interp:#3f4f7a;
+  --display:"Cormorant SC","Iowan Old Style",Georgia,serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141416;--ink:#e9e7e2;--muted:#a3a1a8;--rule:#2d2c31;--plate:#1d1d20;--rubric:#ff5b4f;--interp:#9fb2e6;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#141416;--ink:#e9e7e2;--muted:#a3a1a8;--rule:#2d2c31;--plate:#1d1d20;--rubric:#ff5b4f;--interp:#9fb2e6;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font:17px/1.55 var(--body)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px;padding-block:40px 80px}
+header h1{font:600 clamp(2.2rem,6vw,3.6rem)/1 var(--display);letter-spacing:.02em;margin:0;text-wrap:balance}
+header h1 span{color:var(--rubric)}
+header p{max-width:66ch;color:var(--muted);margin:.8rem 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font:13px var(--mono);color:var(--muted);margin-top:1rem}
+.legend b{color:var(--ink);font-weight:500}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:1.6rem 0 0}
+nav.toc a{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--rule);padding:3px 8px;border-radius:2px;font-variant-numeric:tabular-nums}
+nav.toc a:hover,nav.toc a:focus-visible{border-color:var(--rubric);color:var(--rubric);outline:none}
+h2{font:600 1.7rem/1.1 var(--display);letter-spacing:.03em;margin:3rem 0 1rem;padding-top:.8rem;border-top:2px solid var(--ink);text-wrap:balance}
+h2 .m{color:var(--rubric)}
+ol.find,ul.facts,ul.leads{margin:0;padding-left:1.3em;display:grid;gap:.7rem;max-width:80ch}
+ol.find li::marker{font:600 1rem var(--mono);color:var(--rubric)}
+code{font:.86em var(--mono);background:var(--plate);padding:0 .25em;border-radius:2px;overflow-wrap:anywhere}
+.pg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;padding:26px 0;border-bottom:1px solid var(--rule);scroll-margin-top:16px}
+.pg.ctx{opacity:.8}
+.pg figure{margin:0;position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);align-self:start}
+.pg img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+figcaption{font:12px var(--mono);color:var(--muted);margin-top:6px}
+.txt{min-width:0}
+.txt h3{font:600 1.45rem/1.15 var(--display);letter-spacing:.02em;margin:0 0 .8rem;display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
+.no{font:500 1rem var(--mono);color:var(--paper);background:var(--rubric);padding:1px 7px;border-radius:2px;font-variant-numeric:tabular-nums}
+.txt ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.txt li{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:12px;overflow-wrap:anywhere}
+.txt li .k{font:500 11.5px/1.9 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.txt li:not(:has(.k)) .v{grid-column:1/-1}
+.txt li.interp .v{color:var(--interp);font-style:italic}
+.txt li.interp .k{color:var(--interp)}
+.txt li.lead .k{color:var(--rubric)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.g{margin:0;min-width:0}
+.g img{display:block;max-width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+footer{margin-top:3rem;color:var(--muted);font-size:14px;max-width:80ch}
+@media (max-width:720px){.pg{grid-template-columns:1fr}.pg figure{position:static;max-width:260px}.txt li{grid-template-columns:1fr;gap:2px}}
+</style>
+<div class="wrap">
+<header>
+<h1>Liber Primus, <span>decoded pages</span></h1>
+<p>Every solved page image (01, 03–16, 73, 74), the two title pages (00, 02) and the hidden copy inside 05, catalogued mark by mark and drawing by drawing. Measured facts are stated plainly; readings are marked. Source files: rtkd/iddqd, 2400×3600 px at 400 dpi.</p>
+<div class="legend"><span><b>checked</b> measured on the pixels or bytes</span><span><b>inferred</b> my reading of a measurement</span><span style="color:var(--interp)"><b style="color:var(--interp)">interpretation</b> figurative, untestable as stated</span><span style="color:var(--rubric)"><b style="color:var(--rubric)">lead</b> logged regularity, not tested</span></div>
+<nav class="toc" aria-label="Images">%TOC%</nav>
+</header>
+<h2><span class="m">I.</span> New in this pass</h2>
+<ol class="find">%FIND%</ol>
+<h2><span class="m">II.</span> Plates</h2>
+<div class="gal">%GAL%</div>
+<h2><span class="m">III.</span> Book-wide facts for these pages</h2>
+<ul class="facts">%FACTS%</ul>
+<h2><span class="m">IV.</span> Image by image</h2>
+%CARDS%
+<h2><span class="m">V.</span> Leads logged</h2>
+<ul class="leads">%LEADS%</ul>
+<footer>Full catalogue, line-by-line data and scripts: <code>/mnt/project-files/decoded-pages-inventory/</code>. Earlier results folded in from pdf-provenance, atomic, decryption-schema and research-map. Transcription page p is image p+2.</footer>
+</div>

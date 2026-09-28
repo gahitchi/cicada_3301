@@ -1,0 +1,3 @@
+Source: https://steemit.com/cicada3301/@j1337/cicada-3301-liber-primus-extra-notes-to-share (post dated January 2019)
+Fetched 2026-09-30; summarizer refused verbatim reproduction. Content outline: GP table (29 runes, positional + prime values); 56.jpg decryption with primes/totient; modular +,-,*,/ mod 29 tables; Vigenere rune tables; phi and multiplicative inverses; frequency analysis; 1729 (Hardy-Ramanujan); Salvator Mundi symbolism; I Ching / King Wen sequence; significance of seventy-two.
+Earlier run (2026-09-28) notes: "Five Dots: Appeared on pages 7, 23, and 56; linked to Portuguese military symbolism"; "Reference to index 221: noted as a skip point"; "Number 72: sum of consecutive primes; Kabbalistic 72 names".

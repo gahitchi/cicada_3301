@@ -1,0 +1,71 @@
+# Cicada 3301 / Liber Primus Research Handoff — Checkpoint v9
+
+**Date:** 2026-09-27. **Supersedes:** v8 (2026-09-26).
+- Full numbers: `cicada_handoff_v7_addendum_2026-09-24.md`, Parts A–Y and 1–16.
+- Test plans: `../prereg/PREREG_authored_sums.md` (T1–T23).
+- Map: `../LANDSCAPE_2026-09-26.md` (revised).
+- Methods: `../cicada_method_catalogue_2026-09-26.md`.
+
+No unsolved LP2 page is decrypted.
+
+---
+
+## 1. Doctrine (binding, unchanged)
+
+1. **Shuffle gate:** P < 0.01 against shuffled or synthetic books.
+2. **Pre-register** before running. Anything seen after a run is EXPLORATORY.
+3. **Positive controls** for every negative.
+4. **Keyspace null** for key claims.
+
+## 2. What is established
+
+| # | Result | Status |
+|---|---|---|
+| E1 | Engineered prime clause sums in the solved aphoristic texts (T1, p < 0.0005) | PROVEN (solved text) |
+| E2 | 3301 → 1033 GP window on p56/57 | PROVEN, isolated |
+| E3 | **LP2 plaintext is spelled letter by letter, not in LP1 rune spelling** (TH is not one rune). T12/T12f/T15, replicated in all three thirds | CONTROLLED, key-free |
+| E4 | Five-dot mirror axes (7→23, 7→56); border circles 01101/11111 on pages 40–55 | PROVEN (image facts) |
+| E5 | Cicada OS fully audited; folly = wisdom is the only object with no documented role | CLOSED |
+| E6 | **The artwork cannot be the key** (a few hundred structured bits vs ≥ 62,000 needed). It can only be a seed, a pointer or a reading order, and all three were tested (T17, T18v, T21, T23) | CLOSED as tested |
+
+## 3. What the key cannot be (all with positive controls)
+
+| Family | Test | Result |
+|---|---|---|
+| Restarting at word, clause, line, section, segment or page | T10 | excluded |
+| Function of primes, φ, gaps, squares, triangular, Fibonacci, 2ⁿ mod m | T11 | excluded |
+| Any natural-language running key; progressive; text + number layers | IoC, T14 | excluded |
+| Ciphertext feedback | T16 | excluded |
+| **10 validated PRNGs**, seeds < 2²⁰, at every page, section and segment start (59 starts) | T21 | null (best −3.78) |
+| Same 10 PRNGs, Unix-second seeds 2013-01-01 … 2014-06-01 | T20v | null (best −4.02) |
+| Artwork/Cicada numbers and 920 phrases as seeds (9 generators) | T17, T17b | null |
+| **Every published Cicada file as a pad**, every offset, forward and reversed | T18v | null (best −3.93) |
+| **RC4, AES-CTR, openssl `-nosalt`, hash chains and counters keyed by 2,074 published strings** | T22 | null (best −3.99) |
+| **Mirrored reading orders** × the above | T23 | null (best −3.97) |
+| Py2.7 `int(random()*29)`, full 2³², page 0 | Dukotah R27 | null |
+
+The detector is a C Viterbi with an exact skip-aware decoder. It covers keyskip, skip_by_two and literal-F rules. Controls: 40/40 (seeds), 5/5 (pads), 30/30 (keyed). The adjudication scale is English ≈ −2.1…−2.3 and random ≈ −4.2; pass > −3.0.
+
+**Therefore:** the keystream is either a true pad, or a derived stream whose secret is not in anything published and whose seed lies outside the swept ranges.
+
+## 4. Closed lanes (do not reopen without new material)
+
+- All v8 closed lanes.
+- Artwork as key material.
+- Published objects as pads (all offsets, both directions).
+- The published-string dictionary for crypto streams.
+- Small seeds (< 2²⁰) for the 10 generators, at any start.
+- Timestamp seeds for 2013–14.
+
+## 5. Open, ranked
+
+1. **Full 2³² seed sweeps** for the generators not yet exhausted: Ruby, Perl, MSVC, py3, MT %29 (PHP and glibc are queued by Dukotah). The `vit.c` engine is validated and runs at about 7–11 core-hours per generator at page 0.
+2. **External material** (lost onion pages, the AN END page). This is the only route to a true pad.
+3. **Share** the key-free results and the T17–T23 closures (deferred by choice).
+4. **Extended ~75-page community corpus:** re-run D-01 and T12.
+
+## 6. Data and tools
+
+- `../tools/`: all scripts, including `vit.c` (build: `gcc -O3 -march=native -shared -fPIC -o libvit2.so vit.c -lm`), `vitpy.py`, `vgen.py`, `t17*`–`t23`.
+- `../data/`: LP2 pages, solved runes, clue, tweets, the artwork inventory, the published-material inventory.
+- `../results/`: every raw result file of T18–T23.

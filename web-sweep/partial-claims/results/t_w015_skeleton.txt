@@ -1,0 +1,2 @@
+letters: longest run of equal word lengths, p32 = 2; all pages: max 5, median 4; pages >= p32: 57/57
+book spelling: longest run of equal word lengths, p32 = 3; all pages: max 5, median 4; pages >= p32: 55/57

@@ -1,0 +1,639 @@
+# Cicada 3301 / Liber Primus — Creator-Decision Archaeology
+## Handoff of **this conversation only**
+
+**Prepared:** 2026-11-09  
+**Scope:** The work performed and discussed in *this chat*, beginning with the question about whether we had reached the root causes of investigated choices and ending with the research on LP2 structure, repeated runes, F-preservation and artifact-production methods. **Not** an inventory of the entire broader Cicada project or other conversations.  
+**Purpose:** Allow a fresh assistant/researcher to resume without confusing established history, independent recalculations, tentative motives, rejected ideas, source artifacts, or transcription mistakes.  
+**Language:** English. **Working rule:** Structure and creator decisions before plaintext; falsification before pattern promotion.
+
+---
+
+# 1. Executive state
+
+We investigated Cicada's **decision-making and construction process**, rather than treating every visually appealing correspondence as a clue. Several *operational* causes are now supported: how Gematria functions as a word–number interface, how known ciphers and selective F-interruption work, how the 2014 Fibonacci/prime square is generated, why 1033 and 3301 recur, how LP2 is segmented independently of its JPEG pages, how the three-page base-60 data table is represented, and why certain graphical features are likely production effects rather than hidden signals.
+
+**Most durable findings:**
+
+1. **Cicada used reusable numerical identities across years/media.** The 2013 `761.mp3` / *Instar Emergence* material and 2014 final *Parable* share exact Gematria sentence factors whose product is **1,595,277,641**. The reversed prime pair **3301 ↔ 1033** is emphasized in original 2013 OS source and reused as 2014 magic-square sums. A 2012 prime-product construction shows cross-artifact prime arithmetic predates Gematria Primus.
+2. **The solved F-interrupted ciphers obey a single generative rule:** leave **every plaintext F rune** literally unchanged and **do not advance the key** on that rune; encrypt the remaining runes normally. **14/14** plaintext Fs across the three examined ciphers are such exceptions. Ciphertext F alone does *not* identify an exception.
+3. **Physical page boundaries do not normally reset cryptographic or editorial content.** A verified 13-symbol Vigenère key progresses across an LP1 page seam. LP2 has **nine unsolved logical sections**, plus two terminal solved sections, not one independently keyed unit per page. Its numeral block is one **256-byte object** over pages 49–51, within a longer runic section.
+4. **LP2's ciphertext distribution is materially different from ordinary solved-page ciphertext.** Across 12,956 runes there are **86 adjacent equal-rune pairs** (0.664%) vs about **446.7** predicted from independent draws with observed frequencies (3.455%). Entropy is close to the 29-symbol maximum. This is a repeat-suppression/output-transition phenomenon, **not** evidence of a particular known generator or proof of a one-time pad.
+5. **Gematria prime constraints are selective and ordinarily hidden by encryption.** Whole sets of prime-valued clauses are verified in *A Warning*, *Some Wisdom*, *An Instruction* and *Parable*. Other prose has enrichment under some controlled randomizations, but the two koans do not. The prime property attaches to *decrypted* symbols, not generally to ciphertext.
+6. **A conditional LP2 falsification rule is available without decryption.** If an unsolved section preserves plaintext F exactly like the verified ciphers, **an even-length, F-free ciphertext clause cannot decrypt to a prime Gematria sum**. Twenty such *body* units exist in the current transcription (22 including headings). That rules out the *joint* hypothesis that all clauses have prime sums and all plaintext Fs are preserved. It does not establish which hypothesis fails.
+7. **Historical provenance is essential.** A solver-produced 2014 Gematria chart must not be mistaken for the creator's 2013 chart. A reconstructed onion server's `range(3301)` omits the endpoint; another archive includes 3301. One transcription has `DIVINITE` where the original LP2 last-page scan and independent source show `DIVINITY`.
+
+**No new LP2 plaintext decryption was established in this chat.** Several visual and numerical *construction rules* were reconstructed, and multiple speculative explanations were rejected or downgraded.
+
+---
+
+# 2. Method used: creator-decision archaeology
+
+This is a distinct research methodology, explicitly requested and repeatedly reinforced by the user. **Always ask “why?” when observing something or making an assumption.** Work from authenticated solved material, identify the actual operation, then infer the simplest plausible creator decision capable of producing it. Do not declare an inferred intention to be fact.
+
+## 2.1 The analysis loop
+
+For **every feature or anomaly**, record:
+
+1. **Observation:** Exactly what occurs? Identify scan/page/section, symbol or byte positions, coordinate system, transcription, image version, source, and whether the observation comes from an original Cicada artifact, a contemporaneous solver record, a modern transcription, or a researcher reconstruction.
+2. **Ask WHY:** What concrete choice, workflow, production constraint or source material could yield the observation? Keep asking why for each explanation: *why that alphabet? why that key? why that number? why stop here? why use this color? why that transformation rather than an easier one?*
+3. **Alternative causes:** Include mundane alternatives first: pagination, vector typesetting, medieval-style rubrication, GIMP defaults, audio mixing, ordinary English, transcription error, software off-by-one, and chance. Also consider different mathematical/cryptographic mechanisms that produce the same outputs.
+4. **Mechanism:** Specify an algorithm sufficiently precise to reproduce the feature, ideally from original rune/text data. Do not substitute a thematic resemblance for an executable rule.
+5. **Counterfactual / discriminating prediction:** *If this explanation were true, what else should be seen, and what would falsify it?* Prefer a prediction on another page or another historical artifact to a post hoc fit on the discovery sample.
+6. **Controls:** Preserve as many relevant properties as possible (sentence lengths, word counts, word rune lengths, parity, section sizes, rune inventory, F count, etc.). Use holdouts and permutation tests. Show failed cases and multiple-comparison limitations.
+7. **Root-cause verdict:** Separate (a) an **established mechanism/production constraint**, (b) a **strongly supported operational function**, (c) a **plausible but unverified creator motive**, (d) an **unresolved lead**, and (e) **rejected/unsupported**.
+8. **Update the notebook:** Record whether a claim is previously known or a genuinely new calculation/connection, and whether its source has been cross-checked against the original image.
+
+**Success criterion:** An explanation should account for **multiple independent decisions** and predict additional observable structure; matching a favorite number or producing English-looking output is not enough. Solved pages are controls. **Structure before plaintext**; when looking for LP2 structure, *do not rank a proposed structural rule by the readability of a candidate plaintext*. Readable English is appropriate only to verify already solved cipher controls.
+
+## 2.2 Evidential hierarchy
+
+- **Primary source / authentic artifact:** Released scan/image, authenticated puzzle file, original recovered executable shell script, original audio/metadata, historically signed message.
+- **Historically documented operation:** A contemporaneous transcript or multiple consistent independent solver records; useful but may contain transcription mistakes.
+- **Independent reproduction:** A fresh calculation performed in this chat against an independently sourced master transcription or archived scan. Numerical match ≠ verified motive.
+- **Modern research / community reconstruction:** A valuable hypothesis or previously executed test; **do not** call its source code the original Cicada program. The modern GIMP-audit F1 figures and waveform tests were reviewed/reported here, **not independently rerun** in this chat.
+- **Speculation:** Explanations for why a creator chose one of multiple equally fitting mechanisms.
+
+**Negative evidence policy:** A negative result applies to its specific test and null. An unavailable or unverified artifact is not a failed proof. A p-value under rune-shuffling is **not** the probability of naturally written English, and post hoc number identities require selection-effect correction.
+
+## 2.3 Reproduction practice used here
+
+Most numerical tests were executed directly with JavaScript against the GitHub-connected `rtkd/iddqd` **master transcription**, plus cross-checks against `scream314/cicada3301` and other archives. Several original scanned JPEGs were fetched via the GitHub connector using base64 and **inspected visually**, including LP1 image 03 and LP2 image 74. We also compared published prior research against independent calculations. Seeded pseudorandom permutation controls were used; sample sizes are recorded below. Runs were mostly ephemeral tool code, **not a maintained checked-in research package**. A future researcher should port the stated calculations to a versioned, reproducible script and save inputs/output hashes before claiming publication-grade results.
+
+---
+
+# 3. Source and provenance map
+
+Sources actually inspected or referred to during this chat:
+
+| Material | Repository / path | Role / caveat |
+|---|---|---|
+| Complete runic master transcription | [`rtkd/iddqd/liber-primus__transcription--master/liber-primus__transcription--master.txt`](https://github.com/rtkd/iddqd/blob/master/liber-primus__transcription--master/liber-primus__transcription--master.txt) | Main numerical corpus, rune/word/paragraph/page delimiters. Public transcription, not itself original pixels. SHA surfaced for this file: `2abfc770349a512a393f5b9f53187f2694804ff6` (Git blob SHA). |
+| Original-page image archive | [`rtkd/iddqd/liber-primus__images--full/`](https://github.com/rtkd/iddqd/tree/master/liber-primus__images--full) | Scans `17.jpg` through `74.jpg` correspond to LP2 pages 0–57. Used to inspect red marks and the final parable; LP1 scans also inspected. |
+| Historical walk-through of all LP pages | [`scream314/cicada3301/liber_primus.md`](https://github.com/scream314/cicada3301/blob/master/liber_primus.md) | Cipher methods, transliterations, images, solved text. Contains at least one known final-parable transcription discrepancy. |
+| Historical 2013 walk-through | [`scream314/cicada3301/2013.md`](https://github.com/scream314/cicada3301/blob/master/2013.md) | Audio metadata, 2013 parable and integer, Twitter/XOR, onion service history; contains a typo showing `1226` where the product uses `1229`. |
+| Original extracted 2013 OS script | [`neuroretransmit/cicada/2013/002-3301/rootfs-contents/usr/local/bin/prime_echo`](https://github.com/neuroretransmit/cicada/blob/main/2013/002-3301/rootfs-contents/usr/local/bin/prime_echo) | Hardcoded primes, row breaks and deliberate pauses at 1033 and 3301. This is archived extracted program material. |
+| 2013 onion-service observations | [`neuroretransmit/cicada/2013/004-first-onion/README.md`](https://github.com/neuroretransmit/cicada/blob/main/2013/004-first-onion/README.md) | `count`, `number`, `primes`, `cicada`/`adacic` output; **documented behavior**, not original server source. |
+| Reconstructed onion service | [`neuroretransmit/cicada/2013/004-first-onion/server.py`](https://github.com/neuroretransmit/cicada/blob/main/2013/004-first-onion/server.py) | Modern implementation only. Its exclusive `range(3301)` explains why one transcript/result omits 3301. |
+| 2013 Twitter/XOR procedure | [`neuroretransmit/cicada/2013/003-twitter/README.md`](https://github.com/neuroretransmit/cicada/blob/main/2013/003-twitter/README.md) | Original 761.mp3 participated in XOR together with other files and reconstructed Twitter bytes. |
+| LP1 solved-page transcription and skip indices | [`iBotPeaches/cicada_3301/liber_primus/markdown/03.md`](https://github.com/iBotPeaches/cicada_3301/blob/master/liber_primus/markdown/03.md), `04.md` | `DIVINITY`, continuous text and documented F positions. Independent solver reference. |
+| Independent 2026 LP2 research and negative controls | [`Dukotah/cicada3301/liber-primus/`](https://github.com/Dukotah/cicada3301/tree/main/liber-primus) | Data table, entropy, structural and cipher tests. **Do not** credit these as discoveries newly made here. |
+| Specific image `74.jpg` | [`rtkd/iddqd/.../74.jpg`](https://github.com/rtkd/iddqd/blob/master/liber-primus__images--full/74.jpg) | Final parable; original scan corroborates the `DIVINITY` reading, not `DIVINITE`. |
+
+Additional historical references discussed: the 29-stanza Old English Rune Poem, Aleister Crowley's *The Book of the Law* II:54–55, and historical medieval **rubrication**. These contextual references are **not authenticated claims about creator intentions**. The Crowley book did appear independently in the 2013 puzzle's book-cipher history, which improves the plausibility of an intentional conceptual connection.
+
+**Indexing convention:** `scream314` scans use full book names `00.jpg`–`74.jpg`. LP2 physical pages **0–57** correspond to full-book scans **17–74**. The 58-page LP2 release includes **56 currently unsolved pages + 2 solved terminal pages**. `rtkd` master `%` denotes page breaks, `$` section boundaries, `&` paragraph boundaries, `-` word separator, `.` a period/major clause delimiter, `/` line break. Before calculating offsets, specify **zero-based rune offsets excluding whitespace, punctuation and nonrunic numeric data**.
+
+---
+
+# 4. Established 2013–2014 mathematical background and the 'why' investigations
+
+## 4.1 The 29-rune alphabet
+
+Gematria Primus uses the first 29 primes assigned in order to a historical 29-rune Old English rune-sequence:
+
+```text
+Runes:       ᚠ ᚢ ᚦ ᚩ ᚱ ᚳ ᚷ ᚹ ᚻ ᚾ ᛁ ᛄ ᛇ ᛈ ᛉ ᛋ ᛏ ᛒ ᛖ ᛗ ᛚ ᛝ ᛟ ᛞ ᚪ ᚫ ᚣ ᛡ ᛠ
+Translit.:   F  U TH  O  R  C  G  W  H  N  I  J EO  P  X  S  T  B  E  M  L NG OE  D  A AE  Y IA EA
+Indices:     0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
+Primes:      2  3  5  7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109
+```
+
+**Verified:** Sequence, indices and primes. The **2013 creator-produced Gematria chart** and a **rearranged 2014 solver chart** are different provenance objects. Do not infer original Cicada graphical intentions from the solver chart. Atbash inversion is `P = 28 − C`; its lone fixed point is rune ᛉ at index 14, prime 47. A proposed symbolic pairing of rune meanings (wealth/grave, hail/water, torch/day) is not uniquely predictive; it remains weak thematic speculation. The Rune Poem explains a historical alphabet choice but no verified solved algorithm in this chat requires the rune meanings.
+
+**Literary lead:** The creator's chart subtitle “an order and a value as revealed through 3301” resembles *The Book of the Law* II:55's alphabet/order/value instruction; II:54 discusses preserving letters' style/value, loosely echoing *A Warning*. Since the 2013 puzzle independently used Crowley's text, the source correspondence is plausible but **not a proven creative motive**.
+
+## 4.2 Original 2013 OS, reversible-prime identities and the onion numerical interface
+
+- Archived **original `prime_echo` shell script** prints hardcoded primes and introduces **2-second pauses at 1033 and 3301**; most other delays are ~0.05 seconds. Original formatting groups primes into ten-value rows.
+- Both are prime, and `reverse_decimal(3301)=1033`.
+- Documented onion-service commands `count <phrase>`, `number <integer>`, `primes`, and special reversed `cicada` / `adacic` string responses show that reversals are intentionally part of the 2013 puzzle's operational interface. `count the instar emergence` yielded **761+**, and `count parable` **449***; markings distinguished prime and reverse-prime status. A `number 283` example factors the reversed **382**.
+- The onion `primes` output has an exact gap from **73 through 1223**, i.e. **prime ranks 21–200 omitted** (180 successive primes). The retained prefix is ranks 1–20 (ending 71), then ranks 201 onward (beginning **1229**). Compared with the original OS's ten-prime rows, this removes **18 entire rows**. The reason for removing them is **not** established; 1229 is also a factor of the instar parable product, but its occurrence at the gap boundary does not prove design intent.
+- A reconstructed modern onion server uses Python `range(3301)`, which excludes 3301. Another archived transcript includes 3301. **Do not claim the historical service intentionally omitted 3301.** The original OS printout does include it.
+- Other possible structural clues: two unusual extra spaces after primes **29** and **3257** coincide with ten-value row endings in the original OS sequence. That is a grounded alignment, not an established purpose.
+- `π(1033)=174=6×29`, `π(3301)=464=16×29`, rank difference **290=10×29**, gcd **58**. The pair was reportedly unique among **102** distinct reversible four-digit prime pairs whose *both ranks* are multiples of 29. Likewise `π(167)=39`, `π(761)=135`, whose sum is 174. **These are exact exploratory calculations but not creator-intent evidence:** the 29-divisibility criterion was formulated after seeing the numbers; uniqueness among a post-selected sample is not a design probability. Avoid deriving LP2's 58-page count from these alone.
+- Historical 2012 precedent: JPEG dimensions **509×503**, each prime, and group prime **3301**, produce `509×503×3301 = 845145127`, used in the 2012 puzzle's cross-artifact numeric domain. This demonstrates prime-product thinking **before** the 2013 Gematria chart.
+
+**Why verdict:** Prime reversal and cross-artifact numerical identity are strongly supported operational design choices. Why the group selected its name/number 3301 remains unresolved. Reasons for the prime-list gap and its exact boundaries remain unresolved beyond the reproducible row-omission rule.
+
+## 4.3 The 2013 audio/parable and 2014 final page
+
+- The 2013 file `761.mp3`, titled **The Instar Emergence**, has Gematria title sum **761**, whose reversal **167** corresponds approximately to the recording length in seconds.
+- The audio bytes participated in an **XOR reconstruction** with other 2013 files and Twitter data, revealing material including the original Gematria chart. It was operational binary input, not just thematic background.
+- Embedded 2013 parable refers to **instar**, **circumferences**, and **divinity**. Its three lines have Gematria totals **1259**, **1031**, **1229**:
+  `1259 × 1031 × 1229 = 1,595,277,641` (exact documented numerical identifier).
+- The **last LP2 page** (full scan 74, LP2 page 57) repeats this parable. Heading `PARABLE` is **449**, itself prime; all three sentence values are prime and also have prime-valued decimal reversals. The 2013 service `count parable` returned `449*`.
+- Important **source correction**: one `scream314` LP transcription gives `DIVINITE` with an E rune at the end, resulting in last sum **1193** and wrong product **1,548,548,597**. Original scan and independent rtkd transcription support `DIVINITY` with Y rune, sum **1229**, correct product. Historical 2013 write-up also has a typo printing `1226` in a multiplication expression while stating the correct product.
+- Both later Vigenère keyword themes **DIVINITY** and **CIRCUMFERENCE** occur in the 2013 parable **before the 2014 LP1 manuscript**. This provides a historically plausible source for the keywords and the book's recurring philosophical vocabulary.
+- *Other related audio* reported in the conversation: 2014 **Interconnectedness** title Gematria **772** (composite; `772=4×193`), reversal **277**, recording duration ~**277.159 s**. A modern audio comparison reported repeated opening/closing waveform layers separated by **11,559,607 samples**, ~**262.123 s**. These modern waveform experiments were **not rerun** in the chat. Ordinary layer reuse may explain the repetition; claims of another signal are unproven.
+
+**Why verdict:** Authors used title, duration, byte content and numerical parable factors as mutually reinforcing artifacts. Exact parable product is established. Whether title→duration or duration→title was the actual chronological design direction remains unknown.
+
+---
+
+# 5. Solved Liber Primus ciphers: exact operations, choices and controls
+
+Treat **LP1 scan indices 00–16** separately from **LP2 local pages 0–57**. The following are the independent solved *logical sections* in the rtkd master transcription, not necessarily one JPEG per cipher.
+
+| Logical segment in master | Material | Rune count | Verified mechanism | F behavior |
+|---|---|---:|---|---|
+| 0 | *A Warning*, LP1 01 | 184 | Atbash, `P=(28−C) mod 29` | Ordinary cipher: no pass-through rule |
+| 1 | *Welcome, Pilgrim*, LP1 03–04 | 515 | Vigenère subtraction `DIVINITY` over 29 symbols, continuous across pages | 11 plaintext F runes passed through, key not advanced |
+| 2 | *Some Wisdom*, LP1 05 | 157 | Direct runic transliteration | N/A |
+| 3 | First *A Koan*, LP1 06–09 | 778 | Reversed alphabet plus shift 3: `P=(28−C+3) mod 29` | N/A |
+| 4 | *The Loss of Divinity*, LP1 10–13 | 755 | Direct runic transliteration | N/A |
+| 5 | Second *A Koan*, LP1 14–15 | 319 | Vigenère subtraction with `FIRFUMFERENFE` (13 runes), continuous | 2 literal F skips at zero-based positions **49, 58** |
+| 6 | *An Instruction*, LP1 16 | 89 | Direct runic transliteration | N/A |
+| 16 | *An End*, LP2 56 / full 73 | 85 | Per-position key `φ(p_i)=p_i−1` reduced modulo 29 | 1 literal F skip, zero-based position **56** |
+| 17 | *Parable*, LP2 57 / full 74 | 95 | Direct runic transliteration | N/A |
+
+## 5.1 A Warning: why Atbash and what the primes prove
+
+- Heading **6 runes**, whole passage **184 runes**, body **178 runes**. Atbash rule exact.
+- Nine body clause Gematria sums after decryption: **757, 1009, 691, 353, 769, 911, 1051, 859, 677**; **all prime**. The heading has sum **332**, composite. Ciphertext has only **1/10** prime-valued clauses (including heading), vs plaintext **9/10**.
+- Rune-shuffle / word-shuffle tests **100,000 permutations** each, preserving clause lengths or word counts, produced **0/100,000** cases with all nine body clause sums prime. These are shuffle-null results, not natural-language probabilities.
+- Earlier exact boundary controls with eight boundaries moving ±1 rune gave **1/6,561** layouts retaining all-prime clauses; ±2 gave **3/390,625**. Fixed-clause sensitivity is real.
+- **However** of **4,984** one-rune replacement mutations (178×28), **1,486 (~29.8%)** kept the affected clause prime. **Do not call the prime constraints a reliable single-error checksum.** They constrain composition but do not detect many substitutions.
+- Word changes sometimes break primality, sometimes preserve it. Example a *THEIR → THE* variant changes one clause from 859 prime to **817 composite**; other natural variants can remain prime.
+- **Most plausible why:** A keyless alphabet-inversion exercise demonstrating use of the published rune order, combined with intentionally prime-valued prose. No recovered creator statement establishes the exact pedagogical motive.
+
+## 5.2 Welcome: repeated opening, key discovery, page continuity
+
+- **515** runes, **25 ciphertext F** runes, but only **11** are literal plaintext Fs; the other 14 must be decrypted normally.
+- With established `DIVINITY` key (runic transliteration `DIUINITY`) and correct 11 F exceptions, full **515/515** known runes match. If the key is restarted at the page boundary, only **320/515** match; ignoring the F exceptions yields **114/515** matches.
+- The opening **WELCOME WELCOME** provides a *possible known-plaintext crib*: the first **8** plaintext/cipher pairs recover **D-I-U-I-N-I-T-Y** exactly under `K=(C−P) mod 29`. A single seven-rune `WELCOME` would reveal only 7 of 8 key symbols. **This is a newly computed consequence, not a proven reason the author repeated the word.** Ceremonial rhetorical repetition remains a viable alternative.
+- No zero-shift symbols occur within the `DIVINITY` key. The key is *not* designed to leave plaintext rune positions unshifted.
+- Source: solver 03.md and 04.md also list historical skip positions, but differing text capture may produce index offsets. Use the rtkd master/zero-based rune convention noted here for exact reproduction.
+
+## 5.3 First Koan: reuse the reversal operation
+
+- Cipher `P=(28−C+3) mod 29` exactly produces the **778-rune** section including a closing instruction.
+- The heading `A KOAN` itself can determine the shift 3 after alphabet reversal is hypothesized: for the first ciphertext rune `C=7` and expected plaintext `A=24`, `24=(28−7+s) mod 29`, so `s=3`; the remaining heading runes confirm it.
+- **Why inference:** An incremental variation on the previously introduced Atbash operation lets solvers reuse one learned rule. The number 3 is recoverable from a guessed heading, but we cannot prove why the author selected it historically.
+
+## 5.4 Second Koan: modified concept-key and F ambiguity
+
+- 13-rune key **FIRFUMFERENFE** derives from **CIRCUMFERENCE** by changing each of its three C characters to F; the earlier plaintext and 2013 parable both reference circumference.
+- Natural CIRCUMFERENCE Gematria sum **398**, working FIRFUMFERENFE **365**. Difference `3 × (13−2)=33`. The value **365** resembles days/year, but no independent Cicada reference makes it a reliable calendar clue; record **low confidence / post hoc**.
+- The change substitutes the alphabet-index-0 rune F for three index-5 Cs and increases zero-shift positions from **24/317** to **98/317**. These preserved positions are **isolated**, with longest unchanged run = **1**: no independently readable plaintext words. A previous explanation that the designers wanted to expose recognizable phrases is therefore **rejected/unsupported**.
+- Across **319** ciphertext runes there are **5** ciphertext F symbols. Only positions **49 and 58** are genuine literal plaintext F exceptions. The other F ciphertext characters decrypt to L, I, I in the verified solution; do not skip them.
+- Against verified plaintext: proper skips yield **319/319**, skipping F when both ciphertext and key are F yields **244/319**, skipping **all** ciphertext Fs **52/319**, skipping **none** **90/319**.
+- The two valid skips occur at **nonzero** key symbols, index **9** (N) and **19** (M): automatic `cipher=F && key=F` is demonstrably wrong.
+- The page seam occurs after **226** ciphertext runes and **224** encrypted runes, so key phase `224 mod 13 = 3` at the seam. Restarting key there destroys the known second-page continuation.
+- Normal CIRCUMFERENCE key rather than modified key alters **74** decrypted rune positions across the section; only the modified key reproduces the known koan.
+- **Why most plausible:** A meaningful concept from preceding source text became a nonstandard keyword, with selected plaintext-Fs excluded from key advancement to complicate synchronization. Why *C→F specifically* may relate to F being zero index; year-value 365 and semantics of F are unproven motives.
+
+## 5.5 An End: change from repeating key to arithmetic keystream
+
+- **85** runes; the proper per-rune shift is `φ(p_i)=p_i−1` for consecutive primes, reduced modulo 29; one plaintext F is preserved at offset **56**, hence 84 key advances.
+- Using the raw primes or primes-plus-one as the analogous key rather than `p−1` yields **1/85** agreement with verified plaintext. The totient reference in *Some Wisdom* supplies a clear previous mathematical clue to the arithmetic operation.
+- The terminal text gives a SHA-512 target hash and an instruction to seek a page. **We did not locate such a page in this conversation**; do not claim the hash has been inverted.
+- **Why most plausible:** Reuse the explicitly taught totient operation as a keystream generator. Why the entire section uses that construction rather than another remains unknown.
+
+## 5.6 The actual pass-through F rule
+
+All **14** plaintext Fs in the three verified F-interrupted ciphers are literal exceptions: **Welcome 11, Koan 2, An End 1**. No normally encrypted rune in these passages decrypts to F. Hence one concise *encryption* rule explains all observed skip positions:
+
+```text
+for plaintext_rune in content:
+    if plaintext_rune == F:
+        output(F)
+        # do not consume any key value
+    else:
+        output( encrypt_with_next_key_value(plaintext_rune) )
+        advance_key()
+```
+
+But *decryption* cannot unambiguously infer whether an observed ciphertext F is a literal F or the ordinary encrypted output of a different plaintext rune. Extra context or validated plaintext is necessary. The exact choice of the **zero-index** F is a plausible reason for an exception; historical rune meanings are not required to reproduce it. **Do not transfer this rule to LP2 without separate evidence.**
+
+---
+
+# 6. Numerical composition: what prime-valued text does and does not imply
+
+The chat evolved from a nine-prime *Warning* observation into a full solved-corpus audit. It is important **not** to rewrite history: many prime relationships were known to earlier solvers. The new part of this conversation is the broader reproducible comparison and the stricter randomization controls.
+
+## 6.1 Solved sections: actual prime-valued clause counts
+
+Counts are period-delimited runic units, normally including a heading. A 5×5 magic square after *Some Wisdom* is not ordinary prose and should be excluded from the corresponding 5-unit prose analysis.
+
+| Logical section | Prime-valued units / all units | Examples / notes |
+|---|---:|---|
+| A Warning | **9/10** | Heading 332 composite, all nine body clauses prime |
+| Welcome | **7/14** | Enrichment, but not every clause prime |
+| Some Wisdom (prose) | **4/5** | Four lines 853, 1039, 1237, 157; heading 468 composite |
+| First Koan | **3/22** | No distinctive enrichment in tested nulls |
+| Loss of Divinity | **9/23** | Some enrichment, no universal rule |
+| Second Koan | **2/7** | No distinctive enrichment in tested nulls |
+| An Instruction | **5/6** | Heading 520 composite; five body totals 727, 971, 383, 571, 157 |
+| An End | **1/3** | No distinctive enrichment |
+| Parable | **4/4** | Heading 449 and three sentence sums 1259, 1031, 1229 all prime |
+
+*An Instruction* text/sums:
+
+```text
+QUESTION ALL THINGS                 727
+DISCOVER TRUTH INSIDE YOURSELF     971
+FOLLOW YOUR TRUTH                  383
+IMPOSE NOTHING ON OTHERS           571
+KNOW THIS                          157
+```
+
+`KNOW THIS = 157` also appears in *Some Wisdom*, so these repetitions are not independent observations.
+
+## 6.2 Randomization checks
+
+Four entirely prime body groups were independently shuffled 100,000 times using rune-level controls and whole-word controls. Number of cases retaining **all** prime sums:
+
+| Group | Prime body statements | Rune-shuffle successes | Word-shuffle successes |
+|---|---:|---:|---:|
+| A Warning | 9 | 0 / 100,000 | 0 / 100,000 |
+| Some Wisdom | 4 | 229 / 100,000 | 106 / 100,000 |
+| An Instruction | 5 | 40 / 100,000 | 19 / 100,000 |
+| Parable | 3 | 343 / 100,000 | 395 / 100,000 |
+
+The most conservative **50,000-permutation per section** controls shuffled only word Gematria values **within bins that preserve word rune length and word-sum parity**; each clause retained its original set of word-slot lengths and parity pattern:
+
+| Section | Observed prime units | Strict permutation upper-tail p |
+|---|---:|---:|
+| Warning | 9/10 | ~0.000060 |
+| Welcome | 7/14 | ~0.01194 |
+| Some Wisdom | 4/5 | ~0.00602 |
+| First Koan | 3/22 | ~0.57623 |
+| Loss of Divinity | 9/23 | ~0.00864 |
+| Second Koan | 2/7 | ~0.37751 |
+| An Instruction | 5/6 | ~0.01724 |
+| An End | 1/3 | ~0.55113 |
+| Parable | 4/4 | ~0.03710 |
+
+These are **exploratory, post hoc and language-unaware null models**. They do **not** demonstrate that six specific sections were intentionally edited for primality, and using nine sections involves multiple comparisons. The strongest individual evidence is Warning's all-prime body and Parable's independently authenticated exact product. Still, the contrast with the two koans supports *selective constraints* rather than a universal every-sentence-prime law.
+
+## 6.3 Encryption does not preserve prime-valued sums
+
+This was directly verified on solved encrypted material:
+
+| Section | Prime clauses on ciphertext | Prime clauses after correct decryption |
+|---|---:|---:|
+| Warning | 1/10 | 9/10 |
+| Welcome | 3/14 | 7/14 |
+| First Koan | 1/22 | 3/22 |
+| Second Koan | 1/7 | 2/7 |
+| An End | 1/3 | 1/3 |
+
+**Implication:** Raw LP2 ciphertext does not directly reveal plaintext prime-clause sums under these ciphers. It is invalid to reject a prime-constrained plaintext hypothesis only because ciphertext clauses are composite. Do not use readable decrypted text as the ranking criterion during initial structural searches.
+
+## 6.4 Parity and F: a conditional obstruction test
+
+Because only the F rune has an even prime value (2), for any sufficiently large phrase:
+
+`Gematria sum mod 2 = (rune count − plaintext F count) mod 2`.
+
+If a cipher preserves **all** plaintext F as ciphertext F, then a ciphertext clause with **even rune count and zero ciphertext F** necessarily decrypts to an **even composite Gematria sum** (no plaintext F is possible). This is *conditional* on the exact F-preservation rule and the available period boundaries.
+
+- Across **168** period-delimited units in nine unsolved LP2 sections (including headings), **22** are even-length and F-free. **20** are body units. These include units of 6, 14, 44, 48, 64 and 94 runes.
+- Tested against solved F-preserving controls: Welcome has **2** even/F-free clauses, second Koan **1**, and each indeed decrypts to composite sum.
+- Under **20,000** random F-placement controls **within each unsolved section**, preserving section rune count, F total, and clause lengths, the mean number of such units was **20.33–20.34**, and the probability of **at least 22** was **~0.344**. No evidence that LP2 deliberately placed F to create these clause types.
+- The 2013/2014 Parable has lines of **30, 30, 28** runes with **one F each** and odd non-F counts **29,29,27**: necessary parity for their prime sums. Conditional random placement of the three Fs into the three fixed line lengths gives roughly **22.96%** chance of exactly one F per line; do not interpret this alone as an additional independent clue.
+
+**Falsified joint hypothesis:** “Every unsolved LP2 period-delimited unit has prime plaintext Gematria” **and** “LP2 preserves every plaintext F like the solved ciphers.” Both cannot hold given the current transcription. One or both assumptions must be relaxed. This is a **structure-only negative constraint**, not a decryption.
+
+---
+
+# 7. The geometric and arithmetic objects
+
+## 7.1 Two 5×5 magic squares: 1033 and 3301
+
+- *Some Wisdom* contains a **5×5** square whose entries are a mixture of literal integers and rune words. Converting words using GP makes **every row, column and both main diagonals total 1033**. *An Instruction* has another 5×5 square totaling **3301**. Both have value-wise half-turn (180° rotational) symmetry.
+- The first square's numeric matrix (independently checked in this conversation):
+
+```text
+272 138 341 131 151
+366 199 130 320  18
+226 245  91 245 226
+ 18 320 130 199 366
+151 131 341 138 272
+```
+
+- A particularly diagnostic choice: **different semantic strings occupy equal-valued opposite cells**:
+
+```text
+SHADOWS     ↔ CABAL       = 341
+BUFFERS     ↔ MOURNFUL    = 199
+CARNAL      ↔ ANALOG      = 320
+OBSCURA     ↔ numeral 245 = 245
+numeral 226 ↔ MOBIUS     = 226
+```
+
+- **Likely why:** Demonstrate that word meanings and numerical values are interchangeable *at the arithmetic layer*, but not necessarily at the semantic layer. This is consistent with 2013's distinct phrases that both have Gematria value 761 and with the repeated 1033/3301 numeric identities.
+- The claim that the 5×5 symmetric magic-square equations leave **six free parameters** was reported during the chat as a linear-algebra calculation, but no full rank derivation was saved in the handoff; **reproduce before using that exact dimension as evidence**.
+
+## 7.2 LP2 4×4 Fibonacci-indexed prime spiral at local page 15
+
+- The 4×4 square begins at highlighted red **3299 = 3301−2**, then follows a spiral. Every one of the **16 values** matches the known community construction `v_i=|3301−p_{F_i}|`, using **zero-based prime indexing** and a Fibonacci-derived index sequence with its duplicate 1 removed. The red starting location and spiral explain the placement and reading order.
+- The terminal 16th value is **4516**; the predicted 17th value is **10176**, which has five decimal digits. **A plausible, not proven, motive** for a 4×4/16-entry layout is stopping at the last four-digit result.
+- This is an established solver-community construction; **new here was analysis of why the red start, direction and stopping size could have been chosen**, not independent discovery of the square.
+- The red start has a **demonstrated functional meaning**. This is not grounds to treat all red text as a secondary code.
+
+## 7.3 The 256-byte base-60 block on LP2 pages 49–51
+
+The numeric block belongs to one long runic logical section and occupies three **physical** pages:
+
+| LP2 page | Rune text rows | Numeric rows | Tokens (8 per row) | Occupied rows |
+|---|---:|---:|---:|---:|
+| 49 | 3 | 10 | 80 | 13 |
+| 50 | 0 | 13 | 104 | 13 |
+| 51 | 4 | 9 | 72 | 13 |
+| **Total** | **7** | **32** | **256** | **39** |
+
+- Exactly **256** two-character base-60 tokens = 256 bytes = 2048 bits. Alphabet `0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwx`. Tokens map `value = 60 × index(first) + index(second)`.
+- **Why base 60 is uniquely consistent with bytes:** The second-position character `x` has digit value 59 (requires base ≥60), while the observed `4F` equals **255 in base 60** and would exceed 255 in any larger base. **If the object is an array of unsigned bytes**, base 60 is the unique radix consistent with both observations.
+- Independent decode in this conversation: **161 distinct values**, empirical byte entropy **~7.170 bits/byte**, first eight hex bytes `cb e7 a7 ba 61 ed 7e b7`.
+- Lowercase **`f` is absent** in the second digit of all 256 tokens, although uppercase **`F` occurs** (`0F`, `4F`), showing why case is essential. Under a simple uniformly random 256-byte model, chance of no lowercase f in second position is **~1.82%**, and of lowercase f being the *only* absent symbol is **~0.805%** in the simulation. This was noticed post hoc; no proven connection to F cipher skips.
+- Spatial lag correlations in raw byte order: lag **1** r≈−0.040 (p≈0.523); printed row width lag **8** r≈+0.115 (p≈0.071); proposed 16×16 square lag **16** r≈−0.007 (p≈0.914), using **16,000** random permutations preserving the byte histogram. No confirmed 16×16 spatial signal.
+- Tested whether printed LP2 *An End* 64-byte SHA-512 digest appears inside the 256 bytes, as is, byte-reversed, bitwise-complemented, or reversed+complemented. Best comparisons differed in **61–62 of 64 bytes**. **No simple direct embedding** under these operations. Prior community research documented **six disputed transcribed byte cells**; even changing all six cannot bridge those gaps.
+- **Most plausible why of formatting:** One data object displayed in unusual numeral notation and paginated over three pages. A reference to historical sexagesimal Mesopotamian mathematics is thematically possible given cuneiform-like artwork elsewhere, but **not independently linked** to this table.
+- **Still unknown:** The bytes' functional role, intended transform/key, or whether the table stores ciphertext, key material, serialized object, etc. Do not claim decoded plaintext, a known hash target, or 16×16 magic-square relation.
+
+---
+
+# 8. LP2 document architecture: sections before pages
+
+The user explicitly prioritizes **authentic structural discovery** (spatial, temporal, mathematical, graphical, audio and inter-page relationships), not plaintext generation. The master transcription provides a strong structural baseline.
+
+## 8.1 Eleven logical LP2 sections, not 58 independent ciphertext objects
+
+The 58 LP2 physical pages comprise **nine earlier unsolved logical sections** plus **two solved terminal sections**. The local LP2 page indexing and rune counts are:
+
+| LP2 logical section | Physical LP2 pages | Rune count | Notable structure |
+|---|---|---:|---|
+| 1 | 0–2 | **729** | Exactly 27² runes, including heading |
+| 2 | 3–7 | **1,145** | Long runic section |
+| 3 | 8–14 | **1,729** | Long runic section; `1729=9³+10³`, post hoc number identity |
+| 4 | Upper part of 15 | **9** | Heading + 4×4 Fibonacci-prime square |
+| 5 | Lower part of 15–22 | **1,894** | Runic text |
+| 6 | 23–26 | **1,021** | Runic text |
+| 7 | 27–upper part of 33 | **1,524** | Runic text |
+| 8 | Lower part of 33–39 | **1,589** | Runic text |
+| 9 | 40–55 | **3,316** | Long runic section **with the 256-byte table embedded on pages 49–51** |
+| 10 | 56 | **85** | Solved *An End*, SHA-512 instruction |
+| 11 | 57 | **95** | Solved *Parable*, historical 2013 text |
+
+The first nine sum to **12,956 runes** (including the short numerical heading). A research claim that the 729-rune opening is naturally 27×27 is **exact for all printed runes including heading**, but **excluding its 13-rune heading yields 716**, and excluding its 34 F runes yields **695**. Therefore the square is a property of the *raw rendered rune stream*, not automatically of the body-only or F-skipped stream. No verified geometric reading rule has been found.
+
+LP2 *An End* and *Parable* are separate terminal sections, explaining their structural distinctness without needing a numerological reason for exactly 58 pages.
+
+## 8.2 Physical page boundaries are often typographic artifacts
+
+- Among **57** LP2 page transitions: **32** continue a runic sequence without a word separator, **11** end on a clause marker, **10** end on word separators, **2** resume after a separator at the start of the following page, and **2** occur while numeric-table content continues (the exact classification depends on delimiter-priority rules).
+- Two major **logical section markers occur inside physical pages**, local pages **15** and **33**.
+- The nine earlier LP2 sections contain **seven internal paragraph transitions** not closing the section: **five** lead to independently observed red heading/rubricated spans (page 3 rune 119; page 6 rune 71; page 32→33; page 39 rune 119; page 53→54) and **two** flank the embedded base-60 table (entering on page 49 and returning to prose on page 51).
+- Page 53→54 does **not** continue one uninterrupted red phrase. Page 53 concludes a red passage; page 54 begins a **separate red heading**. An earlier description was corrected using the original images and rune transcription.
+- The observed hierarchy is: **logical section → paragraph/subsection → period/word markup and selected color → line/page rendering**. Physical page boundaries should **not** be assumed to reset keystreams, numerical counts or chapter-level operations without a separate test.
+
+**Why most plausible:** The creator laid out a continuous marked-up text containing different content types, then paginated it in a manuscript-like style. Evidence for this is stronger than page-wise independent encryption.
+
+## 8.3 The 29/58 alignment idea was tested and downgraded
+
+- Because LP2 has 58 pages and GP 29 runes, we tested correspondence between page `i` and page `i+29` for rune counts and other layout statistics.
+- **Rune-count correlation ~−0.052** over all 29 corresponding pairs. A **30,000-permutation** control reassigning second-half partners produced two-sided **p≈0.795**. Other observed correlations: word-separators **−0.032**, line counts **−0.249**, clause markers **+0.181**. No compelling correspondence.
+- Rune counts divisible by 29 on the 55 pages containing runes: **4** (same number as divisibility by 30 and by 17 in the tested comparison); divisibility by 58 occurred only once.
+- Conclusion: the numerical equality **58=2×29** is true but **does not currently explain the page layout**. The theory that creators intentionally paired two 29-page halves was **downgraded**, not proven mathematically impossible for every imaginable arrangement.
+- Section lengths **729 = 27²**, **1729 = 9³+10³** are interesting but alone have no independent constraint identifying intended geometry. Avoid declaring the source text written to hit those values until tests show such a reason.
+
+---
+
+# 9. LP2 ciphertext-visible statistical findings
+
+## 9.1 Adjacent identical-rune suppression
+
+Across **12,956** unsolved runes and **12,955** adjacent pairs (logical stream, not raw image pixels):
+
+| Measurement | Result |
+|---|---:|
+| Identical adjacent pairs | **86** |
+| Observed repeat rate | **0.6638%** |
+| Expected repeat rate from independent observed-frequencies draws | **~3.4553%** |
+| Expected identical adjacent pairs under that null | **~446.67** |
+| Ciphertext F count | **458** |
+| F–F repeat pairs | **4** |
+| Expected F–F independent-frequency repeats | **~16.16** |
+| Expected F–F after scaling for overall repeat suppression | **~3.11** |
+
+A particular *rune-independent* repeat-suppression model predicts F–F=~3.11, making observed 4 unremarkable (a reported conditional comparison gave p≈0.378). **There is no positive evidence that F is exempted or specially treated by the unsolved repeat suppression.**
+
+Delimiter-aware counts:
+
+| Between successive runes | Pair count | Identical | Rate |
+|---|---:|---:|---:|
+| Within printed words | 9,640 | 60 | 0.622% |
+| Across word separators | 2,588 | 21 | 0.811% |
+| Across printed line break | 515 | 4 | 0.777% |
+| Across period | 148 | 1 | 0.676% |
+| Across physical page | 44 | 0 | 0% |
+| All other transitions | 20 | 0 | 0% |
+
+Inside-word versus across-word comparison Fisher p≈**0.278**: the difference is not convincing. The 0/44 page-boundary sample is too small to establish a page reset. The suppression seems to affect the **continuous rune stream**, not merely same-word spelling, but the exact implementation is **not identified**.
+
+Each substantial unsolved logical section has near-uniform symbol frequencies (reported entropy ~4.84–4.85 bits/symbol; maximum log₂29≈4.858) and normalized index of coincidence near 1. Section doublet rates typically ~0.5–1.1%. These data admit multiple models: no-repeat transitions, rejection sampling, post-encryption substitutions, stateful cipher transforms. **No evidence in this chat distinguishes these models decisively.** Do not claim a one-time pad, random output, or specific modular increment generator based on this statistic alone.
+
+## 9.2 Word and punctuation lengths differ from solved sections
+
+Using the transcription's printed `-` word separators, ignoring pagination inside words:
+
+| Corpus | Runic words | Rune count | Mean runes/word |
+|---|---:|---:|---:|
+| All solved logical sections | **739** | **2,977** | **4.0284** |
+| Nine unsolved sections | **2,896** | **12,956** | **4.4738** |
+
+- Two-sample word-length KS distance **~0.09405**, under pooled word-permutation null p≈**0.000167** (6,000 simulations). This null treats words as interchangeable and is not a model of English composition.
+- Exhaustively reassigning **nine of 18 logical sections** to the two groups (`C(18,9)=48,620` assignments) gave two-sided p≈**0.000247** for the difference of rune-weighted word means. This is a section-exchangeability control, not proof of deliberate word lengthening.
+- The **eight substantial** unsolved prose sections have individual mean runes/word **4.354–4.614**; observed SD across these section means **~0.0827**. Under a within-unsolved pooled-word shuffle retaining section word counts, mean null SD ~**0.1204**, unusually-small-SD tail p≈**0.132**: **not statistically persuasive** evidence of artificially uniform word lengths.
+- Period punctuation: solved **94 periods / 2,977 runes ≈31.67 runes/period**, unsolved **168 / 12,956 ≈77.12 runes/period** (including the nine-rune heading). The eight substantial unsolved prose sections all have **≥60.96 runes/period**, whereas each solved section is **≤45.57**. A reported Mann–Whitney post hoc comparison gave p≈**0.000082**.
+
+**Competing why hypotheses:** Different prose genre (koans/dialogue vs extended prose), intentional editing/formatting, or suppressing obvious cribs. No present test cleanly distinguishes them. Preserve the measurable change as an *authentic structural distinction*, **not** a recovered cipher instruction.
+
+## 9.3 Why LP2 statistics must not be conflated with solved plaintext
+
+Encryption often destroys visible Gematria prime values and can alter rune frequency/adjacency while preserving separators. Conversely, a text-generation or formatting workflow can independently alter word/period distributions. For every proposed LP2 mechanism, test **three separate levels**:
+
+1. What the cipher does to the *rune stream*.
+2. What it preserves or alters about *punctuation / logical structure*.
+3. What the image-production process does to *rendered layout, color and illustrations*.
+
+Do not evaluate an encrypted message's original sentence constraints directly on its ciphertext without proving the relevant invariance.
+
+---
+
+# 10. Visual grammar and production fingerprints
+
+## 10.1 Red text and punctuation: rubrication is the baseline
+
+The observed manuscript style closely resembles historical **rubrication**: red headings, red enlarged initials, text-level divisions, reused decorated paragraph marks and stylized manuscript layouts. This accounts for many red marks through an editorial/visual workflow and is a *better first hypothesis* than treating every decorative count as a separate cipher number.
+
+A prior image audit (reviewed, not fully independently rerun here) reported these recurring dot patterns:
+
+| Red mark type | Dot geometry | Occurrences sampled | Approx. pixel bounds | Possible editorial role |
+|---|---|---:|---|---|
+| 10-dot | Columns 3–4–3 | 10 | width 38–40; height 60–61 | Local subsection or special block marker; before final hash; enclosing numbered list |
+| 11-dot | Rows 1–3–3–3–1 | 16 | width 38–40; height 85–86 | LP1 headings or endings |
+| 13-dot | Columns 4–5–4 | 3 | width ~39; height 85–86 | LP2 headings / larger passages |
+| 23-dot | 9 alternating rows | 1 | width ~70; height ~85 | Last parable mark |
+
+The tight size ranges are **consistent with reused glyphs/vector objects**, not manually placing dots afresh on every page. This is a production inference; a full glyph-level image audit with controls remains desirable. Two 10-dot markers reportedly enclose a five-item passage on LP2 pages 36–38. Red may therefore mark multiple structural scales; a universal dot-count-based arithmetic rule has **not** been established.
+
+**Demonstrably functional exception:** The **red 3299** in the 4×4 Fibonacci-prime square signals a mathematical starting cell. This shows that some red features do double duty; it does **not** mean all red features are encryption cues.
+
+## 10.2 Original scans actually inspected
+
+Scans were retrieved through the GitHub connector with `encoding: "base64"` and displayed for manual image examination. A selection of full-book filenames inspected in this chat includes **03.jpg, 14.jpg, 15.jpg, 16.jpg, 17.jpg, 32.jpg, 50.jpg, 66.jpg, 68.jpg, 70.jpg, 71.jpg, 74.jpg** (some inspected repeatedly).
+
+- Full scan **03**: decorated symmetrical frame, oversized initial and red opening; visually matches manuscript-style opening conventions.
+- Full scan **32**: red **3299** numerical center, 4×4 geometry, transition ornament.
+- Full scan **50**: major visual separator / block shift *inside* physical page, showing pages are not the primary logical unit.
+- Full scans **66–68**: runic/numeric table transition and later return to prose; no proven matched enclosure pair around data.
+- Full scans **70–71**: adjacent red features, but **distinct passages**, not one continuous red string across the seam.
+- Full scan **74**: `PARABLE` and dotted insect image; used to settle final `DIVINITY` rune and verify the title/three sentence sums.
+
+## 10.3 Dotted insect: modern production explanation rather than inferred microcode
+
+Modern research reviewed in this chat attributed the final LP2 insect's dispersed black dots to **historical GIMP Dissolve blending**. Published reconstruction results (not independently executed here) reported roughly **96.0% F1 on the whole image**, **93.9% on a held-out region**, after searching **268,435,456** alignments. Several isolated dots can be explained by the deterministic dissolve generator's threshold. A seed resembling π (`314159265`) was reportedly a **software default**, not proof the creators deliberately encoded π.
+
+**Most plausible why:** The dotted fade creates a visual metaphor of shedding/disintegration/emergence, matching the parable. **Production causes must be checked before assigning cipher meaning to dot coordinates.** The GIMP hypothesis has strong reported matching evidence but must be distinguished from a source-proven original project file or developer statement, which we do not possess.
+
+## 10.4 Music and audio-production fingerprint
+
+The 2014 *Interconnectedness* repeated-noise result could be explained by ordinary reuse/mixing of a noise layer; no independent hidden message was established by the reviewed investigation. Always separate **waveform identity** (empirical audio production) from **intentionally encoded data** (requires a reproducible message/key relationship).
+
+---
+
+# 11. Hypotheses tracker: close what can be closed, preserve uncertainty
+
+| Question / lead | Best currently supported status | Why / next discriminating test |
+|---|---|---|
+| Are reversals intentionally important? | **Strongly supported operational design** | 3301↔1033, 761↔167, `number` reversal and Atbash; these are historically linked operations. Don't infer a hidden instruction from *every* reversal. |
+| Why exactly 29 runes? | **Historical origin established, deeper choice unknown** | Historical 29-rune sequence. Rank-divisibility of 3301/1033 is post hoc. Need a pre-2014 clue explicitly predicting 29. |
+| Why exactly 58 LP2 pages? | **Unresolved; naive 2×29 theory downgraded** | 29-lag page-correlation test negative. Most parsimonious explanation is length+pagination, but not proven. |
+| Why omit prime ranks 21–200 in the onion response? | **Exact numerical selection recovered; motive unresolved** | 18 rows of 10. Need authentic onion-source evidence or earlier puzzle-specific use of endpoints. |
+| Why is 3301 absent from some reproductions? | **Provenance issue** | Modern `range(3301)` excludes it; one other historical transcript includes it. Not safe to infer intentional omission. |
+| Why the Warning's Atbash? | **Mechanism exact; introductory operation plausible** | Test whether later transformations systematically build from previously supplied operations. |
+| Why repeat WELCOME? | **Cryptographic affordance demonstrated; intent uncertain** | First eight known plaintext runes reveal the entire `DIVINITY` key; duplication may instead be rhetorical. |
+| Why keyword FIRFUMFERENFE? | **Concept source and crypto effect supported; specific C→F motive uncertain** | Derives from CIRCUMFERENCE; transforms C5→F0, expands zero-shift locations. 365 Gematria sum is post hoc lead only. |
+| Why selective F positions? | **Exact encryption-side root mechanism recovered** | Every plaintext F is emitted literally and does not consume a keystream value. Ciphertext F cannot be auto-classified. |
+| Why do key phases ignore pages? | **Directly established in solved control** | Known 13-rune key must continue over LP1 14→15 seam. |
+| Why choose prime-totient sequence for An End? | **Source concept in Some Wisdom makes functional sense** | `φ(prime)=prime−1` earlier taught; direct reproductions verify. |
+| Why 1033 and 3301 magic sums? | **Strong cross-year reuse** | Emphasized OS pair and 2014 square totals. |
+| Why 16 entries in Fibonacci-prime square? | **Algorithm and red starting point exact; stop-length motive plausible** | 17th entry first 5-digit result; verify against any alternate image layout constraints. |
+| Why 256 bytes/base-60? | **Byte representation exact; semantic function unknown** | Unique feasible base under unsigned-byte model; other bases/meaning require explicit alternative interpretation. |
+| Why no lowercase f in byte block? | **A post hoc anomaly, unconfirmed** | 0.8%-ish sole-missing under simple random model, but case-sensitive and selection effects. Need an independent prediction. |
+| Why LP2 suppresses doubles? | **Strong structural property; root algorithm unknown** | Test transition classes/keystream models with holdouts; distinguish filtering from stateful steps. |
+| Why solved/unsolved word punctuation differs? | **Measured, motive ambiguous** | Compare genres, preserved formatting vs transcribed image constraints, section controls. |
+| Are all LP2 plaintext sentences prime? | **Universal version incompatible with universal F-preservation** | 22 even/F-free clauses under conditional rule. Don't claim either rule independently disproven. |
+| Are red marks universally numerical? | **No evidence; rubrication baseline** | Some red marks functional (3299), most consistent with editorial headings. Require token-level predictions. |
+| Are insect dust dots hidden code? | **Not supported; production explanation stronger** | GIMP dissolve recreation; software defaults not independent clues. |
+| Does 256-byte block hold printed SHA-512 digest directly? | **Rejected for four simple transforms** | 61–62/64 differing bytes; complex transforms remain open, not exhaustive exclusion. |
+| Does 4×4 square imply 16×16 byte-grid structure? | **No support from tested spatial correlations** | Lag16 r≈−0.007 p≈0.914. |
+| Is the new 365 keyword value a calendar clue? | **Low-confidence post hoc** | No independent artifact requiring 365; cannot promote based on numerology. |
+
+---
+
+# 12. How to reproduce and extend the work
+
+## 12.1 Minimal read-only corpus loader
+
+A future researcher can download the exact GitHub file and use a small parser. The pseudo-code outlines the structure; compare against the transcription and images before treating delimiters as cryptographic instructions.
+
+```python
+from pathlib import Path
+
+RUNES = 'ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ'
+PRIMES = [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,
+          53,59,61,67,71,73,79,83,89,97,101,103,107,109]
+INDEX = {r:i for i,r in enumerate(RUNES)}
+
+def rune_indices(text):
+    return [INDEX[c] for c in text if c in INDEX]
+
+def gp_sum(text):
+    return sum(PRIMES[i] for i in rune_indices(text))
+
+raw = Path('liber-primus__transcription--master.txt').read_text()
+# Transcription begins with a small header. Confirm this boundary in your version.
+body = raw.split('\n\n', 1)[1]
+pages = [p for p in body.split('%') if p.strip()]
+sections = []
+buf = ''
+for page in pages:
+    for j, part in enumerate(page.split('$')):
+        if j:
+            sections.append(buf)
+            buf = ''
+        buf += part
+if buf.strip(): sections.append(buf)
+
+assert len(pages) == 73     # 15 LP1 transcription pages + 58 LP2
+assert len(sections) == 18 # 7 solved LP1 sections + 9 unsolved LP2 + 2 terminal
+assert sum(map(lambda s: len(rune_indices(s)), sections[7:16])) == 12956
+```
+
+**Caveat:** The rtkd full-master transcription includes **15 LP1 transcription pages** (the LP1 00/02 cover/intus conventions differ from source collections counting 17 LP1 images); it is *not* the original graphic file sequence. Keep physical page index and master segment index separate.
+
+## 12.2 Core equations
+
+```text
+Alphabet index:     i in {0,...,28}
+Atbash:             p_i = 28 - c_i
+First Koan:         p_i = (28 - c_i + 3) mod 29
+Vigenere:           p_i = (c_i - k_t) mod 29
+F exception:        if plaintext rune is F (index 0), emit F; do not advance t
+Prime totient key:  k_t = (prime_t - 1) mod 29
+Gematria phrase:    G = sum(PRIMES[index[rune]])
+Binary base-60:     byte = 60*digit_value[first] + digit_value[second]
+```
+
+For the first 29 rune symbols GP is *not* the same as ASCII letter arithmetic; transliteration uses digraphs (TH, EO, NG, OE, AE, IA, EA). Do not count Latin characters as if they were individual runes. In numerical tests preserve the literal runic source whenever possible.
+
+## 12.3 Test safeguards
+
+- Pin exact file revision SHA, original image SHA, offsets and parse rules in each result.
+- Verify mathematical claims against at least **two independent source representations** where available; the final `DIVINITY`/`DIVINITE` discrepancy proves why.
+- Use **chronology** to distinguish a 2013 creator-produced item from a 2014 solver-produced chart; never source a creator motive from an unauthenticated later website.
+- For post hoc numbers, predeclare a narrow family of candidates, then show its full denominator and multiple-testing cost. Rank-derived 29/58 relationships cannot be assumed intentional merely because unique in a tailored search.
+- For cryptographic experiments separate **source symbols, key phase, encryption result and rendering**. Never skip every ciphertext F or restart at page boundaries by default.
+- For LP2 visible structure evaluate controlled **negative predictions** first. Avoid unconstrained plaintext scoring.
+- Keep research results and user-facing narratives auditably separable. In this conversation the test scripts were largely ephemeral; rebuild them and publish retained inputs/results for a formal report.
+
+---
+
+# 13. Recommended next research in this thread's methodology
+
+These priorities follow directly from this chat's unresolved work, **not** the whole project's research backlog.
+
+**P1. Authenticate the production fingerprint claims.** Retrieve the primary image-reconstruction research package, version the GIMP implementation and rerun dissolve alignment with independent held-out regions. Extend to *other* illustrations only if feature prediction was declared first. Distinguish visual processing artifacts from artist-added graphic choices. If uncertain images lack exact source, do not invent one.
+
+**P2. Model LP2 rune transitions with explicit, falsifiable generators.** Preserve section boundaries, word markers, original rune frequencies and 12,956-symbol ordered stream. Compare (a) 29-state Markov/no-self-transition processes, (b) rejection-filtered uniform symbols, (c) modular increment transforms, (d) common cipher families applied to surrogate prose. Use cross-section holdout, per-rune transition matrices, run-length and lag tests; estimate whether a model explains *more than* the doublet deficit. Distinguish soft suppression from a strict no-repeat rule (86 doublets survive).
+
+**P3. Complete a source-image-backed markup/rubrication grammar.** For every LP2 page record red spans (exact start/end rune offsets), oversized initials, dot symbols, illustrations, paragraph/section punctuation and page seams. Test whether marker class predicts structural unit independently on solved pages. Do not assume every dot arrangement is an instruction.
+
+**P4. Test 2013 parable-derived key vocabulary as a *limited*, predeclared family.** The words **DIVINITY** and **CIRCUMFERENCE** are historically linked to verified solved Vigenère keys. Ask whether a comparable source text offers a small predictive keyword set for a specific *structurally distinguished* LP2 section. Avoid expansive dictionary/keyword brute force and avoid choosing candidates because resulting ciphertext happens to look like English.
+
+**P5. Audit historical prime-list gap intent.** Verify how the original 2013 onion output was obtained and whether a contemporaneous program or signed creator message explains the 180-prime omission. The reconstructed `range(3301)` endpoint must not be treated as primary evidence. Test independent material for reference to prime rank 201 / 1229 rather than post hoc number coincidences.
+
+**P6. Clarify the numeric objects' interfaces.** Independently verify the 4×4 spiral path against original scan, all 256 base-60 tokens against original page images (especially six disputed cells), and the exact 64-byte digest on *An End*. Only then test transformations with predeclared invariants and holdouts. The three-page table is **one 256-byte object**, not three independent sections.
+
+**P7. Test the genre versus cipher-workflow explanation for longer LP2 words and fewer periods.** Make controls with plaintext genre, runic orthography and source layout; measure whether the statistics can be generated from ordinary runic prose or from typesetting/cipher processing. This is a structural question, not a plaintext search.
+
+**P8. Revisit provenance of cross-year motifs (the parable, gematria, reversible-prime IDs).** Ask which historical artifact first introduced each operation, whether a later artifact actually reuses it, and what would falsify an implied dependency. Record causal arrows only with independent dating and exact content matches.
+
+---
+
+# 14. Concise verdict for continuation
+
+**What we recovered:** A plausible multi-layer design methodology: (1) choose meaningful language and historical symbolism; (2) bind text to numeric identities and particular prime constraints; (3) use mathematical or cipher transformations with explicit key-state exceptions; (4) organize content using a manuscript-style heading/paragraph/section hierarchy; (5) paginate and render with modern graphics/audio tools; and (6) reuse numerical identities across years and media. Many individual operations are exact; this **overall chronological design process is inferred**, not an authenticated creator account.
+
+**What we did NOT recover:** LP2 plaintext, an authenticated master key, the true algorithm causing LP2's doublet deficit, the functional meaning of its 256 bytes, a motive explaining all 58 pages or all 180 missing primes, or confirmation of additional encoded signals in insect dots/audio production layers.
+
+**The central ongoing question:** *Which creator decision explains several independent details at once and predicts a new observation that a simple production or chance model would miss?*
+
+**Mandatory research posture:** Ask **WHY** at every observation and at every assumption; preserve alternatives, negative controls and source provenance. Never claim we reached the creators' subjective motive solely because we reconstructed the mathematics. **Structure first; plaintext later.**
+
+---
+
+*End of this-conversation handoff, prepared November 9, 2026.*

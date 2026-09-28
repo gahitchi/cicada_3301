@@ -1,0 +1,8 @@
+KJV words used >=5 times: 4-rune words, 670 distinct differential patterns -> P(random 3-differential matches a word) = 0.02747
+KJV words used >=5 times: 6-rune words, 987 distinct differential patterns -> P(random 5-differential matches a word) = 4.812e-05
+KJV words used >=5 times: 7-rune words, 918 distinct differential patterns -> P(random 6-differential matches a word) = 1.543e-06
+words_alpha 370k: 4-rune words, 6144 distinct differential patterns -> P(random 3-differential matches a word) = 0.2519
+words_alpha 370k: 6-rune words, 29480 distinct differential patterns -> P(random 5-differential matches a word) = 0.001437
+words_alpha 370k: 7-rune words, 41682 distinct differential patterns -> P(random 6-differential matches a word) = 7.007e-05
+DESTROY runes [23, 18, 15, 16, 4, 3, 26] diffs (24, 26, 1, 17, 28, 23) (claim [24,26,1,17,28,23])
+TRUTH   runes [16, 4, 1, 16, 8] diffs (17, 26, 15, 21) (claim [17,26,1])

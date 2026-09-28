@@ -1,0 +1,92 @@
+{
+ "T51a_GP": {
+  "obs": 12,
+  "n": 78,
+  "rate": 0.154,
+  "null_mean": 10.76,
+  "null_sd": 3.03,
+  "P": 0.38996100389961
+ },
+ "T51b_letter": {
+  "obs": 15,
+  "n": 78,
+  "rate": 0.192,
+  "null_mean": 10.7,
+  "null_sd": 3.09,
+  "P": 0.1090890910908909
+ },
+ "msg2016": [
+  [
+   "The path lies empty",
+   784,
+   false,
+   938,
+   false
+  ],
+  [
+   "epiphany seeks the devoted",
+   1142,
+   false,
+   1219,
+   false
+  ],
+  [
+   "Liber Primus is the way",
+   830,
+   false,
+   907,
+   true
+  ],
+  [
+   "Its words are the map their meaning is the road and their numbers are the direction",
+   2819,
+   true,
+   3188,
+   false
+  ],
+  [
+   "Seek and you will be found",
+   982,
+   false,
+   982,
+   false
+  ],
+  [
+   "Good luck",
+   222,
+   false,
+   222,
+   false
+  ],
+  [
+   "Beware false paths",
+   812,
+   false,
+   889,
+   false
+  ],
+  [
+   "Verify OpenPGP",
+   466,
+   false,
+   466,
+   false
+  ]
+ ],
+ "posctl_aph_via_pipeline": {
+  "obs": 37,
+  "n": 55,
+  "rate": 0.673,
+  "null_mean": 8.16,
+  "null_sd": 2.65,
+  "P": 0.0001999600079984003
+ },
+ "negctl_irc": {
+  "obs": 9,
+  "n": 78,
+  "rate": 0.115,
+  "null_mean": 11.27,
+  "null_sd": 3.1,
+  "P": 0.8080383923215357
+ }
+}

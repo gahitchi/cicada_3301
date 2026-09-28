@@ -1,0 +1,40 @@
+r/cicada 1m9lm2a — itwasanexperience (7he5haman) — created_utc 1753508770 (2025-07-26) — "56-57.jpg: GP sums of 3301 and 1033 found next to each other" (selftext via arctic-shift)
+
+I have a spooky observation:
+In 57.jpg, this run of 31 runes has a GP sum of 1033:
+WE MUST SHED OUR OWN CIRCUMFERENCES. F
+Notice the errant F I've included, totally ad hoc-ly, much disappoint.
+-------------------------------
+Let's add 56.jpg into the mix.
+This run of 75 runes spanning the end of 56.jpg and the beginning of 57.jpg has a GP sum of 3301 when you ignore the skipped F (highlighted) from 56.jpg:
+IS THE DUTY O[F] EVERY PILGRIM TO SEEK OUT THIS PAGE. PARABLE LIKE THE INSTAR TUNNELING TO THE SURFACE.
+Interestingly, this run of 75 runes is neatly demarcated by the period into two sets of 37 (ignoring the skipped F)
+"You skipped the F, that's terribly ad hoc"  "Bro 3301 did it first, don't @ me"
+-------------------------------
+Comments:
+1) Notice that these two rune runs are right next to each other in the plaintext
+2) Notice the rune lengths are all emirp - 31 and two lots of 37
+3) Notice that this isn't the first time we've seen Fs (ab)used in order to hit GP sums - see the 2016-17 hidden message
+4) Notice this observation might explain why the F is skipped in 56.jpg
+5) It also might explain the awkward phrasing of "SEEK OUT"
+-------------------------------
+Until next time!  7he5haman
+
+=== r/cicada 1ayybpp — 7he5haman — 2024-02-24 — "Fibonacci sequence + 3301 found in GP sums of 2016 & 2017 messages"
+By moving the F from the very end of the 2016 message to the top of the 2016 message, the table can be extrapolated from the GP sums in the 2016 and 2017 messages.
+This ties together 3301 and the Fibonacci sequence, via the GP sums of the 2016 & 2017 messages (in green).
+I believe this (or rather the method behind it) to be a significant find, one that might help crack the LP, particularly 54-55.jpg
+I have made a Word doc on all this, you can find it in the Discord: https://discord.gg/cicadasolvers-572330844056715284
+
+=== r/cicada g80n06 — mavicmed — 2020-04-26 — "Numbers sequence inside the red runes above the ..." (15.jpg)
+On page 15jpg above the square of the number we see two words of runes of red color.
+ᚠᚢᛚᛗ-ᚪᛠᚣᛟᚪ  Red Runes Words
+ᚠᚢᛚᛗ FIRST WORD  [0, 1, 20, 19] Rune numbers in gematria primus. Rune F = 0.
+(24, 21, 17, 12) One of the possible keys to decrypt
+[5, 9, 3, 7] Solved runes numbers. Solved_numbers[n]= Rune_numbers[n]-key[n]
+ᚳᚾᚩᚹ Solved runes -> C(K)NOW
+key (24, 21, 17, 12) = [24, 24-3, (24-3)-4, ((24-3)-4)-5] -> sequence of differences 3, 4, 5.
+ᚪᛠᚣᛟᚪ SECOND WORD [24, 28, 26, 22, 24]
+[24, 28, 29-(32%29), 29-(36%29), ??] -> [24, 28, 32, 36, 40] (add 4, reflect above 28) -> /4 = [6,7,8,9,10] continuing the sequence of the first word.
+The algorithm for generating numbers in the second word is similar to the algorithm by which the numbers in the square below are obtained. https://imgur.com/LDLqgsW
+The last rune of the second word (24 or ᚪ) does not fit this algorithm. I think it is either not encrypted or is needed to verify the decryption of the second word.

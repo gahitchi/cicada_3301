@@ -1,0 +1,67 @@
+url,site,title,author,date,fetched,notes
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=liber%20primus%20cicada,Bluesky API,searchPosts liber primus cicada,various,2023-2026,yes,api.bsky.app works (public.api.bsky.app 403; quoted phrases often time out); 8 relevant posts
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=liberprimus,Bluesky API,searchPosts liberprimus,various,2025,yes,only podcast promo + Kilkenny manuscript (unrelated)
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=cicada3301,Bluesky API,searchPosts cicada3301,various,2026,yes,casual posts; usuchu speculates 2027-01-04 as 13-year return
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=cicada%203301%20solved,Bluesky API,searchPosts cicada 3301 solved,various,2014-2026,yes,no substantive claims
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=cicada3301%20pgp,Bluesky API,searchPosts cicada3301 pgp,gabywald,2026-05-04,yes,nothing substantive
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=taiiwo|cicadasolvers|cicada 3301 runes page,Bluesky API,3 searches,-,-,yes,0 hits each
+https://api.bsky.app/xrpc/app.bsky.actor.searchActors?q=cicada,Bluesky API,actor search,-,-,yes,no Cicada-3301 accounts
+https://bsky.app/profile/artwaste.land (post 3mufrwnjyb62v),Bluesky,LP measured post,artwaste.land,2026-08-31,yes,doublet stat 86 vs 447; links to artwaste.land article
+https://artwaste.land/strata/liber-primus-measured/,artwaste.land (linked from Bluesky),Liber Primus measured,Artificial Wasteland,2026-08-24,yes,full statistics; saved raw/artwaste_land_liber-primus-measured.md
+https://mastodon.social/api/v1/timelines/tag/cicada3301,Mastodon API,#cicada3301 tag timeline,various,2019-2026,yes,works; nothing technical (gaby_wald; peertube DEF CON repost)
+https://mastodon.social/api/v1/timelines/tag/liberprimus,Mastodon API,#liberprimus tag timeline,various,2019-2026,yes,4 statuses; nothing technical
+https://mastodon.social/api/v2/search?q=liber%20primus&type=statuses,Mastodon API,full-text search,-,-,yes,empty (full-text search needs auth)
+https://infosec.exchange/api/v1/timelines/tag/cicada3301,Mastodon API,tag timeline,-,-,blocked,HTTP 422
+https://www.youtube.com/watch?v=Seej1Kq5c20,YouTube,Cicada 3301: Cracking The Liber Primus After 10 Years,CicadaCast (@cicadacast6579 UC2iQwBZlMrZVHsA0Jx0hcvA),?,snippet-only,watch page 429; title via noembed
+https://www.youtube.com/watch?v=EU1ftYdZkkI,YouTube,DEF CON 31 War Stories - Cracking Cicada 3301 - Taiiwo Artorias Puck TheClockworkBird,DEF CON,2023-12,blocked,429 proxy rate-limit; do not refetch
+https://www.youtube.com/watch?v=_5jCATy9Yx0,YouTube,CicadaCast - Episode 02: TOR The Deep Web Hash and Onion V2 Deprecation,CicadaCast,?,blocked,429 proxy rate-limit; title from search snippet
+https://www.youtube.com/playlist?list=PL2mziOCk6AUGiQtkAyxx70pusLjmjS2Fn,YouTube,CicadaCast - The Official CicadaSolvers Podcast on Cicada3301,CicadaCast,?,snippet-only,noembed returns binary for playlists
+https://www.youtube.com/watch?v=38b7OVrbGoI,YouTube,The Compass Cipher - Cicada 3301 - Liber Primus,The Hasbeen,2026-04 (shared on Bluesky by ni-rah.com 2026-04-05),snippet-only,title via noembed; description unreachable
+https://www.youtube.com/watch?v=Av1B3NIzzHs,YouTube,"Book of Cicada the Liber Primus ""first book"".",Adam Britt,?,snippet-only,title via noembed
+https://www.youtube.com/watch?v=e1nmiRNBIgI,YouTube,CICADA 3301 Internet Mystery that never solved,?,2026-07 (Bluesky share),snippet-only,generic
+https://peertube.eqver.se/api/v1/videos/856npwnGSvwAp6BDvU8nkQ,PeerTube,Taiiwo Artorias Puck & TheClockworkBird: Hacking Cicada 3301 (DEF CON 31 re-host),eQtv,2026-07-24,yes,42 min; no captions (captions API total 0)
+https://sepiasearch.org/api/v1/search/videos?search=cicada%203301,PeerTube (SepiaSearch),federated video search,various,2021-2026,yes,includes 'Avril 18 mp4 Cicada 3301 Reupload' (2018 unsigned video) and 'Liber Secondus - Cicada 3301 email reference'
+https://forum.defcon.org/node/246097,DEF CON forum,Cracking Cicada 3301 abstract,DEF CON,2023,yes,abstract + bios
+https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20presentations/Taiiwo%20Artorias%20Puck%20TheClockworkBird%20-%20Cracking%20Cicada%203301%20The%20Future%20of%20Collaborative%20Puzzle-Solving.pdf,DEF CON media,slides PDF,Taiiwo et al,2023-08-10,blocked,robots.txt fetch ReadError (x2); curl proxy 403
+https://www.scribd.com/document/967815132/,Scribd,copy of DEF CON slides,-,-,blocked,JS error page
+https://infocondb.org/presenter/puck,InfoconDB,Puck presenter page,-,2023-08-10,yes,talk time 11:30 Aug 10 2023
+https://securityboulevard.com/2023/12/def-con-31-war-stories-taiiwos-artorias-pucks-theclockworkbirds-cracking-cicada-3301/,Security Boulevard,repost of DEF CON video,Marc Handelman,2023-12-02,yes,no content
+https://youtubetranscript.com/?server_vid2=EU1ftYdZkkI,youtubetranscript.com,transcript attempt,-,-,blocked,'YouTube is currently blocking us'
+https://discord.com/servers/cicadasolvers-572330844056715284,Discord server directory,CicadaSolvers server listing,-,2026-09-28,yes,11168 members; created 2019-04-29
+https://discord.com/invite/S9fc8kbSfC,Discord,invite (Cicada 3301 Discord Solvers per Titus Frost),-,-,blocked,JS only
+https://discord.com/api/v9/invites/cicadasolvers,Discord API,invite API,-,-,blocked,429
+https://www.cicada3301official.com/,cicada3301official.com,Cicada 3301 Metaverse LLC site,Thomas A. Schoenberger org,2023-2026,yes,no PGP; impostor/claimant org
+https://www.cicada3301official.com/pages/discord-notice.html,cicada3301official.com,Discord shutdown notice,Cicada 3301 Metaverse LLC,2026 (effective 2026-03-01),yes,unsigned
+https://www.cicada3301official.com/pages/founders-statement.html,cicada3301official.com,Founder's Statement,Thomas A. Schoenberger,2023-03-03,yes,unsigned; no LP content
+https://www.cicada3301official.com/pages/statements.html,cicada3301official.com,Statements index,-,2023-07-14 / 2024-09-01,yes,statement text only in PDFs (not fetched)
+https://www.researchgate.net/publication/403192960,ResearchGate,On the Forgery of Cicada 3301 PGP Signatures via SHA-1 Collision Attacks,Kaoru Aguilera Katayama,2026-03-26,yes,abstract only
+https://chrisjonesunixmen.hashnode.dev/false-positive-pgp-spoofing,Hashnode,False-positive PGP spoofing,Chris Jones,?,yes,2017 message armor-header spoof demo
+https://steemit.com/cicada3301/@j1337/cicada-3301-liber-primus-extra-notes-to-share,Steemit,Cicada 3301 Liber Primus Extra Notes to Share,j1337,2019-01-24,yes,notes; frequency e 13.3% a 11.4%
+https://steemit.com/cicada3301/@j1337/cicada-3301-secret-rooms-quantum-encryption-and-liber-primus,Steemit,Secret Rooms Quantum Encryption & Liber Primus,j1337,~2019,yes,claims: 0.jpg filler 44440; AES key in magic square
+https://steemit.com/cicada3301/@j1337/overview-of-cicada-3301-in-2012-to-2017,Steemit,Overview of Cicada 3301 2012-2017,j1337,~2018,snippet-only,not fetched
+https://ecency.com/created/cicada3301,Ecency/Hive,#cicada3301 tag listing,various,2021-2026,yes,mostly Titus Frost / Schoenberger circle
+https://ecency.com/cicada3301/@titusfrost/cicada-3301-the-old-solvers-return-new-theories-for-cold-trails,Ecency/Hive,Old Solvers Return,titusfrost,~2022,yes,streams on Rokfin/DLive
+https://ecency.com/cicada3301/@titusfrost/cicada-3301-fibonacci-music-and-encryption-liber-primus-ghent-altarpiece,Ecency/Hive,Fibonacci Music Encryption Ghent Altarpiece,titusfrost,~2021,yes,Ghent Altarpiece Just Judges claim
+https://ecency.com/@titusfrost/3usc36-cicada-3301-news-feast-of-the-epiphany-pi-mobi-and-the-empty-path,Ecency/Hive,Feast of the Epiphany Pi Mobi Empty Path,titusfrost,~2023,yes,'Marcus Wanner created the spoof'
+https://ecency.com/@titusfrost/show-notes-for-cicada3301-mary-queen-of-scotts-encryption-emergence-light-and-sound-liber-primus,Ecency/Hive,Mary Queen of Scots show notes,titusfrost,~2022,yes,no LP specifics
+https://hive.blog/shownotes/@titusfrost/show-notes-cicada-3301-the-liber-primus-rennes-le-chateau-and-the-priory-of-sion,Hive,Rennes-le-Chateau show notes,titusfrost,2022-05-16,yes,no LP specifics
+https://peakd.com/@titusfrost/show-notes-for-cicada-3301-liber-primus-origins-and-the-truth-about-john-mcafee-stream,PeakD,LP origins & McAfee,titusfrost,?,blocked,JS required
+https://steemit.com/created/cicada3301,Steemit,tag listing,-,-,yes,empty
+https://www.facebook.com/groups/1106448942708061/,Facebook,group with posts 'Solve Liber Primus' / 'Decoding the Liber Primus website' / 'Who have solved liber primus ?' / 'Is there a simple way to transcribe pages of Liber Primus',-,-,blocked,robots.txt (www/m/mbasic all); titles from search snippets only
+https://www.facebook.com/groups/270376331661364/posts/1005006354865021/,Facebook,Cicada 3301 puzzle series started on 4chan,-,-,snippet-only,
+https://www.facebook.com/Cicada3301.puzzle/,Facebook,Cicada 3301 (@Cicada3301.puzzle) fan page,-,-,snippet-only,
+https://x.com/cicada_solvers,X,Cicada Solvers account,-,-,blocked,robots.txt; xcancel 451; nitter.net conn fail; nitter.poast.org DNS; syndication/publish.twitter robots
+https://x.com/martinrue/status/1945461490984816681,X,thread on LP,martinrue,2025-07-16,snippet-only,same text mirrored on Bluesky
+https://x.com/zazami_D/status/1882069842666381617,X,'Liber Primus解読できたら教えて',zazami_D,2025-01,snippet-only,
+https://www.threads.com/@ivnways/post/DGqNYeUJXZg,Threads,Spanish LP video post,ivnways,2025-02,snippet-only,robots
+https://www.tiktok.com/@maverick21112/video/7291352070706318634,TikTok,Cicada 3301 The answer to solving Liber Primus,maverick21112,2023-10,snippet-only,robots (page and oembed)
+https://t.me/s/cicada3301,Telegram,@cicada3301,-,-,yes,contact page only
+https://t.me/s/liberprimus,Telegram,@liberprimus '1776 A858' bio 'I am.',-,-,yes,user profile only
+https://t.me/s/cicadasolvers,Telegram,@cicadasolvers,-,-,yes,contact page only
+https://tgstat.ru/en/channel/AAAAAEoDg2WK3wpiK1dr_g,TGStat,Telegram channel 'Cicada 3301',-,2019,yes,Russian gambling scam channel
+https://www.tumblr.com/tagged/liber%20primus,Tumblr,tag page,-,-,yes,no posts rendered (JS)
+https://thespookscoop.tumblr.com/post/145681907978/cicada-3301-the-great-enigma,Tumblr,Cicada 3301: The Great Enigma,thespookscoop,2016,blocked,robots fetch failed
+https://www.pinterest.com/ideas/cicada-3301-liber-primus-pdf/931568688186/,Pinterest,LP pdf ideas,-,-,blocked,robots
+https://www.3301archive.com/voice-session-archives/,3301 Archive,Voice Session Archives (Discord voice sessions),-,-,blocked,DNS 'Name or service not known' x2
+https://www.listennotes.com/podcasts/dark-frontier/cicada-3301-the-liber-primus-ZD6pexzlBqr/,Listen Notes,Dark Frontier ep 9 Cicada 3301 & The Liber Primus,Gary and Cody,2019-06-21,yes,no transcript
+https://lemmy.world/api/v3/search?q=liber%20primus,Lemmy,search,-,-,yes,irrelevant results

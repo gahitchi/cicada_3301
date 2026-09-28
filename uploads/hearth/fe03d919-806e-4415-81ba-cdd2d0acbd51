@@ -1,0 +1,41 @@
+# Pre-registration — authored GP-sum habits in SOLVED LP plaintext (written before running)
+Data: solved plaintext runes (LP1 pages 0-14 + LP2 p56 AN END + p57 PARABLE), delimiters from master transcription.
+Null: shuffle all plaintext runes across the corpus 2000x, keeping every delimiter position (preserves all segment lengths).
+Tests (two-sided empirical p; Bonferroni over 6 tests, alpha 0.05/6 = 0.0083):
+ T1 fraction of clause ('.'-delimited) GP sums that are prime
+ T2 fraction of paragraph/section ('&','$','%') GP sums that are prime
+ T3 fraction of word GP sums that are prime
+ T4 number of contiguous windows (within a page) whose GP sum == 3301
+ T5 number of contiguous windows (within a page) whose GP sum == 1033
+ T6 fraction of line-level? -> replaced: fraction of clause sums that are ≡ 0 mod 29? NO — T6 = fraction of page GP sums that are prime
+Interpretation: a significant excess = the authors engineered plaintext sums -> usable language-free oracle for candidate decryptions.
+
+## Addendum pre-registration (before running), 2026-09-24
+T7: number of WORD-ALIGNED windows (start and end at word boundaries, continuous stream across the solved pages in book order, page 14->71 junction included) whose GP sum is in {3301, 1033, 761}; null = same rune shuffle preserving delimiters, 2000x. One test, alpha 0.01.
+T8: same but CLAUSE-ALIGNED windows (start/end on '.', '&', '$', '§', '%'). alpha 0.01.
+
+## Key-free parity test (pre-registered before looking at unsolved parities)
+Rationale: a prime clause sum (>2) must be odd; all GP values are odd except F=2, so sum parity = parity of (#non-F runes).
+If LP2's hidden plaintext keeps the prime-clause habit, unsolved clause lengths should be biased to odd (after removing F).
+T9 (primary): among the 211 unsolved clauses (pages 0-54), fraction with odd (length - #visible cipher F). One-sided binomial vs 0.5, alpha 0.01.
+T9b (secondary): same with raw length.
+Calibration first: the same statistic on solved aphoristic/narrative clauses (plaintext, true F count).
+
+## T10 — generator-agnostic "key restarts at a boundary" test (pre-registered 2026-09-26, before running)
+Idea (evolved from LP1's FIRFUMFERENFE reset-at-quote and the PDD per-word restart): if ANY key sequence K restarts at every unit U
+(word, clause, line, section '&', segment '$', page), then runes at the same unit-relative position share a key value, so the
+column coincidence rate rises from 1/29 toward the plaintext rate (~0.06). Key-free and generator-agnostic.
+Statistic: pooled same-column coincidence rate over unit-relative positions j (from unit START and, separately, from unit END),
+j limited to columns with >=30 units; both raw positions and F-removed positions. z vs circular-shift null (stream shifted
+relative to boundaries, 200 shifts). Units: word, clause, line, section, segment, page. 6 units x 2 anchors x 2 F-modes = 24 cells.
+Pass: any cell with rate excess z > 4.0 (Bonferroni-ish over 24) AND positive control on solved plaintext detects same-size effect.
+
+## T11 — generator-agnostic "key is any function of an index sequence mod m" test (pre-registered before running)
+Evolution of the AN-END totient cipher (key = phi(p_i) mod 29 = function of p_i mod 29). If key_i = f(S(i+o) mod m) for ANY
+unknown f, grouping positions by S(i+o) mod m makes each group monoalphabetic -> pooled within-group coincidence rate rises
+from 1/29 toward ~0.06. Covers all f at once (totient, identity, affine, powers, lookup tables).
+Sequences S: primes, squares, triangular, Fibonacci, 2^n, phi(n), prime-gaps.  Moduli m: 2..60 plus 87, 153.
+Offsets o: 0..999 (primes, phi), 0..199 (others). Index modes: continuous vs per-page restart; with vs without F-skip.
+Statistic: max over all cells of z = (pooled rate - 1/29)/SE; significance by the same full scan on 20 shuffled-rune copies
+of the ciphertext (max-z null). Pass: real max z exceeds every null max by >2 and positive control (solved plaintext
+enciphered with AN-END totient key, and with a random f(p mod 29)) is detected at the same scan.

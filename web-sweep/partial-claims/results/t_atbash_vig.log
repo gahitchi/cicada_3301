@@ -1,0 +1,2 @@
+DANAD {'key': [23, 24, 9, 24, 23], 'real': 0.199, 'where': (33, 1), 'null_max': 0.423, 'rank': 141, 'n_null': 150}
+MIDBV {'key': [19, 10, 23, 17, 1], 'real': 0.232, 'where': (16, -1), 'null_max': 0.392, 'rank': 84, 'n_null': 150}

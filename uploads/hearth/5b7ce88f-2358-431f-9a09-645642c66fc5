@@ -1,0 +1,104 @@
+# Cicada 3301 / Liber Primus — Research Handoff
+## Checkpoint R8 — 2026-10-01
+
+## 0. Purpose
+
+R8 is the held-out test of the R7 hypothesis:
+
+> use an independently derived page-size handler as a coordinate selector on a structurally related page, without selecting coordinates after seeing IACS output.
+
+No unsolved plaintext is claimed.
+
+## 1. Frozen rules
+
+Canonical page handler:
+
+- prime n -> zero-based prime ordinal
+- composite n -> Euler phi
+- reduce into the 153-state space where required
+
+For the p33/p39 matched structure, preserve the canonical 3-rune heading/body split at offsets 119:122.
+
+For IACS/CJIA tests, use the already frozen subtraction transform exactly once; no key rotation, permutation, or English search.
+
+## 2. Target case: p39
+
+p39 has 240 canonical runes.
+
+H(240) = 64.
+
+The post-heading body begins at global offset 122. Therefore relative coordinate 64 corresponds to global offset:
+
+122 + 64 = 186.
+
+Global 186 is an actual p39 word start; the word spans 186:196.
+
+Frozen IACS at this coordinate:
+
+UPSTHICPSIW -> LAFXFCAEMTHY
+
+GP = 514
+H(514) = 103
+
+State 103 is the established CIRCUMFERENCES state in the existing semantic-number mapping.
+
+Thus the target prediction is:
+
+p39 size 240 -> 64 -> IACS word at relative 64 -> state 103.
+
+## 3. Held-out matched control: p33
+
+p33 has 214 canonical runes.
+
+H(214) = 106.
+
+Its matched heading also ends at global 122. Therefore the analogous relative coordinate would be 106, which maps to global 228 and is outside the 214-rune page.
+
+Using the alternative literal global-coordinate convention instead:
+
+H(214) = 106.
+
+Global 106 is not a word start; it lies inside the word interval 105:112.
+
+Therefore p33 provides a clean null under both plausible coordinate conventions:
+
+- matched post-heading coordinate: out of range
+- literal global coordinate: not a word start
+
+The p33 page also fails when the p39 selector 64 is transferred directly: relative 64 would be global 186, which lies inside the p33 word interval 185:189 rather than at a word start.
+
+## 4. Result
+
+The R7 page-count selector does NOT generalize to the structurally matched p33 page.
+
+Therefore:
+
+- `p39: 240 -> 64 -> state 103` remains a reproducible local observation;
+- it is NOT evidence for a general page-size-to-word-coordinate rule;
+- the p39 `64 -> CIRCUMFERENCES` result must be downgraded from prospective selector evidence to a local/source-specific anomaly unless an independent reason for coordinate 64 is found.
+
+## 5. Methodological consequence
+
+The failed held-out test supports the stricter research protocol:
+
+solved/known objects may generate hypotheses,
+but the hypothesis must survive an untouched structural control before being used as a navigation rule.
+
+The correct next direction is to search for a source-authenticated reason that specifically selects p39 relative coordinate 64, rather than extending `H(page_runes)` to other pages.
+
+## 6. Active hypotheses
+
+Keep:
+
+- p39/p40 mixed structural relations as exploratory;
+- IACS as a sparse control-lane candidate;
+- p39 relative 10 -> 46 and relative 15 -> 56 as reproducible source-selected tests;
+- p39 relative 27 -> 120 as supporting evidence;
+- p39 relative 57 -> 44 -> WAY as supporting evidence;
+- p39 relative 64 -> 103 as a local result only.
+
+Do not claim:
+
+- a global page-count selector;
+- a general IACS navigation algorithm;
+- any unsolved LP2 plaintext.

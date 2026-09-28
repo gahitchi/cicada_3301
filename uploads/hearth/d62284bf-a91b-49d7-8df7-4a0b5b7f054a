@@ -1,0 +1,1154 @@
+# Cicada 3301 / Liber Primus — Research Handoff
+## Checkpoint R5 — 2026-09-30
+
+This handoff supersedes the navigation R4 / p40 checkpoints for the findings in this file. It preserves the useful results, explicitly retracts arithmetic and indexing errors, and separates established corpus facts from experimental navigation hypotheses.
+
+---
+
+# 1. Executive state
+
+No unsolved LP2 page has been decrypted.
+
+The most interesting current structure is a mixed-carrier closed loop:
+
+```text
+39 -> 40 -> 56 -> 39
+```
+
+The three edges arise from different source-defined carriers:
+
+```text
+39 -> 40 : H(F)-selected physical line / PDD dispatcher
+40 -> 56 : H(F)-selected physical line / PDD dispatcher
+56 -> 39 : page-length -> H -> T17 mirror -> PDD pointer
+```
+
+There is also an independently derived reciprocal relation:
+
+```text
+40 <-> 56
+```
+
+where:
+
+```text
+56 -> 40 : H(F)-selected section length on solved p56
+40 -> 56 : H(F)-selected physical line on p40
+```
+
+The loop is therefore a serious structural hypothesis, but the selector rule `H(interrupter_count) -> physical line` is still not source-authenticated.
+
+---
+
+# 2. Canonical corpus used
+
+Primary canonical objects:
+
+```text
+Dukotah/cicada3301
+corpus/B-liber-primus/PAGES.json
+pdd153.json
+```
+
+Current LP2 numbering:
+
+```text
+pages 0–57
+page 50 is runeless
+unsolved pages 0–55
+solved pages 56 = AN END, 57 = PARABLE
+```
+
+The canonical PAGES corpus is the authority for rune counts, word counts, interrupter counts, line/section boundaries, and rune-tokenized text.
+
+Critical numbering warning:
+
+```text
+transcription segment numbers are not always identical to onion page numbers
+because onion page 50 is runeless.
+```
+
+This previously caused a false claim that onion page55 had 85 runes. The corrected onion page55 value is 76 runes.
+
+---
+
+# 3. Fixed numeric handler
+
+The project uses the following mixed handler in this branch:
+
+```text
+H(n) = zero-based prime ordinal, if n is prime
+H(n) = phi(n), otherwise
+```
+
+When used as a state/page-domain operation the result is interpreted modulo 153 where required.
+
+The PDD object supplies a fixed pointer function:
+
+```text
+P(state) -> next state
+```
+
+The T17 mirror is separately defined:
+
+```text
+M(i) = triangular-row reflection of position i
+```
+
+and:
+
+```text
+T(i) = P(M(i))
+```
+
+These are treated as frozen infrastructure in the experiments below.
+
+---
+
+# 4. 39 -> 40 -> 56 physical-line dispatcher
+
+## 4.1 Candidate selector
+
+Experimental selector:
+
+```text
+physical_line = H(interrupter_count)
+```
+
+Then:
+
+```text
+GP(selected line)
+-> H(GP)
+-> PDD pointer
+-> H(pointer)
+```
+
+The resulting state is interpreted as a page/state target.
+
+This operation is experimental. There is no source statement yet proving that interrupter count selects a physical line.
+
+## 4.2 p39
+
+Canonical facts:
+
+```text
+page = 39
+runes = 240
+words = 55
+interrupters = 4
+physical lines = 13
+```
+
+Selector:
+
+```text
+H(4) = 2
+```
+
+Selected physical line:
+
+```text
+line 2
+```
+
+Line GP:
+
+```text
+GP = 1391
+H(1391) = 48
+PDD(48) = 132
+H(132) = 40
+```
+
+Therefore:
+
+```text
+39 -> 40
+```
+
+This is reproduced under the fixed dispatcher.
+
+Control:
+
+Two different p39 lines can independently reach 40 under the same final dispatcher, but the `H(F)` selector chooses line 2 specifically. Therefore the useful claim is not simply “some line reaches 40”; the useful claim is “the fixed selector chooses one of them and reaches 40.”
+
+## 4.3 p40
+
+Canonical facts:
+
+```text
+page = 40
+runes = 231
+words = 55
+interrupters = 10
+physical lines = 11
+```
+
+Selector:
+
+```text
+H(10) = 4
+```
+
+Selected physical line:
+
+```text
+line 4
+```
+
+Line GP:
+
+```text
+GP = 1136
+H(1136) = 101
+PDD(101) = 87
+H(87) = 56
+```
+
+Therefore:
+
+```text
+40 -> 56
+```
+
+Control:
+
+Line 4 is the only p40 line whose final dispatcher target is 56 under the fixed line table.
+
+## 4.4 p56 physical-line result — corrected
+
+Canonical solved page:
+
+```text
+page = 56
+name = AN END
+runes = 85
+interrupters = 5
+```
+
+The physical-line dispatcher gives:
+
+```text
+H(5) = 2
+```
+
+and the selected physical line resolves to:
+
+```text
+56 -> 126
+```
+
+This replaces the earlier incorrect claim `56 -> 30`.
+
+Therefore the physical-line dispatcher does NOT continue the 39→40→56 chain through p56.
+
+---
+
+# 5. Independent p56 section return: 56 -> 40
+
+p56 has three source-defined sections with rune lengths:
+
+```text
+5 | 40 | 40
+```
+
+and:
+
+```text
+interrupters = 5
+H(5) = 2
+```
+
+Therefore section 2 is selected, and its rune length is 40:
+
+```text
+56 -> 40
+```
+
+This is preferred over the physical-line p56 result because it relies on an explicit section structure in a solved page and does not depend on physical-line parsing.
+
+A full reciprocal cross-check over the section-bearing pages found:
+
+```text
+56 -> 40
+40 -> 56
+```
+
+as the only reciprocal pair under this exact section/line combination.
+
+Section-bearing pages tested:
+
+```text
+p3, p6, p7, p15, p38, p39, p54, p55, p56, p57
+```
+
+Their H(F)-selected section lengths were:
+
+```text
+p3  -> 3
+p6  -> 71
+p7  -> 194
+p15 -> 11
+p38 -> 186
+p39 -> 3
+p54 -> 9
+p55 -> 76
+p56 -> 40
+p57 -> 7
+```
+
+No second reciprocal pair was found.
+
+---
+
+# 6. New mixed-carrier 3-cycle
+
+The above produces:
+
+```text
+39 -> 40 -> 56 -> 39
+```
+
+with three different carrier types.
+
+## 6.1 56 -> 39
+
+p56 page length:
+
+```text
+85
+```
+
+Handler:
+
+```text
+phi(85) = 64
+```
+
+T17 mirror:
+
+```text
+M(64) = 58
+```
+
+Canonical PDD state 58 has pointer:
+
+```text
+PDD(58) = 39
+```
+
+Thus:
+
+```text
+56 -> 64 -> 58 -> 39
+```
+
+This is not part of the new physical-line dispatcher. It is a separate established/derived page-length + mirror + PDD route.
+
+## 6.2 Current interpretation
+
+The safest statement is:
+
+```text
+39 -> 40 -> 56 -> 39
+```
+
+is a reproducible mixed-mode structural cycle.
+
+It is NOT yet proven to be one single authored algorithm.
+
+A useful interpretation is that pages 39, 40, and 56 may form a deliberately coupled navigation neighborhood.
+
+---
+
+# 7. IACS correction — important
+
+The earlier handoff repeatedly claimed:
+
+```text
+WRONG -> GP 116 -> phi(116) = 56
+```
+
+That is mathematically false.
+
+Correct Rune-token GP:
+
+```text
+WRONG = W | R | O | NG
+      = 19 + 11 + 7 + 79
+      = 116
+```
+
+and:
+
+```text
+phi(116) = 58
+```
+
+The canonical PDD record gives:
+
+```text
+PDD(58) = 39
+```
+
+Therefore the correct route is:
+
+```text
+IACS -> WRONG -> 116 -> 58 -> 39
+```
+
+not:
+
+```text
+IACS -> WRONG -> 56
+```
+
+This correction actually strengthens the self-address interpretation.
+
+---
+
+# 8. IACS frozen transform results
+
+Canonical p39 heading:
+
+```text
+IACS
+```
+
+The tested transform is the frozen PDD-style word transform using IACS as a repeating three-rune key with source-word reversal.
+
+## 8.1 Relative offset 10
+
+Source word:
+
+```text
+MWIBD
+```
+
+Output:
+
+```text
+RBCLS
+```
+
+GP:
+
+```text
+211
+```
+
+Prime ordinal:
+
+```text
+primeIndex0(211) = 46
+```
+
+Therefore:
+
+```text
+IACS offset 10 -> state 46
+```
+
+and:
+
+```text
+M(55) = 46
+```
+
+so 46 is the T17 mirror of the established READ packet position 55.
+
+## 8.2 Relative offset 15
+
+Source word:
+
+```text
+GEOUL
+```
+
+Output:
+
+```text
+WRONG
+```
+
+GP:
+
+```text
+116
+```
+
+Handler:
+
+```text
+phi(116)=58
+```
+
+PDD:
+
+```text
+PDD(58)=39
+```
+
+Therefore the corrected route is:
+
+```text
+IACS offset 15 -> WRONG -> 58 -> 39
+```
+
+The exhaustive three-rune key search still isolates IACS as the only key producing the exact frozen `WRONG` hit at the source-selected offset 15 under the tested conditions.
+
+## 8.3 What remains unresolved
+
+The earlier claim:
+
+```text
+56 = M(66)
+```
+
+as the state of `WRONG` is RETRACTED.
+
+Therefore the current reliable IACS relation is:
+
+```text
+46 = M(55)
+```
+
+plus:
+
+```text
+WRONG -> 58 -> 39
+```
+
+The putative pair:
+
+```text
+46,56 = mirrors of 55,66
+```
+
+must not be carried forward as established evidence until the second half is independently reproduced from the canonical raw PDD computation.
+
+---
+
+# 9. IACS self-address convergence
+
+p39's IACS section provides multiple independent routes back to p39:
+
+### Heading
+
+```text
+GP(IACS)=173
+173 is prime
+primeIndex0(173)=39
+```
+
+Therefore:
+
+```text
+IACS -> 39
+```
+
+### Body length
+
+The IACS body has:
+
+```text
+118 runes
+```
+
+so:
+
+```text
+118 -> phi(118)=58 -> PDD(58)=39
+```
+
+Therefore:
+
+```text
+IACS body size -> 39
+```
+
+### WRONG output
+
+```text
+WRONG -> 116 -> phi(116)=58 -> 39
+```
+
+Therefore the exact sparse semantic control word `WRONG` also terminates at the p39 state.
+
+This makes:
+
+```text
+IACS
+  -> 39
+WRONG
+  -> 58 -> 39
+```
+
+a much cleaner control/self-address picture than the previously claimed IACS→56 relation.
+
+---
+
+# 10. p39/p40 seam
+
+Canonical counts:
+
+```text
+p39 = 240 runes, 55 words
+p40 = 231 runes, 55 words
+```
+
+Both pages therefore independently satisfy:
+
+```text
+55 -> phi -> 40
+```
+
+Rune-count seam:
+
+```text
+240 + 231 = 471
+phi(471) = 312
+312 mod153 = 6
+
+240 - 231 = 9
+phi(9) = 6
+```
+
+Thus both sum and difference collapse to 6:
+
+```text
+sum -> 6
+difference -> 6
+```
+
+and:
+
+```text
+PDD(6)=128
+T(6)=40
+```
+
+The complete adjacent-page enumeration found 39|40 as the only nondegenerate adjacent LP2 pair with identical handled sum and difference state under this test.
+
+This independently distinguishes the 39/40 seam from most ordinary page seams.
+
+---
+
+# 11. p40 dimensional structure
+
+p40 has:
+
+```text
+F = 10 interrupters
+L = 11 physical lines
+W = 55 words
+R = 231 runes
+```
+
+Exact triangular identities:
+
+```text
+T(10) = 55
+T(11) = 66
+T(21) = 231
+10 + 11 = 21
+```
+
+Therefore:
+
+```text
+W = T(F)
+R = T(F+L)
+```
+
+and:
+
+```text
+T(L) = 66 = READ start state
+```
+
+A full canonical page scan found p40 to be unique under the joint conditions:
+
+```text
+T(F) = word count
+T(F+L) = rune count
+```
+
+The simple permutation null was not strong enough to treat this alone as proof; the structure must be considered supporting evidence.
+
+---
+
+# 12. p40 self-addresses
+
+Under the fixed PDD infrastructure:
+
+```text
+H(10)=4
+PDD(4)=40
+```
+
+and:
+
+```text
+H(11)=4
+PDD(4)=40
+```
+
+while:
+
+```text
+55 -> 40
+```
+
+So p40 has multiple self-addresses:
+
+```text
+F-count -> 40
+line-count -> 40
+word-count -> 40
+```
+
+This is more compelling than treating 55 as a lone coincidence.
+
+The selected physical line under H(F) is line 4, and line 4 then routes to 56.
+
+---
+
+# 13. p40 independent convergence on state 120
+
+The full page rune count gives:
+
+```text
+231 -> phi(231)=120
+```
+
+The full-page GP gives an independent route:
+
+```text
+GP(p40)=11857
+11857 -> 145
+PDD(145)=120
+```
+
+Therefore both whole-page measurements converge on 120:
+
+```text
+rune count -> 120
+full-page GP -> 120
+```
+
+The state 120 then enters the already established Ouroboros/PDD cycle.
+
+This is a useful p40 internal convergence, but not by itself proof of intentional encoding because global PDD state convergence is nontrivial but not unique.
+
+---
+
+# 14. Earlier nested-selector experiment — downgraded
+
+An experimental operator was proposed:
+
+```text
+R(p):
+    k = H(F_p)
+    count words of rune length k
+    output triangular(count)
+```
+
+Examples:
+
+```text
+p3:
+F=7 -> H(F)=3
+11 three-rune words -> T(11)=66
+```
+
+```text
+p39:
+F=4 -> H(F)=2
+5 two-rune words -> T(5)=15
+```
+
+```text
+p40:
+F=10 -> H(F)=4
+15 four-rune words -> T(15)=120
+```
+
+These looked attractive because they hit known states.
+
+However, the global corpus test showed the operator is **not rare enough by itself** to constitute strong evidence. It should therefore be retained only as a candidate structural transform, not as a confirmed navigation rule.
+
+Do not resume generic triangular matching unless a source-defined selector makes it independently necessary.
+
+---
+
+# 15. Failed / corrected p56 continuation
+
+The following is CLOSED as a positive claim:
+
+```text
+56 -> 30
+```
+
+Correct physical-line result:
+
+```text
+56 -> 126
+```
+
+The surviving return edge is:
+
+```text
+56 -> 40
+```
+
+from the source-defined section dispatcher.
+
+This distinction must be preserved in all future work.
+
+---
+
+# 16. Public 27×27 branch — status
+
+The newer public branch proposing `SEE` and `YOU` remains interesting but is not sufficient by itself to alter the canonical LP2 navigation model.
+
+Useful mechanically reproduced facts include:
+
+```text
+B-J-P occurs exactly once in the 27×27 grid
+B-J-P-F-EA occurs exactly once
+P-R-P forms a radius-11 mirror centered at R
+E-X-E contains the exact X center later reached by YOU
+```
+
+The exact `SEE` / `YOU` plaintext path remains a proposal whose movement/operator rules are not fully source-authenticated.
+
+Do not treat `SEE -> YOU -> CRY` as solved navigation.
+
+---
+
+# 17. Other strong carried-forward structures
+
+These remain active from earlier checkpoints and were not invalidated here.
+
+## PDD / semantic anchor system
+
+Established control states include:
+
+```text
+22 = WAY
+32 = EAR
+39 = MAP
+48 = LEFT
+52 = WAY
+55 = READ packet
+66 = READ start
+72 = BRANCHES
+76 = PATHS
+99 = ROAD
+128 = CODE
+143 = GAP
+147 = cycle-associated state
+```
+
+## Long established READ/Ouroboros route
+
+```text
+55 -> 66 -> 72 -> 62 -> 48 -> 132 -> 10 -> 68 -> 80
+80 -> 36 -> 147 -> 108 -> 120 -> 54 -> 104 -> 80
+```
+
+## 27–32 Wing-Tree / hidden prime
+
+```text
+27–32 rune total = 1433
+1433 is prime
+primeIndex0(1433)=226
+226 mod153=73
+```
+
+Cuneiform bookend total:
+
+```text
+214+240=454=2×227
+phi(454)=226
+```
+
+and:
+
+```text
+227 -> 48 = LEFT
+```
+
+## LEFT border
+
+Frozen left-border code:
+
+```text
+01101₂ = 13
+13 -> 128 = CODE
+128 -> 24
+page24 count -> 72 = BRANCHES
+```
+
+## Cross → Wing-Tree
+
+```text
+Cross pages 0–2 total = 729
+729 -> 27 -> 32
+```
+
+## Solved p56/p57 3301|1033 clue
+
+The solved p56+p57 object gives a source-defined 74|31 window with GP values:
+
+```text
+74-rune window -> 3301
+31-rune window -> 1033
+```
+
+Historical 2013/2014 artifacts independently contain the 3301/1033 pair.
+
+Treat this as one of the strongest cross-artifact numeric clues.
+
+---
+
+# 18. Closed/dead lanes
+
+Do not reopen without a new source-defined cue:
+
+```text
+shared rune60 literal-address interpretation
+literal address226 interpretation
+RLE/base32 ASCII generic border readouts
+divide-by-5 / XOR / arbitrary threshold tuning
+direct Cuneiform digit-decoding sweeps
+tree-image kernel reverse engineering
+naive cross-as-zero
+seam-derived CODE-address sweeps
+unrestricted MAP→ROAD modular ± searches
+generic Vigenere/running-key sweeps without a source-selected key
+generic audio extraction without exact selector
+full-page reversal inferred only from p56 reflection
+five-dot hash-line indexing
+physical left-half CODE payload
+local operator flips after WRONG
+```
+
+Also closed as stated:
+
+```text
+p56 physical dispatcher -> 30
+p40 has 10 physical lines
+p40 F-count equals line-count
+WRONG -> 56 via phi(116)
+```
+
+---
+
+# 19. Current evidence hierarchy
+
+## High confidence / source-defined
+
+```text
+canonical LP2 numbering and corpus
+canonical rune tokenization
+PDD153 packet table
+PDD pointer graph
+T17 mirror definition
+p56 solved status
+p39/p40/p56 canonical counts
+p56 section lengths 5|40|40
+p39/p40 physical line enumerations
+```
+
+## Strong reproduced structural results
+
+```text
+39 -> 40 under H(F)-selected line dispatcher
+40 -> 56 under the same dispatcher
+56 -> 40 under H(F)-selected section dispatcher
+56 -> 39 under 85 -> 64 -> M(64)=58 -> PDD(58)=39
+39 -> 40 -> 56 -> 39 mixed-carrier loop
+p39|p40 sum/difference collapse to 6
+p40 independent GP/rune convergence at 120
+p40 unique 10/11/21 triangular dimension identity
+p40 multiple self-addresses to 40
+IACS offset15 -> WRONG exactly under frozen transform
+WRONG -> 58 -> 39 after corrected arithmetic
+IACS heading -> 39
+IACS body size -> 58 -> 39
+```
+
+## Experimental / not source-authenticated
+
+```text
+H(F) intentionally selects physical line
+IACS is an authored navigation key rather than only a sparse control lane
+39/40/56 are one intentional subsystem
+numeric state values directly denote physical page numbers in all contexts
+nested word-length triangular operator is intentional
+```
+
+---
+
+# 20. Highest-value next experiments
+
+## Priority 1 — source-authenticate H(F) physical-line selection
+
+This remains the central unresolved mechanism.
+
+For every candidate source-defined object:
+
+```text
+F count
+-> H(F)
+-> predeclared structural unit
+```
+
+Search for an independent textual/visual reason that H(F) should select that unit before looking at its contents.
+
+A successful second source-authenticated example would materially strengthen the dispatcher.
+
+## Priority 2 — execute the IACS packet test correctly
+
+Do not use the old `56=M(66)` claim.
+
+Use only source-selected positions:
+
+```text
+3-dot values 7 and 8
+7+8=15
+7×8=56 as secondary control
+sentence boundaries
+section boundaries
+paired p33/p39 geometry
+PDD states generated from heading/body self-addresses
+```
+
+For each selected word record:
+
+```text
+source offset
+source rune tokens
+IACS output
+GP
+H(GP)
+PDD pointer
+T17 mirror
+```
+
+No English fishing.
+
+## Priority 3 — characterize the 39/40/56 loop
+
+Test whether any edge can be generated from an unused carrier at the same node without inventing a new operation.
+
+Especially compare:
+
+```text
+whole-page count
+line-selected count
+section-selected count
+PDD state
+T17 mirror
+IACS sparse-control state
+```
+
+The goal is a typed transition grammar, not a longer chain of coincidences.
+
+## Priority 4 — test p40's 10/11/21 structure against source-authored design features
+
+The numerical identity is unique enough to investigate, but its intended meaning is unknown.
+
+Look for:
+
+```text
+page typography
+number of sentence/paragraph breaks
+line separators
+F positions
+heading/body division
+PDD states 55,66,21,40
+```
+
+Any successful relationship must be established before semantic interpretation.
+
+## Priority 5 — investigate the 3301|1033 historical bridge
+
+Use the strongest historical source-derived relationship only.
+
+Do not turn the pair into arbitrary decimal reversal arithmetic beyond what the source artifacts already license.
+
+---
+
+# 21. Immediate working graph
+
+```text
+                         IACS
+                          |
+                          | GP=173 -> 39
+                          |
+                          v
+                         p39
+                          |
+             H(F)-line   |   55 words
+                  \       |       /
+                   \      |      /
+                    ------40-----
+                           |
+                 H(F)-line4
+                           |
+                           v
+                          p56
+                       /       \
+                      /         \
+             section 2          85-rune count
+                 |                    |
+                 v                    v
+                40              64 -> M -> 58
+                                      |
+                                      v
+                                     39
+```
+
+Correct IACS sparse route:
+
+```text
+IACS
+ |
+ +-- offset 10 -> RBCLS -> 46
+ |
+ +-- offset 15 -> WRONG -> 116 -> 58 -> 39
+```
+
+---
+
+# 22. Bottom line
+
+The strongest current discovery is no longer merely “39, 40, and 56 contain interesting numbers.”
+
+It is:
+
+```text
+39 -> 40 -> 56 -> 39
+```
+
+where each edge is independently reproducible from a different structural carrier, and 40↔56 is additionally reciprocal under a section/line cross-test.
+
+The corrected IACS arithmetic is also important:
+
+```text
+WRONG = 116
+phi(116)=58
+PDD(58)=39
+```
+
+This turns `WRONG` into another p39-directed control result instead of the previously claimed p56 result.
+
+The major unresolved question is therefore:
+
+> Why should H(interrupter count) select the physical/section unit, and is that operator genuinely part of the Liber Primus navigation grammar?
+
+Until that is source-authenticated, keep the 39/40/56 loop as a high-value experimental structure rather than a decoded instruction system.

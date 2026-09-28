@@ -1,0 +1,378 @@
+# Handoff v7 addendum — 2026-09-24
+
+Corpus: rtkd/iddqd master transcription, LP2 page k = master page 15+k. All 58 rune counts and the GP totals for p26, p27, p33, p39, p40, p52 and p53 match v6 exactly. Word counts match once words split across lines are joined (p39 = p40 = 55).
+
+## A. Wulfic p18 / p19 keys → NEGATIVE / CLOSED
+
+- p18, 53-rune SUB key: the output is readable for exactly runes 0–52 ("BEING OF ALL I WILL ASC THE OATH IS SWORN TO THE ONE WITHIN THE ABOFE THE WAY"). From rune 53 on, where the key starts repeating, it is noise ("IAROE AE FPEOIE THIACAY ...").
+- The plaintext also ignores the page's word dividers. The cipher words have lengths 6,3,4,2,3,3,1,6… but the plaintext words need 4,2,3,1,4,3,2,3…. Every solved LP page keeps its word boundaries.
+- p19, 47-rune ADD key: same pattern. The readable text lasts only for the first key cycle and ignores word dividers.
+- The keys come from simulated annealing / hill-climbing, which can make any text readable for one key length. Nothing is readable outside that span. These are overfits.
+
+## B. IACS → WRONG: reproduced, but the controls were too weak
+
+- Reproduced: p39 body = 118 runes, 28 words. Word 4 (offset 15) ᚷᛇᚢᛚ → reversed → IACS key → WRONG. No other word in the 28 is English.
+- The "2 of 24,389 keys" figure is not rare. With a 3-rune repeating key and a 4-rune word, the 1st and 4th rune use the same key rune. So for any 4-rune ciphertext word, exactly one key produces WRONG with probability 1/29.
+- Better null test: dictionary = top-20k English words, ≥4 runes. On the p39 body, 1.34% of all 24,389 keys produce at least one such word. So IACS itself scores p ≈ 0.013.
+- Correcting for the 13 headings tested, p ≈ 0.16. The variant lanes in §4.8 and the offset-15 choice made after finding WRONG push it higher still.
+- PDTH on its own p3 body (continuous phase) produces **no** English word of ≥3 runes. The EAR/WAY/GAP hits come from PDTH with the key restarting on each word, on words on p4 and p6, not from the p3 body. So "PDTH on its own body" and "IACS on its own body" are not the same operation, and the "structural twin" comparison needs restating.
+- Status: move from "highest priority" to EXPLORATORY, weak.
+
+## C. Test of the handler with shuffled page order → the self-address layer is at chance level
+
+Fixed family of tests on rune count, GP total and word count, all computed before any shuffling:
+- page self-address h(m_k) = k
+- windows of length 2–16: h(sum) or h(|m_a − m_b|) equal to either end page
+
+Results:
+- Real LP2: **71 hits**.
+- 1000 shuffles of page order: **mean 79.6, sd 10.3**. P(shuffled ≥ real) = 0.81.
+- The real corpus is not above chance, and is slightly below.
+- The 71 real hits include v6 findings: 26|27 GP seam, 52|53 GP difference, p40 word count → 40, and the 39|40 word seam. They are what this search effort produces from any page ordering.
+
+Also: the 25 named PDD states (LEFT, CODE, READ, EAR, 40, 24, 39…) cover 16% of the 153-state space before any P/M/T step. Landing on one of them is expected about once in every six measurements.
+
+## Recommendation
+
+- Treat §6, §7, §9 and the numeric parts of §5 and §8 as UNSUPPORTED. They are not disproven, but they are not above the chance rate.
+- Any new numeric claim must beat a shuffled-corpus run of the same search.
+- Spend effort on the physical and visual channels (ones that don't depend on arbitrary arithmetic). (The anti-repeat filter was the other candidate; Part 2 shows it is already covered.)
+
+---
+
+# Part 2 — anti-repeat analysis and the gate tool (same day)
+
+## D. Anti-repeat (doublet) anomaly: reproduced, and already covered by Dukotah
+
+My measurements on the pages 0–54 stream (12,880 runes, 85 doublets):
+
+- **Lag profile:** only lag 1 is suppressed (ratio 0.19). Lags 2–8 are all 0.98–1.07.
+- **Boundaries:** the suppression holds within words (0.18), across word dividers (0.24) and across clause and section punctuation (1 doublet observed vs 7.2 expected unfiltered, p ≈ 0.006). The filter runs on the continuous rune stream and ignores punctuation. Across page breaks: 0 of 53, which is inconclusive.
+- **No other adjacent-pair structure:** off-diagonal transition χ² p = 0.48, and the difference stream is almost flat.
+- **The surviving doublets:** their positions are random (Poisson, no period from 2–120), the doubled runes are uniform, and the rate is flat across word-start, middle and end positions (0.79 / 0.60 / 0.68 %).
+  - That flat profile rules out the idea that each surviving doublet marks one rare plaintext letter. NG and IA would never start a word, and EA would sit almost entirely mid-word.
+- **Overlap with Dukotah:** everything above except the plaintext-letter test is already in Dukotah (Campaign XV P4, Rounds 1, 5, 6 and 18 L2). Their verdict is a soft (~83%) rejection filter acting on the ciphertext, with memoryless survivors. **Do not spend more effort here.**
+
+## E. Gate tool: `pdd_gate.py`
+
+The script compares hits on the real page order against 300 random page orders. It uses 4 measures (rune count, GP total, word count, F-count) across single pages and windows of 2–16 pages. Pages 0–57:
+
+| Claim family | Real | Shuffled mean ± sd | P(shuffled ≥ real) |
+|---|---|---|---|
+| handled state = end page (self-address) | 110 | 118.2 ± 10.7 | 0.77 |
+| handled state ∈ the 25 named PDD states | 1218 | 1249.7 ± 26.3 | 0.88 |
+
+The real book lands on "meaningful" states no more often than a random ordering of the same pages. Every future claim should be added as a new family in this script and must reach P < 0.01 before it is recorded.
+
+## Where the remaining value is (my assessment)
+
+1. **Ciphertext statistics are saturated.** Dukotah has 26 pre-registered rounds, about 10^10 decodes, and power-checked nulls, all independently maintained. Duplicating that is low value.
+2. **PDD153 numeric layer:** at chance on everything I could test. The five-dot, p15 and p53 claims need the bundle's clause and grid data to run through the gate. That is the one check still worth doing before dropping the layer.
+3. **Real openings:** (a) an external key or page surfacing, or (b) enumerating short-seed derived keystreams (Dukotah's parked Py2.7 tail and seeded generators). Both are compute or luck, not insight. The honest prior that LP2 can be solved from the published material alone is low.
+
+---
+
+# Part 3 — word-length skeleton repeat scan (new; not in Dukotah's ledger)
+
+Word dividers are not enciphered, so the sequence of word lengths (the "skeleton") passes through any pad unchanged. If the authors reused a passage, even under a different pad, the repeat would show up here. Dukotah compared the skeleton against 224 external texts, but never against LP2 itself.
+
+- **Data:** LP2 pages 0–54, 2,911 words.
+- **Exact repeats inside LP2:** the longest identical word-length run between two different positions (at least 20 words apart) is **7 words**. Shuffled-word nulls reach 6–10. **No repeated passage.**
+- **Near-repeats inside LP2:** the best 20-word window has 12/20 positions matching; the null gives 12–14. **None.**
+- **Against the solved LP text** (LP1 pages 0–14 plus LP2 p55–57, 760 words): the best 20-word window is 14/20. The null gives 12–14 (P(≥14) = 0.08 over 100 shuffles). **Not significant.**
+
+Conclusion: the unsolved pages neither repeat themselves nor quote the solved LP text at the scale of 20 words or more. LP1 and LP2 did repeat text inside the solved material, but the unsolved block does not appear to. Lane closed.
+
+---
+
+# Part 4 — two of Dukotah's parked, never-run experiments
+
+## F. D-01 "generator fingerprint" suite (machine sampler vs hand-made pad) → NULL
+
+The comparison baseline is 400–1000 simulated streams of the same length: random runes with a no-repeat filter that rejects about 79% of repeats, fitted to LP2's 0.66% doublet rate. Same page partition.
+
+| Statistic | z vs baseline | Note |
+|---|---|---|
+| global monogram χ² | +0.10 | |
+| windowed χ², 19 window sizes 29…1450 | −1.7 to +0.7 | min P = 0.038 at W = 261; **corrected across scales P = 0.27** |
+| monogram drift across 10 book blocks | −1.08 | no "fatigue" drift |
+| conditional next-rune distribution (off-diagonal) | +0.90 | no hidden transition bias |
+| lag 2–5 repeat avoidance | +0.51 | humans avoid ABA; not seen here |
+| ±1 sequential steps | −0.90 | humans overuse or avoid these; not seen here |
+| page-level χ² sum (54 pages) | −1.78 (P = 0.032) | slightly *more* uniform per page; one of ~16 statistics, so not significant after correction |
+
+**Verdict:** the keystream behaves like a machine sampler with a memoryless soft rejection filter. There is no human-randomness signature to exploit, which closes the "hand-drawn pad" loophole at this power. One weak lead is left: the per-page under-dispersion (z ≈ −1.8) should be retested on the extended ~75-page community corpus before it is dismissed completely.
+
+## G. STEGO-VERDICT decisive experiment #1 (OutGuess blank control) → ARTIFACT CONFIRMED
+
+- **Tool check:** built OutGuess 0.2 (crorvick/outguess). It reproduces the LP1 carrier (page 00 → known PGP message, byte-identical to rtkd/iddqd) and the three LP2 58,152-byte blobs (images 17, 21, 43, byte-identical). The shared prefixes reproduce exactly: 1417 / 1417 / 2004 bytes.
+- **New observation:** *every* LP2 image decodes the same OutGuess header (seed 41408, length 58152). Pages 17, 21 and 43 "extract" only because they have enough usable coefficients. The other pages fail the capacity check ("datalen too long: 58152 > 56964") or return empty.
+- **Control:**
+  - A pure-white 2400×3600 JPEG with the pages' exact quantization tables and 2×2 chroma subsampling decodes the **same header** (seed 41408, len 58152), and fails only on capacity.
+  - Adding synthetic random black rectangles in the lower 60% of the page (no Cicada content at all) gives a 58,152-byte blob sharing **exactly 1417 bytes** with page 17's blob.
+- **Verdict:** the header and the 1417-byte prefix are a deterministic function of the white margin plus OutGuess's default key. The OutGuess default-key channel on LP2 is **closed**.
+- **Experiment #2 (passphrases):** results are in Part 5.
+
+---
+
+# Part 5 — OutGuess passphrase sweep (STEGO-VERDICT experiment #2, extended) → NULL
+
+- **Scope:**
+  - 920 Cicada-specific passphrases: every word of 3+ letters in the known LP plaintext; the known keys (DIVINITY, FIRFUMFERENFE, YAHEOOPYJ…); the magic-square words; the numbers 3301, 1033, 33011033, 761, 167, 1595277641, 7A35090F…; and 22 LP phrases. Each was tried in lower, UPPER and Capitalized forms, with and without spaces.
+  - Applied to all 58 LP2 images (rtkd 17–74) with OutGuess 0.2 `-k … -r`.
+  - 53,360 extractions; 42,870 produced output.
+  - Dukotah's earlier run covered 13 passphrases. `33011033`, `firfumferenfe` and `pilgrim` are now included.
+- **Screen:** checks for file signatures (PGP armor, gzip, zip, PDF, JPEG, PNG, bzip2, 7z, GIF), for a printable-character share more than 6σ above random bytes, and for entropy more than 5σ below random bytes of the same length.
+- **Positive control:** a 1000-byte PGP message embedded with `-k DIVINITY` in image 30 is recovered byte-exact, and would trip the ASCII test by a wide margin.
+- **Result:** **0 flagged.**
+- **Side observation:** for any given key, the decoded length is identical across all 58 images. The header is read from the shared white margin for every key, not only the default one. This is the same artifact as Part 4G.
+- **Verdict:** OutGuess on the LP2 images is closed for the default key and this dictionary. With the Part 4 control, STEGO-VERDICT's "pending" status can be lifted.
+
+---
+
+# Part 6 — the PDD153 foundation, tested with the bundle's own core.py
+
+`core.py` rebuilds the object and passes all of its own assertions: EAR33, WAY52, READ55, GAP143, the 66→80 route, the 7-cycle and the fixed point 29.
+
+## H. Is the PDTH key special on these 153 words? → No
+
+- **Method:** the same operator for every key (reverse each word, key − cipher mod 29, restart the key at each word), applied to all 29³ = 24,389 three-rune keys.
+- **Dictionary:** top-5000 English words of ≥3 letters, all GP spellings.
+- **PDTH result:** exactly 3 whole-word hits (EAR, WAY, GAP). READ is only a prefix.
+- **All keys:** mean 0.91 hits. **6.2% of keys produce ≥3** (PDTH ranks 310 of 24,389). Not significant.
+
+## I. Is the PDTH pointer graph structurally special? → No
+
+Functional-graph features of P for PDTH compared with the same graph built under every other key:
+
+| Feature | PDTH | All-key mean | P(≥) | P(≤) |
+|---|---|---|---|---|
+| number of cycles | 2 | 2.73 | 0.84 | 0.47 |
+| longest cycle | 7 | 6.22 | 0.39 | 0.70 |
+| fixed points | 1 | 0.98 | 0.63 | 0.74 |
+| longest tail | 9 | 12.46 | 0.86 | 0.24 |
+| nodes on cycles | 8 | 9.47 | 0.62 | 0.47 |
+
+The canonical route, the 7-cycle and the fixed point are the ordinary shape of a random mapping on 153 nodes. Nearly every key produces one of the same kind.
+
+## J. Chains with graph steps (P, M, T = P∘M), real vs 300 shuffled page orders → No excess
+
+- **Measures:** rune count, GP total, word count and F-count, for single pages and windows of 2–16 pages, as sums and end-page differences.
+- **Hit rule:** the handled state or one graph step (P, M or T) lands on a named node.
+
+| Family | Real | Shuffled | P(shuffled ≥ real) |
+|---|---|---|---|
+| orbit {s, P(s), M(s), T(s)} hits a graph-named node (route, cycle, anchors, 29) | 3208 | 3228 ± 32 | 0.76 |
+| same, all 30 named states | 4546 | 4591 ± 26 | 0.97 |
+| s, P(s) or T(s) equals an end page (self-address with a step) | 294 | 327 ± 18 | 0.96 |
+
+**Verdict:** each layer is at chance level. That covers the key (6%), the graph shape and the page-to-graph chains with steps. An authored multi-layer design would leave an excess in the real page order, and none appears here.
+
+---
+
+# Part 7 — the authors' real numeric habit: prime clause sums in the solved plaintext
+
+**Plaintext:** all solved pages rebuilt at rune level, byte-exact with the known methods.
+- LP1 0–14: Atbash / Atbash+3 / direct; Vigenère DIVINITY with offset 4 on page 2; FIRFUMFERENFE with offset 3 on page 13; F-interrupter beam search.
+- p56 AN END: totient key stream.
+- p57 PARABLE: direct.
+- Instrument check: reproduces the 3301 → 1033 window on p56/57 exactly (null F at p56 position 56).
+
+**Pre-registration:** `PREREG_authored_sums.md` was written before the run. The null shuffles all plaintext runes across the corpus 2000×, keeping every delimiter, so all segment lengths are preserved. Bonferroni correction over 6 tests (α = 0.0083).
+
+| Test | Real | Null | p (two-sided) |
+|---|---|---|---|
+| T1 clause ('.'-delimited) GP sum is prime | **45/100 = 0.45** | 0.143 ± 0.034 | **< 0.0005** |
+| T2 section sum prime | 0.125 | 0.123 | 1.0 |
+| T3 word sum prime | 0.187 | 0.198 | 0.40 |
+| T4 windows summing to 3301 (within a page) | 57 | 38.8 ± 6.4 | 0.011 (just misses the corrected α) |
+| T5 windows summing to 1033 | 60 | 58.0 ± 8.0 | 0.85 |
+| T6 page sum prime | 0.176 | 0.113 | 0.61 |
+
+**Split by type of text:**
+
+| Group | Prime clauses |
+|---|---|
+| Warning, welcome, wisdom and instruction pages (0, 1, 2, 3, 7, 11, 14, 56, 57) | **37/55 = 0.67** |
+| Koans (4, 5, 6, 12, 13) | 4/29 = 0.14 (chance level) |
+| Loss of Divinity (8, 9, 10) | 4/16 = 0.25 |
+
+"A WARNING" is 9/9 prime after its heading, and "SOME WISDOM" is 4/4. The authors engineered prime clause sums in their short aphoristic texts but not in the narrative texts.
+
+**Novelty:** the community has annotated prime sentence sums before (scream314's per-sentence annotations; the "A WARNING" properties thread). What is added here is the controlled effect size, the split by text type and the oracle below. This is the first property in this whole effort that clears a pre-registered test, and it is about authored **plaintext**.
+
+## K. A language-free oracle for any future key hypothesis
+
+- The unsolved pages 0–54 have **211 clauses** (median 47 runes).
+- A wrong key (or random plaintext) gives a prime-clause rate of **0.134–0.137**. The unsolved *ciphertext* itself shows 33/211 = 0.156, consistent with that baseline.
+- At a false-positive rate of 1e-6 the threshold is **≥ 55 prime clauses of 211**.
+- Power: **1.00** if the true plaintext matches the wisdom-page habit (0.45 or more), **0.91** at 0.30, and **0.39** at 0.25.
+- **Use:** add "count prime clause sums" as a second adjudicator next to Dukotah's English and multi-register scorers. It needs no language model, so it is immune to their "English-only" blind spot (Round 18 L7). It works on Old English, Latin, vowel-dropped text or anything else the authors spelled in runes.
+- **Caveats:** null-F handling changes sums, so score both with and without candidate nulls. If LP2 is narrative (koan-style), the oracle's power drops toward zero.
+
+Files: `solved_plaintext_runes.json`, `sums2.py`, `oracle.py`, `PREREG_authored_sums.md`.
+
+---
+
+# Part 8 — follow-ups on the prime-clause habit
+
+## L. ~~The ING / NG spelling choice was used to hit primes~~ → RETRACTED (my error)
+
+A full inventory shows that **no solved plaintext ever writes I+ᛝ**. All 31 ᛝ sites (THNGS, BENG, NOTHNG, WARNNG, TUNNELNG…, plus the natural NG words ALONG, LONG, STRONG, BELONG, CHANGE) use ᛝ alone. Cicada's orthography is consistent: ᛝ = "ING"/"NG", the historical Ing rune value. There is no authorial choice here.
+
+The earlier "9 of 10" statistic was a parity artifact. Inserting I adds 31 (odd), so whenever the real clause sum is prime (odd), the hypothetical variant is even and cannot be prime. The test was re-measuring the clause-prime rate from Part 7, not a spelling decision.
+
+Other checks:
+- There are no split digraphs (T+H, E+A, N+G, O+E, A+E, E+O, I+A) anywhere in the solved plaintext, so digraph use is also fully consistent. The authors had no spelling freedom of this kind to tune with.
+- The remaining non-dictionary words are either sum-neutral (WIDSOM = WISDOM swap, BELEIUE, C/K and U/V shared runes), page-break splits (ADHEREN|CE, ASCE|D) or proper terms (TOTIENT, PRIMALITY, AETHEREAL, OBSCURA, INSTAR).
+- **Conclusion:** the prime clause sums (Part 7) came from word and phrasing choices, not from spelling.
+
+## M. Cicada numbers at word or clause boundaries (pre-registered T7/T8) → NULL
+
+- **Word-aligned windows** summing to 3301, 1033 or 761 in the continuous solved stream: 15 real vs 12.4 ± 3.5 null (P = 0.28).
+- **Clause-aligned windows:** 0 real vs 0.19 null.
+- The single known 3301 → 1033 structure on pages 56–57 remains an isolated authored signature, not a general habit.
+
+## N. Genre and parity of the unsolved clauses
+
+- **Clause lengths:** aphoristic median 22 runes, narrative 32, **unsolved 47**. The unsolved lengths differ from both genres (KS p = 1e-7 vs aphoristic, 7e-4 vs narrative). By structure, the LP2 plaintext is long-sentence prose, closer to the koans than to the aphorisms. So Part 7's oracle is likely to have **lower** power on LP2; expect the 0.25 case (≈ 0.39) or worse, not 1.0.
+- **Pre-registered key-free parity test (T9):** a prime sum needs an odd count of non-F runes.
+  - Calibration: solved aphoristic clauses are 75% odd; narrative 49%.
+  - Unsolved: 93/211 odd after removing visible F (p = 0.96); 108/211 odd on raw length (p = 0.39).
+  - **Uninformative, not negative:** plaintext F's (value 2) and cipher-side F noise flip parity about 48% of the time per clause at these lengths. That cuts a 75% signal to about 51%, so the power is close to zero.
+
+## Updated bottom line
+
+- **Solid, controlled result:** in their short aphoristic texts, the authors tuned plaintext so that clause sums are prime, through word and phrasing choices. (The spelling-freedom idea in L was retracted: ᛝ = ING is used consistently.)
+- **Not present:** any comparable structure in the page-level numbers (Parts C, E, J), in the PDD153 layer (Part 6) or in the ciphertext stream (Parts D, F).
+- **Where authored structure would live:** in the plaintext, under the keystream. Nothing key-free can reach it through an OTP-class pad, and the parity channel is washed out.
+- **What remains:** a key (external, or found by exhaustive search of the finite derived-key families), checked with both an English scorer and the prime-clause oracle.
+
+---
+
+# Part 9 — external-material sweep (2026-09-24)
+
+- **New authentic material since April 2017:** none found. Web search covered PGP 7A35090F messages and 2026 LP news. New 2026 repos (TheronEagle, mariostabile1/wazar forks of Dukotah) are analysis logs, not new Cicada artifacts.
+- **2014 onion 2/3/4 hex strings (761/1033/3301) + pp49-51 "String 4":**
+  - RSA-verified under both 4096-bit Cicada moduli (e = 65537), big- and little-endian: no PKCS#1 v1.5 structure, no leading zeros, ASCII 0.31–0.39 (random). **NULL.**
+  - Dukotah's E-01 had covered only the payload; the three onion strings are new coverage.
+- **"Interconnectedness" (2014, 3301):** full, 12–22 kHz and side-channel (L−R) spectrograms. Ordinary music, an 18 kHz encoder cutoff, and a mono cicada-noise intro/outro. **No visual payload.** (The known OpenPuff payload magicsquares.txt, password 33011103, was already solved.)
+- **Blocked in this environment (egress policy):**
+  - Cicada OS `3301.iso` (archive.org item "3301.iso"; mirror connortumbleson.com, md5 74062dee4093c6ca0340cda23f0e994b).
+  - The 2013 "761 The Instar Emergence" MP3.
+  - Open work on these if a copy is supplied:
+    - (a) read the `/tmp/aberr` + `3301` boot scripts (never executed by the ISO's own init);
+    - (b) test folly/wisdom as keyfiles for whatever `aberr` mounts;
+    - (c) carve the 1,580,426-byte high-entropy delta between `DATA__560.00` and its ISO-authoritative version;
+    - (d) spectrogram of the 761 MP3 (Dukotah GAPS-G G-G-07 was never closed).
+
+**Update 2026-09-26 — 761 MP3 found locally.** The ISO's own copy (rtkd/iddqd `2013/02/761.MP3`, md5 946a3ba94aac53ef30415eaa489bcecb, 2:47, "The Instar Emergence" / 3301) was already on hand.
+- **Spectrograms:** full, mid and side. The music is band-limited to about 6 kHz with no visual payload.
+- **One feature:** a steady pure tone at **15,646.2 Hz** (sd 2 Hz) running from 2.15 s to the end, in both mid and side, at about −88 dBFS (58 dB above the local band floor).
+  - Envelope: no on/off keying (98.6% of 10 ms frames on; the only transitions are single-frame noise dropouts).
+  - No AM structure above 0.04 Hz.
+  - No frequency shifts.
+- **Verdict:** a constant carrier with no modulation carries no data. It is consistent with electrical or monitor whine in the production chain. Recorded as an observation; closed as a data channel.
+- **Cicada OS ISO:** the Git LFS object in rtkd/iddqd (`2013/02/3301.iso`, 136,398,848 B, sha256 784643558799dd8b…) is also blocked from this session. The user will supply it.
+
+---
+
+# Part 10 — Cicada OS (3301.iso) full forensics, 2026-09-26
+
+**Source:** the user's download, md5 74062dee4093c6ca0340cda23f0e994b (matches the reference), 136,398,848 B.
+
+**Volume:**
+- ISO9660 built by mkisofs; no Joliet, Rock Ridge or UDF.
+- Created 2013-01-03 23:19, timestamps at **UTC−5**.
+- All 161 unallocated sectors are zero, all file-slack bytes are zero, and the 300 KB tail is zero. **Nothing hidden at the filesystem level.**
+
+**File timeline (local UTC−5):**
+
+| Time | File |
+|---|---|
+| 2012-12-24 | VMLINUZ, ISOLINUX.CFG/TXT (stock Tiny Core) |
+| 2013-01-02 18:13 | SPLASH.RLE |
+| 2013-01-02 **20:22:10** | DATA/560.17 |
+| 2013-01-02 **20:23:42** | initrd /tmp/wisdom |
+| 2013-01-02 **20:25:10** | initrd /tmp/folly |
+| 2013-01-03 22:29 | AUDIO/761.MP3 |
+| 2013-01-03 23:14 | DATA/560.13 |
+| 2013-01-03 23:18 | 3301.IMG |
+| 2013-01-03 23:19 | DATA/_560.00 |
+
+→ wisdom and folly were written 1.5 and 3 minutes after 560.17, in the same work session.
+
+**Initrd (Tiny Core, 8,324,608 B cpio):** the only Cicada-added files (by mtime ≥ 2012-12-28) are:
+- `/usr/local/bin/cicada` — root's login shell: runs prime_echo, prints the message, reboots.
+- `prime_echo` — every prime 2…3301, 10 per row, 2-second pauses after **1033** and **3301**; no omissions.
+- `message.txt(.asc)` — "@1231507051321 / The key is all around you", signed by 7A35090F.
+- `/tmp/wisdom`, `/tmp/folly` — byte-identical 3368 B, entropy 7.94, referenced by **no** script.
+
+Resolved: `/tmp/aberr` (empty) and `/tmp/98-tc.rules` are **stock Tiny Core** (tc-config prints `/tmp/aberr` only if non-empty; 98-tc.rules is TC's rebuildfstab udev rule). The 2014 wiki suspicion about aberr is closed. There is no trailing data after the cpio TRAILER or after the gzip stream.
+
+**2013 chain reproduced byte-exact (instrument check):**
+- tweets ⊕ 761.MP3 (offset 0) = Gematria Primus JPEG (598×842).
+- ⊕ 560.13 (offset 0) = base64 PNG (521×523 cicada) + "3301033010…" filler.
+- `_560.00` was used by solvers for the telnet "hint" (text now lost: pastee links are dead).
+- **560.17 has no documented use.**
+
+**folly / 560.17 tests (all NULL):**
+
+| Test | Result |
+|---|---|
+| XOR with every 1- and 2-way combination of {mp3, _560.00, 560.13, 560.17, tweets, GP-JPEG, PNG, base64 text}, forward/reversed, offset 0 (the 2013 convention) | no ASCII, magic, low entropy or base64 |
+| Known-header cribs (PGP armor, PNG, JPEG, GIF, gzip, PK, PDF, ID3, base64-PNG/JPEG, "Hello.", "3301033…") at ANY offset, one or two pads | 2 four-byte coincidences, both garbage on decode |
+| FFT bit-7 scan: folly ⊕ any offset of any pad (fwd/rev) as 7-bit ASCII | max z = 6.1, the expected extreme for 10^8 offsets; ASCII would be z ≈ 58 |
+| Same scan, 560.17 (full length) ⊕ any offset of _560.00 / mp3 / 560.13 | max z = 5.8, same null |
+| folly bytes present elsewhere (fwd, rev, inverted) | only inside the initrd itself |
+
+**Verdict:**
+- Cicada OS is fully accounted for.
+- The two unexplained objects are **560.17** (1,183,811 B, palindromic prime size, unused in 2013) and **folly = wisdom** (3368 B). They are high-entropy and were made in the same session. They do not decrypt to text or files against any other object on the disc under XOR at any single offset.
+- If they are a pad/ciphertext pair, the partner is not on the disc. This matches the ISO message "The key is all around you" and is consistent with a later, never-released step.
+- **Closed for this dataset.** Reopen only with new material, for example the lost telnet "hint"/"clue" output, which could be XOR-tested against 560.17 in seconds.
+
+---
+
+# Part 11 — method map applied and evolved (2026-09-26)
+
+Full table: `cicada_method_catalogue_2026-09-26.md`.
+
+## O. T10 — "key restarts at a boundary", for ANY key (pre-registered) → NULL
+
+**Idea:** generalises FIRFUMFERENFE's reset at quotes and the PDD per-word restart. If any key sequence restarts at every unit, same-position runes across units share a key value. Any per-position bijection keeps the plaintext coincidence rate, so this covers additive, Beaufort and affine keys, with any key values.
+
+**LP2 0–54:** 6 units (word 2911, clause 211, line 590, section 59, segment 56, page 55) × start/end anchor × with/without F.
+- Largest excess: z = +2.56 (line, start, raw). All 24 cells have |z| < 2.6 against a circular-shift null.
+- Positive control (solved runeglish with a random key restarting per unit): z = **81.9** (word), **9.1** (clause).
+
+**Verdict:** no key of any kind restarts at word, clause, line, section, segment or page boundaries in LP2. The PDD-style per-word restart is excluded for the book as a whole.
+
+## P. T11 — key = any function f of an index sequence mod m (pre-registered) → NULL
+
+**Idea:** generalises AN END (key = φ(pᵢ) mod 29, a function of pᵢ mod 29). If key = f(S(i+o) mod m) for any f, grouping positions by S(i+o) mod m makes each group monoalphabetic.
+
+**Scan:**
+- S ∈ {primes, φ(n), prime gaps, squares, triangular, Fibonacci, 2ⁿ}; m = 2…60, 87, 153.
+- Offsets up to 1000 (primes, φ) or 200 (others); continuous or per-page index; with or without F.
+- About 1.1 million cells.
+
+**Results:**
+- Real max z = **5.05**; the null (13 shuffled-rune copies, same scan) gives max z of 4.59–5.62 (mean 5.04).
+- Positive controls: random f(pᵢ mod 29) key, z = **241.6**; AN-END totient per page with literal F, z = **16.6**, even with interrupter misalignment.
+
+**Verdict:** excluded for every function of these index sequences at these moduli. It covers totient, prime, affine, power and lookup-table keys in one test.
+
+## Q. Byte-level evolutions on the 2013 leftovers → NULL
+
+- **Decimations** (every s-th byte, every start) of folly (s ≤ 300), 560.17 and _560.00 (s ≤ 3301) and 560.13 (s ≤ 200), plus bytes at prime indices. Max ASCII z = 5.0, the expected extreme for about 10⁷ decimations; hidden ASCII would be z ≫ 20.
+- **Telnet hello** (Offset: 3301 in its dump header) ⊕ each pad at offset 3301: printable fraction 0.36–0.41 (random).
+
+## R. Primary-source recoveries and observations
+
+- **Telnet "clue"** (978 B, iBotPeaches dump) ⊕ _560.00 @ 0 → the signed message "You can't see the forest when you're looking at the trees. / Good luck. / 3301", with trailing-space lines **2,3,5 | 5 | 3 | 2**. The telnet "hello" carries **5,3,2,2,3,5**. These are Cicada's usual prime whitespace signatures.
+- **560.17 was used in 2013:** the phone offsets 0x82b5, 0x13099 and 0x269 XOR to onions. The bulk of every data file is ordinary unused pad. **folly = wisdom is the only object on the disc with no documented role.**
+- **Telnet "primes" listing, relative to the CicadaOS 10-per-row layout:** rows 3–20 are removed (primes 73…1223, i.e. #21–#200), and the two double spaces fall exactly at the ends of rows 1 (after 29) and 46 (after 3257). Recorded as structure only; no decoding claim.
+- **Folly and wisdom in Cicada's canon:** Blake's *Marriage of Heaven and Hell* is a confirmed Cicada source (2014 onion 1 title "For Every Thing That Lives Is Holy"). Its Proverbs of Hell include "If the fool would persist in his folly he would become wise", "The road of excess leads to the palace of wisdom" and "The hours of folly are measured by the clock, but of wisdom no clock can measure."
+  - Two identical high-entropy files named *folly* and *wisdom* read as that joke.
+  - No test here found data in them. MHH as a running key was already negative (Dukotah ARMADA-20).

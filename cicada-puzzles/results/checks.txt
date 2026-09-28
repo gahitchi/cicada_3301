@@ -1,0 +1,49 @@
+## Gematria Primus sums (ING/NG = one rune, V=U, K=C)
+   761 prime=True idx=135  Patience is a virtue
+   761 prime=True idx=135  The Instar Emergence
+   772 prime=False idx=-  Interconnectedness
+  1259 prime=True idx=205  Like the instar tunneling to the surface
+  1031 prime=True idx=173  We must shed our own circumferences
+  1229 prime=True idx=201  Find the divinity within and emerge
+   757 prime=True idx=134  BELIEVE NOTHING FROM THIS BOOK
+  1009 prime=True idx=169  EXCEPT WHAT YOU KNOW TO BE TRUE
+   691 prime=True idx=125  TEST THE KNOWLEDGE
+   353 prime=True idx=71  FIND YOUR TRUTH
+   769 prime=True idx=136  EXPERIENCE YOUR DEATH
+   911 prime=True idx=156  DO NOT EDIT OR CHANGE THIS BOOK
+  1051 prime=True idx=177  OR THE MESSAGE CONTAINED WITHIN
+   859 prime=True idx=149  EITHER THE WORDS OR THEIR NUMBERS
+   677 prime=True idx=123  FOR ALL IS SACRED
+  2999 prime=True idx=430  Hello. The path lies empty; epiphany seeks the devoted. Liber Primus is the way.
+  2819 prime=True idx=410  Its words are the map, their meaning is the road, and their numbers are the direction.
+  2581 prime=False idx=-  Seek and you will be found. Good luck. Beware false paths. Verify OpenPGP 7A35090F.
+  2131 prime=True idx=321  Beware false paths. Always verify PGP signature from 7A35090F.
+1259*1031*1229 = 1595277641 (Parable number 1,595,277,641)
+## 1033 square: words stand for their GP sums
+shadows    GP= 341 square=341 match=True
+aethereal  GP= 366 square=366 match=True
+buffers    GP= 199 square=199 match=True
+void       GP= 130 square=130 match=True
+carnal     GP= 320 square=320 match=True
+obscura    GP= 245 square=245 match=True
+form       GP=  91 square=91 match=True
+mobius     GP= 226 square=226 match=True
+analog     GP= 320 square=320 match=True
+mournful   GP= 199 square=199 match=True
+cabal      GP= 341 square=341 match=True
+## Numbers
+3301 prime
+1033 prime
+761 prime
+167 prime
+845145127 {503: 1, 509: 1, 3301: 1}
+1231507051321 prime
+33091839349 prime
+1853143003544 {2: 3, 7: 1, 33091839349: 1}
+1595277641 {1031: 1, 1229: 1, 1259: 1}
+image 509x503: prime indices 97,96; consecutive primes=True
+image 563x569: prime indices 103,104; consecutive primes=True
+2012 P.S. number: bits 432 = p*q True p,q prime True True
+2014 onion-1 RSA n: bits 432
+3301 base 29 = [3, 26, 24]  1033 base 29 = [1, 6, 18]
+3301 octal->decimal: int("3301",8) = 1729

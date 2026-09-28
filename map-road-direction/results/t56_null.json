@@ -1,0 +1,144 @@
+{
+ "n_keys": 630,
+ "null0": [
+  [
+   -3.328624963760376,
+   "DHARMA|LET|D2|rev",
+   [
+    15,
+    1,
+    1
+   ]
+  ],
+  [
+   -3.328624963760376,
+   "DHARMA|GP|D2|rev",
+   [
+    15,
+    1,
+    1
+   ]
+  ],
+  [
+   -3.3718903064727783,
+   "BELIEVE NOTHING NO MATTER WHER|LET|D3|fwd",
+   [
+    54,
+    24,
+    2
+   ]
+  ],
+  [
+   -3.399866819381714,
+   "SUFFERING ORIGIN CESSATION PAT|GP|D1|fwd",
+   [
+    51,
+    18,
+    1
+   ]
+  ],
+  [
+   -3.4028759002685547,
+   "SUFFERING ORIGIN CESSATION PAT|LET|D5|fwd",
+   [
+    35,
+    1,
+    2
+   ]
+  ]
+ ],
+ "null1": [
+  [
+   -3.309774875640869,
+   "FOUR NOBLE TRUTHS|LET|D2|rev",
+   [
+    29,
+    14,
+    0
+   ]
+  ],
+  [
+   -3.3206710815429688,
+   "THE PATH IS BUT NO TRAVELLER O|GP|D5|rev",
+   [
+    37,
+    21,
+    2
+   ]
+  ],
+  [
+   -3.339804172515869,
+   "SUFFERING ORIGIN CESSATION PAT|LET|D5|rev",
+   [
+    52,
+    24,
+    0
+   ]
+  ],
+  [
+   -3.348142385482788,
+   "BELIEVE NOTHING NO MATTER WHER|LET|D2|rev",
+   [
+    57,
+    3,
+    0
+   ]
+  ],
+  [
+   -3.3521459102630615,
+   "RIGHT VIEW RIGHT INTENTION RIG|GP|D2|rev",
+   [
+    49,
+    49,
+    0
+   ]
+  ]
+ ],
+ "null2": [
+  [
+   -3.272993326187134,
+   "BELIEVE NOTHING NO MATTER WHER|LET|D3|fwd",
+   [
+    43,
+    27,
+    1
+   ]
+  ],
+  [
+   -3.323277473449707,
+   "DHAMMA|LET|D1|rev",
+   [
+    45,
+    5,
+    0
+   ]
+  ],
+  [
+   -3.323277473449707,
+   "DHAMMA|GP|D1|rev",
+   [
+    45,
+    5,
+    0
+   ]
+  ],
+  [
+   -3.358415126800537,
+   "ANATTA|LET|D1|fwd",
+   [
+    32,
+    1,
+    2
+   ]
+  ],
+  [
+   -3.358415126800537,
+   "ANATTA|GP|D1|fwd",
+   [
+    32,
+    1,
+    2
+   ]
+  ]
+ ]
+}

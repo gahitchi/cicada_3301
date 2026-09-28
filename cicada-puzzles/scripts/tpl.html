@@ -1,0 +1,133 @@
+<title>Cicada 3301 Puzzle Chains</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; tables break out to full width inside their own scroll boxes. Inks follow Liber Primus: black, white, one red. */
+:root{
+  --bg:#f4f4f2; --panel:#ffffff; --ink:#18191b; --muted:#5d6064; --rule:#d9d9d4; --red:#b3121a; --redsoft:#f6e4e3;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111214; --panel:#1a1b1e; --ink:#e9e8e4; --muted:#a3a5a8; --rule:#303236; --red:#ef5a55; --redsoft:#3a1b1b; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111214; --panel:#1a1b1e; --ink:#e9e8e4; --muted:#a3a5a8; --rule:#303236; --red:#ef5a55; --redsoft:#3a1b1b; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px;padding-block:32px 64px}
+.col{max-width:70ch}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:700}
+h1 .n{color:var(--red)}
+h2{font-size:1.9rem;font-weight:600;margin-block:48px 12px;padding-top:12px;border-top:1px solid var(--rule)}
+h3{font-size:1.35rem;font-weight:600;margin-bottom:10px}
+.yr{font-family:var(--mono);font-size:.95rem;color:var(--red);font-weight:600;margin-right:6px}
+p{margin:0 0 12px}
+.lede{font-size:1.12rem;margin-top:14px}
+.meta{font-family:var(--mono);font-size:.78rem;color:var(--muted);letter-spacing:.02em;margin-top:10px}
+.answer{background:var(--panel);border-left:3px solid var(--red);padding:18px 20px;margin-top:24px}
+.answer ol{margin:8px 0 0;padding-left:22px;display:grid;gap:6px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+nav a{font-family:var(--mono);font-size:.82rem;color:var(--ink);text-decoration:none;border:1px solid var(--rule);padding:4px 10px;background:var(--panel)}
+nav a:hover,nav a:focus-visible{border-color:var(--red);color:var(--red);outline:none}
+.year{margin-top:28px}
+.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:820px}
+th{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;text-align:left;color:var(--muted);padding:10px 12px;border-bottom:1px solid var(--rule);font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.st{font-weight:600;white-space:nowrap}
+td.hf{color:var(--muted)}
+.tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-family:var(--mono);font-size:.7rem;padding:1px 6px;border:1px solid var(--rule);color:var(--muted)}
+.pat td:first-child{font-weight:600;width:22%}
+.st-f{font-family:var(--mono);font-size:.72rem;color:var(--red);white-space:nowrap}
+.st-i{font-family:var(--mono);font-size:.72rem;color:var(--muted);white-space:nowrap}
+.yrs{font-family:var(--mono);font-size:.78rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+pre{font-family:var(--mono);font-size:.78rem;background:var(--panel);border:1px solid var(--rule);padding:14px;overflow-x:auto;line-height:1.5}
+.chain{font-family:var(--mono);font-size:.82rem;background:var(--panel);border:1px solid var(--rule);padding:14px 16px;overflow-x:auto}
+.chain div{white-space:nowrap}
+.chain b{color:var(--red);font-weight:600}
+ul.plain{padding-left:20px;display:grid;gap:6px}
+.note{font-size:.9rem;color:var(--muted)}
+code{font-family:var(--mono);font-size:.85em}
+</style>
+<div class="wrap">
+<header class="col">
+<div class="meta">CICADA 3301 · SIGNED KEY 7A35090F · 2012–2017</div>
+<h1>Every puzzle, one pattern: <span class="n">the key is already in your hands</span></h1>
+<p class="lede">All authenticated Cicada 3301 steps from the first 4chan image in January 2012 to the last signed message in April 2017, with the trick behind each step, and what recurs across them.</p>
+<div class="meta">Sources: signed messages (verified against 7A35090F), the Uncovering Cicada wiki export, the 2014 release reconstruction and the decryption schema in this project. Numbers re-checked in results/checks.txt.</div>
+</header>
+
+<div class="answer col">
+<strong>What coincides in all of them</strong>
+<ol>
+<li><strong>The key is never external.</strong> Every key or trick was already in material Cicada had published: an image's own dimensions, a subreddit name, a file on the same ISO, the plaintext of the page being solved, a poem from the year before. Cicada said so every year: "The key has always been right in front of your eyes" (2012), "The key is all around you" and "You already have everything you need" (2013), "Liber Primus is the way" (2016).</li>
+<li><strong>Primes are the grammar.</strong> 3301 and its reversal 1033 appear every year, image sizes are consecutive primes (509×503 in 2012, 563×569 in 2016), the rune alphabet is valued by the first 29 primes, and the RSA steps hand you a semiprime to factor.</li>
+<li><strong>Words and numbers are interchangeable.</strong> A phrase's Gematria Primus sum is used as its label: 761 is both "The Instar Emergence" (the 2013 MP3's name) and "Patience is a virtue" (the 2014 onion comment). In the 1033 square, eleven words stand in for their exact sums.</li>
+<li><strong>Each year seeds the next.</strong> The 2013 MP3 poem becomes the Liber Primus Parable and gives the keys DIVINITY and CIRCUMFERENCE. Blake's "every thing that lives is Holy" runs from 2012 into the book. Base 29, koans and the voice inside your head appear in 2013 before Liber Primus uses them.</li>
+<li><strong>Only classical tools.</strong> Caesar, Vigenère, Atbash, book codes, column transposition, XOR, OutGuess, and textbook RSA, Diffie-Hellman and secret sharing. No step needed a custom algorithm.</li>
+</ol>
+</div>
+
+<nav aria-label="Sections">
+<a href="#y2012">2012</a><a href="#y2013">2013</a><a href="#y2014">2014</a><a href="#y2015">2015–2017</a><a href="#patterns">Patterns</a><a href="#reuse">Reuse chain</a><a href="#lp2">For LP2</a><a href="#checks">Checks</a><a href="#sources">Sources</a>
+</nav>
+
+<h2>The puzzles, step by step</h2>
+<p class="col note">Each row is one step. Tags name the technique so the steps can be compared. Where a claim rests on the community record rather than a signed message, the source column in <code>results/steps.csv</code> says so.</p>
+%%YEARS%%
+
+<h2 id="patterns">What recurs, and how strong it is</h2>
+<p class="col note">"Checked" means I re-derived it from the files or it is in a signed message. "Interpretation" means a reading that no test here can confirm.</p>
+<div class="tw"><table class="pat"><thead><tr><th>Pattern</th><th>Evidence</th><th>Years</th><th>Status</th></tr></thead><tbody>
+<tr><td>Keys come from Cicada's own material</td><td>2012: Vigenère key from the subreddit name and description (it also equals the plaintext's first letters); Britannica edition = 11 unused code lines; 845145127 = the image's own sides × 3301. 2013: tweets XOR the ISO's 761.mp3; phone data XOR the ISO's 560.13 and 560.17 files. 2014: the hidden onion-4 image is keyed with "welcome pilgrim to the", the plaintext of the page it sits in; LP1 keys DIVINITY and CIRCUMFERENCE are words of the 2013 poem; the totient stream follows "THE TOTIENT FUNCTION IS SACRED".</td><td class="yrs">2012 2013 2014</td><td class="st-f">Checked</td></tr>
+<tr><td>A hint line saying the key is already present</td><td>"The key has always been right in front of your eyes" (2012), "The key is all around you" (2013 boot screen), "You already have everything you need to continue" (2013), "Liber Primus is the way. Its words are the map, their meaning is the road, and their numbers are the direction" (2016).</td><td class="yrs">2012 2013 2016</td><td class="st-f">Checked (signed)</td></tr>
+<tr><td>3301 and 1033</td><td>Key name "Cicada 3301 (845145127)"; boot pauses at 1033 and 3301; phone numbers ending in 3301 or 1033; onion comments &lt;!--1033--&gt; then &lt;!--3301--&gt;; magic squares summing to 1033 and 3301; OutGuess border digits spelling 3,3,0,1; user agent "Cicada/33.01 CicaDOS 1.033".</td><td class="yrs">2012–2017</td><td class="st-f">Checked</td></tr>
+<tr><td>Prime-sided images</td><td>final.jpg 509×503 = the 96th and 97th primes; 4gq25.jpg 563×569 = the 103rd and 104th. Both are consecutive primes. The LP pages themselves are 2400×3600, so the book does not carry this.</td><td class="yrs">2012 2016</td><td class="st-f">Checked</td></tr>
+<tr><td>Gematria sums as labels and checksums</td><td>761 = GP("Patience is a virtue") = GP("The Instar Emergence"). The Parable number 1,595,277,641 = 1259 × 1031 × 1229, the prime GP sums of the poem's three lines. All nine lines of A WARNING sum to primes. The 2016 hint's first three sentences sum to 2999 and its fourth to 2819; the 2017 warning sums to 2131; all prime.</td><td class="yrs">2013 2014 2016 2017</td><td class="st-f">Checked</td></tr>
+<tr><td>Words standing for numbers</td><td>The 1033 square on LP page 3 mixes numbers with the words shadows, aethereal, buffers, void, carnal, obscura, form, mobius, analog, mournful and cabal. Every word equals its cell's value (11 of 11).</td><td class="yrs">2014</td><td class="st-f">Checked</td></tr>
+<tr><td>OutGuess as the opening move</td><td>The first image of 2012, 2013, 2014 and 2016 hides a PGP-signed payload extracted with OutGuess. It is the most used tool, in 10 steps.</td><td class="yrs">2012 2013 2014 2016</td><td class="st-f">Checked</td></tr>
+<tr><td>Book codes behind a riddle</td><td>Mabinogion, Agrippa, Britannica 11th ed., Blake's Marriage of Heaven and Hell, Crowley's Liber AL, Emerson's Self-Reliance, Hofstadter's Gödel, Escher, Bach. Each book is named only by a riddle, each uses a different index format, and each decodes to an address.</td><td class="yrs">2012 2013 2014</td><td class="st-f">Checked</td></tr>
+<tr><td>Prime-length whitespace</td><td>2012 closing message: trailing spaces 2, 3, 5, 7, 11, 13, then 11, 7, 5, 3, 2 (measured here). 2014 LP2 delivery message: 1, 2, 3, 6, 11, 13, 17, 22, 29, 31, 37 (measured; the community reads it as the primes to 37 without 19). 2015 copies show 5, 3, 2, 5, 7. A PGP signature does not cover trailing spaces, so these runs cannot be authenticated.</td><td class="yrs">2012–2015</td><td class="st-i">Checked, unauthenticated</td></tr>
+<tr><td>Mirror and reversal</td><td>3301/1033 and 761/167 are reversals. 2014 carried byte-reversed JPEGs and bit-inverted hex. LP uses Atbash. The book ends with the Parable, the poem that began the 2013 audio.</td><td class="yrs">2013 2014</td><td class="st-i">Interpretation</td></tr>
+<tr><td>Rising difficulty, ending alone</td><td>Each year starts with an easy public step, adds a physical or networked stage, and ends with individual work that cannot be shared: per-person RSA and MIDI (2012), the test and TCP server (2013), your own hidden service (2014). LP2 is the only step never solved.</td><td class="yrs">2012 2013 2014</td><td class="st-i">Interpretation</td></tr>
+<tr><td>Same source texts and values</td><td>Liberty, privacy, the self and mysticism: Blake twice, Crowley, Emerson, koans, Gödel's self-reference. The leaked invitation says "a careful reading of the texts used in the contest would have revealed some of these beliefs".</td><td class="yrs">2012 2013 2014</td><td class="st-f">Checked (signed)</td></tr>
+</tbody></table></div>
+
+<h2 id="reuse">How material carries from year to year</h2>
+<div class="chain" role="list">
+<div role="listitem"><b>2012</b> "Patience is a virtue" (signed messages) → <b>2013</b> onion 2 says it again → <b>2014</b> onion 2 comment becomes &lt;!--761--&gt; = its GP sum</div>
+<div role="listitem"><b>2013</b> 761.mp3, title "The Instar Emergence" (GP 761), poem in the ID3 tag → <b>2014</b> LP keys DIVINITY and CIRCUMFERENCE → LP's last page, PARABLE</div>
+<div role="listitem"><b>2013</b> Gematria Primus table (XOR of tweets and the MP3) → <b>2014</b> the alphabet of the whole book</div>
+<div role="listitem"><b>2012</b> Blake, "For every thing that lives is Holy" (MIDI chorus) → <b>2014</b> onion 1 page title → LP "FOR ALL THAT LIVES IS HOLY"</div>
+<div role="listitem"><b>2013</b> test question "I am the voice inside my head"; TCP commands KOAN and BASE29 → <b>2014</b> LP KOAN 2 "THE I IS THE VOICE OF THE CIRCUMFERENCE… A VOICE INSIDE YOUR HEAD"; runes are base 29</div>
+<div role="listitem"><b>2013</b> boot pauses at 1033 and 3301 → <b>2014</b> the 1033 square (page 3) and the 3301 square (page 14)</div>
+<div role="listitem"><b>2014</b> LP2 → <b>2016</b> "Liber Primus is the way … their numbers are the direction" → <b>2017</b> "Beware false paths"</div>
+</div>
+
+<h2 id="lp2">What this means for the unsolved pages</h2>
+<div class="col">
+<p>Every earlier step used a classical method with a key already published by Cicada. For LP2 that points to a key built from the book or earlier releases, and the numbers-for-words habit points to prime or gematria arithmetic. Most of that family is already closed in this project.</p>
+<ul class="plain">
+<li><strong>Already closed.</strong> Any repeating word key or natural-language running key, whatever the source, is ruled out by LP2's flat statistics (research map A2, B5). That covers every phrase from the earlier puzzles. Solved runes as a pad, acrostics of the solved text, the number blocks as keys and OutGuess on LP2 are closed too.</li>
+<li><strong>New test sent to the math thread.</strong> Two factored 432-bit RSA moduli have never been tried on LP2's data blocks: the P.S. number from the 2012 closing message, which Cicada never used, and the 2014 onion-1 key. The earlier RSA check used only the three 4096-bit keys.</li>
+<li><strong>New test sent to the math thread.</strong> The 2013 onion 5 set two cookies named 167 and 761 holding 256-bit values that were never explained. They can join the existing hash-target check. Fourteen obvious phrases gave no match.</li>
+<li><strong>Logged as leads, below the significance gate.</strong> The 2016 and 2017 sums 2999, 2819 and 2131 are the 430th, 410th and 321st primes, 34, 54 and 143 places below 3301, the 464th prime. Those gaps fall on the Fibonacci-based set that the page 15 number grid also uses. Separately, 3301 read in octal is 1729, one of the LP2 segment sizes. Both were spotted after the fact.</li>
+<li><strong>Interpretation.</strong> Each year closed with the solver acting alone. LP2 was pushed into each solver's own hidden service, the one time Cicada came to the solver. Read that way, the book is the last individual test, and "the key is already in your hands" is meant literally.</li>
+</ul>
+</div>
+
+<h2 id="checks">Checks run for this page</h2>
+<p class="col note">Output of <code>scripts/checks.py</code>. GP sums treat NG or ING as one rune, V as U and K as C, which reproduces every published sum.</p>
+<pre>%%CHECKS%%</pre>
+
+<h2 id="sources">Sources</h2>
+<ul class="plain col note">
+<li>Signed messages 2012–2017: <code>external/primary/signed-messages/</code> and <code>external/primary/ibotpeaches/messages/</code>, verified against key 7A35090F. Whitespace was measured from the raw copies there.</li>
+<li>Walkthroughs: the Uncovering Cicada wiki export in <code>external/community/dukotah-C/wikis/</code>, pages "What Happened (2012)", "The second chance (2012)", "What Happened Part 1 and 2 (2013)", "Instar emergence", "What Happened Part 1 (2014)", "2015 Twitter Message", "2016 Message", "PGP Signed Message April 2017", "Possible hints never used".</li>
+<li>2014 release batches: <code>research-map/LP_release_2014.md</code>. Solved LP sections and keys: <code>decryption-schema/</code>.</li>
+<li>Tables and scripts for this page: <code>cicada-puzzles/results/steps.csv</code>, <code>technique_counts.txt</code>, <code>checks.txt</code>, <code>scripts/</code>.</li>
+<li>Not covered: the unsigned 2017 site 1711141131131.xyz and the many fake puzzles, since neither carries Cicada's signature.</li>
+</ul>
+</div>

@@ -1,0 +1,59 @@
+url,site,title,author,date,fetched,notes
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&limit=100&after=2024-01-01&sort=asc&query=liber,arctic-shift,r/cicada posts matching 'liber' 2024-2026,various,2024-2026,yes,most selftexts [removed] at ingest; raw/arcticshift_cicada_posts_query_liber_2024-2026.txt
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&limit=50&after=2025-06-01&sort=asc,arctic-shift,r/cicada posts Jun-Jul 2025,various,2025-06/07,yes,raw/arcticshift_cicada_posts_2025-06_to_2025-07.txt
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=CicadaSolvers&sort=asc&limit=100,arctic-shift,r/CicadaSolvers full post index 2020-2026,various,2020-2026,yes,raw/CicadaSolvers_posts_index_01..05.txt
+https://www.reddit.com/r/CicadaSolvers/comments/g00mzs/,reddit(via arctic-shift),The Prime-Order Recurrence Relation Interpretation of 15.jpg's Number Square,Artorias3301,2020-04-12,yes,raw/CicadaSolvers_g00mzs_prime_order_15jpg.txt
+https://www.reddit.com/r/cicada/comments/1lrwmb9/,reddit(via arctic-shift),Hidden magic diagonals found in the magic squares,itwasanexperience (7he5haman),2025-07-04,yes,selftext recovered
+https://www.reddit.com/r/CicadaSolvers/comments/mmdpj9/,reddit(via arctic-shift comments/tree),Some observations on the 5 dots in 7 23 and 56.jpg,7he5haman,2021-04-07,yes,221px distance
+https://www.reddit.com/r/CicadaSolvers/comments/hipsi3/,reddit(via arctic-shift),5 dots look like Cassiopeia,7he5haman,2020-06-30,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/gz53gc/,reddit(via arctic-shift),teeth of skipped F rune p56,7he5haman,2020-06-08,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/jsjf1r/,reddit(via arctic-shift),Possible clue in final Mayfly image,7he5haman,2020-11-12,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/jzhizq/,reddit(via arctic-shift),three dots in 33.jpg,7he5haman,2020-11-23,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/gmd9kk/,reddit(via arctic-shift),deep web hash,7he5haman,2020-05-18,yes,selftext removed
+https://www.reddit.com/r/CicadaSolvers/comments/he2mhm/,reddit(via arctic-shift),Parable 1595277641,N831Y,2020-06-22,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/gsm1dt/,reddit(via arctic-shift),Page 15 Expanded Number Square,LabiaLoveYaLabiaDont,2020-05-29,yes,image only
+https://www.reddit.com/r/CicadaSolvers/comments/pw26t2/,reddit(via arctic-shift),GP sum observation,7he5haman,2021-09-26,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/i06ybk/,reddit(via arctic-shift),4x4 grid section sums,7he5haman,2020-07-29,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/kpowbt/,reddit(via arctic-shift),darkened red text pages numbers,Miserable-Freedom316,2021-01-03,yes,gallery
+https://www.reddit.com/r/CicadaSolvers/comments/zn4e76/,reddit(via arctic-shift),p27 55 runes,[deleted],2022-12-16,yes,title only
+https://pastebin.com/raw/7uk3ZEds,pastebin,7he5haman grids 15 and 49-51,7he5haman,2020-04,blocked,robots disallowed
+https://www.reddit.com/r/CicadaSolvers/comments/jt6ays/,reddit(via arctic-shift),More primes found in mayfly,7he5haman,2020-11-13,yes,raw saved
+https://www.reddit.com/r/CicadaSolvers/comments/gpicvd/,reddit(via arctic-shift),Coded Text on pages 49-51 Info,[deleted]/LabiaLoveYaLabiaDont,2020-05-24,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/hqr8n7/,reddit(via arctic-shift),MP3Stego 761.mp3,re_s0urcery,2020-07-14,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/i3b2z2/,reddit(via arctic-shift),PS number as RSA n,thirdweald,2020-08-03,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/o86myr/,reddit(via arctic-shift),RSA on 32.jpg,Thatpotatoisaspy,2021-06-26,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/hrl3ud/,reddit(via arctic-shift),Runes origin Cirth,md8686,2020-07-15,yes,
+https://arctic-shift.photon-reddit.com/api/comments/search?subreddit=CicadaSolvers&sort=asc,arctic-shift,r/CicadaSolvers all comments chronological,various,2020-2026,yes,paged by after=
+https://www.reddit.com/r/CicadaSolvers/comments/lxzkbo/,reddit(via arctic-shift),Some measurements of 1033.jpg,7he5haman,2021-03-05,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/mukdbk/,reddit(via arctic-shift),dots of 56.jpg totient graph,KyleStanley3,2021-04-20,yes,
+https://www.reddit.com/r/CicadaSolvers/comments/n4o3zl/,reddit(via arctic-shift),1231507051321 Pastebin,7he5haman,2021-05-04,yes,post removed; comments
+https://www.reddit.com/r/CicadaSolvers/comments/1m9w7j2/,reddit(via arctic-shift),something sus in Interconnectedness audio,Different_Usual2201,2025-07-26,yes,crab canon comment
+https://www.reddit.com/r/CicadaSolvers/comments/1bk21c3/,reddit(via arctic-shift),moved to r/cicada,CicadaSolversPuck,2024-03-24,yes,
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&query=jpg&sort=asc,arctic-shift,r/cicada posts mentioning jpg 2014-2019,various,2014-2019,yes,summarised by WebFetch
+https://www.reddit.com/r/cicada/comments/1m9lm2a/,reddit(via arctic-shift),56-57.jpg GP sums of 3301 and 1033,itwasanexperience,2025-07-26,yes,raw saved
+https://www.reddit.com/r/cicada/comments/1ayybpp/,reddit(via arctic-shift),Fibonacci + 3301 in GP sums of 2016 2017 messages,7he5haman,2024-02-24,yes,
+https://www.reddit.com/r/cicada/comments/g80n06/,reddit(via arctic-shift),15.jpg red runes sequence,mavicmed,2020-04-26,yes,raw saved
+https://www.reddit.com/r/cicada/comments/rxo4vg/,reddit(via arctic-shift),frequency analysis of LP chapters,MaterialTree7641,2022-01-06,yes,
+https://www.reddit.com/r/cicada/comments/peydmy/,reddit(via arctic-shift),Liber Primus Page 50,anti-product,2021-08-30,yes,
+https://www.reddit.com/r/cicada/comments/j09o1m/,reddit(via arctic-shift),10.jpg multiple jpg headers,jettits,2020-09-26,yes,removed
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&after=2026-07-01,arctic-shift,r/cicada posts Jul-Sep 2026,various,2026,yes,target titles all [removed]
+https://www.reddit.com/r/cicada/comments/1wcrb9e/,reddit(via arctic-shift),P24 7jpg observation/major lead/hypothesis(ai assisted),Different-Pie-4260,2026-09-10,yes,[removed] - unrecoverable
+https://www.reddit.com/r/cicada/comments/1wh1i5u/,reddit(via arctic-shift),Page 0 is it a coincidence or not?,BetApprehensive5709,2026-09-15,yes,[removed]
+https://www.reddit.com/r/cicada/comments/1wgl2ok/,reddit(via arctic-shift),Liber Primus and AI,Bitter_Ant9643,2026-09-14,yes,[removed]
+https://www.reddit.com/r/cicada/comments/1whzu30/,reddit(via arctic-shift),Гностицизм.,Beeolya333,2026-09-16,yes,YouTube link youtu.be/ddZCocG88hQ; crosspost of r/GnosticChurchofLVX 1whztf7
+https://www.reddit.com/r/cicada/comments/1wfdioz/,reddit(via arctic-shift),мальтеизм и тригонометрия,Aware-Homework6542 (+vika2015 1wfdtsd),2026-09-13,yes,[removed]
+https://www.reddit.com/r/cicada/comments/1wm98je/,reddit(via arctic-shift),3301 - 2388: Db kkcjb,EmmettLee-Balza,2026-09-19,yes,image i.redd.it/fiker5esquqh1.jpeg (blocked); cross-posted to codes/Cipher/mystery/Transcription; r/codes removed for no context
+https://www.reddit.com/r/cicada/comments/1wkqilv/,reddit(via arctic-shift),Shall Find The P.S Meaning,unpostified,2026-09-18,yes,gallery; [removed]; also 1wkpy3y Search For The P.S Cipher
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=LiberPrimus,arctic-shift,r/LiberPrimus all 18 posts,various,2016-2020,yes,
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada3301,arctic-shift,r/cicada3301 all posts (1),DiverHacker,2023-12-27,yes,spam
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=codes&query=liber,arctic-shift,r/codes posts mentioning liber,various,2015-2026,yes,
+https://www.reddit.com/r/cicada/comments/12j1evm/,reddit(via arctic-shift),Layered primes in the 2016 message,7he5haman,2023-04-11,yes,
+https://www.reddit.com/r/cicada/comments/lzrdds/,reddit(via arctic-shift),Prime.jpg name method,7he5haman,2021-03-07,yes,image
+https://api.pullpush.io/reddit/search/submission/?ids=...,pullpush.io,submission lookup by id (verbatim selftext),various,,yes,works; removed posts still [removed]
+https://www.reddit.com/r/cicada/comments/5o6kjz/,reddit(via pullpush),Liber Primus Observations visual pattern characteristics list,WiccanK,2017-01-15,yes,raw saved
+https://www.reddit.com/r/cicada/comments/agd01a/,reddit(via pullpush),Liber Primus Quirks and Interpretations,sinisoul,2019-01-15,yes,raw saved
+https://www.reddit.com/r/cicada/comments/4nlha4/,reddit(via pullpush),Working on Liber Primus progress (hash split),binarez,2016-06-11,yes,raw saved
+https://www.reddit.com/r/cicada/comments/6uz8t2/,reddit(via pullpush),offset of 55.jpg applied to others,technocast,2017-08-20,yes,
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&query=liber&sort=asc,arctic-shift,r/cicada liber posts 2016-2019,various,2016-2019,yes,rare-term queries (totient runes) return 422 timeout on r/cicada
+https://www.reddit.com/r/cicada/comments/csfj5z/,reddit(via arctic-shift),file dates and bit depth,Nyr_madr,2019-08-19,yes,
+https://www.reddit.com/r/cicada/comments/cs7j21/,reddit(via arctic-shift),Dice Cipher on Page 56,stanmgk,2019-08-18,yes,

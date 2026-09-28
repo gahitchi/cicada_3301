@@ -1,0 +1,45 @@
+{
+ "S3_word": {
+  "obs": 103,
+  "null_mean": 91.13,
+  "null_sd": 10.63,
+  "P": 0.1469265367316342
+ },
+ "S3_clause": {
+  "obs": 0,
+  "null_mean": 0.37,
+  "null_sd": 0.66,
+  "P": 1.0
+ },
+ "S14_word": {
+  "obs": 27,
+  "null_mean": 27.48,
+  "null_sd": 4.93,
+  "P": 0.5757121439280359
+ },
+ "S14_clause": {
+  "obs": 0,
+  "null_mean": 0.5,
+  "null_sd": 0.73,
+  "P": 1.0
+ },
+ "S30_word": {
+  "obs": 0,
+  "null_mean": 0.22,
+  "null_sd": 0.44,
+  "P": 1.0
+ },
+ "S30_clause": {
+  "obs": 0,
+  "null_mean": 0.36,
+  "null_sd": 0.62,
+  "P": 1.0
+ },
+ "posctl_S14_word_plant20": {
+  "obs": 47,
+  "null_mean": 28.29,
+  "P": 0.0004997501249375312
+ },
+ "n_words": 2896,
+ "n_clauses": 168
+}

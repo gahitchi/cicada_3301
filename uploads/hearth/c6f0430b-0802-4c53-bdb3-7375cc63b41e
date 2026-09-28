@@ -1,0 +1,63 @@
+"""pdd_gate.py — shuffled-corpus gate for PDD153-style numeric claims on LP2.
+
+Usage:  python pdd_gate.py lp2_pages.json   (list of 58 raw page strings, LP2 p0..p57 from rtkd/iddqd master)
+Runs a FIXED claim family on the real page order and on N random page orders,
+and reports how many hits the real book has vs the shuffled null.
+Rule: a numeric claim is only worth recording if its family beats the null (P < 0.01).
+"""
+import json, sys, re, numpy as np
+from functools import lru_cache
+from sympy import isprime, primepi, totient
+
+RUNES = "ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ"
+PR = [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97,101,103,107,109]
+IDX = {r:i for i,r in enumerate(RUNES)}
+NAMED = {48,128,66,33,52,143,40,24,32,39,72,80,99,94,38,120,10,62,68,132,36,147,108,54,104}
+
+@lru_cache(None)
+def h(n):
+    if n <= 0: return None
+    r = int(primepi(n)) - 1 if isprime(n) else int(totient(n))
+    r %= 153
+    return 153 if r == 0 else r
+
+def measures(pages):
+    out = {'cnt':[], 'gp':[], 'wc':[], 'fcount':[]}
+    for p in pages:
+        r = [IDX[c] for c in p if c in IDX]
+        q = p.replace('/', '').replace('\n', '')
+        out['cnt'].append(len(r)); out['gp'].append(sum(PR[i] for i in r))
+        out['wc'].append(len([w for w in re.split('[^'+RUNES+']+', q) if w]))
+        out['fcount'].append(r.count(0))
+    return out
+
+def family(M, N, target):
+    """target(value_state, a, b) -> bool. Counts hits over single pages and windows 2..16."""
+    hits = 0
+    for m in M.values():
+        for a in range(N):
+            if target(h(m[a]), a, a): hits += 1
+            for L in range(2, 17):
+                b = a + L - 1
+                if b >= N: break
+                if target(h(sum(m[a:b+1])), a, b): hits += 1
+                d = abs(m[a] - m[b])
+                if d and target(h(d), a, b): hits += 1
+    return hits
+
+FAMILIES = {
+    'self-address (state == an end page)': lambda s, a, b: s in (a, b),
+    'lands on a named PDD state':           lambda s, a, b: s in NAMED,
+}
+
+if __name__ == '__main__':
+    pages = json.load(open(sys.argv[1]))
+    N = 58; M = measures(pages)
+    rng = np.random.default_rng(3301)
+    for name, fn in FAMILIES.items():
+        real = family(M, N, fn); null = []
+        for _ in range(300):
+            p = rng.permutation(N)
+            null.append(family({k:[v[i] for i in p] for k, v in M.items()}, N, fn))
+        null = np.array(null)
+        print(f"{name:40s} real={real:5d}  null mean={null.mean():7.1f} sd={null.std():5.1f}  P(null>=real)={(null>=real).mean():.3f}")

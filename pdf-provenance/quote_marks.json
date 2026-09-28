@@ -1,0 +1,114 @@
+[
+ {
+  "image": 21,
+  "line": 8,
+  "index": 18,
+  "mark": "'",
+  "context": "ᛏᛉᛚᛏ-ᛗᛉᛁ ' ᚹ.ᛄᛋᛟᛗᚾᚱ"
+ },
+ {
+  "image": 24,
+  "line": 1,
+  "index": 13,
+  "mark": "\"",
+  "context": "ᛒ-ᛋᚳᚢᚳᚩᛡ \" -ᛚᚳᛄ-ᛉᚪᚾ"
+ },
+ {
+  "image": 38,
+  "line": 2,
+  "index": 16,
+  "mark": "'",
+  "context": "ᛒᛇᚩᛁᛈ-ᚫᚩ ' ᚣ-ᛡᚣᛗᚷ-ᚠ"
+ },
+ {
+  "image": 39,
+  "line": 4,
+  "index": 17,
+  "mark": "\"",
+  "context": "ᛗᚻᛗᛁᚾᚪᛞ- \" ᛡᛖᚩ-ᚾᚹᛡ-"
+ },
+ {
+  "image": 39,
+  "line": 5,
+  "index": 13,
+  "mark": "\"",
+  "context": "ᚷᛚᛇ-ᛟᛠᛠᚪ \" .ᛇᛉᚣᚪ-ᚷᛏ"
+ },
+ {
+  "image": 52,
+  "line": 4,
+  "index": 14,
+  "mark": "'",
+  "context": "ᚪᚩᚷᚹᛚ.ᛈᛖ ' ᛏ-ᛄᛉᛝᛚ-ᛏ"
+ },
+ {
+  "image": 57,
+  "line": 4,
+  "index": 21,
+  "mark": "\"",
+  "context": "ᛖᚫ-ᚱᛋᛉᛝ. \" ᛠᛈᛚ-"
+ },
+ {
+  "image": 57,
+  "line": 5,
+  "index": 9,
+  "mark": "\"",
+  "context": "ᚩᛚᛁᛉᛠᛝᛖᚱ \" -ᚾᛈᛖᚹᛡ-ᚾ"
+ },
+ {
+  "image": 57,
+  "line": 9,
+  "index": 3,
+  "mark": "\"",
+  "context": "ᚾᛏ- \" ᚠᛞᚱᛠᚷ-ᛈᚩ"
+ },
+ {
+  "image": 58,
+  "line": 10,
+  "index": 17,
+  "mark": "'",
+  "context": "ᛋᚣᛁᛝ-ᛉᛚᛄ ' ᚳ-ᛖᚣᚢᛝᚦᛇ"
+ },
+ {
+  "image": 59,
+  "line": 3,
+  "index": 23,
+  "mark": "\"",
+  "context": "ᛚᛗᛏᛞᚠᛈᛁ. \" ᚠᚳᚦ"
+ },
+ {
+  "image": 59,
+  "line": 6,
+  "index": 22,
+  "mark": "\"",
+  "context": "-ᚾᚣ-ᚾᚠᛁᛝ \" .ᛏ"
+ },
+ {
+  "image": 59,
+  "line": 6,
+  "index": 24,
+  "mark": "\"",
+  "context": "ᚣ-ᚾᚠᛁᛝ.ᛏ \" "
+ },
+ {
+  "image": 60,
+  "line": 1,
+  "index": 27,
+  "mark": "\"",
+  "context": "ᚪᛡ-ᚷᛚᚣᚹᛟ \" -"
+ },
+ {
+  "image": 70,
+  "line": 3,
+  "index": 12,
+  "mark": "\"",
+  "context": "ᚣᛡᛚᚢ-ᛄᛟ. \" ᛠᛉᚣᛇᚱ-ᚩᛈ"
+ },
+ {
+  "image": 70,
+  "line": 6,
+  "index": 16,
+  "mark": "\"",
+  "context": "-ᚩᚫᛄ-ᛇᚢᛒ \" -ᛗᛏ-ᛞᛗᛖ."
+ }
+]

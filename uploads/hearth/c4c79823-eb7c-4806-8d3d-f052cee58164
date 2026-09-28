@@ -1,0 +1,163 @@
+# Cicada 3301 / Liber Primus — R36–R40 consolidated research handoff
+
+**Date:** 20 October 2026  
+**Page numbering:** LP2 / onion7 zero-based pages 0–57 (not full-book image numbering)  
+**Latest checkpoint:** R40 — mixed-content page-layout grammar  
+**Central status:** no unsolved LP2 plaintext recovered; source-layout results are not cipher results.
+
+## Executive summary
+
+The cumulative work shows that the rendering of Liber Primus contains **multiple formatting modes** rather than a uniform rune grid. Ordinary rune text, numbered-item rune text, a fixed-column 4×4 number array, a 32×8 base-60 data array, and a five-line hexadecimal passage use distinct horizontal or vertical layout rules. The strongest *new* R40 finding is that the 32 lines of the 256-token base-60 array are **centered individually**, despite their eight-token logical structure. Their apparent token columns drift across rows by large amounts because the whole rendered line is centered.
+
+The four 10-dot ornaments have a second exact source-level rule: each is anchored **26 pixels below the associated rune-line origin**, even where it marks the transition to or from a separately formatted numerical object. A third combined finding connects the page-15 number square's atypically spaced fourth row with a mathematical change in its cells, but the underlying prime-complement arithmetic is known from prior research and is NOT newly discovered.
+
+No reproducible rule was found that selects a new unsolved rune, a decryption key, or plaintext.
+
+---
+
+## Evidence status and scope
+
+- **DIRECT R40**: Results of the packaged `reproduce_R40.py` and `sensitivity_R40.py` against eight local source-image snapshots (`p15,36,37,38,49,50,51,56`). R40 records exact SHA-256 digests for all eight images.
+- **SHA-PINNED**: Seven of these images have and match `image_sha256` in the archived canonical `PAGES.json`. The solved page 56 does not have an image hash or even an image path in that dataset; thus its supplied JPEG is **a local archived snapshot, not verified against a canonical PAGES.json image pin**. Page 57 has the same canonical-metadata limitation. Correct previous blanket statements that *every page* is canonical-image hash-pinned when referring to that JSON.
+- **IMAGE-MEASURED**: Derived from decoded original JPEG pixels, NOT original PDF/PostScript font advances or author source commands.
+- **R36–R39 RECORD**: Results reported in the immediate earlier conversation; some manual corrections did not have standalone reusable scripts. They are summarized for continuity and should be independently reconstructed before being treated as new frozen predictions.
+- **INFERENCE**: Proposed layout-engine interpretation, not provenance-confirmed source instructions.
+
+## R36 — Why apparent large spacing is associated with punctuation
+
+The conversation's R36 analysis identified that large vertical intervals between visible rune lines often follow sentence/section endings, unlike the smaller 36-pixel expansions, which showed little such association. It expanded the repeated 12-line y-coordinate template beyond the initial ten matching pages and identified a related translated template involving pages 27, 33, 39 and 54.
+
+**Caveat carried forward:** R37–R39 later corrected missing-line, short-glyph and mixed-content errors in the original detector. Early R36 numerical counts must not be treated as final without the correction chain. The qualitative separation of standard leading from content-block spacing survives.
+
+## R37 — Source-aware correction of line detection
+
+R37 reported six missed short rune lines located with ornament anchors (pages 6,14,32,36,39,53) and three large-dot figures incorrectly counted as text bands (pages 7,23,56). This reconciled the image line counts with canonical line counts on 57 rune-bearing pages, using the known transcription and human inspection. This is **reconciliation, not blind text prediction**.
+
+The 13-dot ornaments mainly use a roughly 14–15px vertical offset from the associated rune line, while three measured 10-dot sites had about a 26px offset. R40 finishes the 10-dot check on all four numeric-ornament sites.
+
+## R38 — Short-glyph tops and false long spaces
+
+R38 showed that an ink band's visible top depends on which rune shapes are present. Short final lines on pages 37,38,55,56 appeared displaced downward although their bottoms aligned with the ordinary font grid. Their correction split apparent exotic intervals into ordinary 188/189 and larger 243–245px intervals. Two remaining very long jumps were provisionally described as exceptional gaps.
+
+**Correction supplied in R39:** the long jumps skip actual non-rune content. Neither is an empty spacing command; one encloses the page-15 number table and drawing, and one encloses the page-56 hex data. Accordingly, do **not** carry the old interpretation of these as 839/1061px blank-space instructions into future research.
+
+## R39 — Four numeric layout modes
+
+The R39 image inspection identified:
+
+1. The red numbered list at pages 36–38. Four internal numbered starts have 243/244px line advances versus ordinary ~188/189px, hence approximately 56px extra before an item.
+2. Page 15, with four by four plain numeric cells, row origins y=876,1016,1155,1312: advances **140,139,157px**.
+3. Page 49–51's base-60 block: ten + thirteen + nine rows, eight tokens each, 256 total tokens, with approximately 179px between rows. First row of p49 starts near y1245, p50 and p51 near y629.
+4. Page 56's hexadecimal value: five rows beginning near y1242,1350,1458,1565,1673, line advance ~107/108px, distinct from the 188/189px rune-text step.
+
+R39 noted page-15's last-row spacing anomaly and correctly established that numerical content can be embedded between rune text bands, making a rune-only line detector inadequate.
+
+---
+
+# R40 — New results independently reproduced by packaged code
+
+## R40-A. **The 256-token base-60 table is centered as 32 independent text lines**, not a fixed-column print grid
+
+Each row's printed numeral sequence is segmented by measuring horizontal ink projection in its source JPEG. There are 32 rows (10 on p49, 13 on p50, 9 on p51). The seven largest horizontal blank intervals in **every row** separate eight token groups. In 31 rows, the projection also identifies all sixteen individual character regions; one row has fifteen due to a touching/fused pair. No semantic OCR is used.
+
+| Metric | Direct image result |
+|---|---:|
+| Total measured rows | 32 |
+| Table tokens by physical layout | 256 (8 per row) |
+| Whole-line widths | **930–1144px** |
+| Whole-line midpoint, mean | **x=1200.734px** |
+| Midpoint standard deviation | **3.092px** |
+| Midpoint range | **1197–1206.5px** |
+| Maximum displacement from center x=1200 | **6.5px** |
+| Token 3 starting x range | **904–1052px** |
+| Variance of token-column starts | approximately 20–28px SD by ordinal |
+
+**Distinguishing prediction:** if each row is centered independently, the line's left edge should move approximately half as far (in the opposite direction) when total ink width changes. The measured least-squares rule is `left_x ≈ 1199.46 − 0.4983×row_width`, R²≈0.98245, mean absolute residual≈2.68px. That is compatible with independent line centering. A rigid, fixed-column table would not produce token-start ranges spanning up to 148px while its whole-row midpoint remains tightly fixed.
+
+**Method sensitivity:** thresholds 85,95,110,125,140 produce midpoints with mean x≈1200.73–1200.81, SD≈3.01–3.09, maximum deviation always 6.5px. The seven largest gaps remain separable from internal glyph gaps within all 32 rows. This does **not** prove that the original layout program literally used a centered-line command, merely that its rendered output is so modeled.
+
+**Implication:** Do not use the printed positions of the eight putative columns as a second numerical channel without first removing effects of proportional character width and whole-line centering. The grid is a logical 32×8 token array, but not an eight-rigid-tab image grid.
+
+## R40-B. **Three different horizontal alignment mechanisms** appear across the numerical carriers
+
+### 4×4 number array, page 15
+
+Segment each of four numeric lines at the three largest white gaps. The four column-center population SDs across the lines are **0.43, 2.63, 0.90, 3.42 pixels**, with approximate centers x≈722,1029,1335,1644. Individual cell widths change (e.g. `708` has only 3 digits in the last row), but column centers remain stable. This resembles a **centered-cell tabular grid**, distinct from the base-60 rows' centering.
+
+### Base-60, pages 49–51
+
+Every entire row is tightly centered at x≈1200; individual token starts vary substantially. This resembles **individually centered lines of proportional text**.
+
+### Hexadecimal, page 56
+
+The five source-measured rows have left edges x=**604,602,603,601,602**, a population SD of about **1.02px**. Their right edges range from x=1717 to 1784. This resembles **left-anchored flowing text**.
+
+**Consequence:** three numerical arrays use three visibly different horizontal layout modes. That alone explains many apparent coordinate coincidences. These are not proofs of intentional cryptographic layering.
+
+## R40-C. **All four red 10-dot numeric ornaments use the rune-line grid, not the numeric-block font grid**
+
+The established R30 ornament inventory places the sole 10-dot mark on each of pages 36,38,49,56. Combining their fixed source pixel coordinates with the source-measured associated rune line gives:
+
+| Page | Mark top y | Corresponding rune line origin y | Offset | Context |
+|---:|---:|---:|---:|---|
+| 36 | 1452 | 1426 | +26px | Rune prose to numbered item 1 |
+| 38 | 2541 | 2515 | +26px | After item 5, preceding resumed rune prose |
+| 49 | 1076 | 1050 | +26px | Rune prose to base-60 data |
+| 56 | 1076 | 1050 | +26px | Rune prose to hex block |
+
+**Important caveat:** page56's visible text-band top is y1064 because its glyphs are shorter; its baseline-aligned origin y1050 comes from the normal text grid (R38), NOT the visible ink top. Therefore the +26px agreement there depends on an inferred line origin, not on four directly observed ink tops.
+
+These four marks associate with numerical-mode interfaces; their shape and position are anchored in rune-typography space. They are **not a universal open/close bracket**: p15's number grid has no such 10-dot marker, and a symmetric closing marker does not appear at the base-60→rune resumption on p51.
+
+**Source terminology:** The distinction between 10-,13-,23-dot ornaments is recorded in the uploaded parallel `LP_project_handoff_2026-10-19.pdf`. R40's novel contribution is the cross-carrier +26px alignment and explicit exception to treating the 10-dot marks as compulsory symmetric delimiters.
+
+## R40-D. Existing prime-complement arithmetic aligns with an independently measured row-layout change on page 15
+
+The source grid is:
+
+```text
+3258 3222 3152 3038
+3278 3299 3298 2838
+3288 3294 3296 2472
+4516 1206  708 1820
+```
+
+For **every one of the first twelve numbers**, `3301 − number` is prime: the results are 43,79,149,263,23,2,3,463,13,7,5,829. The fourth row does not obey that universal property (4516 gives negative −1215, 1206 gives composite 2095, 708 gives prime 2593, 1820 gives prime 1481). The arithmetic connection to primes is already described in historical analyses and the independent PDF handoff; it is **not a new mathematical discovery**.
+
+What R40 adds is a precisely measured correlation with the visual row layout: vertical advances are `140,139,157px`. Exactly where the complete twelve-item prime-complement run ends, the printed grid uses **approximately 18px extra vertical separation** before the final four values. This could indicate a source-authorial row-type distinction, but a purely aesthetic bottom-row spacing choice is equally possible. It provides **no tested transform from these numbers to LP2 ciphertext**.
+
+## R40-E. Provenance correction
+
+The packaged `PAGES.json` identifies actual image SHA-256 values on the seven unsolved pages in this campaign; they all match the included JPEGs. Pages 56 and 57 are solved pages whose canonical `PAGES.json` image paths and hashes are **null**. R40 includes a page56 JPEG from the previous source-image archive and records its SHA-256, but does not claim it passed a nonexistent canonical hash pin. Avoid saying that every page of the source corpus has been verified against `PAGES.json` unless a separate, complete image-hash manifest is available.
+
+---
+
+## Negative / bounded conclusions
+
+- **No cipher transition grammar established.** The four 10-dot sites support a numeric-mode association, not an algorithm specifying number values or rune positions.
+- **No general “numerical blocks always have 10-dot brackets” rule.** Counterexamples include p15 and the return to rune text at p51.
+- **No independent numeric position channel detected in the horizontal spacing of the base-60 array.** Variable token starts are expected from independent line centering.
+- **No confirmation of any prime/geometry key selector.** The row-15 mathematical structure was already known and is consistent with distinct graphic formatting, but no untouched LP2 plaintext prediction follows.
+- **Source code / font metrics unknown.** Image measurements cannot authenticate Ghostscript font subset, kerning tables, nor document-construction intent.
+
+## Updated research priority after R40
+
+1. **Model and audit true layout-mode transitions at full-book scale**: every red/black 13-,10-,23-dot marker, body rune, numbered item, table, hex block, and image object should have an explicit physical and logical type. Preserve printed versus inferred boundaries, and record page changes separately from logical text boundaries. The R40 rules supply three independently reproducible numerical alignment tests.
+2. **Look for exceptions with prospectively predicted locations**, not another retrospective coordinate coincidence. Example: reconstruct numerical line positions from a frozen centered-line rule and compare residuals of unused rows, or reconstruct matched text font advances using an authenticated original PDF.
+3. **Recover original vector/PDF/PostScript/font objects**. This remains the highest-value independent external lead.
+4. **Do not reopen** numerical key hunting, unbounded art transformations, arbitrary ASCII encodings of ornament dots, or generic ciphertext heuristics closed in earlier handoffs without new material.
+
+## Reproduction
+
+The accompanying ZIP contains the scripts and eight page-image snapshots. Requires Python, `numpy`, `opencv-python`, and (only for figures) `matplotlib` and `Pillow`.
+
+```bash
+python reproduce_R40.py
+python sensitivity_R40.py
+python make_figures_R40.py
+sha256sum -c SHA256SUMS.txt
+```
+
+`reproduce_R40.py` outputs `R40_results.json`, including every measured row and exact token-start position. Its source data and code do not attempt to OCR unknown ciphertext. The prime-complement values are explicitly described as manually transcribed known numeric inputs; do not interpret them as independently recognized cryptographic output.
+
+**Final status:** Reproducible mixed-layout findings, a concrete limit on a would-be geometric spacing cipher, a reclassification of the 10-dot marks as rune-line-anchored numerical interfaces, and one canonical provenance correction. **No unsolved page decoded.**

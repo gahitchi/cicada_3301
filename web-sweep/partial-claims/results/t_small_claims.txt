@@ -1,0 +1,39 @@
+=== K-019 BoredNurse key 2422826321411203 (digits as shifts), claims TRUTH IS INSIDE on p33, DIVINITY on p40, HI on p1
+ p33 c-k key: NG H EO O NG H E R G C H NG EA X E M Y L AE P IA A OE G
+ p33 c-k mirror: L EO EO R EA G D C C F I X IA X X L AE A AE X C OE IA W
+ p33 c+k key: AE T T W H EO U I I W T D U E E AE U EA F B X EA C EO
+ p33 c+k mirror: Y EO T G U X AE N J EO X U TH E OE A TH A F T W U F J
+ p40 c-k key: IA C B A IA NG M C OE EO I AE W I EA F T EO M Y EO H I EA
+ p40 c-k mirror: Y N B AE C M A G NG W EO E G I A U S T M IA M G S F
+ p40 c+k key: TH P NG EA X AE TH J Y X E IA N X EA G L L D U EA EO OE C
+ p40 c+k mirror: O N NG IA W IA Y I IA M T C I X O C NG T D F NG X B R
+ p1 c-k key: OE G B P U P T U EA G J M Y L A OE M J NG J H O IA EA
+ p1 c-k mirror: NG I B X H J NG TH IA U P EO AE L L D E S NG EO S U O F
+ p1 c+k key: Y X NG B B B EA W O H M NG EA A A EA D M AE S A W I C
+ p1 c+k mirror: IA I NG T I M D G R P B EA F A EA IA A S AE X B N C R
+ p20 c-k key: J W EA S IA H G I EO AE N NG U NG R AE OE D M AE N E TH EA
+ p20 c-k mirror: I J EA T C G J J J L J X F NG F Y NG IA M Y T T W F
+ p20 c+k key: S S O M X EO E T T IA B D O AE R TH Y TH D F AE OE X C
+ p20 c+k mirror: T J O E W X P S B O S U R AE H U IA IA D EA E A N R
+ p56 c-k key: D W L P AE B L B U W EA A R F G R C T D EO A OE W T
+ p56 c-k mirror: OE J L X O S AE E F TH U B O F TH C R L D P TH L EO B
+ p56 c+k key: IA S A B EO NG O D C N W Y G R G I N A IA T J Y M OE
+ p56 c+k mirror: EA J A T C D IA OE G X C R W R I N I L IA S R EA X NG
+
+=== K-002 Doro: p0 red runes blocks 5/3/5 with shifts -13,+13,-3,+13,-13
+ red runes S H E O G M IA F S Y E NG C
+ block1 -> TH NG S T OE | block3 -> TH I S C NG
+ real joint score (min of two blocks) -5.901
+ best over all 1,024 keys on the real blocks -3.264
+ P(random block pair reaches the claim score with some key of this family) = 200/200
+
+=== K-013 Tweqx: p35 apostrophe word PE'T = IT'S with shifts (3,2,1); extend the progression to neighbouring runes
+ pos 78 sign -1: word -> I T S; progression 15..-11 around it -> N R E H X A G T AE F TH T I T S J S D D L M N R F N P H
+ pos 78 sign 1: word -> T L B; progression 15..-11 around it -> I O S O W S A O I EO EO A T L B J P M B EO N Y M P L OE S
+ chance that some candidate (5 contractions x 2 signs) gives a +-1 progression for a random 3-rune word: 0.0229
+
+=== K-002 null with a word criterion: does some key in {+-3,+-13}^5 make a random 5-rune block start with a common English word of >= 3 runes?
+ P(one random block) = 0.398; P(both blocks, same key not required) ~ 0.158; the claim also needs a shared key: see below
+ P(random block pair, one shared key, both start with a word) = 0.004
+ claim outputs start with a word? block1 False block3 True
+ keys in the family that make BOTH real blocks start with a word: 0 []

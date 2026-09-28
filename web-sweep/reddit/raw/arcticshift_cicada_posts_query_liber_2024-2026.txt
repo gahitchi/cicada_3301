@@ -1,0 +1,96 @@
+Source: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&limit=100&after=2024-01-01&sort=asc&query=liber&fields=id,title,author,created_utc,num_comments,selftext
+WebFetch summary claimed 121 records; ~95 rows listed. Format: id | created_utc | author | num_comments | title | selftext
+Nearly all selftexts were already "[removed]" at archive ingest (r/cicada automod/mod removal) -> original text NOT recoverable from arctic-shift.
+Empty selftext = link/image post (body in image only).
+
+1agrkns | 1706837072 | Novonull | 0 | Is the translation of liber primus accurate? | [removed]
+1aozs68 | 1707743769 | miabustaa | 0 | Why has the Liber Primus not been solved yet? | [removed]
+1b0u51r | 1708984755 | Aft_Ranger94456 | 0 | is liber Primus available online I just got to know about this |
+1b1e60l | 1709046718 | Plenty-Whole6860 | 0 | Deciphering liber primus with the help of AI? | [removed]
+1b5v3hn | 1709507260 | darthnihilist | 0 | The liber primus | [removed]
+1bs33k2 | 1711864019 | louiscavalcante | 0 | Liber Primus - Page 0 (SOLVED) | [removed]
+1bxogla | 1712443311 | Factitive | 1 | Undeciphered Liber Primus Redux | [removed]
+1bzfyu2 | 1712626823 | willtheepicc | 0 | Has the entire liber primus been translated? | [removed]
+1c0ol1q | 1712763535 | soastpeams | 0 | Similarities in Liber Primus and Liber Primus of The Red Book by Jung |
+1cbwm2j | 1713960849 | chairysleaches | 0 | Cover of Liber Primus |
+1d16mmg | 1716745083 | anonymously10001 | 0 | Runes on liber primus? | [removed]
+1d4cway | 1717099042 | Lukieau | 0 | Has anyone tried to use AI to decode the liber primus? | [removed]
+1d6janw | 1717351546 | No_Schedule5064 | 0 | Use of AI to solve the Liber Primus | [removed]
+1d7f35u | 1717447530 | Born-Use-2356 | 0 | Liber Primus page 56. | [removed]
+1dcyzhk | 1718059624 | Itchy_Temperature_97 | 0 | Liber Primus | [removed]
+1dk46ti | 1718861900 | Several_Ad8575 | 0 | Connection Liber Primus to the first puzzle? | [removed]
+1e3l87r | 1721015149 | AustinSmith44 | 0 | Some solved the 5th jpg of Liber Primus on Tik Tok at @the.unhinged.doctor | [removed]
+1ecn8tt | 1721998087 | KeyReturn1674 | 0 | decrypted page 12 of Liber Primus runes | [removed]
+1f0tplb | 1724583419 | LightningLord2137 | 0 | About the Liber Primus | [removed]
+1f0v6uj | 1724588898 | LightningLord2137 | 0 | About Liber Primus | [removed]
+1f21icj | 1724712156 | Sudden-Blueberry-694 | 0 | Liber Primus and Gematria Primus Websites | [removed]
+1fb9bhu | 1725722346 | ReasonableMotor6114 | 0 | where can i find the already deciphered pages of Liber Primus |
+1fsrvjc | 1727690376 | TH33ND0FL1F3 | 0 | I'm just wondering if anyone's even realized that liber primus is written in the Norse alphabet futhark... |
+1g1a6zj | 1728654441 | congratulationsbr | 0 | Cover of Liber Primus |
+1g4sojx | 1729058866 | pellowtand | 0 | Cover of Liber Primus |
+1h6tb4a | 1733351552 | Sudden-Blueberry-694 | 0 | Page 56 in the Liber Primus has a hash. | [removed]
+1hcre1v | 1734027286 | rocketengineer0001 | 0 | Brainstorming Liber Primus, with my friend chatGPT | [removed]  (x3: 1hcrgtv, 1hcuq4z)
+1hf5e3i | 1734305184 | big_Jschlatt_fan | 0 | Has anyone tried chat GPTing liber primus or making a algorithm brute force all possible answers | [removed]
+1hxachc | 1736420330 | cicada3330 | 0 | Did anyone find something strange about koan in liber primus. Note how he changes the question.Please explain your thoughts |
+1jaswby | 1741917028 | gamergirly365 | 0 | Can anyone get anything from this .... I got this from this Liber Primus page... not saying how.... | [removed]
+1jtq8me | 1744045157 | stran80 | 0 | Is anyone still trying to solve the liber primus book? | [removed]
+1jxr4ic | 1744491168 | WaveBrilliant6040 | 0 | Liber Primus asst get pls | [removed]
+1k8u7p0 | 1745722977 | Majestic_Potato7385 | 0 | Liber Primus Page Decryption — Page Translation Attempt — Requesting Peer Review (April 2025) | [removed]
+1kombku | 1747462971 | dmitryvishnevski | 0 | I have discovered the solution to the Red Runes in 54.jpg and 55.jpg of Liber Primus - a new breakthrough. My 'Yggdrasil' theory-solution. | [removed]
+1ky3314 | 1748497382 | Desperate-Umpire-402 | 0 | zqzyzp..... i was just trying to decipher the liber primus using chatgpt i | [removed]
+1lcjx7b | 1750048412 | g04tz1ll4 | 0 | Liber Primus: solution found! | [removed]
+1listej | 1750713590 | Key-Beginning-2201 | 0 | Basic Liber Primus Stats | [removed]
+1m1luca | 1752693604 | Positive_Squirrel_57 | 1 | Assistance with Decoding Cicada 3301's Enigmatic Messages and the Liber Primus. | [removed]
+1m1samz | 1752709242 | anonymous6780o2 | 2 | Solved pages of liber primus | [removed]
+1m2zgka | 1752836974 | ilycryst | 0 | Liber Primus to Sumir Prebil? | [removed]
+1mn8fdv | 1754904795 | Western_Display7217 | 0 | Liber Primus by Gemini and related mathematical theory. | [removed]
+1mnxzfd | 1754969272 | MyHitory | 0 | Hello everyone, I'm new to the group and I'm interested in translating the Liber Primus... | [removed]
+1mutivc | 1755634152 | Sonic-Knockoff12 | 0 | I belive Chat-GPT Can solve translate liber primus. | [removed]
+1mxsb6t | 1755924417 | Emergency-Expert-949 | 0 | Teoría: El Liber Primus no es lineal, es circular | [removed]
+1mxzqiy | 1755950930 | theblissfields | 0 | New Crack Attempts on Liber Primus — Fragments from Unsolved Pages | [removed]
+1mz4doz | 1756062363 | beafrawnl3 | 0 | Cover of Liber Primus |
+1n4rv4f | 1756638219 | PlanetePessi | 0 | Use AI for liber primus | [removed]
+1n4vpf5 | 1756649441 | No_Lab_8797 | 0 | Liber Primus - "Each puzzle was the key to the next one - and we found them all." | [removed]
+1n6z1ew | 1756855568 | BlueDreams888 | 0 | Liber Primus | [removed]
+1n9fcnb | 1757102348 | Melodic_Reindeer3296 | 0 | From the Liber Primus Teachings for the Evolution of Consciousness. | [removed] (dup 1n9fiyh)
+1o1qnem | 1759965914 | Western_Display7217 | 0 | New mathematical theories consistent with Liber Primus. (Zenodo) | [removed]
+1o957qc | 1760716709 | hecks-xg- | 0 | Ahh Liber Primus | [removed]
+1oij2f1 | 1761680103 | n1c39uy | 0 | I believe I solved something major in the liber primus | [removed]
+1orklwm | 1762591932 | StudioYume | 0 | The five dots on pages 7, 23, and 56 of the Liber Primum | [removed]
+1ot76e4 | 1762758254 | Next-Version-9361 | 0 | Liber primus | [removed]
+1pkg4is | 1765506052 | Key-Beginning-2201 | 0 | Liber Primus stats | [removed]
+1ptnujf | 1766474763 | h2rv8_ | 0 | The 1716 Medical Solution to Liber Primus | [removed] (dups 1ptnw5p; kimo-dz 1pto7us, 1ptocy0)
+1pu6712 | 1766526710 | h2rv8_ | 0 | Liber Primus - Page 1: The Restored Truth | [removed]
+1pugfak | 1766557241 | h2rv8_ | 0 | I solve liber primus all pages 0-74### Page 0 – Liber Primus: The Cover | [removed]
+1puhi8u | 1766561148 | h2rv8_ | 0 | Page 0 – Liber Primus: The Cover (The Hidden Signature) | [removed]
+1puhy70 | 1766562846 | h2rv8_ | 0 | I solve liber primus all pages 0-74 | [removed]
+1pxjihe | 1766900373 | Ghostmercenary01 | 0 | Guys , where can I get the liber primus file with all the pages intact and in the right order | [removed]
+1pxmuoq | 1766912388 | Tone_Lazy | 0 | Liber_Primus | [removed]
+1py881w | 1766970393 | Acceptable_Victory70 | 0 | [THEORY] Liber Primus Pages 54 & 57 Solved: The "Doppelgänger Grid" & The Web Shell Payload | [removed]
+1py8af3 | 1766970565 | Acceptable_Victory70 | 0 | [THEORY] Liber Primus Pages 54 & 57 Solved: The "Doppelgänger Grid" |  (empty: image/link)
+1pzg6qo | 1767095511 | Objective_Row6255 | 0 | Anarchy-0-the-Code-of-Liber-Primus- | [removed]
+1q2gwyb | 1767403420 | Mo_rd_or | 0 | New Analysis on Liber Primus Pgs. 3-4: The "Octal-Anatomy" Synchronization Theory | [removed]
+1q2i8yd | 1767406978 | Mo_rd_or | 0 | [NEW DISCOVERY] The Octal-Anatomy Key for Liber Primus "Spiral" Pages (Pgs 3-4) | [removed] (dup 1q2ie6c, 1 comment)
+1q2k3sk | 1767411979 | Mo_rd_or | 0 | Breakthrough on Liber Primus "Spiral" Pages: The Octal Constant & The Pilgrim's Path | [removed]
+1q9hn9o | 1768083835 | Alternative_Wave_466 | 0 | Creo que por fin entiendo el Liber Primus: No son solo letras, es un sentimiento (Teoría del 100%) | [removed]
+1q9r7iq | 1768109950 | God_ID_10 | 0 | [MAJOR DISCOVERY] Solved Liber Primus Pages 58 & 59. The "Scramble" is an Autokey Chain. | [removed]
+1q9rcpp | 1768110392 | God_ID_10 | 0 | [SOLVED] Liber Primus Pages 58-64 Decrypted. The "Koan of the Master" revealed via Autokey. | [removed] (dup 1q9rdbf)
+1qnb6e8 | 1769418588 | IndependenceEven622 | 0 | "A testable approach to Liber Primus page roles (please try to disprove)" | [removed]
+1qqoc9b | 1769728321 | TheContinuousStream | 0 | [Technical Hypothesis] Continuous Stream mapping for Liber Primus Pages 55-58 | [removed]
+1qyuubs | 1770512109 | enzho_mp4 | 1 | Something that could be useful for the liber primus | [removed]
+1r3e7oc | 1770952775 | nooctiq | 0 | The Complete Liber Primus | [removed]
+1r3g2qw | 1770958348 | Intrepid_Computer943 | 0 | Revisiting Liber Primus: A Methodical Decoding Project FR\EN | [removed]
+1r9f2j5 | 1771543713 | YogurtclosetKooky818 | 0 | SOLVED] Liber Primus: Prime Density Mapping via Key 4443223213 | [removed] (dup 1r9f7rj)
+1rez1td | 1772075904 | papasYcebollas | 0 | Hola, encontré algo muy interesante, tal vez esta es la pista para resolver parte del libro de cicada (liber primus) | [removed]
+1s9eark | 1775030985 | Aion_User | 0 | Hypothesis The 11-Bit Architecture of the Liber Primus Cover: A New Lead? | [removed]
+1sk50tu | 1776069793 | Infinite_Eye_9242 | 0 | Analysis of Power-of-Two Sequences (\n) in Liber Primus Magic Squares | [removed]
+1sk5yrd | 1776073188 | Infinite_Eye_9242 | 0 | Potential link between Liber Primus runes and 2048 tile merging mechanics | [removed]
+1sl5neq | 1776165296 | Due-Pause-5223 | 0 | The Liber Primus Is Not a Cryptographic Puzzle (Substack Article) | [removed]
+1sw3v2r | 1777199047 | Separate_Feature2317 | 0 | Liber Primus | [removed]
+1swjj9s | 1777237376 | Noctural23-Z_5 | 0 | The "Mirror/Essence" Hypothesis: Solving Liber Primus through Philosophy, not just Math (...) | [removed]
+1t6cekv | 1778164573 | diddaviddoit3301 | 1 | Ignore last post, Liber Primus decoded: | [removed]
+1t8j7z8 | 1778357325 | Fafison4k | 0 | Open Source] Инструменты для взлома страницы 32 Liber Primus — нужна помощь сообщества | [removed]
+1t8rel1 | 1778371845 | Simple_Ad6686 | 0 | Is there anyone still translating the liber primus? | [removed]
+1tftqmk | 1779034037 | egirl-tgirl-x | 0 | Building an open-source Liber Primus research workbench - reproducible experiments, bounded tests, and false-positive control | [removed]
+1tlczwu | 1779532821 | Due_Comparison_9031 | 1 | Traduction d'une des pages de Liber Primus | [removed]
+1tlsigw | 1779571135 | UnPenseurdu34 | 0 | [RECHERCHE] Modèle géométrique du Liber Primus : Méthodologie d'alignement polaire et appel à l'automatisation |

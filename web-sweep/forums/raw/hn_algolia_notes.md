@@ -1,0 +1,14 @@
+# Hacker News (hn.algolia.com API) — fetched 2026-09-28
+Queries run: "liber primus" (search & search_by_date, comments), "cicada 3301" stories (100 hits), "cicada 3301" comments since 2014, "cicada 3301 unsolved", "3301 runes", "gematria primus", "cicada runes", "cicada3301", "deep web hash cicada", "cicada solvers", story/author filters.
+LP-specific content on HN is almost nil. Items:
+- 39268120 jtriangle 2024-02-05 (story "Solving the darknet riddle (2022)" sizeof.life): "Liber Primus isn't anywhere near solved yet, so, if you get the bug, you can certainly take a stab at it."
+- 23679975 rmrfstar 2020-06-29: "I guess 3301 got things right with the Liber Primus." (proof of intellectual work)
+- 17922014 f47h3r 2018-09-05: links sevens.exposed and 1711141131131.xyz as possible 2018 puzzle (no PGP sig); "Z 3301" claims to be a 2012 winner running puzzles, emails allegedly 2017; "several groups still working on solving the Liber Primus from 2014".
+- 37157750 IAmGraydon 2023-08-17 (story "QR codes appearing in Google street view?"): "I found and contacted the author of Cicada3301 some years ago. They sloppily used a single Google Analytics ID on 2 sites, one of them being on an old version of the Cicada3301 site which had been snapshotted by archive.org before they realized their mistake and removed it. I was able to reverse search this ID and found it was also in use on the personal website of a cryptography/security expert who was the Chief Information Security Officer of a contractor who primarily does work for big three-letter agencies in the US. I contacted him on LinkedIn and he denied it". Follow-up: never wrote it up, didn't want to dox. Replies suggest domain could have been a fan site.
+- 40377039 (2024-05-16, wondrousnet "Cicada 3301 – solution (2022)"): ziddoap: MUMS = Melbourne University Maths + Stats Society 2004 puzzle hunt parallels (factoring, Caesar shifts, music notation); onychomys: Assange.
+- 6871192 owarida (Joel Eriksson) 2013-12-08: "The primes in question = 509, 503 and 3301"; writeup clevcode.org/cicada-3301/.
+- 6863676 smartician 2013-12-06: final 2012 task email "build a TCP server..." ; 6813157 perfectcents 2013-11-28 Hofstadter/Strange Loop parallels, mailed book "Being or Nothingness".
+- 8548954 ameister14 2014-11-03: after Tor email "you were asked a more complex mathematical question, and told not to tell anyone what it was, as they were tired of ircs and skype groups solving everything" (thread then jokes w/ FLT near-misses).
+- 25580701 adrianhon 2020-12-30: Perplex City lead designer denies involvement.
+- 10151522 Syi 2015-09-01: runes usable as letters and numbers; alignment too intricate without an "unknown/unpublished" method.
+- 46795300 Pegasus3301 Show HN 2026-01-28 (inspired game, no LP content). 47307615 2026-03-09 "Author of the Cicada 3301 Mystery" -> wondrousnet blog.

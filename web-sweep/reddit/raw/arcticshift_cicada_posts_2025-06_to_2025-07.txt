@@ -1,0 +1,16 @@
+Source: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&limit=50&after=2025-06-01&sort=asc&fields=id,title,author,created_utc,num_comments,selftext
+(via WebFetch summarizer; table as returned)
+1l9l3fs 1749730992 Drunkmrhat "CicadaSolvers Discord Server" [removed]
+1lbnyei 1749949185 Echo446 "Third Cicada 3301 is cracked!" (empty selftext, likely image)
+1lbpdp2 1749953818 Echo446 "Timeline Layer Discovered Cicada 3301"
+1lbrnyz 1749961471 Echo446 "Update on Cicada 3301Full Correction & Disclosure"
+1lc40ub 1750003899 Echo446 "The Real Story Behind My Cicada 3301 Claims"
+1lc84sr 1750014108 Echo446 "UPDATE: Also Solved the Cicada 3301 Page 16 Magic Square"
+1lcjlfn 1750047256 g04tz1ll4 "The solution has been found. The 12-year-old quest came to its logical finale. The key was where they didn't try to look for it." [removed]
+1lcjx7b 1750048412 g04tz1ll4 "Liber Primus: solution found!" [removed]
+1listej 1750713590 Key-Beginning-2201 "Basic Liber Primus Stats" [removed]
+1lmv32i 1751138614 SlyNoBody337 "does anyone have a transcription of the gematria primus" [removed]
+1lpqmfh 1751445436 PomegranateNo9827 "pretty sure puzzle 3 has Anglosaxen runes in it" [removed]
+1lrwmb9 1751672626 itwasanexperience (7he5haman) "Hidden "magic" diagonals found in the magic squares" num_comments=1
+SELFTEXT: Hi all, 7he5haman here! The main observations are that each of the three magic squares has a hidden 'magic diagonal' which yields either a 3301 or 1033 value. There is a different transformation for each square's magic diagonal. The transformations are all very simple. For a visual depiction please see the image. A full document can be found in the solving-forum of the discord server: https://discord.gg/cicadasolvers The observations provide possible explanations to some long-standing loose ends and unanswered questions, some of which are more plausible than others. Specifically, the observations: Provide some substance to why we were asked to KNOW the squares – see §4.1 of the document. Explain why the squares have rotational symmetry – see §4.6. Provide a possible explanation for the WIDSOM "typo" – see §5.4. Provide a possible explanation for why Onion 5 is brimming with numbers-and-their-reversal, even when the numbers are not emirps – see §6. Perhaps provide an entry point into the Onion 6 OutGuess four-square enigma – see §9. Provide a loose explanation for the three prime.jpg names at the end of LP1 – see §10.6. Provide possible links to Post-2014 – see §11.
+(other posts in window: off-topic or [removed] with no LP content)

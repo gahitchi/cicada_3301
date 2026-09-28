@@ -1,0 +1,45 @@
+import json, numpy as np
+from gp import *
+from sympy import isprime
+seq=json.load(open('solved_seq.json'))
+runes=[x for x in seq if isinstance(x,int)]
+PRA=np.array(PR)
+def segs(seq,delims):
+    out=[];cur=[]
+    for x in seq:
+        if isinstance(x,int): cur.append(x)
+        elif x in delims:
+            if cur: out.append(cur); cur=[]
+    if cur: out.append(cur)
+    return out
+def pages(seq): return segs(seq,'%')
+PS=set(i for i in range(2,200000) if isprime(i))
+def stat(seq):
+    S={}
+    for name,d in [('T1_clause','.&$§%'),('T2_section','&$§%'),('T3_word','-.&$§%'),('T6_page','%')]:
+        ss=[sum(PR[i] for i in s) for s in segs(seq,d)]
+        S[name]=np.mean([x in PS for x in ss])
+    c3301=c1033=0
+    for pg in pages(seq):
+        v=np.array([PR[i] for i in pg]); cs=np.concatenate([[0],np.cumsum(v)])
+        for target,key in ((3301,'a'),(1033,'b')):
+            # count pairs i<j with cs[j]-cs[i]==target
+            s=set(); cnt=0
+            from collections import Counter
+            C=Counter()
+            for x in cs:
+                cnt+=C[x-target]; C[x]+=1
+            if key=='a': c3301+=cnt
+            else: c1033+=cnt
+    S['T4_3301']=c3301; S['T5_1033']=c1033
+    return S
+real=stat(seq); print("real",real)
+rng=np.random.default_rng(3301); pos=[i for i,x in enumerate(seq) if isinstance(x,int)]
+null=[]
+for _ in range(2000):
+    r=rng.permutation(runes); s2=list(seq)
+    for p,v in zip(pos,r): s2[p]=int(v)
+    null.append(stat(s2))
+for k in real:
+    v=np.array([x[k] for x in null]); lo=(v<=real[k]).mean(); hi=(v>=real[k]).mean()
+    print(f"{k:12s} real={real[k]:.4f} null={v.mean():.4f}±{v.std():.4f}  p_two={min(1,2*min(lo,hi)):.4f}")

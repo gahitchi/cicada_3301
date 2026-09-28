@@ -1,0 +1,575 @@
+{
+ "ticks": [
+  {
+   "page": 0,
+   "line": 6,
+   "kind": "apostrophe",
+   "char_gid": 169,
+   "before": "ᛈᛈᚱᛟᛁ-/",
+   "after": "ᛞᚫᛗᛇᚱᛖ"
+  },
+  {
+   "page": 0,
+   "line": 6,
+   "kind": "apostrophe",
+   "char_gid": 196,
+   "before": "ᚪ-ᚣᛁ-ᛝᚫ",
+   "after": "/ᚪᚳᛈ-ᚫ"
+  },
+  {
+   "page": 4,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 1237,
+   "before": "ᛇᚹᛏᛋᛈᛡ.",
+   "after": "ᚪᛞᛠ-ᚹᛡ"
+  },
+  {
+   "page": 4,
+   "line": 5,
+   "kind": "quote",
+   "char_gid": 1275,
+   "before": "ᚳ-ᛞᛈᛡ/ᛈ",
+   "after": "-ᚹᛏᚣᛈᚻ"
+  },
+  {
+   "page": 4,
+   "line": 7,
+   "kind": "quote",
+   "char_gid": 1329,
+   "before": "-ᛟᚹᛇᛈ./",
+   "after": "ᚠᚹᛋ-ᛝᛏ"
+  },
+  {
+   "page": 4,
+   "line": 10,
+   "kind": "quote",
+   "char_gid": 1423,
+   "before": "ᚻᚳ-ᛞᛈᛡᛈ",
+   "after": "-ᛞᛈ-ᚹᛏ"
+  },
+  {
+   "page": 5,
+   "line": 1,
+   "kind": "quote",
+   "char_gid": 1480,
+   "before": "ᛡᛈᛖᛄᛝᛈᚻ",
+   "after": "-ᛝ-ᚹᛇ-"
+  },
+  {
+   "page": 5,
+   "line": 2,
+   "kind": "quote",
+   "char_gid": 1498,
+   "before": "ᛠᚦᛈᛏᛏᛠᛡ",
+   "after": ".ᚠᚹᛋ-ᛝ"
+  },
+  {
+   "page": 5,
+   "line": 2,
+   "kind": "quote",
+   "char_gid": 1499,
+   "before": "ᚦᛈᛏᛏᛠᛡ.",
+   "after": "ᚠᚹᛋ-ᛝᛏ"
+  },
+  {
+   "page": 5,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 1535,
+   "before": "ᛠᚢ-ᚹᛡᛈ-",
+   "after": "/ᛡᛈᛖᛄᛝ"
+  },
+  {
+   "page": 5,
+   "line": 4,
+   "kind": "quote",
+   "char_gid": 1554,
+   "before": "ᛇᚹᛏᛋᛈᛡ.",
+   "after": "ᚪᛞᛠ-ᚹᛡ"
+  },
+  {
+   "page": 5,
+   "line": 6,
+   "kind": "quote",
+   "char_gid": 1592,
+   "before": "/ᚳ-ᛞᛈᛡᛈ",
+   "after": ".ᚣᛠᛟᚦᚢ"
+  },
+  {
+   "page": 5,
+   "line": 8,
+   "kind": "quote",
+   "char_gid": 1647,
+   "before": "ᛟᛏᚪᛈᛡᛈᚻ",
+   "after": "-ᛝ-ᚹᛇ-"
+  },
+  {
+   "page": 5,
+   "line": 9,
+   "kind": "quote",
+   "char_gid": 1665,
+   "before": "ᚹᛟ-ᛉ/ᛈᛁ",
+   "after": ".ᚠᚹᛋ-ᛝ"
+  },
+  {
+   "page": 5,
+   "line": 9,
+   "kind": "quote",
+   "char_gid": 1666,
+   "before": "ᛟ-ᛉ/ᛈᛁ.",
+   "after": "ᚠᚹᛋ-ᛝᛏ"
+  },
+  {
+   "page": 6,
+   "line": 1,
+   "kind": "quote",
+   "char_gid": 1747,
+   "before": "ᚻᚳ-ᛞᛈᛡᛈ",
+   "after": "-ᚹᛏᚣᛈᚻ"
+  },
+  {
+   "page": 6,
+   "line": 4,
+   "kind": "quote",
+   "char_gid": 1818,
+   "before": "ᛈᛖᛄ/ᛝᛈᚻ",
+   "after": "-ᛝ-ᚹᛇ-"
+  },
+  {
+   "page": 6,
+   "line": 6,
+   "kind": "quote",
+   "char_gid": 1867,
+   "before": "ᚳ-ᛉᛠᚻᚳ/",
+   "after": ".ᚠᚹᛋ-ᛝ"
+  },
+  {
+   "page": 6,
+   "line": 6,
+   "kind": "quote",
+   "char_gid": 1868,
+   "before": "-ᛉᛠᚻᚳ/.",
+   "after": "ᚠᚹᛋ-ᛝᛏ"
+  },
+  {
+   "page": 6,
+   "line": 9,
+   "kind": "quote",
+   "char_gid": 1950,
+   "before": "ᚻᚳ-ᛞᛈᛡᛈ",
+   "after": ".ᚠᛈ-ᛇᚹ"
+  },
+  {
+   "page": 6,
+   "line": 10,
+   "kind": "quote",
+   "char_gid": 1979,
+   "before": "ᛝᛋᚹᛋᛈᚻ.",
+   "after": "ᛝ-ᚹᛇ-ᛞ"
+  },
+  {
+   "page": 6,
+   "line": 10,
+   "kind": "quote",
+   "char_gid": 1983,
+   "before": "ᛈᚻ.ᛝ-ᚹᛇ",
+   "after": "-ᛞᛈ-ᛏᛋ"
+  },
+  {
+   "page": 7,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 2096,
+   "before": "ᛡᛈᛖᛄᛝᛈᚻ",
+   "after": "-ᚠᛈᛟ-ᚳ"
+  },
+  {
+   "page": 12,
+   "line": 1,
+   "kind": "quote",
+   "char_gid": 3222,
+   "before": "ᛞ-ᛚᛟ-ᛠ.",
+   "after": "ᛄᛖ-/ᛠ-"
+  },
+  {
+   "page": 12,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 3260,
+   "before": "ᚠᚻᚱᚹᛈᛞᛡ",
+   "after": "-ᚻᚹ-ᛋᚳ"
+  },
+  {
+   "page": 12,
+   "line": 6,
+   "kind": "quote",
+   "char_gid": 3335,
+   "before": "ᚱ-ᚱᚪ/ᛚᛡ",
+   "after": "-ᛁᛒ-ᚠᛋ"
+  },
+  {
+   "page": 12,
+   "line": 7,
+   "kind": "quote",
+   "char_gid": 3366,
+   "before": "ᚳᛟ-ᛒ/ᛠᛇ",
+   "after": ".ᛁ-ᚱᚹᚾ"
+  },
+  {
+   "page": 12,
+   "line": 7,
+   "kind": "quote",
+   "char_gid": 3367,
+   "before": "ᛟ-ᛒ/ᛠᛇ.",
+   "after": "ᛁ-ᚱᚹᚾᛒ"
+  },
+  {
+   "page": 12,
+   "line": 7,
+   "kind": "apostrophe",
+   "char_gid": 3372,
+   "before": "ᛇ.ᛁ-ᚱᚹᚾ",
+   "after": "ᛒ-ᛡᚪᛗᛟ"
+  },
+  {
+   "page": 12,
+   "line": 8,
+   "kind": "quote",
+   "char_gid": 3397,
+   "before": "-ᛚᛏ-ᚻᛒᛡ",
+   "after": "-ᛚᛇᚢᚪᚻ"
+  },
+  {
+   "page": 13,
+   "line": 0,
+   "kind": "quote",
+   "char_gid": 3498,
+   "before": "ᚾᚪ-ᚳᚪᛠᛡ",
+   "after": "-ᛚᛡ-/ᚢ"
+  },
+  {
+   "page": 13,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 3563,
+   "before": "-ᚦᛠ-/ᛉ.",
+   "after": "ᚪᛁᛈ-ᚦᚹ"
+  },
+  {
+   "page": 19,
+   "line": 7,
+   "kind": "apostrophe",
+   "char_gid": 5231,
+   "before": "ᛉᛚᛏ-ᛗᛉᛁ",
+   "after": "ᚹ.ᛄᛋᛟᛗ"
+  },
+  {
+   "page": 21,
+   "line": 9,
+   "kind": "quote",
+   "char_gid": 5929,
+   "before": "ᛄᛗ-ᛇᚾᛇ.",
+   "after": "ᚫᛚᚪᛚᚷᚪ"
+  },
+  {
+   "page": 22,
+   "line": 0,
+   "kind": "quote",
+   "char_gid": 5952,
+   "before": "-ᛋᚳᚢᚳᚩᛡ",
+   "after": "-ᛚᚳᛄ-ᛉ"
+  },
+  {
+   "page": 36,
+   "line": 1,
+   "kind": "apostrophe",
+   "char_gid": 10465,
+   "before": "ᛇᚩᛁᛈ-ᚫᚩ",
+   "after": "ᚣ-ᛡᚣᛗᚷ"
+  },
+  {
+   "page": 37,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 10863,
+   "before": "ᛗᚻᛗᛁᚾᚪᛞ",
+   "after": "-ᛡᛖᚩ-ᚾ"
+  },
+  {
+   "page": 37,
+   "line": 4,
+   "kind": "quote",
+   "char_gid": 10888,
+   "before": "ᛚᛇ-ᛟᛠᛠᚪ",
+   "after": ".ᛇᛉᚣᚪ-"
+  },
+  {
+   "page": 50,
+   "line": 3,
+   "kind": "apostrophe",
+   "char_gid": 14771,
+   "before": "ᚩᚷᚹᛚ.ᛈᛖ",
+   "after": "ᛏ-ᛄᛉᛝᛚ"
+  },
+  {
+   "page": 55,
+   "line": 3,
+   "kind": "quote",
+   "char_gid": 16312,
+   "before": "ᚫ-ᚱᛋᛉᛝ.",
+   "after": "ᛠᛈᛚ-/ᛞ"
+  },
+  {
+   "page": 55,
+   "line": 4,
+   "kind": "quote",
+   "char_gid": 16326,
+   "before": "ᛚᛁᛉᛠᛝᛖᚱ",
+   "after": "-ᚾᛈᛖᚹᛡ"
+  },
+  {
+   "page": 55,
+   "line": 8,
+   "kind": "quote",
+   "char_gid": 16435,
+   "before": "ᚻ-ᛟᛚ/ᚾᛏ",
+   "after": "-ᚠᛞᚱᛠᚷ"
+  },
+  {
+   "page": 55,
+   "line": 10,
+   "kind": "quote",
+   "char_gid": 16509,
+   "before": "ᚾᛞ-ᛒᛏᛠᛡ",
+   "after": ".ᛈᛡ/%ᛠ"
+  },
+  {
+   "page": 56,
+   "line": 9,
+   "kind": "apostrophe",
+   "char_gid": 16791,
+   "before": "ᚣᛁᛝ-ᛉᛚᛄ",
+   "after": "ᚳ-ᛖᚣᚢᛝ"
+  },
+  {
+   "page": 57,
+   "line": 2,
+   "kind": "quote",
+   "char_gid": 16945,
+   "before": "ᛗᛏᛞᚠᛈᛁ.",
+   "after": "ᚠᚳᚦ/ᛗᛄ"
+  },
+  {
+   "page": 57,
+   "line": 5,
+   "kind": "quote",
+   "char_gid": 17028,
+   "before": "ᚾᚣ-ᚾᚠᛁᛝ",
+   "after": ".ᛏ/ᚻᚹᚫ"
+  },
+  {
+   "page": 57,
+   "line": 5,
+   "kind": "quote",
+   "char_gid": 17029,
+   "before": "ᚣ-ᚾᚠᛁᛝ.",
+   "after": "ᛏ/ᚻᚹᚫ-"
+  },
+  {
+   "page": 58,
+   "line": 0,
+   "kind": "quote",
+   "char_gid": 17230,
+   "before": "ᛡ-ᚷᛚᚣᚹᛟ",
+   "after": "-/ᚠᚢ-ᛉ"
+  },
+  {
+   "page": 68,
+   "line": 2,
+   "kind": "quote",
+   "char_gid": 20651,
+   "before": "ᛡᛚᚢ-ᛄᛟ.",
+   "after": "ᛠᛉᚣᛇᚱ-"
+  },
+  {
+   "page": 68,
+   "line": 5,
+   "kind": "quote",
+   "char_gid": 20737,
+   "before": "ᚩᚫᛄ-ᛇᚢᛒ",
+   "after": "-ᛗᛏ-ᛞᛗ"
+  }
+ ],
+ "quote_spans": [
+  {
+   "part": "LP1",
+   "open_page": 4,
+   "close_page": 4,
+   "runes": 29,
+   "words": 8,
+   "text": "ᚪᛞᛠ-ᚹᛡᛈ-ᚳᛠᚢ-ᚪᛞᛠ-ᚪᛝᛏᛞᛈᛏ-ᛋᛠ-ᛏᛋᚢᚻᚳ-ᛞᛈᛡᛈ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 4,
+   "close_page": 4,
+   "runes": 71,
+   "words": 21,
+   "text": "ᚠᚹᛋ-ᛝᛏ-ᛟᛠᛋ-ᚪᛞᛠ-ᚳᛠᚢ-ᚹᛡᛈ-ᚠᚹᛋ-ᛝᛏ-ᛠᛟᛄᚳ-ᚪᛞᚹᛋ-ᚳᛠᚢ-ᚹᛡᛈ-ᚣᚹᛄᛄᛈᚻ.ᚪᛞᛠ-ᚹᛡᛈ-ᚳᛠᚢ-ᚪᛞᛠ-ᚪᛝᛏᛞᛈᛏ-ᛋᛠ-ᛏᛋᚢᚻᚳ-ᛞᛈᛡᛈ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 5,
+   "close_page": 5,
+   "runes": 13,
+   "words": 4,
+   "text": "-ᛝ-ᚹᛇ-ᚹ-ᛖᛡᛠᚦᛈᛏᛏᛠᛡ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 5,
+   "close_page": 5,
+   "runes": 26,
+   "words": 9,
+   "text": "ᚠᚹᛋ-ᛝᛏ-ᚪᛞᚹᛋ-ᚳᛠᚢ-ᚻᛠ-ᛟᛠᛋ-ᚪᛞᛠ-ᚳᛠᚢ-ᚹᛡᛈ-"
+  },
+  {
+   "part": "LP1",
+   "open_page": 5,
+   "close_page": 5,
+   "runes": 29,
+   "words": 8,
+   "text": "ᚪᛞᛠ-ᚹᛡᛈ-ᚳᛠᚢ-ᚪᛞᛠ-ᚪᛝᛏᛞᛈᛏ-ᛋᛠ-ᛏᛋᚢᚻᚳ-ᛞᛈᛡᛈ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 5,
+   "close_page": 5,
+   "runes": 12,
+   "words": 5,
+   "text": "-ᛝ-ᚹᛇ-ᚹ-ᛞᚢᛇᚹᛟ-ᛉᛈᛁ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 5,
+   "close_page": 6,
+   "runes": 61,
+   "words": 17,
+   "text": "ᚠᚹᛋ-ᛝᛏ-ᛠᛟᛄᚳ-ᚳᛠᚢᛡ-ᛏᛖᛈᚣᛝᛈᛏ-ᛟᛠᛋ-ᚪᛞᛠ-ᚳᛠᚢ-ᚹᛡᛈ.ᚪᛞᛠ-ᚹᛡᛈ-ᚳᛠᚢ-ᚪᛞᛠ-ᚪᛝᛏᛞᛈᛏ-ᛋᛠ-ᛏᛋᚢᚻᚳ-ᛞᛈᛡᛈ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 6,
+   "close_page": 6,
+   "runes": 39,
+   "words": 8,
+   "text": "-ᛝ-ᚹᛇ-ᚹ-ᚣᛠᛟᛏᚣᚱᚢᛏᛟᛈᛏᛏ-ᛝᛟᛞᚹᛉᛝᛋᛁ-ᚹᛟ-ᚹᛡᛉᛝᛋᛡᚹᛡᚳ-ᛉᛠᚻᚳ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 6,
+   "close_page": 6,
+   "runes": 62,
+   "words": 18,
+   "text": "ᚠᚹᛋ-ᛝᛏ-ᛇᛈᛡᛈᛄᚳ-ᚪᛞᚹᛋ-ᚳᛠᚢ-ᚹᛡᛈ-ᛟᛠᛋ-ᚪᛞᛠ-ᚳᛠᚢ-ᚹᛡᛈ.ᚪᛞᛠ-ᚹᛡᛈ-ᚳᛠᚢ-ᚪᛞᛠ-ᚪᛝᛏᛞᛈᛏ-ᛋᛠ-ᛏᛋᚢᚻᚳ-ᛞᛈᛡᛈ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 6,
+   "close_page": 6,
+   "runes": 3,
+   "words": 2,
+   "text": "ᛝ-ᚹᛇ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 7,
+   "close_page": 12,
+   "runes": 856,
+   "words": 206,
+   "text": "-ᚠᛈᛟ-ᚳᛠᚢ-ᚹᛡᛈ-ᚪᛈᛄᚣᛠᛇᛈ-ᛋᛠ-ᚣᛠᛇᛈ-ᛏᛋᚢᚻᚳ.ᚹᛟ-ᛝᛟᛏᛋᛡᚢᚣᛋᚱᛟ.ᚻᛠ-ᚦᛠᚢᛡ-ᚢᛟᛡᚩᛏᛠᛟᚹᛉᛄᛈ-ᚠᛁᛏ-ᚩᚣᛞ-ᚻᚹᚳ.ᚦᛖ-ᛚᚩᛋᛋ-ᚩᚠ-ᛞᛁᚢᛁᚾᛁᛏᚣ.ᚦᛖ-ᚳᛁᚱᚳᚢᛗᚠᛖᚱᛖᚾᚳᛖ-ᛈᚱᚪᚳᛏᛁᚳᛖᛋ-ᚦᚱᛖᛖ-ᛒᛖᚻᚪᚢᛡᚱᛋ-ᚹᚻᛁᚳᚻ-ᚳᚪᚢᛋᛖ-ᚦᛖ-ᛚᚩᛋᛋ-ᚩᚠ-ᛞᛁᚢᛁᚾᛁᛏᚣ.ᚳᚩᚾᛋᚢᛗᛈᛏᛡᚾ.ᚹᛖ-ᚳᚩᚾᛋᚢᛗᛖ-ᛏᚩᚩ-ᛗᚢᚳᚻ-ᛒᛖᚳᚪᚢᛋᛖ-ᚹᛖ-ᛒᛖᛚᛖᛁᚢᛖ-ᚦᛖ-ᚠᚩᛚᛚᚩᚹᛝ-ᛏᚹᚩ-ᛖᚱᚱᚩᚱᛋ-ᚹᛁᚦᛁᚾ-ᚦᛖ-ᛞᛖᚳᛖᛈᛏᛡᚾ.-ᚹᛖ-ᛞᚩ-ᚾᚩᛏ-ᚻᚪᚢᛖ-ᛖᚾᚩᚢᚷᚻ-ᚩᚱ-ᚦᛖᚱᛖ-ᛁᛋ-ᚾᚩᛏ-ᛖᚾᚩᚢᚷᚻ.-ᚹᛖ-ᚻᚪᚢᛖ-ᚹᚻᚪᛏ-ᚹᛖ-ᚻᚪᚢᛖ-ᚾᚩᚹ-ᛒᚣ-ᛚᚢᚳᚳ-ᚪᚾᛞ-ᚹᛖ-ᚹᛁᛚᛚ-ᚾᚩᛏ-ᛒᛖ-ᛋᛏᚱᚩᛝ-ᛖᚾᚩᚢᚷᚻ-ᛚᚪᛏᛖᚱ-ᛏᚩ-ᚩᛒᛏᚪᛁᚾ-ᚹᚻᚪᛏ-ᚹᛖ-ᚾᛖᛖᛞ.ᛗᚩᛋᛏ-ᚦᛝᛋ-ᚪᚱᛖ-ᚾᚩᛏ-ᚹᚩᚱᚦ-ᚳᚩᚾᛋᚢᛗᛝ.ᛈᚱᛖᛋᛖᚱᚢᚪᛏᛡᚾ.ᚹᛖ-ᛈᚱᛖᛋᛖᚱᚢᛖ-ᚦᛝᛋ-ᛒᛖᚳᚪᚢᛋᛖ-ᚹᛖ-ᛒᛖᛚᛁᛖᚢᛖ-ᚹᛖ-ᚪᚱᛖ-ᚹᛠᚳ.ᛁᚠ-ᚹᛖ-ᛚᚩᛋᛖ-ᚦᛖᛗ-ᚹᛖ-ᚹᛁᛚᛚ-ᚾᚩᛏ-ᛒᛖ-ᛋᛏᚱᚩᛝ-ᛖᚾᚩᚢᚷᚻ-ᛏᚩ-ᚷᚪᛁᚾ-ᚦᛖᛗ-ᚪᚷᚪᛁᚾ.ᚦᛁᛋ-ᛁᛋ-ᚦᛖ-ᛞᛖᚳᛖᛈᛏᛡᚾ.ᛗᚩᛋᛏ-ᚦᛝᛋ-ᚪᚱᛖ-ᚾᚩᛏ-ᚹᚩᚱᚦ-ᛈᚱᛖᛋᛖᚱᚢᛝ.ᚪᛞᚻᛖᚱᛖᚾᚳᛖ.ᚹᛖ-ᚠᚩᛚᛚᚩᚹ-ᛞᚩᚷᛗᚪ-ᛋᚩ-ᚦᚪᛏ-ᚹᛖ-ᚳᚪᚾ-ᛒᛖᛚᚩᛝ-ᚪᚾᛞ-ᛒᛖ-ᚱᛁᚷᚻᛏ-ᚩᚱ-ᚹᛖ-ᚠᚩᛚᛚᚩᚹ-ᚱᛠᛋᚩᚾ-ᛋᚩ-ᚹᛖ-ᚳᚪᚾ-ᛒᛖᛚᚩᛝ-ᚪᚾᛞ-ᛒᛖ-ᚱᛁᚷᚻᛏ.ᚦᛖᚱᛖ-ᛁᛋ-ᚾᚩᚦᛝ-ᛏᚩ-ᛒᛖ-ᚱᛁᚷᚻᛏ-ᚪᛒᚩᚢᛏ-ᛏᚩ-ᛒᛖᛚᚩᛝ-ᛁᛋ-ᛞᛠᚦ.ᛁᛏ-ᛁᛋ-ᚦᛖ-ᛒᛖᚻᚪᚢᛡᚱᛋ-ᚩᚠ-ᚳᚩᚾᛋᚢᛗᛈᛏᛡᚾ-ᛈᚱᛖᛋᛖᚱᚢᚪᛏᛡᚾ-ᚪᚾᛞ-ᚪᛞᚻᛖᚱᛖᚾᚳᛖ-ᚦᚪᛏ-ᚻᚪᚢᛖ-ᚢᛋ-ᛚᚩᛋᛖ-ᚩᚢᚱ-ᛈᚱᛁᛗᚪᛚᛁᛏᚣ-ᚪᚾᛞ-ᚦᚢᛋ-ᚩᚢᚱ-ᛞᛁᚢᛁᚾᛁᛏᚣ.ᛋᚩᛗᛖ-ᚹᛁᛋᛞᚩᛗ.ᚪᛗᚪᛋᛋ-ᚷᚱᛠᛏ-ᚹᛠᛚᚦ.ᚾᛖᚢᛖᚱ-ᛒᛖᚳᚩᛗᛖ-ᚪᛏᛏᚪᚳᚻᛖᛞ-ᛏᚩ-ᚹᚻᚪᛏ-ᚣᚩᚢ-ᚩᚹᚾ.ᛒᛖ-ᛈᚱᛖᛈᚪᚱᛖᛞ-ᛏᚩ-ᛞᛖᛋᛏᚱᚩᚣ-ᚪᛚᛚ-ᚦᚪᛏ-ᚣᚩᚢ-ᚩᚹᚾ.ᚪᚾ-ᛁᚾᛋᛏᚱᚢᚳᛏᛡᚾ.ᛈᚱᚩᚷᚱᚪᛗ-ᚣᚩᚢᚱ-ᛗᛁᚾᛞ.ᛈᚱᚩᚷᚱᚪᛗ-ᚱᛠᛚᛁᛏᚣ.ᚪ-ᛋᚹᚪᛁ.ᛈᚢᛟᚫ-ᛈ-ᚠᛖᚱᛋᛈᛈ-ᚦᛗ-ᚾᚪᚱᛚᚹᛈ-ᛖᚩᛈᚢᛠᛁᛁᚻᛞ-ᛚᛟ-ᛠ."
+  },
+  {
+   "part": "LP1",
+   "open_page": 12,
+   "close_page": 12,
+   "runes": 57,
+   "words": 15,
+   "text": "-ᚻᚹ-ᛋᚳᛉᛞ.ᚻᛡᛖᛡ-ᛠᚱᛉᛖᛇ-ᛒᚹ-ᛠ-ᛋᛒᛚᛞᚹᛈᚳ-ᚫᚩ-ᚹᛉᛞᚪᚪᛄᛠ-ᚹᚣᛠᚳ-ᛄᚪᚳ-ᛗᚾᛈᛏ-ᚩᚻ-ᛗᛈᛗᚳᛡᚱ-ᚱᚪᛚᛡ"
+  },
+  {
+   "part": "LP1",
+   "open_page": 12,
+   "close_page": 12,
+   "runes": 0,
+   "words": 0,
+   "text": "."
+  },
+  {
+   "part": "LP1",
+   "open_page": 12,
+   "close_page": 13,
+   "runes": 78,
+   "words": 19,
+   "text": "-ᛚᛇᚢᚪᚻᚣ-ᚷᛖ-ᛏᚷᚢᛇᛟᛡᚫ-ᚪᛡᛞ-ᛖᛟ-ᚱᚫᚠᛋᚹᛡ-ᚣᛗᛋ-ᚣᚪᛗᛡ-ᛏᚱ-ᚷᛖᚾᚪ-ᛚᛡ-ᛗᛈᛋᚣᛟᚱ.ᚩᚻ-ᛗᛈᛗᚳᛡᚱ-ᚱᛏᛈᛒᛈᛗᛈ-ᚦᚹ-ᛗᚳᛁᛞᚹᚾᚣ-ᛠᚾᚪ-ᚳᚪᛠᛡ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 21,
+   "close_page": 22,
+   "runes": 18,
+   "words": 4,
+   "text": "ᚫᛚᚪᛚᚷᚪ-ᛋᚻᛝ-ᛚᚦᛒ-ᛋᚳᚢᚳᚩᛡ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 37,
+   "close_page": 37,
+   "runes": 19,
+   "words": 5,
+   "text": "-ᛡᛖᚩ-ᚾᚹᛡ-ᚢᛄᚦᛠ-ᛚᚳᚷᛚᛇ-ᛟᛠᛠᚪ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 55,
+   "close_page": 55,
+   "runes": 12,
+   "words": 2,
+   "text": "ᛠᛈᛚ-ᛞᚩᛚᛁᛉᛠᛝᛖᚱ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 55,
+   "close_page": 55,
+   "runes": 58,
+   "words": 14,
+   "text": "-ᚠᛞᚱᛠᚷ-ᛈᚩᛇᚩᛗᛠᛒ-ᛄᛡ-ᛋᛗᚠ-ᛏᚠᚫᚩ-ᛟᚳᛚᛞᛡᛚ-ᚩᚳᛝᚢ-ᛈᚹᛏ-ᚷᚳᛋ-ᚢᛟᚷᚦ-ᚠᛉᚠᛏ-ᚳᛋᛉᛟ-ᚷᚠᛉᚾᛞ-ᛒᛏᛠᛡ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 57,
+   "close_page": 57,
+   "runes": 68,
+   "words": 13,
+   "text": "ᚠᚳᚦᛗᛄᚹᚱᚪᛚ-ᚩᛝᚱᚢᛈᚱᛟᛡ-ᚳᛉᚱ-ᛇᛏᚦᚾ-ᚱᛇᚫᛞᛟᚻ-ᛒᚾᚣ-ᚠᛡᚪᛡᛖᚫᛞᛄᚢᛖ-ᚦᚱ-ᚩᛇᚱᛡ-ᚣᛁᛉᛇᚻᚩᛠ-ᚫᚻᛡᛝᛠᚦ-ᚾᚣ-ᚾᚠᛁᛝ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 57,
+   "close_page": 58,
+   "runes": 160,
+   "words": 34,
+   "text": "ᛏᚻᚹᚫ-ᛒᛇ-ᛡᚻᛉᛒ-ᛞᛝᚱᛄᚦᚻ-ᚪᚷᚣᛁᚠᚷ-ᛁᛏᛞᛠᛒᚠᚩᛈ-ᛇᛡᛟᚹᚱᚾᚩᛏ-ᛋᚹᚢ.ᛖᛡᛖᛡᚦ-ᛉᚪᚷᛈᚾ-ᛋᚱᚠᛞᛝᚻᛖᛄᛞ-ᛄᛡ-ᚱᚹ-ᚷᛝᚪᛒ-ᛄᛈᛄ-ᛏᚠᛉ-ᚪᛄ-ᛁᚠᛉᚢᚩᚣᚻᚦ-ᚻᚾᛁᛒ-ᛡᛟᛡᛋᛈᚣᛉ-ᛠᚢᛠᛚ-ᚠᛝᛗᚻ-ᚦᛒᚩ-ᛗᛚ-ᚩᛠᛋᚦᛠ-ᛇᛋᛉ-ᚠᛗᛒ-ᚫᛋᛇᚾᛡᚾ-ᚢᚫᚹ-ᛞᛠᚢᚾᛝᚠᚾᛖᚫᚻᛄ-ᛁᛖᛏᛡ-ᚷᛁᚩᚾ-ᚳᚢᚫᛗᛈᛋᚪᛡ-ᚷᛚᚣᚹᛟ"
+  },
+  {
+   "part": "LP2",
+   "open_page": 68,
+   "close_page": 68,
+   "runes": 70,
+   "words": 14,
+   "text": "ᛠᛉᚣᛇᚱ-ᚩᛈᛋᚳᚫᛗᛇ-ᚾᛄ-ᛖᚠᛋ-ᛖᚠᚪᛝ-ᚢᛝᛄᛇᚷᚠᛝᚱᛁᚦ-ᛄᚢᚫ-ᚣᛋᚠᛖᚢᛋᚫᚣᛠ-ᛁᛏᛟᚱᛏᛟᚩ-ᚷᚾᚻ-ᛞᛗᚩᚳᛞᛖᛏ-ᚹᛉᛞᛚ-ᚩᚫᛄ-ᛇᚢᛒ"
+  }
+ ],
+ "note": "char_gid = transcription character after which the mark sits. p19 and p36 apostrophes corrected by eye (alignment lost sync at the tick). LP1 quote pairing is incomplete; LP2 pairing checked by eye."
+}

@@ -1,0 +1,122 @@
+# Cicada 3301 / Liber Primus Research Handoff — Checkpoint v7
+
+**Checkpoint date:** 2026-09-24
+**Supersedes:** v6 (2026-09-11) and the v7 addendum (Parts A–N). This file stands alone.
+**Status:** no unsolved LP2 page has been decrypted. The v6 numeric/PDD153 layer failed every controlled test. One authored plaintext habit is confirmed (prime clause sums in the solved aphoristic texts). Several long-parked external lanes are now closed.
+
+---
+
+## 1. Research doctrine (updated)
+
+Kept from v6:
+1. Fix what counts as the object (page, section, word) before doing any arithmetic.
+2. Freeze the method before looking at the output. Never adjust a failed test until it passes.
+3. Keep evidence levels separate: PROVEN / CONTROLLED / EXPLORATORY / QUARANTINED / CLOSED.
+
+New and binding in v7:
+4. **The shuffle gate.** A numeric or structural claim is recorded only if the *same search* scores higher on the real book than on at least 99% of shuffled or synthetic books (P < 0.01). Use `pdd_gate.py` (page-level) or an equivalent matched null.
+5. **Write the test down before running it.** Record hypothesis, statistic, null and α in a PREREG file first (see `PREREG_authored_sums.md`).
+6. **For key or heading claims, the null is the whole keyspace under the same operator,** not the count of keys that produce one chosen word.
+7. **The hypothesis "everything is correlated" is tested by excess, not by pointers.** An authored multi-layer design leaves more structure in the real order than in shuffles; if there is no excess, there is no evidence.
+
+---
+
+## 2. Corpus and tools
+
+- **Transcription:** rtkd/iddqd master (LP2 page k = master page 15+k). It is byte-consistent with the bundle's `PAGES.json` / `krisyotam_runes.txt` for all 58 rune counts and GP totals.
+- **Research bundle:** `cicada_pdd153_bundle_2026-09-24.zip` (`core.py` rebuilds PDD153 and passes its own assertions).
+
+Deliverables from this checkpoint:
+
+| File | Purpose |
+|---|---|
+| `pdd_gate.py` + `lp2_pages.json` | page-level shuffle gate (self-address and named-state families) |
+| `solved_plaintext_runes.json` | rune-level plaintext of every solved page (LP1 0–14, LP2 p56, p57) |
+| `sums2.py`, `oracle.py` | prime-clause statistics and the language-free key oracle |
+| `PREREG_authored_sums.md` | pre-registration log (T1–T9) |
+| `cicada_handoff_v7_addendum_2026-09-24.md` | full numbers for every test summarised here |
+
+External reference: Dukotah/cicada3301 (commit 396001a, 2026-08-31). It has 26 pre-registered rounds, about 10^10 decodes, and its verdict is "OTP-class". Consult its `ELIMINATION-LEDGER.md` and `LEDGER.json` before running anything on the ciphertext stream.
+
+---
+
+## 3. Status of every v6 claim
+
+| v6 section | Claim | v7 status | Why |
+|---|---|---|---|
+| §3 | PDD153 object, route 66→80, 7-cycle, fixed point 29 | **CLOSED (chance)** | PDTH yields 3 English words; 6.2% of all 24,389 keys do as well (rank 310). The graph shape is typical of every key (cycle, tail and fixed-point percentiles 0.24–0.86). |
+| §4 | IACS → WRONG | **EXPLORATORY, weak** | p ≈ 0.013 for one key, ≈ 0.16 across 13 headings; offset 15 chosen afterwards. PDTH on its own p3 body yields no words, so the "twin" parallel does not hold. |
+| §5 | Five-dot clause fold, LEFT pair, bookend 1021 | **UNSUPPORTED** | Same handler family as C/J below, which is at chance. Only post-hoc controls existed. |
+| §5.x / FINDINGS §3 | Five-dot artwork reflections (7→23 top-bottom, 7→56 left-right) | **PROVEN (image fact)** | Measured geometry. Its meaning is still unknown. |
+| §6 | p40 / 39\|40 / border self-addresses | **CLOSED (chance)** | Appear among the 71–110 hits that any page order produces. |
+| §7 | p53 red partition fingerprints | **UNSUPPORTED** | Handler family at chance. The red count (51) is still correct as a *measurement*. |
+| §8 | p15 grid: grey 3299, READ ROAD, LEFT\|40 | **UNSUPPORTED** | Grey cell = F0 is a fact; the handler readings are at chance. |
+| §9 | 26\|27, 52\|53 seams, Möbius endpoints, sentence self-addresses | **CLOSED (chance)** | Real 71 vs shuffled 79.6 ± 10.3. |
+| §10.2 | 27×27 Cross plaintext | **NOT VALIDATED** | Unchanged: the path rules are chosen after seeing the output. |
+| §10.3 | p56/57 3301 → 1033 window | **PROVEN, authored** | Reproduced from rune-level plaintext; still the one isolated signature (T7/T8 found no general 3301/1033/761 habit). |
+| §10.5 | Wulfic p18/p19 keys | **CLOSED (overfit)** | Readable only inside the first key cycle; ignores word dividers. |
+| §12 | Border circles 01101 / 11111 | **PROVEN (image fact)** | Invariant across p40–55; no page-varying message. |
+
+Handler calibration (page level, shuffle gate):
+
+| Family | Real | Shuffled |
+|---|---|---|
+| self-address | 110 | 118 ± 11 |
+| named-state landing | 1218 | 1250 ± 26 |
+| orbit with P/M/T steps | 3208 | 3228 ± 32 |
+| self-address with steps | 294 | 327 ± 18 |
+
+The real book is never above the shuffles.
+
+---
+
+## 4. Confirmed authored habit (the one positive result)
+
+**Prime clause sums in the solved plaintext** (pre-registered T1, 2000 shuffles, p < 0.0005):
+
+| Text | Prime clause sums |
+|---|---|
+| All solved | 45/100 (null 0.143) |
+| Warning, welcome, wisdom and instruction pages (0, 1, 2, 3, 7, 11, 14, 56, 57) | **37/55 = 0.67** (A WARNING 9/9, SOME WISDOM 4/4) |
+| Koans (4, 5, 6, 12, 13) | 4/29 = 0.14 (chance level) |
+| Loss of Divinity (8, 9, 10) | 4/16 = 0.25 |
+
+- **How:** word and phrasing choices. Orthography is fully consistent: ᛝ = ING in all 31 sites, no split digraphs, every plaintext F left literal on Vigenère pages. There is no spelling freedom. (The v7 "I+ᛝ prime-tuning" idea was a parity artifact and is retracted.)
+- **Not found:** word-sum or section-sum prime excess (T2, T3, T6 null); word- or clause-aligned 3301/1033/761 windows (T7/T8 null). T4 (all 3301 windows) is 57 vs 39 ± 6, p = 0.011, just short of the corrected α.
+- **Prior community work:** prime sentence sums were annotated before (scream314, the "A Warning" thread). What is new here is the controlled effect size and the genre split.
+
+**The oracle this gives.** The unsolved pages 0–54 have 211 clauses. A wrong key gives about 13.5% prime clauses. A candidate key scoring **≥ 55/211** is a 1e-6 event. It needs no language model, so it covers Old English, Latin or deliberately misspelled runes. **Caveat:** the unsolved clauses are long (median 47 runes vs 22 aphoristic and 32 narrative), so expect koan-like text and low oracle power (about 0.4 at a 25% true rate).
+
+---
+
+## 5. Closed lanes added in v7
+
+- **Anti-repeat (doublet) filter:** lag-1 only; operates across word and clause punctuation; survivors are i.i.d. and uniform by word position. Fully covered by Dukotah; do not reopen.
+- **Human-made pad (Dukotah D-01, never run before):** windowed dispersion, drift, conditional transitions, short-lag avoidance and ±1 steps all look machine-like (min-p across scales corrected to 0.27). Weak residual: per-page under-dispersion z ≈ −1.8. Retest only on the extended ~75-page community corpus.
+- **Word-length skeleton self-repeats:** none inside LP2 (max exact run 7 vs null 6–10). None against the solved text (14/20 best window, P = 0.08).
+- **OutGuess (STEGO-VERDICT experiments #1 and #2):**
+  - Every LP2 image decodes the same header because of the shared white margin. A synthetic control page reproduces the 1417-byte prefix exactly.
+  - 920 Cicada passphrases × 58 images (53,360 extractions, with a positive control) gave 0 flags.
+  - Closed.
+- **ING spelling by section:** 0/31 I+ᛝ across 11 solved pages, all cipher types and all genres. Not testable in the unsolved pages (a word-length classifier scores 50.0%).
+- **Clause-parity test (T9):** uninformative. Plaintext and cipher F noise erase the parity signal at these clause lengths.
+
+---
+
+## 6. What remains open (ranked)
+
+1. **Candidate-key adjudication:** any key hypothesis (yours, community or seeded-PRNG) → decrypt full pages → score with an English scorer **and** the prime-clause oracle. This is cheap and decisive.
+2. **Dukotah's finite derived-key tail** (Py2.7-MT seeds, seeded generators, parked at about 0.5%): compute-bound, not insight-bound. The prime-clause oracle is a natural second adjudicator there. (Contact with Dukotah is deferred by choice.)
+3. **Artwork operations:** the two measured reflection axes on the five-dot pages are real authored geometry. Any use of them must be one pre-written operation tested once, with a success criterion stated in advance.
+4. **Extended corpus retest** of the per-page under-dispersion (D-01 residual).
+5. **External material:** a new signed message, a surviving onion page, or the AN-END page. This is the only path that does not depend on compute.
+
+Do **not** reopen: the PDD153 handler, pointer and mirror arithmetic; page-count self-addresses; IACS key variants; doublet forensics; OutGuess; ING orthography; word-length repeats.
+
+---
+
+## 7. Current assessment
+
+The authors were skilled and deliberate. The solved pages show engineered prime sentence sums, a 3301 → 1033 signature, prime and totient keys, and precise mirrored artwork. But every controlled test on the unsolved material says the same thing: the ciphertext is a machine-grade keystream with a soft no-repeat filter, and none of the page, layout or number relations beats a shuffled book. Whatever authored structure LP2 contains sits in the plaintext under the keystream. It becomes visible only with the right key.
+
+No unsolved LP2 page is marked solved at this checkpoint.

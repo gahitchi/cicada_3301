@@ -1,0 +1,578 @@
+== IamYoddha__liber-primus/original/transcripts/full.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== ItIsCuthNotCup__Cicada-3301/data/pages.json: runes=15938 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   insert   canon[13041:13041] p57+0 '' -> 'ᚠ'
+== ItIsCuthNotCup__Cicada-3301/data/raw/liber-primus__transcription--rtkd-master.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== LiberPrimus__GematriaTranslator/js/pattern_finder.js: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== LiberPrimus__GematriaTranslator/js/primus.js: runes=95655 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   matched_to_LP1_solved=1792 (of lp1 1796)
+== LiberPrimus__GematriaTranslator/liberprimus.json: runes=95598 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   matched_to_LP1_solved=1792 (of lp1 1796)
+== LiberPrimus__LiberPrimus.github.io/gematria-translator/js/primus.js: runes=95655 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   matched_to_LP1_solved=1792 (of lp1 1796)
+== Pv3__Cicada3301/RSm.py: runes=37134 matched_to_LP2=13125 odd_chars= edit_blocks=13
+   matched_to_LP1_solved=397 (of lp1 1796)
+== Taiiwo__cicada/cicada/liber_primus.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== Wulfic__Cicada3301-Liber_Primus/data/key_search_corpus.txt: runes=15938 matched_to_LP2=13134 odd_chars= edit_blocks=4
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== Wulfic__Cicada3301-Liber_Primus/data/runes_full.txt: runes=13136 matched_to_LP2=13136 odd_chars= edit_blocks=0
+== Wulfic__Cicada3301-Liber_Primus/pages/page_57/runes.txt: runes=3008 matched_to_LP2=3008 odd_chars= edit_blocks=0
+== Wulfic__Cicada3301-Liber_Primus/reference/RuneSolver.py: runes=20315 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   insert   canon[0:0] p0+0 '' -> 'ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠᚪᛗᛝᛞᛡᚦᛉᛁᛗᛡ'
+   insert   canon[13136:13136] p57+95 '' -> 'ᛏᛈᚹᛇᛋᚹᛒᛇᚦᚾᚻᚷᛄᚱᛡᛞᛡᚦᚪᛁᛇᚫᛉᛚᛇᛠᛡᚪᛄᚻᚱᚦᛈᛞᛄᛝᚩᚷᚠᛇ'
+== Wulfic__Cicada3301-Liber_Primus/reference/liber_primus_transcript.md: runes=15938 matched_to_LP2=13134 odd_chars= edit_blocks=4
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== Wulfic__Cicada3301-Liber_Primus/reference/mortlach_gematria.txt: runes=13136 matched_to_LP2=13136 odd_chars= edit_blocks=0
+== aautcsh__idkfa/assets/liber-primus-crc-chapters.txt: runes=15843 matched_to_LP2=13132 odd_chars= edit_blocks=5
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   delete   canon[7964:7965] p33+4 'ᚠ' -> ''
+   delete   canon[13012:13013] p56+56 'ᚠ' -> ''
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== aautcsh__idkfa/assets/liber-primus-crc-pages.txt: runes=15857 matched_to_LP2=13134 odd_chars= edit_blocks=3
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== aautcsh__idkfa/assets/liber-primus-crc-words.txt: runes=15843 matched_to_LP2=13132 odd_chars= edit_blocks=5
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   delete   canon[7964:7965] p33+4 'ᚠ' -> ''
+   delete   canon[13012:13013] p56+56 'ᚠ' -> ''
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== aautcsh__idkfa/assets/liber-primus-translation.txt: runes=15938 matched_to_LP2=13134 odd_chars= edit_blocks=4
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== aautcsh__idkfa/assets/liber-primus-word-guesses.txt: runes=15858 matched_to_LP2=13134 odd_chars= edit_blocks=3
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== aautcsh__idkfa/data/liber: runes=15843 matched_to_LP2=13132 odd_chars= edit_blocks=5
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   delete   canon[7964:7965] p33+4 'ᚠ' -> ''
+   delete   canon[13012:13013] p56+56 'ᚠ' -> ''
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== ale64bit__cicada3301/data/data.go: runes=17613 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   insert   canon[9640:9640] p40+0 '' -> 'ᛞᛇᛉᚳᚠᛁᚪᚹᚻᚷᛇᛟᚠᛏᛖᛟᛠᚪᛡᛋᚷᚣᛠᚾᚦᚫᚱᚩᛡᛗᚹᛉᛗᚣᛞᛒᛏᚱᚢᛄ'
+== cicada-solvers__CICADA2K16-solving-tool/RuneSolver.py: runes=20315 matched_to_LP2=13136 odd_chars= edit_blocks=2
+   insert   canon[0:0] p0+0 '' -> 'ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠᚪᛗᛝᛞᛡᚦᛉᛁᛗᛡ'
+   insert   canon[13136:13136] p57+95 '' -> 'ᛏᛈᚹᛇᛋᚹᛒᛇᚦᚾᚻᚷᛄᚱᛡᛞᛡᚦᚪᛁᛇᚫᛉᛚᛇᛠᛡᚪᛄᚻᚱᚦᛈᛞᛄᛝᚩᚷᚠᛇ'
+== cicada-solvers__LPDecrypter/lpdecrypter/liberprimus/lp_section_data.py: runes=26881 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   matched_to_LP1_solved=385 (of lp1 1796)
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cicada-solvers__Rain-3301/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Primus'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '57.txt'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cicada-solvers__Rain-3301/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Primus'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '74.txt'
+== cicada-solvers__aldegonde/data/liber-primus__transcription--master.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__aldegonde/data/page0-56.txt: runes=12956 matched_to_LP2=12956 odd_chars= edit_blocks=0
+== cicada-solvers__aldegonde/data/page0-58.txt: runes=13136 matched_to_LP2=13136 odd_chars= edit_blocks=0
+== cicada-solvers__aldegonde/experiments/repeat_attack_results_20251229_021220.txt: runes=13246 matched_to_LP2=522 odd_chars= edit_blocks=333
+   matched_to_LP1_solved=183 (of lp1 1796)
+== cicada-solvers__aldegonde/lp_section_data.py: runes=26881 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   matched_to_LP1_solved=385 (of lp1 1796)
+== cicada-solvers__aldegonde/src/aldegonde/data/ngrams/runeglish/trigrams.txt: runes=70752 matched_to_LP2=692 odd_chars= edit_blocks=444
+   matched_to_LP1_solved=70 (of lp1 1796)
+== cicada-solvers__aldegonde/src/lp_section_data.py: runes=26881 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   matched_to_LP1_solved=385 (of lp1 1796)
+== cicada-solvers__cicada-library/cicada/liber_primus.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__cmbsolverwp/cmbsolver-lpviewer/files/text/sections/40-53.txt: runes=3008 matched_to_LP2=3008 odd_chars= edit_blocks=0
+== cicada-solvers__cmbsolverwp/cmbsolver-runecalc/files/text/40-53.txt: runes=3008 matched_to_LP2=3008 odd_chars= edit_blocks=0
+== cicada-solvers__csrkd/cipher_key.txt: runes=96798 matched_to_LP2=331 odd_chars= edit_blocks=186
+   matched_to_LP1_solved=367 (of lp1 1796)
+== cicada-solvers__csrkd/cipher_text.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__documenting-cicada3301-scream314/liber_primus.md: runes=15938 matched_to_LP2=13134 odd_chars= edit_blocks=4
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== cicada-solvers__documenting-cicada3301-scream314/pages_and_ciphers.md: runes=15810 matched_to_LP2=13131 odd_chars= edit_blocks=6
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[12975:12976] p56+19 'ᛉ' -> 'ᛚ'
+   delete   canon[12987:12988] p56+31 'ᚾ' -> ''
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== cicada-solvers__idkfa-web/data/liber: runes=15857 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__idkfa-web/dist-old/data/liber: runes=15857 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__idkfa-web/dist/data/liber: runes=15857 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__libergo/cmd/detangle/test.sh: runes=13260 matched_to_LP2=12980 odd_chars= edit_blocks=26
+   delete   canon[1110:1111] p4+164 'ᚹ' -> ''
+   delete   canon[5138:5139] p21+36 'ᚣ' -> ''
+   delete   canon[8515:8516] p35+80 'ᛏ' -> ''
+   delete   canon[10089:10090] p41+218 'ᚳ' -> ''
+   insert   canon[12956:12956] p56+0 '' -> 'ᚪᛗᛝᛞᛡᚦᛉᛁᛗᛡᛞᛈᛝᚢᚹᚪᛗᛏᚪᛝᛝᚦᛡᚹᛋᚻᛁᚳ'
+   insert   canon[12957:12957] p56+1 '' -> 'ᛈᚫᚷᚩᛗᛁᚪᛖᚩᛏᚹᚩᚠᚣᚢᛏᛄᚦᛄᛠᛖᚳᚾᛠᚳᛠᛖᚱᚩᚢᛉᛞᚹᚻᛒᛝᚠᚪᚳᛄ'
+   insert   canon[12959:12959] p56+3 '' -> 'ᛞᛟᛏᛡᛟᛏᛝᛁᛗᛝᚣᚪᚫᛝᚱᚣᛄᚾᛚᚢᛉᛒᚻᛈᛄᚩᛠᚷᚫᚹᛉ'
+   insert   canon[12960:12960] p56+4 '' -> 'ᛞᚳᚢᛏᛟᚻᛇᚾᛈᛏᛠᚣᛒᚢᚷᚷᚪᛇᚾᚷᚩᛖᛚᛗᛒᚦᚣᛡᛟᛇᚣᛗᚳᛟᚦᛖᛚ'
+   replace  canon[12961:12962] p56+5 'ᛗ' -> 'ᛇᛈᚱᛞ'
+   replace  canon[12963:12964] p56+7 'ᛚ' -> 'ᛉᛞᛝᚣᛈᛋᛖᛉᚹᚳᚷᚠᛞᚱᛖᛞᛖᚹ'
+   insert   canon[12965:12965] p56+9 '' -> 'ᛇᛟ'
+   insert   canon[12967:12967] p56+11 '' -> 'ᛟᛒᛋᚻᛠᚪᚳᛁᛗᛉᛄᛗᛖᛗᛚᚷᚩᛏᚦᛉᛖᛠᚱᚷᚣᛝ'
+   replace  canon[12968:12969] p56+12 'ᚳ' -> 'ᛗᛁᚹᛋᛒᛉᛗᛋᛇᚷᛞ'
+   delete   canon[12970:12974] p56+14 'ᚷᚹᚹᛚ' -> ''
+   delete   canon[12975:12991] p56+19 'ᛉᚩᚪᛈᛗᛞᛞᚢᚷᚹᛚᛞᚾᚣᛄᚳ' -> ''
+   replace  canon[12993:12995] p56+37 'ᚫᛏ' -> 'ᚪᛒᚳᚢᚹᚱᛒᛠᚠᛉᛁᛗᚢᚳ'
+   insert   canon[12996:12996] p56+40 '' -> 'ᚻᛝᛚ'
+   replace  canon[12997:12999] p56+41 'ᚪᚦ' -> 'ᛗᛋᛞᛡᛈᚠᛒᚻᛇ'
+   replace  canon[13000:13006] p56+44 'ᚫᚳᛞᚠᚾᛡ' -> 'ᛇ'
+   replace  canon[13007:13014] p56+51 'ᚠᚾᚳᛝᚱᚠᚫ' -> 'ᛠᛖ'
+   replace  canon[13015:13017] p56+59 'ᚱᛞ' -> 'ᚷᛉᚷᛋ'
+   replace  canon[13019:13052] p56+63 'ᚣᛄᛠᚢᛝᚹᛉᚩᛗᛠᚹᚠᚱᚷᛡᛝᚱᛒᚫᚾᚢᛋᛈᚪᚱᚪᛒᛚᛖᛚᛁᚳᛖ' -> 'ᛇ'
+   delete   canon[13053:13069] p57+12 'ᛖᛁᚾᛋᛏᚪᚱᛏᚢᚾᚾᛖᛚᛝᛏᚩ' -> ''
+   insert   canon[13072:13072] p57+31 '' -> 'ᚦᛟᚳᛠᛁᛗᚳᛉᛞᛄ'
+   replace  canon[13073:13077] p57+32 'ᚱᚠᚪᚳ' -> 'ᛒ'
+   delete   canon[13078:13095] p57+37 'ᚹᛖᛗᚢᛋᛏᛋᚻᛖᛞᚩᚢᚱᚩᚹᚾᚳ' -> ''
+== cicada-solvers__libergo/cmd/quoteomatic/quotomatic.sh: runes=12956 matched_to_LP2=12956 odd_chars= edit_blocks=0
+== cicada-solvers__libergo/cmd/runedonkey/godonkeygo.sh: runes=12956 matched_to_LP2=12956 odd_chars= edit_blocks=0
+== cicada-solvers__libergo/cmd/runesub/runesub.sh: runes=13136 matched_to_LP2=13136 odd_chars= edit_blocks=0
+== cicada-solvers__libergo/cmd/winchafftext/processtext.sh: runes=13253 matched_to_LP2=12973 odd_chars= edit_blocks=23
+   delete   canon[3612:3623] p15+9 'ᛚᚢᛝᚾᚳᚢᛒᚾᛏᚠᛝ' -> ''
+   insert   canon[12956:12956] p56+0 '' -> 'ᚪᛗᛝᛞᛡᚦᛉᛁᛗᛡᛞᛈᛝᚢᚹᚪᛗᛏᚪᛝᛝᚦᛡᚹᛋᚻᛁᚳ'
+   insert   canon[12957:12957] p56+1 '' -> 'ᛈᚫᚷᚩᛗᛁᚪᛖᚩᛏᚹᚩᚠᚣᚢᛏᛄᚦᛄᛠᛖᚳᚾᛠᚳᛠᛖᚱᚩᚢᛉᛞᚹᚻᛒᛝᚠᚪᚳᛄ'
+   insert   canon[12959:12959] p56+3 '' -> 'ᛞᛟᛏᛡᛟᛏᛝᛁᛗᛝᚣᚪᚫᛝᚱᚣᛄᚾᛚᚢᛉᛒᚻᛈᛄᚩᛠᚷᚫᚹᛉ'
+   insert   canon[12960:12960] p56+4 '' -> 'ᛞᚳᚢᛏᛟᚻᛇᚾᛈᛏᛠᚣᛒᚢᚷᚷᚪᛇᚾᚷᚩᛖᛚᛗᛒᚦᚣᛡᛟᛇᚣᛗᚳᛟᚦᛖᛚ'
+   replace  canon[12961:12962] p56+5 'ᛗ' -> 'ᛇᛈᚱᛞ'
+   replace  canon[12963:12964] p56+7 'ᛚ' -> 'ᛉᛞᛝᚣᛈᛋᛖᛉᚹᚳᚷᚠᛞᚱᛖᛞᛖᚹ'
+   insert   canon[12965:12965] p56+9 '' -> 'ᛇᛟ'
+   insert   canon[12967:12967] p56+11 '' -> 'ᛟᛒᛋᚻᛠᚪᚳᛁᛗᛉᛄᛗᛖᛗᛚᚷᚩᛏᚦᛉᛖᛠᚱᚷᚣᛝ'
+   replace  canon[12968:12969] p56+12 'ᚳ' -> 'ᛗᛁᚹᛋᛒᛉᛗᛋᛇᚷᛞ'
+   delete   canon[12970:12974] p56+14 'ᚷᚹᚹᛚ' -> ''
+   delete   canon[12975:12991] p56+19 'ᛉᚩᚪᛈᛗᛞᛞᚢᚷᚹᛚᛞᚾᚣᛄᚳ' -> ''
+   replace  canon[12993:12995] p56+37 'ᚫᛏ' -> 'ᚪᛒᚳᚢᚹᚱᛒᛠᚠᛉᛁᛗᚢᚳ'
+   insert   canon[12996:12996] p56+40 '' -> 'ᚻᛝᛚ'
+   replace  canon[12997:12999] p56+41 'ᚪᚦ' -> 'ᛗᛋᛞᛡᛈᚠᛒᚻᛇ'
+   replace  canon[13000:13006] p56+44 'ᚫᚳᛞᚠᚾᛡ' -> 'ᛇ'
+   replace  canon[13007:13014] p56+51 'ᚠᚾᚳᛝᚱᚠᚫ' -> 'ᛠᛖ'
+   replace  canon[13015:13017] p56+59 'ᚱᛞ' -> 'ᚷᛉᚷᛋ'
+   replace  canon[13019:13052] p56+63 'ᚣᛄᛠᚢᛝᚹᛉᚩᛗᛠᚹᚠᚱᚷᛡᛝᚱᛒᚫᚾᚢᛋᛈᚪᚱᚪᛒᛚᛖᛚᛁᚳᛖ' -> 'ᛇ'
+   delete   canon[13053:13069] p57+12 'ᛖᛁᚾᛋᛏᚪᚱᛏᚢᚾᚾᛖᛚᛝᛏᚩ' -> ''
+   insert   canon[13072:13072] p57+31 '' -> 'ᚦᛟᚳᛠᛁᛗᚳᛉᛞᛄ'
+   replace  canon[13073:13077] p57+32 'ᚱᚠᚪᚳ' -> 'ᛒ'
+   delete   canon[13078:13095] p57+37 'ᚹᛖᛗᚢᛋᛏᛋᚻᛖᛞᚩᚢᚱᚩᚹᚾᚳ' -> ''
+== cicada-solvers__libergo/cmd/winchafftext/processtextone.sh: runes=13253 matched_to_LP2=12973 odd_chars= edit_blocks=23
+   delete   canon[3612:3623] p15+9 'ᛚᚢᛝᚾᚳᚢᛒᚾᛏᚠᛝ' -> ''
+   insert   canon[12956:12956] p56+0 '' -> 'ᚪᛗᛝᛞᛡᚦᛉᛁᛗᛡᛞᛈᛝᚢᚹᚪᛗᛏᚪᛝᛝᚦᛡᚹᛋᚻᛁᚳ'
+   insert   canon[12957:12957] p56+1 '' -> 'ᛈᚫᚷᚩᛗᛁᚪᛖᚩᛏᚹᚩᚠᚣᚢᛏᛄᚦᛄᛠᛖᚳᚾᛠᚳᛠᛖᚱᚩᚢᛉᛞᚹᚻᛒᛝᚠᚪᚳᛄ'
+   insert   canon[12959:12959] p56+3 '' -> 'ᛞᛟᛏᛡᛟᛏᛝᛁᛗᛝᚣᚪᚫᛝᚱᚣᛄᚾᛚᚢᛉᛒᚻᛈᛄᚩᛠᚷᚫᚹᛉ'
+   insert   canon[12960:12960] p56+4 '' -> 'ᛞᚳᚢᛏᛟᚻᛇᚾᛈᛏᛠᚣᛒᚢᚷᚷᚪᛇᚾᚷᚩᛖᛚᛗᛒᚦᚣᛡᛟᛇᚣᛗᚳᛟᚦᛖᛚ'
+   replace  canon[12961:12962] p56+5 'ᛗ' -> 'ᛇᛈᚱᛞ'
+   replace  canon[12963:12964] p56+7 'ᛚ' -> 'ᛉᛞᛝᚣᛈᛋᛖᛉᚹᚳᚷᚠᛞᚱᛖᛞᛖᚹ'
+   insert   canon[12965:12965] p56+9 '' -> 'ᛇᛟ'
+   insert   canon[12967:12967] p56+11 '' -> 'ᛟᛒᛋᚻᛠᚪᚳᛁᛗᛉᛄᛗᛖᛗᛚᚷᚩᛏᚦᛉᛖᛠᚱᚷᚣᛝ'
+   replace  canon[12968:12969] p56+12 'ᚳ' -> 'ᛗᛁᚹᛋᛒᛉᛗᛋᛇᚷᛞ'
+   delete   canon[12970:12974] p56+14 'ᚷᚹᚹᛚ' -> ''
+   delete   canon[12975:12991] p56+19 'ᛉᚩᚪᛈᛗᛞᛞᚢᚷᚹᛚᛞᚾᚣᛄᚳ' -> ''
+   replace  canon[12993:12995] p56+37 'ᚫᛏ' -> 'ᚪᛒᚳᚢᚹᚱᛒᛠᚠᛉᛁᛗᚢᚳ'
+   insert   canon[12996:12996] p56+40 '' -> 'ᚻᛝᛚ'
+   replace  canon[12997:12999] p56+41 'ᚪᚦ' -> 'ᛗᛋᛞᛡᛈᚠᛒᚻᛇ'
+   replace  canon[13000:13006] p56+44 'ᚫᚳᛞᚠᚾᛡ' -> 'ᛇ'
+   replace  canon[13007:13014] p56+51 'ᚠᚾᚳᛝᚱᚠᚫ' -> 'ᛠᛖ'
+   replace  canon[13015:13017] p56+59 'ᚱᛞ' -> 'ᚷᛉᚷᛋ'
+   replace  canon[13019:13052] p56+63 'ᚣᛄᛠᚢᛝᚹᛉᚩᛗᛠᚹᚠᚱᚷᛡᛝᚱᛒᚫᚾᚢᛋᛈᚪᚱᚪᛒᛚᛖᛚᛁᚳᛖ' -> 'ᛇ'
+   delete   canon[13053:13069] p57+12 'ᛖᛁᚾᛋᛏᚪᚱᛏᚢᚾᚾᛖᛚᛝᛏᚩ' -> ''
+   insert   canon[13072:13072] p57+31 '' -> 'ᚦᛟᚳᛠᛁᛗᚳᛉᛞᛄ'
+   replace  canon[13073:13077] p57+32 'ᚱᚠᚪᚳ' -> 'ᛒ'
+   delete   canon[13078:13095] p57+37 'ᚹᛖᛗᚢᛋᛏᛋᚻᛖᛞᚩᚢᚱᚩᚹᚾᚳ' -> ''
+== cicada-solvers__libergo/cmd/winchafftext/processtextpull.sh: runes=26506 matched_to_LP2=13028 odd_chars= edit_blocks=56
+   matched_to_LP1_solved=408 (of lp1 1796)
+== cicada-solvers__libergo/documentation/LP-Combined-Sections/40-55-spiral-branches.txt: runes=3316 matched_to_LP2=3316 odd_chars= edit_blocks=0
+== cicada-solvers__lp-decrypter/lp_data/liber-primus__transcription--master.txt: runes=15933 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== cicada-solvers__lp-decrypter/lp_data/lp_section_data.py: runes=26881 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   matched_to_LP1_solved=385 (of lp1 1796)
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/2014/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Primus/runes'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'in'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'text'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'format.txt'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/2014/additional'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'docs/scripts/runes.py'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/2014/additional'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'docs/scripts/runescript.py.py'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/2016/2016/extra'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'stuff/RuneSolver.py.txt'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/EXTRA'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'WIKI'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'PAGES/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Primus'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Ideas'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'and'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Suggestions/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'primus'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'in'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'gematria'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'values'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'by'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'mortlach.txt'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cijhho123__cicada3301/EXTRA'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'WIKI'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'PAGES/Liber'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Primus'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Ideas'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'and'
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 26, in <module>
+    c = extract(f)
+        ^^^^^^^^^^
+  File "/tmp/claude-0/-home-claude/9c17c78d-9500-5e36-99de-470020681794/scratchpad/code/rdiff.py", line 22, in extract
+    t = open(path, encoding='utf-8', errors='replace').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Suggestions/RuneSolver.py'
+== henkman__liberprimus/liberprimus.go: runes=13072 matched_to_LP2=13068 odd_chars= edit_blocks=13
+   delete   canon[117:121] p0+117 'ᛇᚦᛄᛁ' -> ''
+   delete   canon[134:183] p0+134 'ᚹᛒᚳᛉᛞᛒᚠᛗᛏᚾᛖᛠᛄᚾᛚᚷᛒᛉᚷᚦᚣᛁᛞᚪᛝᚷᛗᛄᚱᚩᛚᛇᚣᛏᛈᛁᚦᛞᛄᛟ' -> ''
+   delete   canon[188:189] p0+188 'ᚫ' -> ''
+   delete   canon[784:789] p3+55 'ᛒᚹᚾᚻᛗ' -> ''
+   delete   canon[1472:1473] p6+2 'ᛏ' -> ''
+   delete   canon[4644:4646] p19+82 'ᚪᛡ' -> ''
+   delete   canon[6524:6525] p26+262 'ᛝ' -> ''
+   replace  canon[8060:8061] p33+100 'ᛒ' -> 'ᚹ'
+   replace  canon[8077:8078] p33+117 'ᛒ' -> 'ᚹ'
+   insert   canon[8590:8590] p35+155 '' -> 'ᛒ'
+   delete   canon[8595:8596] p35+160 'ᛒ' -> ''
+   delete   canon[9436:9437] p39+36 'ᚾ' -> ''
+   replace  canon[12975:12976] p56+19 'ᛉ' -> 'ᛚ'
+== henkman__liberprimus/liberprimus.txt: runes=13072 matched_to_LP2=13068 odd_chars= edit_blocks=13
+   delete   canon[117:121] p0+117 'ᛇᚦᛄᛁ' -> ''
+   delete   canon[134:183] p0+134 'ᚹᛒᚳᛉᛞᛒᚠᛗᛏᚾᛖᛠᛄᚾᛚᚷᛒᛉᚷᚦᚣᛁᛞᚪᛝᚷᛗᛄᚱᚩᛚᛇᚣᛏᛈᛁᚦᛞᛄᛟ' -> ''
+   delete   canon[188:189] p0+188 'ᚫ' -> ''
+   delete   canon[784:789] p3+55 'ᛒᚹᚾᚻᛗ' -> ''
+   delete   canon[1472:1473] p6+2 'ᛏ' -> ''
+   delete   canon[4644:4646] p19+82 'ᚪᛡ' -> ''
+   delete   canon[6524:6525] p26+262 'ᛝ' -> ''
+   replace  canon[8060:8061] p33+100 'ᛒ' -> 'ᚹ'
+   replace  canon[8077:8078] p33+117 'ᛒ' -> 'ᚹ'
+   insert   canon[8590:8590] p35+155 '' -> 'ᛒ'
+   delete   canon[8595:8596] p35+160 'ᛒ' -> ''
+   delete   canon[9436:9437] p39+36 'ᚾ' -> ''
+   replace  canon[12975:12976] p56+19 'ᛉ' -> 'ᛚ'
+== relikd__LiberPrayground/data/baseline-rune-no-e.txt: runes=201856 matched_to_LP2=160 odd_chars= edit_blocks=84
+   matched_to_LP1_solved=403 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_10.txt: runes=437070 matched_to_LP2=2338 odd_chars= edit_blocks=1581
+   matched_to_LP1_solved=671 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_11.txt: runes=371855 matched_to_LP2=1384 odd_chars= edit_blocks=918
+   matched_to_LP1_solved=280 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_12.txt: runes=302736 matched_to_LP2=586 odd_chars= edit_blocks=381
+   matched_to_LP1_solved=575 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_13.txt: runes=228033 matched_to_LP2=849 odd_chars= edit_blocks=586
+   matched_to_LP1_solved=311 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_14.txt: runes=158578 matched_to_LP2=620 odd_chars= edit_blocks=412
+   matched_to_LP1_solved=555 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_3.txt: runes=7575 matched_to_LP2=308 odd_chars= edit_blocks=200
+   matched_to_LP1_solved=194 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_4.txt: runes=34172 matched_to_LP2=625 odd_chars= edit_blocks=408
+   matched_to_LP1_solved=106 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_5.txt: runes=99110 matched_to_LP2=1117 odd_chars= edit_blocks=729
+   matched_to_LP1_solved=279 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_6.txt: runes=207684 matched_to_LP2=1482 odd_chars= edit_blocks=1004
+   matched_to_LP1_solved=454 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_7.txt: runes=326347 matched_to_LP2=1801 odd_chars= edit_blocks=1207
+   matched_to_LP1_solved=166 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_8.txt: runes=434064 matched_to_LP2=1879 odd_chars= edit_blocks=1276
+   matched_to_LP1_solved=651 (of lp1 1796)
+== relikd__LiberPrayground/data/dictionary_9.txt: runes=471276 matched_to_LP2=1161 odd_chars= edit_blocks=784
+   matched_to_LP1_solved=378 (of lp1 1796)
+== relikd__LiberPrayground/data/p-3gram.txt: runes=29037 matched_to_LP2=288 odd_chars= edit_blocks=172
+   matched_to_LP1_solved=318 (of lp1 1796)
+== relikd__LiberPrayground/data/p-4gram.txt: runes=285336 matched_to_LP2=1751 odd_chars= edit_blocks=1139
+   matched_to_LP1_solved=523 (of lp1 1796)
+== relikd__LiberPrayground/data/p-no-e-3gram.txt: runes=17916 matched_to_LP2=594 odd_chars= edit_blocks=384
+   matched_to_LP1_solved=312 (of lp1 1796)
+== relikd__LiberPrayground/data/p-no-e-4gram.txt: runes=118316 matched_to_LP2=797 odd_chars= edit_blocks=501
+   matched_to_LP1_solved=500 (of lp1 1796)
+== relikd__LiberPrayground/data/p-no-e-5gram.txt: runes=357455 matched_to_LP2=1613 odd_chars= edit_blocks=1047
+   matched_to_LP1_solved=265 (of lp1 1796)
+== relikd__LiberPrayground/data/p-solved-3gram.txt: runes=3954 matched_to_LP2=164 odd_chars= edit_blocks=110
+   matched_to_LP1_solved=61 (of lp1 1796)
+== relikd__LiberPrayground/data/p-solved-4gram.txt: runes=7748 matched_to_LP2=413 odd_chars= edit_blocks=266
+   matched_to_LP1_solved=156 (of lp1 1796)
+== relikd__LiberPrayground/data/p-solved-5gram.txt: runes=11260 matched_to_LP2=233 odd_chars= edit_blocks=137
+   matched_to_LP1_solved=100 (of lp1 1796)
+== relikd__LiberPrayground/pages/p40-53.txt: runes=3008 matched_to_LP2=3008 odd_chars= edit_blocks=0
+== rtkd__idkfa/data/liber: runes=15857 matched_to_LP2=13136 odd_chars= edit_blocks=1
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+== scream314__cicada3301/liber_primus.md: runes=15938 matched_to_LP2=13134 odd_chars= edit_blocks=4
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'
+== scream314__cicada3301/pages_and_ciphers.md: runes=15810 matched_to_LP2=13131 odd_chars= edit_blocks=6
+   insert   canon[0:0] p0+0 '' -> 'ᚱᛝᚱᚪᛗᚹᛄᛁᚻᛖᛁᛡᛁᛗᚫᚣᚹᛠᚪᚫᚾᚣᛖᛈᛄᚫᚫᛞᛁᛉᛞᛁᛋᛇᛝᛚᚱᛇᚦᚫ'
+   replace  canon[5891:5892] p24+172 'ᚫ' -> 'ᚪ'
+   insert   canon[12956:12956] p56+0 '' -> 'ᚠ'
+   replace  canon[12975:12976] p56+19 'ᛉ' -> 'ᛚ'
+   delete   canon[12987:12988] p56+31 'ᚾ' -> ''
+   replace  canon[13121:13122] p57+80 'ᚣ' -> 'ᛖ'

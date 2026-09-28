@@ -1,0 +1,283 @@
+[
+ {
+  "id": "warning",
+  "title": "A WARNING",
+  "pages": [
+   0
+  ],
+  "images": [
+   1
+  ],
+  "lp2_file": [],
+  "method": "Atbash (p = 28 - c)",
+  "n_runes": 184,
+  "check_vs_reference": [
+   184,
+   184
+  ],
+  "plaintext": "A WARNNG. BELIEUE NOTHNG FROM THIS BOOC. EXCEPT WHAT YOU CNOW TO BE TRUE. TEST THE CNOWLEDGE. FIND YOUR TRUTH. EXPERIENCE YOUR DEATH. DO NOT EDIT OR CHANGE THIS BOOC. OR THE MESSAGE CONTAINED WITHIN. EITHER THE WORDS OR THEIR NUMBERS. FOR ALL IS SACRED.",
+  "plain_F_count": 3
+ },
+ {
+  "id": "welcome",
+  "title": "WELCOME / SOME WISDOM / AN INSTRUCTION",
+  "pages": [
+   1,
+   2
+  ],
+  "images": [
+   3,
+   4
+  ],
+  "lp2_file": [],
+  "method": "Vigenere, key DIVINITY, p = c - k, literal F does not advance the key",
+  "n_runes": 515,
+  "check_vs_reference": [
+   515,
+   515
+  ],
+  "plaintext": "WELCOME. WELCOME PILGRIM TO THE GREAT JOURNEY TOWARD THE END OF ALL THNGS. IT IS NOT AN EASY TRIP BUT FOR THOSE WHO FIND THEIR WAY HERE IT IS A NECESSARY ONE. ALONG THE WAY YOU WILL FIND AN END TO ALL STRUGGLE AND SUFFERNG YOUR INNOCENCE YOUR ILLUSIANS YOUR CERTAINTY AND YOUR REALITY. ULTIMATELY YOU WILL DISCOUER AN END TO SELF. IT IS THROUGH THIS PILGRIMAGE THAT WE SHAPE OURSELUES AND OUR REALITIES. JOURNEY DEEP WITHIN AND YOU WILL ARRIUE OUTSIDE. LICE THE INSTAR IT IS ONLY THROUGH GONG WITHIN THAT WE MAY EMERGE. WIDSOM. YOU ARE A BENG UNTO YOURSELF. YOU ARE A LAW UNTO YOURSELF. EACH INTELLIGENCE IS HOLY. FOR ALL THAT LIUES IS HOLY. AN INSTRUCTIAN COMMAND YOUR OWN SELF.",
+  "literal_F_index": [
+   48,
+   74,
+   84,
+   132,
+   159,
+   160,
+   250,
+   421,
+   443,
+   465,
+   514
+  ],
+  "cipher_F_index": [
+   5,
+   14,
+   47,
+   48,
+   74,
+   84,
+   132,
+   144,
+   152,
+   159,
+   160,
+   165,
+   219,
+   250,
+   317,
+   331,
+   398,
+   421,
+   423,
+   443,
+   465,
+   470,
+   499,
+   505,
+   514
+  ],
+  "key_positions_used": 504,
+  "key_runes": [
+   23,
+   10,
+   1,
+   10,
+   9,
+   10,
+   16,
+   26
+  ],
+  "plain_F_count": 11
+ },
+ {
+  "id": "wisdom1",
+  "title": "SOME WISDOM + KNOW THIS square",
+  "pages": [
+   3
+  ],
+  "images": [
+   5
+  ],
+  "lp2_file": [],
+  "method": "none (runes are plaintext)",
+  "n_runes": 157,
+  "check_vs_reference": [
+   157,
+   157
+  ],
+  "plaintext": "SOME WISDOM. THE PRIMES ARE SACRED. THE TOTIENT FUNCTIAN IS SACRED. ALL THNGS SHOULD BE ENCRYPTED. CNOW THIS. 272 138 SHADOWS 131 151AETHEREAL BUFFERS UOID CARNAL 18226 OBSCURA FORM 245 MOBIUS18 ANALOG UOID MOURNFUL AETHEREAL151 131 CABAL 138 272",
+  "plain_F_count": 5
+ },
+ {
+  "id": "koan1",
+  "title": "A KOAN / AN INSTRUCTION",
+  "pages": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "images": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "lp2_file": [],
+  "method": "Atbash then +3 (p = 28 - c + 3)",
+  "n_runes": 778,
+  "check_vs_reference": [
+   778,
+   778
+  ],
+  "plaintext": "A COAN. A MAN DECIDED TO GO AND STUDY WITH A MASTER. HE WENT TO THE DOOR OF THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER. THE STUDENT TOLD THE MASTER HIS NAME. THAT IS NOT WHO YOU ARE THAT IS ONLY WHAT YOU ARE CALLED. WHO ARE YOU WHO WISHES TO STUDY HERE HE ASCED AGAIN. THE MAN THOUGHT FOR A MOMENT AND REPLIED I AM A PROFESSOR. THAT IS WHAT YOU DO NOT WHO YOU ARE REPLIED THE MASTER. WHO ARE YOU WHO WISHES TO STUDY HERE. CONFUSED THE MAN THOUGHT SOME MORE. FINALLY HE ANSWERED I AM A HUMAN BENG. THAT IS ONLY YOUR SPECIES NOT WHO YOU ARE. WHO ARE YOU WHO WISHES TO STUDY HERE ASCED THE MASTER AGAIN. AFTER A MOMENT OF THOUGHT THE PROFESSOR REPLIED I AM A CONSCIAUSNESS INHABITNG AN ARBITRARY BODY. THAT IS MERELY WHAT YOU ARE NOT WHO YOU ARE. WHO ARE YOU WHO WISHES TO STUDY HERE. THE MAN WAS GETTNG IRRITATED. I AM HE STARTED BUT HE COULD NOT THINC OF ANYTHNG ELSE TO SAY SO HE TRAILED OFF. AFTER A LONG PAUSE THE MASTER REPLIED THEN YOU ARE WELCOME TO COME STUDY. AN INSTRUCTIAN. DO FOUR UNREASONABLE THNGS EACH DAY.",
+  "plain_F_count": 13
+ },
+ {
+  "id": "loss",
+  "title": "THE LOSS OF DIVINITY / SOME WISDOM / AN INSTRUCTION",
+  "pages": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "images": [
+   10,
+   11,
+   12,
+   13
+  ],
+  "lp2_file": [],
+  "method": "none (runes are plaintext)",
+  "n_runes": 755,
+  "check_vs_reference": [
+   755,
+   755
+  ],
+  "plaintext": "THE LOSS OF DIUINITY. THE CIRCUMFERENCE PRACTICES THREE BEHAUIARS WHICH CAUSE THE LOSS OF DIUINITY. CONSUMPTIAN. WE CONSUME TOO MUCH BECAUSE WE BELEIUE THE FOLLOWNG TWO ERRORS WITHIN THE DECEPTIAN. 1 WE DO NOT HAUE ENOUGH OR THERE IS NOT ENOUGH. 2 WE HAUE WHAT WE HAUE NOW BY LUCC AND WE WILL NOT BE STRONG ENOUGH LATER TO OBTAIN WHAT WE NEED. MOST THNGS ARE NOT WORTH CONSUMNG. PRESERUATIAN. WE PRESERUE THNGS BECAUSE WE BELIEUE WE ARE WEAC. IF WE LOSE THEM WE WILL NOT BE STRONG ENOUGH TO GAIN THEM AGAIN. THIS IS THE DECEPTIAN. MOST THNGS ARE NOT WORTH PRESERUNG. ADHERENCE. WE FOLLOW DOGMA SO THAT WE CAN BELONG AND BE RIGHT OR WE FOLLOW REASON SO WE CAN BELONG AND BE RIGHT. THERE IS NOTHNG TO BE RIGHT ABOUT TO BELONG IS DEATH. IT IS THE BEHAUIARS OF CONSUMPTIAN PRESERUATIAN AND ADHERENCE THAT HAUE US LOSE OUR PRIMALITY AND THUS OUR DIUINITY. SOME WISDOM. AMASS GREAT WEALTH. NEUER BECOME ATTACHED TO WHAT YOU OWN. BE PREPARED TO DESTROY ALL THAT YOU OWN. AN INSTRUCTIAN. PROGRAM YOUR MIND. PROGRAM REALITY.",
+  "plain_F_count": 8
+ },
+ {
+  "id": "koan2",
+  "title": "A KOAN (the I)",
+  "pages": [
+   12,
+   13
+  ],
+  "images": [
+   14,
+   15
+  ],
+  "lp2_file": [],
+  "method": "Vigenere, key FIRFUMFERENFE, p = c - k, literal F does not advance the key",
+  "n_runes": 319,
+  "check_vs_reference": [
+   319,
+   319
+  ],
+  "plaintext": "A COAN. DURNG A LESSON THE MASTER EXPLAINED THE I. THE I IS THE UOICE OF THE CIRCUMFERENCE HE SAID. WHEN ASCED BY A STUDENT TO EXPLAIN WHAT THAT MEANT THE MASTER SAID IT IS A UOICE INSIDE YOUR HEAD. I DONT HAUE A UOICE IN MY HEAD THOUGHT THE STUDENT AND HE RAISED HIS HAND TO TELL THE MASTER. THE MASTER STOPPED THE STUDENT AND SAID THE UOICE THAT JUST SAID YOU HAUE NO UOICE IN YOUR HEAD IS THE I. AND THE STUDENTS WERE ENLIGHTENED.",
+  "literal_F_index": [
+   49,
+   58
+  ],
+  "cipher_F_index": [
+   10,
+   49,
+   58,
+   124,
+   189
+  ],
+  "key_positions_used": 317,
+  "key_runes": [
+   0,
+   10,
+   4,
+   0,
+   1,
+   19,
+   0,
+   18,
+   4,
+   18,
+   9,
+   0,
+   18
+  ],
+  "plain_F_count": 2
+ },
+ {
+  "id": "instr",
+  "title": "AN INSTRUCTION + KNOW THIS square",
+  "pages": [
+   14
+  ],
+  "images": [
+   16
+  ],
+  "lp2_file": [],
+  "method": "none (runes are plaintext)",
+  "n_runes": 89,
+  "check_vs_reference": [
+   89,
+   89
+  ],
+  "plaintext": "AN INSTRUCTIAN. CWESTIAN ALL THNGS. DISCOUER TRUTH INSIDE YOURSELF. FOLLOW YOUR TRUTH. IMPOSE NOTHNG ON OTHERS. CNOW THIS. 434 1311 312 278 966204 812 934 280 1071626 620 809 620 6261071 280 934 812 204966 278 312 1311 434",
+  "plain_F_count": 2
+ },
+ {
+  "id": "anend",
+  "title": "AN END",
+  "pages": [
+   71
+  ],
+  "images": [
+   73
+  ],
+  "lp2_file": [
+   "56.jpg"
+  ],
+  "method": "Totient stream: k_j = phi(p_j) = p_j - 1 over the primes 2,3,5,..., p = c - k, literal F does not advance",
+  "n_runes": 85,
+  "check_vs_reference": [
+   85,
+   85
+  ],
+  "plaintext": "AN END. WITHIN THE DEEP WEB THERE EXISTS A PAGE THAT HASHES TO. 36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4 IT IS THE DUTY OF EUERY PILGRIM TO SEEC OUT THIS PAGE.",
+  "literal_F_index": [
+   56
+  ],
+  "cipher_F_index": [
+   35,
+   47,
+   51,
+   56,
+   74
+  ],
+  "key_positions_used": 84,
+  "last_prime": 433,
+  "plain_F_count": 1
+ },
+ {
+  "id": "parable",
+  "title": "PARABLE",
+  "pages": [
+   72
+  ],
+  "images": [
+   74
+  ],
+  "lp2_file": [
+   "57.jpg"
+  ],
+  "method": "none (runes are plaintext)",
+  "n_runes": 95,
+  "check_vs_reference": [
+   95,
+   95
+  ],
+  "plaintext": "PARABLE. LICE THE INSTAR TUNNELNG TO THE SURFACE. WE MUST SHED OUR OWN CIRCUMFERENCES. FIND THE DIUINITY WITHIN AND EMERGE.",
+  "plain_F_count": 3
+ }
+]

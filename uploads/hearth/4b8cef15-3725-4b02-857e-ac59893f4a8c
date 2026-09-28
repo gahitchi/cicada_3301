@@ -1,0 +1,59 @@
+# Cicada 3301 — every documented solving method, and its status against the unsolved LP2
+
+Compiled 2026-09-26 from primary artifacts reproduced in this session: the Cicada OS ISO, the telnet outputs, the Twitter hex and the solved LP pages. Community histories used: Dukotah research/02–05, iBotPeaches `other/`, and the Uncovering Cicada wiki export.
+
+Every row is a real, documented Cicada operation. The last column says whether it has been applied to LP2 0–54, and by whom.
+
+## A. Rune-level ciphers (solved LP pages)
+
+| # | Method | Where it was used | Primitive | Status on LP2 |
+|---|---|---|---|---|
+| A1 | Atbash on the 29-rune alphabet | "A Warning" | x → 28−x | tested; also inside every later family (Dukotah) |
+| A2 | Atbash + shift 3 | koans (LP1 4–7) | x → 28−x+3 | tested (Dukotah) |
+| A3 | Direct / plaintext | wisdom pages, parable | identity | IoC 1.00, so not plaintext |
+| A4 | Vigenère, keyword, F not enciphered and not consuming key | DIVINITY (LP1 1–2), FIRFUMFERENFE (12–13) | p = c − k[j], ᚠ literal | keyword/period sweeps negative (Dukotah); every period 1–2000 flat |
+| A5 | Key counter **resets at a structural boundary** | FIRFUMFERENFE reset at quotes; PDD per-word restart | key index restarts per unit | **NEW this session (T10): any additive key restarting at word, clause, line, section, segment or page is excluded** |
+| A6 | Totient prime stream φ(pᵢ) = pᵢ−1, F literal | AN END (p56) | k = (pᵢ−1) mod 29 | swept with offsets (Dukotah R26-C) |
+| A7 | Generalisation of A6: key = *any* function of an index sequence mod m | (evolved) | k = f(S(i+o) mod m) | **NEW (T11): excluded for S ∈ {primes, φ(n), prime gaps, squares, triangular, Fibonacci, 2ⁿ}, m ≤ 60, 87, 153, offsets ≤ 1000, four indexing modes** |
+| A8 | Word reversal + heading key (PDD) | your PDD153 | reverse word, key − c | at chance level (Part 6); excluded as a whole-book scheme by T10 |
+
+## B. Byte / file level (2012–2013)
+
+| # | Method | Where | Status |
+|---|---|---|---|
+| B1 | OutGuess 0.2, default key | 2012–2014 images, LP1 00–16 | LP2 images: the only output is the margin artifact (Part 4G) |
+| B2 | OutGuess with passphrase | (evolved) | 920 Cicada passphrases × 58 images: none (Part 5) |
+| B3 | XOR of two published files | tweets ⊕ 761.MP3 = Gematria Primus JPEG | reproduced byte-exact (Part 10) |
+| B4 | Triple XOR | tweets ⊕ MP3 ⊕ 560.13 = base64 PNG | reproduced |
+| B5 | XOR at a **given offset** into a data file | phone data ⊕ 560.13/560.17 @ 0x269, 0x3215, 0x3607, 0x82b5, 0x93e5, 0x13099, 0x10f447 → onions | used offsets documented; folly and 560.17 scanned at **every** offset (Part 10) |
+| B6 | Telnet data ⊕ file | "clue" ⊕ _560.00 → "You can't see the forest…" | **reproduced here from primary data (the "lost" item)** |
+| B7 | Whitespace channels | 2012 site tab/space → PGP message; signed messages carry 2,3,5,3,2 trailing-space primes | telnet hello 5,3,2,2,3,5; clue 2,3,5,3,2 (decorative prime signatures) |
+| B8 | Shamir secret sharing (5 of 10) | 2013 phone shares | not applicable to LP2 (no share format) |
+| B9 | gzip / base64 / hex wrappers | ICMP, PNG, onion 4 | no LP2 analogue |
+| B10 | RSA signature/verification | 2014 onions 2–4 hex strings | the three onion strings + pp49–51 under both 4096-bit keys: null (Part 9) |
+
+## C. Book codes and texts
+
+| # | Method | Where | Status |
+|---|---|---|---|
+| C1 | chapter:line:letter book code | Liber AL (2013), Agrippa, Mabinogion, Self-Reliance (2014) | about 200 texts swept as running keys (Dukotah), including Blake's *Marriage of Heaven and Hell* |
+| C2 | Word-length skeleton of a known text | (evolved) | 224 texts (Dukotah); self and solved text (Part 3): none |
+
+## D. Number theory as metadata
+
+| # | Method | Where | Status |
+|---|---|---|---|
+| D1 | Prime dimensions, prime sizes | 509×503; 118818811 and 1183811 (palindromic primes) | descriptive only |
+| D2 | Gematria sums as checksums | 761 = "The Instar Emergence"; PARABLE line product 1,595,277,641 | **controlled positive: prime clause sums in aphoristic solved text (Part 7)** |
+| D3 | Prime listings with pauses or gaps | CicadaOS prime_echo: all primes 2…3301, 10 per row, 2 s pauses at 1033 and 3301; telnet "primes": rows 3–20 of that layout deleted (73…1223), double spaces at the ends of rows 1 and 46 | observation (Part 11) |
+| D4 | Magic squares | 2014 / Interconnectedness payload | confirmation devices; not keys on LP2 (Dukotah) |
+
+## E. Channels
+
+Phone, posters with QR codes, Tor, telnet, ICMP, audio (OpenPuff in Interconnectedness; spectrograms clean, Part 9), a bootable ISO (fully audited, Part 10).
+
+---
+
+### What the map says
+
+Every *self-contained* method Cicada ever used has now been applied to LP2, directly or in a generalised ("evolved") form covering whole families, and has failed. Every 2012–2013 break came from combining **two published objects** (a file and a pad, data and an offset, a code and a book), and in every case both objects were published. For LP2, the second object has not been identified in anything published so far.

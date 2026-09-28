@@ -1,0 +1,99 @@
+{
+ "n_keys": 836,
+ "magic_check": {
+  "saturn": true,
+  "jupiter": true,
+  "mars": true,
+  "sun": true,
+  "venus": true,
+  "mercury": true,
+  "moon": true
+ },
+ "null0": [
+  [
+   -3.285167932510376,
+   "T59|mars|rows|mod29|rev",
+   [
+    58,
+    21,
+    1
+   ]
+  ],
+  [
+   -3.331212043762207,
+   "T59|venus|cols|mod29|fwd",
+   [
+    68,
+    18,
+    0
+   ]
+  ],
+  [
+   -3.333780527114868,
+   "T59|jupiter|rows|mod29|fwd",
+   [
+    46,
+    7,
+    1
+   ]
+  ]
+ ],
+ "null1": [
+  [
+   -3.314831256866455,
+   "T58|IN THE BEGINNING WAS THE WOR|LET|D1|fwd",
+   [
+    19,
+    18,
+    2
+   ]
+  ],
+  [
+   -3.3356494903564453,
+   "T59|mars|cols|mod29|rev",
+   [
+    28,
+    1,
+    1
+   ]
+  ],
+  [
+   -3.366123676300049,
+   "T58|WHOEVER FINDS THE INTERPRETA|LET|D1|rev",
+   [
+    64,
+    41,
+    2
+   ]
+  ]
+ ],
+ "null2": [
+  [
+   -3.3482468128204346,
+   "T59|moon|cols|mod29|rev",
+   [
+    44,
+    52,
+    0
+   ]
+  ],
+  [
+   -3.3535783290863037,
+   "T59|moon|cols|mod29|fwd",
+   [
+    16,
+    53,
+    0
+   ]
+  ],
+  [
+   -3.356576442718506,
+   "T58|KETHER|GP|D1|fwd",
+   [
+    25,
+    0,
+    2
+   ]
+  ]
+ ]
+}

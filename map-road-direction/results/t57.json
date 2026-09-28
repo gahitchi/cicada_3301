@@ -1,0 +1,10 @@
+{
+ "candidates": 3258,
+ "hashes": 9774,
+ "algorithms": [
+  "sha512",
+  "sha3_512",
+  "blake2b"
+ ],
+ "hits": []
+}

@@ -1,0 +1,69 @@
+url,site,title,author,date,fetched,notes
+https://uncovering-cicada.fandom.com/wiki/Liber_Primus_Updates_2025,uncovering-cicada fandom,Liber Primus Updates 2025,,2025-08-19 (last rev in corpus),blocked,HTTP 402 from fandom; corpus export copy dated 2025-08-19 (outguess in all pages / constant black dots claim)
+https://uncovering-cicada.fandom.com/wiki/Talk:Liber_Primus_Unsolved_Pages,uncovering-cicada fandom,Talk:Liber Primus Unsolved Pages,,,blocked,exists per search index; NOT in corpus export (ns1 allpages listing truncated) -> gap
+https://uncovering-cicada.fandom.com/wiki/Mentioned_PRIMES,uncovering-cicada fandom,Mentioned PRIMES,,2016-05-09,yes (cached),in corpus; 1729 = 3301 octal
+https://uncovering-cicada.fandom.com/wiki/Blog:Recent_posts,uncovering-cicada fandom,Blog:Recent posts,,stale (2019),yes (cached),stale cached copy; newest KenKreig 2019-09-03
+https://uncovering-cicada.fandom.com/wiki/Special:RecentChanges,uncovering-cicada fandom,RecentChanges,,,blocked,robots.txt
+https://uncovering-cicada.fandom.com/api.php,uncovering-cicada fandom,MediaWiki API,,,blocked,HTTP 402 (also rest.php 402)
+https://breezewiki.com/uncovering-cicada/wiki/Liber_Primus_Updates_2025,breezewiki,mirror,,,blocked,bot captcha
+https://www.cicadasolvers.com/wp-json/wp/v2/pages?orderby=modified,cicadasolvers.com,WP REST page list,,2026-08-21..2026-09-05,yes,17 pages modified after corpus export; see raw/cicadasolvers_postexport_changes_2026-09.md
+https://www.cicadasolvers.com/wp-json/wp/v2/media?orderby=date,cicadasolvers.com,WP REST media list,,2026-08-19..2026-09-05,yes,new delimiter icons (red 11 dot / middot / black 4dot) + 15jpg_full_two_phase_transformation.gif
+https://www.cicadasolvers.com/wiki/liber-primus/lp2/,cicadasolvers.com,LP2,,2026-09-03,yes,no section change; adds page list + DEF CON 31 link
+https://www.cicadasolvers.com/wiki/liber-primus/lp2/15-jpg/,cicadasolvers.com,15.jpg,,2026-09-04,yes,adds 15.jpg Number Square Reconstruction GIF
+https://www.cicadasolvers.com/wiki/liber-primus/lp2/15-jpg/15-jpg-square/,cicadasolvers.com,15.jpg Square,,2026-08-25,yes,further-reading links
+https://www.cicadasolvers.com/wp-json/wp/v2/pages?slug=welcome-pilgrim,cicadasolvers.com,WELCOME PILGRIM,,2026-09-05,yes,diplomatic vs delimited text; two-dot delimiter ~ comma
+https://www.cicadasolvers.com/wp-json/wp/v2/pages?slug=a-koan,cicadasolvers.com,A KOAN (06.jpg),,2026-09-02,yes,page ends mid-word 'HE ASKE'
+https://www.cicadasolvers.com/fun/,cicadasolvers.com,Fun,,2026-08-30,yes,2025 FF Rune League results; DEF CON 31 talk
+https://www.cicadasolvers.com/quickstart/,cicadasolvers.com,Liber Primus Cryptanalysis Briefing,,2026-07-30,yes,in corpus (summarizer refused verbatim)
+https://cicada3301.boards.net/,boards.net,cicada3301 forum index,,latest 2024-05-07,yes,all threads 1-75 already in corpus boards_net_live
+https://hn.algolia.com/api/v1/search?query=liber%20primus,Hacker News,search liber primus,,2018-2024,yes,3 generic comments
+https://hn.algolia.com/api/v1/search?query=%22cicada%203301%22&tags=story,Hacker News,cicada 3301 stories,,2013-2026,yes,~65 stories list
+https://hn.algolia.com/api/v1/items/37157750,Hacker News,QR codes in street view (comment),IAmGraydon,2023-08-17,yes,Google Analytics ID claim
+https://hn.algolia.com/api/v1/items/40377039,Hacker News,Cicada 3301 – solution (2022),dpivchik/ziddoap/onychomys,2024-05-16,yes,MUMS 2004 puzzle hunt / Assange
+https://hn.algolia.com/api/v1/items/8548442,Hacker News,The Man Who Solved... ,various,2014-11-03,yes,ameister14 'more complex mathematical question' claim
+https://hn.algolia.com/api/v1/items/8548954,Hacker News,comment,ameister14,2014-11-03,yes,FLT near-miss joke thread
+https://hn.algolia.com/api/v1/items/10151522,Hacker News,comment,Syi,2015-09-01,yes,runes as letters+numbers
+https://hn.algolia.com/api/v1/items/20780248,Hacker News,Ask HN: working on Cicada 3301?,Bilters,2019-08-23,yes,nothing
+https://hn.algolia.com/api/v1/items/46795300,Hacker News,Show HN Pegasus3301,Perseus_,2026-01-28,yes,no LP content
+https://hn.algolia.com/api/v1/search?query=%22deep%20web%22%20hash%20cicada,Hacker News,search,owarida (Joel Eriksson),2013-12-08,yes,primes 509 503 3301
+https://hn.algolia.com/api/v1/search?query=cicada%20solvers,Hacker News,search,,2013-2024,yes,adrianhon denial etc
+https://hn.algolia.com/api/v1/search?query=gematria%20primus,Hacker News,search,,,yes,nothing relevant
+https://hn.algolia.com/api/v1/search?query=cicada%20runes,Hacker News,search,,,yes,Syi 2015
+https://hn.algolia.com/api/v1/search?query=cicada3301,Hacker News,search,,,yes,nothing new
+https://warosu.org/sci/?task=search2&search_text=liber+primus,4chan /sci/ (warosu),search,Anonymous,2014-2026,yes,see raw/warosu_4chan_notes.md
+https://warosu.org/sci/?task=search2&search_text=cicada+3301,4chan /sci/ (warosu),search,Anonymous,2023-2026,yes,
+https://warosu.org/sci/?task=search2&search_text=3301+book,4chan /sci/ (warosu),search,Anonymous,2013-2026,yes,
+https://warosu.org/sci/?task=search2&search_text=gematria+primus,4chan /sci/ (warosu),search,Anonymous,2018-07-20,yes,
+https://warosu.org/sci/?task=search2&search_text=runes+cicada,4chan /sci/ (warosu),search,Anonymous,2019,yes,noise
+https://warosu.org/sci/thread/8664783,4chan /sci/,Liber Primus thread,Anonymous,2017-02-10,yes,Know This magic square 1033
+https://warosu.org/sci/thread/10904085,4chan /sci/,solve LP collab,Anonymous,2019-08-20,yes,WordPad odd images
+https://warosu.org/sci/thread/11955665,4chan /sci/,claimed full decipher for BTC,Anonymous,2020-07-30,yes,scam-style claim
+https://warosu.org/sci/thread/12219285,4chan /sci/,does anyone care,Anonymous,2020-10-11,yes,dropbox link
+https://warosu.org/sci/thread/16035077,4chan /sci/,creators identified,Anonymous,2024-02-20,yes,MGO Visual Studios claim
+https://warosu.org/sci/thread/17056775,4chan /sci/,this address is full,Anonymous,2026-09-18,yes,third-party BTC puzzle using 3301
+https://warosu.org/sci/thread/17051394,4chan /sci/,Drop your answers,Anonymous,2026-09-10,yes,noise
+https://warosu.org/lit/?task=search2&search_text=liber+primus,4chan /lit/ (warosu),search,Anonymous,2015-2024,yes,
+https://warosu.org/lit/?task=search2&search_text=cicada+3301,4chan /lit/ (warosu),search,Anonymous,2023-2026,yes,
+https://warosu.org/biz/?task=search2&search_text=liber+primus,4chan /biz/ (warosu),search,Anonymous,2018-2022,yes,infinity symbols claim
+https://archive.4plebs.org/x/thread/18951995/,4chan /x/ (4plebs),NEW Cicada 3301 PGP signed message,,,blocked,403
+https://archive.4plebs.org/_/api/chan/search/,4plebs,search API,,,blocked,robots
+https://cicada3301solvedcom.wordpress.com/2023/10/21/liber-primus-solved/,wordpress blog,Liber Primus SOLVED? (updated),solver3301,2023-10-21,yes,Bazeries 'liber primus' claim on 0-2.jpg
+https://cicada3301solvedcom.wordpress.com/feed/,wordpress blog,feed,solver3301,2023-10..2025-04,yes,MGO Visual Studios / Priory of Sion claims
+https://www.tapatalk.com/groups/crypto/liber-primus-t1073.html,Tapatalk 'crypto' group,Liber primus,Johnsmith,2014-11-10,yes,early 2014 post with page-1 transliteration
+https://forums.somethingawful.com/showthread.php?threadid=3964635,Something Awful,I did Cicada 3301,Poohs Packin,2019-01-13,yes,no LP content
+https://tildes.net/~tech/16rz/what_is_a_lesser_known_yet_interesting_internet_rabbit_hole_youve_stumbled_upon,Tildes,rabbit hole thread,JoshuaJ,2023-06-22,yes,generic
+https://tildes.net/search?q=cicada+3301,Tildes,search,,2019-08-20,yes,only a YouTube playlist post
+https://lemmy.world/api/v3/search?q=liber%20primus,Lemmy,search,,,yes,nothing
+https://lemmy.world/api/v3/search?q=cicada%203301,Lemmy,search,,,blocked,429 rate limit
+https://www.religiousforums.com/threads/cracking-the-cicada-3301-puzzles.241506/,Religious Forums,Cracking the Cicada 3301 puzzles,,,blocked,403 (title only via search)
+https://www.quora.com/Has-the-Liber-Primus-been-solved,Quora,Has the Liber Primus been solved?,,,blocked,robots
+https://www.973-eht-namuh-973.com/forum/viewtopic.php?t=18671,973-eht-namuh-973 Oracle Forum,LIBER PRIMUS,,,blocked,401
+https://puzzling.stackexchange.com/search?q=%22liber+primus%22,Stack Exchange,search,,,blocked,SITE_BLOCKED (also api.stackexchange.com)
+https://lobste.rs/search?q=cicada+3301,Lobsters,search,,,blocked,robots
+https://www.lesswrong.com/search?query=cicada%203301,LessWrong,search,,,yes (JS shell),no results rendered
+https://www.kaggle.com/search?q=liber+primus,Kaggle,search,,,yes (JS shell),no results rendered
+https://liberprimus.webnode.page/,webnode,3301 - PRIMUS SOLVERS,,2023-01-19,yes,tool directory; no claims
+https://media.defcon.org/DEF%20CON%2031/DEF%20CON%2031%20presentations/Taiiwo%20Artorias%20Puck%20TheClockworkBird%20-%20Cracking%20Cicada%203301%20The%20Future%20of%20Collaborative%20Puzzle-Solving.pdf,DEF CON,Cracking Cicada 3301 slides,Taiiwo/Artorias/Puck/TheClockworkBird,2023-08,blocked,robots + curl 403; HIGH PRIORITY for manual download
+https://github.com/mortlach/Liber-Primus-Rune-Decrypting,GitHub,mortlach rune decrypting notes,mortlach,,yes (git clone),code/method notes (key generator, interrupters, gematria rotations); not in corpus MANIFEST; code lane
+https://github.com/scream314/cicada3301,GitHub,scream314 cicada3301 notes,scream314,2023-06-02 (last commit),yes (git clone),liber_primus.md/hints_never_used.md/pages_and_ciphers.md; not in corpus MANIFEST; code lane
+https://en.wikipedia.org/wiki/Talk:Cicada_3301,Wikipedia,Talk page,,,blocked,cache-only domain

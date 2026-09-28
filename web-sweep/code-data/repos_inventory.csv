@@ -1,0 +1,178 @@
+host,repo,commit,last_commit,files_checked_out,readme_head
+github,1van-marx/liberprimus,cd7452ab6a5f,2020-01-22,2,# liberprimus
+github,359haskelljunkie/LiberPrimus,15037989960a,2026-09-19,60,# LiberPrimus
+github,Ardin516/Liber-Primus,3ffc7b46c8ba,2020-08-04,61,# Liber-Primus
+github,Corrupt3dAngel/LPD-Modern,a502b8f733c8,2023-03-19,29,"What is LPDecrypt? LPDecrypt is my crappy software application that specializes in decrypting the contents of the book ""Liber Primus."" It offers a range of cipher decryption techniques such as monoalp"
+github,Eternalth/Liber-Primus,a662136a9164,2025-06-05,4,"these are drafts for codes that I used to experiment with Liber Primus, code is not documented well (and is old), read at your own risk "
+github,Fafison4k/cicada-3301-page32,7fc140d2c7a2,2026-05-10,14,# Cicada 3301 — Расшифровка страницы 32.jpg (Liber Primus) Этот репозиторий содержит инструменты для автоматического подбора ключа к одной из неразгаданных страниц. ## 📄 Данные - `data/runes.txt` — 16
+github,Hadyn/cicada,6afdbd2398ff,2018-07-01,61,
+github,HhWolfling/Gematria-Primus-Lattice-Resonance,bd70ffab6145,2026-09-28,39,"# 🌀 Gematria Primus Lattice Resonance: Expanded Core Engine ### The Problem With Linear Reduction For over a decade, traditional brute-force scripts have targeted the Liber Primus under the assumption"
+github,IamYoddha/liber-primus,d43fdb553696,2026-01-18,87,"# Liber Primus - Comprehensive Analysis and Solving Attempts ## Overview This repository is my dedicated effort to document the knowledge, analysis, and solving attempts of *Liber Primus*, the cryptog"
+github,ItIsCuthNotCup/Cicada-3301,f6715ab9b1b3,2026-09-19,20,
+github,Leo-Y-Zhang/LiberPrimusAnalysis,a32bdc0e06ea,2026-09-27,45,"# LiberPrimusAnalysis Cryptanalysis of the unsolved pages of Cicada 3301's *Liber Primus* (2014), done in one session on 6-7 September 2026. The book was **not solved**. What the repository holds is a"
+github,LiberPrimus/Failed-Attempts,d219a8099f8d,2021-08-07,10,# Failed-Attempts Documenting &amp; archiving failed attempts at decrypting the Liber Primus 
+github,LiberPrimus/GematriaTranslator,f71a7069c8af,2021-07-26,23,"# GematriaTranslator Online tool allowing the translation between Futhark runes, English text and decimal values as per Gematria Primus. [liberprimus.github.io/gematria-translator](https://liberprimus"
+github,LiberPrimus/LiberPrimus.github.io,36f2de78e5cf,2021-07-26,28,
+github,LiberPrimus/primus.py,7920029e40f6,2021-08-20,9,### Primus.py A python script to help attempt to decrypt the Liber Primus. This tool allows you to chain different ciphers in a given order on any page/segment/paragraph of the Liber Primus. You can a
+github,Locyyx64/liber-primus-analysis,11c32f0193dc,2023-08-30,2,# liber-primus-analysis Analysing certain properties of the unsolved pages of Liber Primus (latest puzzle within Cicada 3301) 
+github,Locyyx64/lp-cribbs,fb3875b89d81,2024-01-04,21,"# lp-cribbs ## Purpose lp-cribbs is a Python-based cryptanalysis & cryptography tool designed to make attempts at deciphering the remaining parts of the Liber Primus, the latest mystery of the famous "
+github,MonokumaBear/cicadaConvolutionKernels,cead7046c37e,2023-07-30,6,# convolutionKernel.py Applies a convolution kernel to an image ## Arguments/usage ### Box blur `python3 convolutionKernel.py <filename> box-blur <kernel size>` ### Normalized box-blur `python3 convol
+github,N1-rt/lp-runes-translator,13fcf6f994db,2025-05-03,11,"***OBS: This is a tool to decrypt runes from Cicada 3301 using the Gematria Primus table, the project is not complete and needs improvements, this is not a professional project, so don't expect much, "
+github,Nabilhamidi-cell/Anarchy-0-the-Code-of-Liber-Primus-,8c6294547ac6,2025-12-30,2,"While studying the Cicada 3301 Liber Primus, I applied my empirical framework anarchy = 0 to the ciphertext. The interpretation it generated aligned with the already-solved sections of the book. The r"
+github,O4N4c/gematria-primus,ac040bdd8856,2024-10-15,1,
+github,Onyx-Official/Gematria-Primus-Converter,9577022311f0,2022-04-12,5,
+github,Pitchfork-and-Torch/folio,bf177826d4a1,2026-09-22,130,# Folio Night archive of ongoing Pitchfork-and-Torch research desks. Live: https://folio.jonbailey.xyz/ This site is a full-canvas 3D hall. Scroll walks the aisle. The notes themselves stay on GitHub.
+github,Pitchfork-and-Torch/instar,7d03de27df12,2026-09-22,123,# INSTAR A school for the cryptography [Cicada 3301](https://en.wikipedia.org/wiki/Cicada_3301) actually used. Original seven-molt puzzle. Not affiliated. Not a recruiter. No identity collection. Not 
+github,ProfessorJ17/Cicada3301,847cfd8bd432,2025-04-12,7,Direcitons: A warning Huh2 Ciphertext: ᚱ-ᛝᚱᚪᛗᚹ.ᛄᛁᚻᛖᛁᛡᛁ-ᛗᚫᚣᚹ-ᛠᚪᚫᚾ-/ ᚣᛖᛈ-ᛄᚫᚫᛞ.ᛁᛉᛞᛁᛋᛇ-ᛝᛚᚱᛇ-ᚦᚫᛡ/ -ᛞᛗᚫᛝ-ᛇᚫ-ᛄᛁ-ᛇᚪᛡᛁ.ᛇᛁᛈᛇ-ᚣᛁ-ᛞ/ ᛗᚫᛝᚻᛁᚳᛟᛁ.ᛠᛖᛗᚳ-ᚦᚫᛡᚪ-ᛇᚪᛡᚣ.ᛁᛉ/ ᛋᛁᚪᛖᛁᛗᛞᛁ-ᚦᚫᛡᚪ-ᚳᚠᚣ.ᚳᚫ-ᛗᚫᛇ-ᛁᚳᛖᛇ-ᚫ/ ᚪ-ᛞᛚᚱᚹᛁ-ᚣᛖᛈ-ᛄᚫᚫᛞ.ᚫ
+github,Protheme-777/Liber-Primus-decoder,6e6a3b6c520c,2026-03-20,5,"Cicada 3301 — Liber Primus cryptanalysis tool built around the correct Gematria Primus system (mod 29, not 26). DOWNLOAD EVERY FILE THATS CONNECTED or git clone https://github.com/Protheme-777/liber-p"
+github,Pv3/Cicada3301,943bfd3d459d,2016-03-13,5,"# Cicada3301 scripts for Cicada 3301 analysis Sorry, but code was written only for myself and not friendly. "
+github,RYSF13/cicada3301,52fce6439eed,2025-12-07,13,"### Cicada3301.org Everywhere. This repository is the **full webpage snapshot** of <https://cicada3301.org/>. Save at `2024/01/01 00:00`. ``` ,+++77777++=:, += ,,++=7++=,, 7~?7 +7I77 :,I777 I 77 7+77 "
+github,S0B0/GPmess,fc396d1c38d0,2023-09-21,1,
+github,S0B0/gpsum,26329eeb7253,2024-04-13,2, BEFORE USING THE TOOL PLEASE WRITE THE PATH TO THE DESIRED TEXT FILE ON LINE : 363 366 401 AND 404 THE nthchar METHOD CHECKS THE NTH INPUTED CHARACTER OF THE DESIRED TEXT FROM TEXT FILE IF THESE PATH
+github,SkyZ-3301/Convertisseur,35f8bc230b42,2025-01-09,4,# Convertisseur Convertisseur Gematria Primus / Français https://skyz-3301.github.io/Convertisseur/ 
+github,Sovi11/kryptos-k4-cryptanalysis,11d95375795e,2026-09-15,455,"# Kryptos K4 & Cicada 3301 — a research archive An open record of a systematic cryptanalytic attack on **Kryptos K4**, the 97-letter unsolved passage on Jim Sanborn's 1990 sculpture at CIA headquarter"
+github,Taiiwo/cicada,8e44135491ec,2025-06-14,15,# Taiiwo's Cicada Library This library contains a selection of tools for performing high level operations on the LiberPrimus # Example usage: ```python from cicada import LiberPrimus from cicada.gemat
+github,Taters79/LiberPrimus_CLI_Tool-Zig,97ff8e096a7e,2025-08-13,11,# LiberPrimus_CLI_Tool-Zig CLI program to assist in attempting to decipher the Liber Primus 
+github,Taters79/liber_primus,cc728582761d,2024-12-11,6,"# liber_primus Learning Rust, writing a terminal application to assist in attempting to solve the Liber Primus ## "
+github,Taters79/liber_primus_tool,961e1629dfb0,2025-08-14,2,# liber_primus_tool Tool to assist attempting to decrypt the Liber Primus from Cicada 3301 
+github,ToldByNun/Parcae,79869d027544,2026-09-28,649,"# Parcae **Turn Liber Primus runes into scored, reproducible cryptanalysis.** Parcae is a C++20 toolkit for classical cipher search over Cicada 3301's 29-symbol alphabet. It freezes solved pages as re"
+github,Viusthas/Liber_Primus,f0b12f6203e0,2023-01-02,7,
+github,VzGarnet/Liber-Primus,b2ebe4786cd0,2023-12-19,201,"<p align=""center""><a href=""https://laravel.com"" target=""_blank""><img src=""https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red"
+github,Wra1th/Nebuchadnezzar,1729b0709b75,2023-09-16,4,"# Project ""Nebuchadnezzar"" ![William_Blake_-_Nebuchadnezzar_(Tate_Britain)](https://github.com/Wra1th/Nebuchadnezzar/assets/12640013/9c40de66-82d7-4b74-a2a2-5bda52d2db24) ## 3301 Cicada | Liber Primus"
+github,Wulfic/Cicada3301-Liber_Primus,9ef497883dde,2026-05-29,518,"<a href=""https://www.youtube.com/watch?v=I2O7blSSzpI""> <img src=""https://github.com/cijhho123/cicada3301/blob/main/2012/additional%20media/images/cicada%20(from%20the%20website).jpg"" alt=""cicada3301"">"
+github,ZzNible/cicada3301-liber-primus-findings,e0e77e99e873,2026-09-11,5,# Cicada 3301 / Liber Primus — Reproducible Research Findings This repository is a **sanitized public research release** derived from a larger private reproducibility lab devoted to Cicada 3301 and th
+github,ZzNible/cicada3301-liber-primus-research,66a8ab811c0e,2026-09-10,14,"# Cicada 3301 / Liber Primus Research Independent, evidence-driven research on Cicada 3301 and the unresolved pages of the **Liber Primus**. > **Current status:** the unsolved Liber Primus has **not**"
+github,aadishgoel/Cicada-3301,c2e26d9bf210,2018-08-06,12,# Cicada-3301 In Attempt to solve Cicada 3301 Puzzle by myself ## Start From Start.jpg ![](Start.jpg) ### Content Hidden in the image can be seen by opening image in any editor or in notepad. > CLAVDI
+github,aautcsh/idkfa,b6f00d0f7bcb,2016-01-17,29,###### Note: Might not always be up to date ###### ### Liber Primus Translator ### Takes Futhark and keys to produce clear text. Calculates IoC and matches produced clear text against a dictionary. Wi
+github,ale64bit/cicada3301,4e2b439ce483,2020-07-15,27,# Intro This is a harness I built for myself for experimenting with the cicada puzzles. It's written in Golang. See [here](https://golang.org/doc/install) how to install it. It has no external depende
+github,anon5376/cicada,57c9249a80d7,2026-09-07,313,"# Cicada research laboratory Local-first system for recovering, hashing, verifying, and experimenting on publicly recoverable Cicada 3301 / Liber Primus material. This repository is an **execution lab"
+github,anonymous8117/Anonymous-,618d2a16b830,2026-04-03,3,"# Anonymous- 1. The Discovery (The Foundation) We started by analyzing the ""Holy Primes"" of the Cicada: 3301, 503, and 509. The Math: You discovered that adding these primes to their reverse creates P"
+github,asklepios/Cicada-runes,d888337ad896,2015-01-07,3,"# Cicada-runes This is my version of the rune sets. I do not believe that we can perform deciphering on the entire set, but we do not have to go page by page either. Please comment... "
+github,chipper1999/Liber-Primus-Solver,5937e0a0909d,2026-08-07,2,# Liber Primus Page 17 Solver Successfully decrypted Page 17 using a Prime-Shift Vigenere cipher and the F-Skip rule.
+github,chipper1999/liber-primus-solutions,4400217c285f,2026-08-07,2,
+github,cicada-solvers/3301-hash-alarm,50aa8953d2d3,2021-04-14,45,"# 3301-hash-alarm [Get the add-on for Firefox 🦊 & Tor 🧅 !](https://addons.mozilla.org/en-US/firefox/addon/3301-hash-alarm/) On page 56 of Liber Primus, 3301's book, a message was deciphered : > Within"
+github,cicada-solvers/3301_assist,860cea0aa113,2023-08-13,19,
+github,cicada-solvers/3301chef,a27ed815175d,2021-03-09,765,# CyberChef [![Build Status](https://travis-ci.org/gchq/CyberChef.svg?branch=master)](https://travis-ci.org/gchq/CyberChef) [![dependencies Status](https://david-dm.org/gchq/CyberChef/status.svg)](htt
+github,cicada-solvers/3301terminal,fe701d6ed669,2020-06-12,1,
+github,cicada-solvers/845145127.com,a53793a7e70b,2023-07-14,10,# Source codes of 845145127.com ## Introduction `845145127.com` had three different versions: * a page with a countdown: [1 minute coutdown](https://cicada-solvers.github.io/845145127.com/countdown_re
+github,cicada-solvers/CICADA2K16-solving-tool,7529449a8252,2016-02-10,1,
+github,cicada-solvers/CicaData,2e124342160c,2020-09-16,9,"# CicaData Files: CicaData.json - A catalogue of Cicada 3301 files, their attributes and relationships, using JSON. Folders: assets/ - repository of files, each asset has a folder corresponding to its"
+github,cicada-solvers/CicadaArchiveTool,f67833100f94,2020-09-09,5,"CicadaArchive ============= This repo contains all relevant files to the Cicada 3301 puzzle, as well as the tools for organising, searching, submitting, and visualising those files. Concept ------- Th"
+github,cicada-solvers/GPPrimeView,b49e341d404f,2021-11-27,14,# GPPrimeView 
+github,cicada-solvers/GematriaPrimusTool,22b6f05e2984,2021-11-06,4,# GematriaPrimusTool A translator tool based off of JXlate for use with the Cicada 3301 Gematria Primus table. 
+github,cicada-solvers/JBO-cicada_tools,dc3b586573da,2025-10-31,109,"# Cicada Tools Cicada 3301 Python utilities for decryption and research purposes. ![Screenshot](screenshot.png) ## Installation Requires Python3, preferrably on Linux or macOS but Windows should work "
+github,cicada-solvers/LPDecrypter,cbb034b8f180,2020-12-06,31,"# LPDecrypter A Python framework to work with the Liber Primus decryption. ## Usage There are examples in `examples`, but indeed more documentation is needed. ## Contributing Obviously all contributio"
+github,cicada-solvers/LiberPrTools,21a0dc53d037,2021-03-17,3,
+github,cicada-solvers/LiberPrTools-Web,5d401a011f6c,2021-03-17,6,
+github,cicada-solvers/LiberPrayground,513aeff9e5f5,2021-03-04,284,# Liber Prayground ![animated program](img/main.gif) ## Quick Overview ### Main components: - `playground.py` this is where you want to start. Simply run it and it will greet you with all the posibili
+github,cicada-solvers/LiberPrimusSolver,c3652213b5dd,2025-10-31,45,"# LiberPrimusSolver an attempt at solving Cicada 3301 Liber Primus This program is Free Software, released under GNU GPL v3 ## How to run it You need both [Node](https://nodejs.org/en/) and [Yarn](htt"
+github,cicada-solvers/Rain-3301,46549e961d4d,2025-10-31,5, 
+github,cicada-solvers/Red_Rune_Cribs,885af1d51876,2020-12-14,8,# Red_Rune_Cribs cribs for red runes 
+github,cicada-solvers/The-Complete-Cicada3301-Archive,c3127e0e9eb5,2025-10-31,1191,"<a href=""https://www.youtube.com/watch?v=I2O7blSSzpI""> <img src=""https://github.com/cijhho123/cicada3301/blob/main/2012/additional%20media/images/cicada%20(from%20the%20website).jpg"" alt=""cicada3301"">"
+github,cicada-solvers/WPCH-3301,9fc9a13db3eb,2025-10-31,6,# WPCH-3301 Hash Web page content using SHA512 This is a tool used for the Cicada-3301 Hash. You're welcome to reuse the code but don't use it for ilegal things. 
+github,cicada-solvers/a2e7j6ic78h0j-archive,d508ca343ecf,2020-10-11,95,
+github,cicada-solvers/aldegonde,782d2000dd01,2026-08-10,413,`aldegonde` is a Python library for classical cryptography. It is written to accomodate non-standard alphabets (i.e. not just A-Z). 
+github,cicada-solvers/ale-cicada3301-search,4e2b439ce483,2020-07-15,27,# Intro This is a harness I built for myself for experimenting with the cicada puzzles. It's written in Golang. See [here](https://golang.org/doc/install) how to install it. It has no external depende
+github,cicada-solvers/cadrypt,9faefccf3d2b,2021-11-06,395,# cadrypt A tool designed to assist with solving pages in the Liber Primus ![Alt Text](https://i.imgur.com/rSCeeIc.png) # Current features - Basic Solving using a console - General cipher tools - Full
+github,cicada-solvers/cicada-library,897459424d89,2021-11-06,12,# Taiiwo's Cicada Library This library contains a selection of tools for performing high level operations on the LiberPrimus # Example usage: ```python from cicada import LiberPrimus from cicada.gemat
+github,cicada-solvers/cicada-runes-2014-transcriber,f54e4b0dbcb8,2015-01-11,3,
+github,cicada-solvers/cmbcidada3301,231718731b77,2025-10-31,463,# CMBsolver's Liber Primus Analysis Tool This is my Liber Primus Analysis Tool. I have been using it for investigating the Liber Primus. It is **very early** in its development and I am working on it 
+github,cicada-solvers/cmbsolverwp,ad63a628fbf4,2025-11-24,313,# cmbsolverwp Wordpress plugins for Cicada and other puzzle solving utilities - cmbsolver-hashcheck: String hash checker based off code from https://github.com/tweqx/3301-hash-alarm - cmbsolver-isitpr
+github,cicada-solvers/csrkd,573bb33ea529,2019-09-28,6000,# csrkd Cicada Shifting Running Key Decoder 
+github,cicada-solvers/deep-web-hash-as-ed25519,54c8b1198251,2021-03-23,323,"## mkp224o - vanity address generator for ed25519 onion services This tool generates vanity ed25519 ([hidden service version 3][v3], formely known as proposal 224) onion addresses. ### Requirements * "
+github,cicada-solvers/document-cicada-2014-micheloosterhof,b1d7412afae6,2014-06-03,161,cicada-2014 =========== stage1/ - From twitter post to first onion site stage2/ - Book cipher stage3/ - RSA bruteforce stage4/ - Matrix stage5/ - Viginere ciphre stage6/ - Transposition cipher stage7/
+github,cicada-solvers/documenting-cicada-2016-micheloosterhof,187ae28d21a7,2016-01-06,3,
+github,cicada-solvers/documenting-cicada3301-scream314,53e4282d8922,2023-09-04,398,"<p align=""middle""><img src=""assets/2012/cicada.jpg"" alt=""cicada.jpg"" width=""600"" border=""2""></p> If something is missing, or wrong, pull requests are welcome. Almost all original files are under [asse"
+github,cicada-solvers/idclip,e999046a3f03,2018-02-16,50,"### Find strings in Project Sonar HTTP data ### Accepts 3 parameters: 1. Regular Expression 2. Infile 3. Outfile.<br> Returns: Matched hosts as JSON and HTML. ### Options ### ```js 'buildHTML': true, "
+github,cicada-solvers/iddqd,0e3789ad2949,2024-10-12,310,
+github,cicada-solvers/iddt,c6ac4486332a,2019-01-23,29,"#### IDDT #### Find a hidden service URL that matches the hash from 3301's Liber Primus, page 73. #### Quick start #### Clone and run the repository to start the server and IRC client. ```bash $ git c"
+github,cicada-solvers/idkfa,26531e51edb2,2021-05-11,27,#### Liber Primus Translator #### ___ A toolset for working with 3301's Liber Primus. #### Quick start #### ___ Clone and run the repository to translate the first segment of Liber Primus. ```bash $ g
+github,cicada-solvers/idkfa-web,3498221b0128,2021-05-11,45,#### Liber Primus Translator #### ___ A toolset for working with 3301's Liber Primus. #### Quick start #### ___ Clone and run the repository to translate the first segment of Liber Primus. ```bash $ g
+github,cicada-solvers/isitcicada,fe59cae1f1a3,2023-07-07,56,# isitcicada PGP web-app that verifies signed ascii armor messages automatically. Live developer demo: https://cicada-solvers.github.io/isitcicada ~~Production site: https://isitcicada.meme.tips/~~ ##
+github,cicada-solvers/joutguess,8eade80d0e75,2023-01-25,426,# joutguess Web frontend for [Outguess](https://en.wikipedia.org/wiki/OutGuess) using JSLinux Note: this project requires [ae27ff/js-linux-modified](https://github.com/ae27ff/js-linux-modified) to be 
+github,cicada-solvers/joutguess-rebirth,5d494bee7457,2023-04-23,9,"## JOutguess Rebirth JOutguess is a web-based tool to extract messages from images embedded using the command-line `outguess` utility. Originaly developped by crashdemons, it went offline in 2022. Thi"
+github,cicada-solvers/liber_primus_finds,2243abdfc0cb,2025-10-31,22,
+github,cicada-solvers/libergo,07d40fe91a9d,2025-12-23,298,# LiberGo This is a Liber Primus Analysis Toolkit. I have been using it for investigating the Liber Primus. It is **very early** in its development and I am working on it as I have the time to do it. 
+github,cicada-solvers/lp-decrypter,9dd0c419828b,2025-10-31,60,"## UPDATE * being re-written in c++ too big and compicated for my python skills :) * looking to better integrate with c++ cribbing, so crib app first * for latest data see https://github.com/mortlach/"
+github,cicada-solvers/lphelper,b136d5b062fe,2025-10-31,16,## Installation ```pip install -i https://test.pypi.org/simple/ lphelper==0.7``` ## Examples ***see examples folder in this repository*** 
+github,cicada-solvers/miteo-3301tools,dbf3d674a433,2025-10-31,6,
+github,cicada-solvers/monokuma-ConvolutionKernels,c4fda2f4426d,2025-10-31,7,# convolutionKernel.py Applies a convolution kernel to an image ## Arguments/usage ### Box blur `python3 convolutionKernel.py <filename> box-blur <kernel size>` ### Normalized box-blur `python3 convol
+github,cicada-solvers/neuroretransmit-cicada,b13600373d34,2025-10-31,4575,"# Cicada 3301 Archive ## Identity **Emails** - c1231507051321@gmail.com - 2012 invitation, 2013 puzzle Twitter - c3301@safe-mail.net - Primary, still connected to 2013 puzzle Twitter but no longer the"
+github,cicada-solvers/optimisticninja_cicada3301,c895e6b3b43d,2022-12-09,217, # Cicada 3301 ## [2012](2012) ## [2013](2013) 
+github,cicada-solvers/solving-3301-code-2013,addb2e64042b,2017-05-02,17,# 3301code This will contain scripts and projects written for solving 3301 in 2013 and 2014 
+github,cicada-solvers/wiki-timelines,fea3639ff1b2,2022-12-09,46,"# Interactive timelines for the [""Uncovering Cicada"" wiki](https://uncovering-cicada.fandom.com) ## Link & examples Site: https://cicada-solvers.github.io/wiki-timelines/ Example permalinks: * https:/"
+github,cijhho123/cicada3301,d360ad97d39c,2022-04-30,1243,"<a href=""https://www.youtube.com/watch?v=I2O7blSSzpI""> <img src=""https://github.com/cijhho123/cicada3301/blob/main/2012/additional%20media/images/cicada%20(from%20the%20website).jpg"" alt=""cicada3301"">"
+github,cmbsolver/cmbcidada3301,5d72bfb71308,2026-07-10,460,# CMBsolver's Liber Primus Analysis Tool This is my Liber Primus Analysis Tool. I have been using it for investigating the Liber Primus. It is **very early** in its development and I am working on it 
+github,ctvrty-rozmer/bruh,5822310b5695,2021-05-08,11,
+github,d4v1-sudo/my_cicada_tools_cpp,6bba820aed72,2026-08-17,30,# my_cicada_tools_cpp 1) Download zip/git clone 2) build/compile (`you can try build.bat or buil.sh`) 3) run cicada_tools.exe or cicada_tools 4) run all the menu options to generate the data 5) `pip i
+github,dude123124144/Liber-Primus-Runes-OCR,2259c42e494a,2017-05-10,49,
+github,ekardon/liber_primus_decrytion,3db0f7ad20c9,2020-02-01,2,# liber_primus_decrytion
+github,emailinuse804-png/Runescicada3301,4259d4cfaba5,2026-03-22,4,# Runescicada3301 Potential alphabet for Cicada 3301 Liber primus 
+github,emmanuel6474/liber-primus-p20-analysis,a39e7de90ff9,2026-08-29,85,# Liber Primus P20 analysis Status: **partial**. This repository contains reproducible analyses for the 812-rune P20 section. It does not claim a complete line or page decode. ## Quick start ```bash p
+github,eonn3301/cicada,544db4c9450f,2014-05-06,0,
+github,f1nsternacht/RunicAffineCipher,7352be06466b,2023-04-18,7,# RunicAffineCipher This program attacks affine ciphers that use the cicada rune alphabet. It is a simple brute force attack with 4gram scoring to rank the solutions. # Example usage: ``` cargo r --re
+github,farfromexact/Cicada_3301,74a84a6b6477,2026-09-19,3181,# Liber Primus Lab 长期、可复现、符文级的 Cicada 3301 研究仓库。持续接收输入，积累思路、已有尝试、失败范围和未决问题。 日常先读精简的 [STATE.md](STATE.md)，再用 `python -X utf8 scripts/research.py find <编号或关键词>` 定位相关证据；不需要通读全仓库。研究纪律见 [AGENTS.md](AGENTS.
+github,gabywald/LaTeX,53a5d9cc68b7,2025-11-17,784,"# LaTeX Quelques modèles / ""templates"" de documents LateX ""prêt à l'emploi"" et des documents prêts à lire et à modifications. **Les répertoires finaux suivent le même schéma : ** * base * img/ : pour "
+github,geomatria/CicaData,2e124342160c,2020-09-16,9,"# CicaData Files: CicaData.json - A catalogue of Cicada 3301 files, their attributes and relationships, using JSON. Folders: assets/ - repository of files, each asset has a folder corresponding to its"
+gitlab,DeveloperMos/cicada3301,7d143b5bb1ed,2019-09-21,219, # Cicada 3301 ## [2012](2012) ## [2013](2013) 
+gitlab,TonyChG/liber_primus,74d75780992e,2021-09-26,23,# How to use this repository ? ``` python3.9 -m venv venv source venv/bin/activate python3.9 -m pip install -r requirements.txt python3.9 solve_liberprimus.py ``` 
+gitlab,/Rayy__cicada3301,79d134e8e757,2019-09-02,74,# Cicada 3301 ## [2012](2012) 
+gitlab,cicadasolvers/Cicada-Archive,f67833100f94,2020-09-09,5,"CicadaArchive ============= This repo contains all relevant files to the Cicada 3301 puzzle, as well as the tools for organising, searching, submitting, and visualising those files. Concept ------- Th"
+gitlab,cicadasolvers/cicada,a782881eaf19,2022-05-06,12,# Taiiwo's Cicada Library This library contains a selection of tools for performing high level operations on the LiberPrimus # Example usage: ```python from cicada import LiberPrimus from cicada.gemat
+gitlab,cicadasolvers/cicada-3301-asset-pack,526b5b2a53f9,2021-08-16,37,"# Cicada 3301 Asset Pack A collection of materiel related to Cicada 3301. **WORK IN PROGRESS! Had to finish writing 2012 walkthrough, will get on this soon** "
+gitlab,cmhedrick/cicada-2014,b1d7412afae6,2014-06-03,169,cicada-2014 =========== stage1/ - From twitter post to first onion site stage2/ - Book cipher stage3/ - RSA bruteforce stage4/ - Matrix stage5/ - Viginere ciphre stage6/ - Transposition cipher stage7/
+gitlab,cmhedrick/iddqd,7d163c8de2ad,2018-01-16,160,
+gitlab,jik.wtf/cicada3301,cdd59468bdf2,2020-04-27,3,# cicada3301 `page_1` contains the first page of the Liber Primus encoded as UTF-8. `atbash.py` Solves the Atbash cipher of page_1. # To run `$ python atbash.py` 
+gitlab,onecool/liber_primus,d81c4a3901a3,2018-08-22,292,
+gitlab,tacin/Cicada_3301,5bc37eeb2e67,2025-04-08,4,# Cicada_3301 
+gitlab,tacin/Cicada_Principal_Synthesizer,42989fdac28c,2025-04-08,2,# Cicada_Principal_Synthesizer
+gitlab,valdecidm/3301,f2c3aa22f080,2020-01-01,1,# 3301 
+gitlab,zaidsaid-007/primus-py,7920029e40f6,2021-08-20,9,### Primus.py A python script to help attempt to decrypt the Liber Primus. This tool allows you to chain different ciphers in a given order on any page/segment/paragraph of the Liber Primus. You can a
+github,harry-sar/3301-gematria-primus-solver,3ca00ba8d55f,2022-02-07,3,**Cicada 3301 Liber Primus inscription decoder tool** 
+github,henkman/liberprimus,2212f6317147,2020-06-28,68,
+github,hugvig/liber-primus-research,7eb7f685c706,2026-08-09,59,
+github,iBotPeaches/cicada_3301,876cca931ced,2026-09-21,320,# Cicada 3301 _Random collection of Cicada 3301 assets - not intending to compete with more complete alternatives._ ### Folders * `.github` - Workflows to enforce a variety of checks. * `iso` - Extrac
+github,jaxonkuipers/cicada3301,47f32a9e9406,2026-09-07,286,# Cicada 3301 solver This repository reconstructs the authenticated 2012–2017 Cicada 3301 route and investigates its unresolved result. | Path | Purpose | | --- | --- | | [`corpus/`](corpus/) | compac
+github,jeminicricket27-tech/liber-primus-decipher-app,261c31ad80bc,2025-12-08,19,"<div align=""center""> <img width=""1200"" height=""475"" alt=""GHBanner"" src=""https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6"" /> </div> # Run and deploy your AI Studio app T"
+github,johnvteixido/liber-primus-ai-research,8aaa0f07abca,2026-09-16,126,"# The Liber Primus Exhaustion Project: Cryptographic & Topological Audit ## Abstract For over a decade, the cryptanalysis of Cicada 3301's *Liber Primus* has been stalled. This repository documents th"
+github,krcdavis/cicada,22ccf0bd6d80,2020-09-23,4,# cicada scripts for like solving the cicada liber primus and stuff using transcription from https://github.com/rtkd/iddqd so I sure hope it's accurate 
+github,krcdavis/cicada-tools,ab42cda1574d,2024-05-09,58,# cicada-tools Cicada 3301 Liber Primus python scripts The Liber Primus is an unsolved cipher manuscript produced by the mysterious Cicada 3301. It uses a unique rune-based substitution alphabet combi
+github,leorahross2015-afk/Full-Translation-of-Liber-Primus-Cicada-3301-,1046a06f15b3,2025-09-05,1,"# Full-Translation-of-Liber-Primus-Cicada-3301- Liber Primus: The Book of the First Teachings for the Evolution of Consciousness --- Part II — The Teachings Passage 1 (Translation) ""The key is not fou"
+github,lipeeeee/gematria,c807a486e9ee,2023-06-14,31,"<div align=""center""> # gematria </div> gematria is an efficient criptography tool to aid in the decyphering of cicada 3301's [Liber Primus](https://uncovering-cicada.fandom.com/wiki/Liber_Primus)(LP),"
+github,localavaster/liber_primus_finds,7e8a582a2362,2021-03-14,21,
+github,marvhus/cicada-3301_cuneiform_33-39,a4f8360baa2f,2023-03-12,4,"# cicada-3301_cuneiform_33-39 Some stuff relating to pages 33 to 39 of Liber Primus (named ""Cuneiform"") --- # 33 ![33.jpg](https://opensource.cicada.gq/images/33.jpg) --- # 34 ![34.jpg](https://openso"
+github,mavicmed/lphelper,3e8c4d57b993,2021-03-01,15,## Installation ```pip install -i https://test.pypi.org/simple/ lphelper==0.7``` ## Examples ***see examples folder in this repository*** 
+github,micheloosterhof/cicada-2014,d2bb5ac1d957,2022-07-23,161,cicada-2014 =========== stage1/ - From twitter post to first onion site stage2/ - Book cipher stage3/ - RSA bruteforce stage4/ - Matrix stage5/ - Viginere ciphre stage6/ - Transposition cipher stage7/
+github,micheloosterhof/cicada-2016,187ae28d21a7,2016-01-06,3,
+github,mortlach/Liber-Primus-Crib-Assist,9c10cafce02e,2024-04-22,993,# ![normal logo ](./doc/manual/images/tree_small.bmp) Liber-Primus-Crib-Assistant It's a game of guess the words. **Welcome to the documentation.** ## Table of Contents - [Overview](#overview) - [Main
+github,mortlach/Liber-Primus-Rune-Decrypting,765a0260e886,2024-01-21,18,"# Liber-Primus-Rune-Decrypting General methods, worked examples and test scripts for solving the Liber Primus # I: Key Generator Functions Of Two Variables Using given cipher-text and possible cribs o"
+github,mortlach/key_search,f39697776132,2018-07-20,43,# key_search 1. Simple arithmetic encryption methods 2. Finding keys for LP cipher text and cribs from n-gram database 3. Checking keys (with wildcards) against the prime sequence (491 hits)
+github,mortlach/lp-decrypter,171f157c55b5,2022-08-25,59,"## UPDATE * being re-written in c++ too big and compicated for my python skills :) * looking to better integrate with c++ cribbing, so crib app first * for latest data see https://github.com/mortlach/"
+github,mortlach/lp_hangman,4d9c933bac49,2022-01-10,6000,"Liber-Primus Hangman demo v0.1 Introduction: This is a working demo, with limited testing. It�s all prototpye code ;-) The purpose of this app is to help find possible phrases that could be in the Lib"
+github,naliferopoulos/3301,362a3c0c7cdd,2021-03-30,9,
+github,neuroretransmit/liberprimus-tool,3104d997ac3b,2024-05-04,32,# liberprimus-tool **liberprimus-tool** is a Python library/program to decrypt the Liber Primus from the 2014 Cicada 3301 puzzle. ## Requirements * Python 3 * virtualenv * Docker/docker-compose * Post
+github,pastawithsaucehi/liber_mod29_parser.py,3c1774bebeec,2026-09-27,4,# liber_mod29_parser.py # Liber Primus Mod-29 Multiplier 7 Engine ### Framework discovered by u/elvano124 A cryptographic parser engine designed to decode the runic sequences and hex matrices across *
+github,pigeon4242/Cicada3301,ec6b84bfce79,2025-01-05,1,# Cicada3301 cicada3301 arg researches 
+github,popsumpercs/Liber-Primus-Attack-Pipeline,2fe9fa0e33a8,2026-09-25,17,# Liber Primus Attack Pipeline An open-source Python toolkit for running cryptographic tests against the unsolved pages of Cicada 3301's *Liber Primus*. The idea: convert runic text into numbers (via 
+github,ralphatobe/cicada-3301,39954e62da80,2018-08-10,35,# cicada-3301 Repository for decoding the remaining Liber Primus pages. [Unsolved Liber Primus pages](https://www.dropbox.com/sh/lkta4q921vliyuw/AADmZ1YUHXWSjSizlMGZHXVMa?dl=0) [Liber Primus cipher](h
+github,relikd/LiberPrayground,719380ebee05,2022-03-15,285,# Liber Prayground ![animated program](img/main.gif) ## Quick Overview ### Main components: - `playground.py` this is where you want to start. Simply run it and it will greet you with all the posibili
+github,remlong/cicada-runes,f54e4b0dbcb8,2015-01-11,3,
+github,rtkd/iddqd_prs,f2267b0c2f1e,2019-06-17,306,
+github,rtkd/idkfa,d622f79392d3,2018-07-06,27,#### Liber Primus Translator #### ___ A toolset for working with 3301's Liber Primus. #### Quick start #### ___ Clone and run the repository to translate the first segment of Liber Primus. ```bash $ g
+github,sasha-thecornerspore-dev/RuneSwiss,bffb0fc7dc13,2026-07-19,114,# ᚱ RuneSwiss **A cryptanalysis workbench for the [Liber Primus](https://en.wikipedia.org/wiki/Cicada_3301) — the encrypted runic book of the Cicada 3301 puzzles.** RuneSwiss is a self-contained deskt
+github,scream314/cicada3301,10733feb487b,2023-06-02,410,"<p align=""middle""><img src=""assets/2012/cicada.jpg"" alt=""cicada.jpg"" width=""600"" border=""2""></p> If something is missing, or wrong, pull requests are welcome. Almost all original files are under [asse"
+github,seeker-it/3301-gematria,14bb91d138f9,2025-02-18,3,# 3301-gematria A simple Python script that calculates the Gematria values based on Cicada 3301's Gematria Primus. # Requirements This script requires Python 3.6 or higher. No additional libraries nee
+github,seeker-it/3301-rune-to-latin,d81b744baa75,2025-02-18,3,# 3301-rune-to-latin A simple Python script that converts runes to latin characters as seen in Cicada 3301's Gematria Primus. # Requirements This script requires Python 3.6 or higher. No additional li
+github,sgroveman/cicada3301_lp,88ef1e60b073,2024-01-13,25,"# cicada3301_lp Dedicated to solving attempts, tools, and information about the Liber Primus "
+github,skyro777/LiberPrimusDecoded,538c639e8dac,2026-08-15,587,
+github,the-laughing-monkey/cicada-platform,185408189fb1,2017-08-08,10,# Cicada: A Distributed Direct Democracy and Decentralized Application Platform @laugh1ng.m0nk3y - @jade.rabb1t.23 - @ox.head.826 [cicada [AT] iamcicada.com] Version 2016.28.11.GA.003 # Abstract This 
+github,thecornerspore-dev/rune_swiss,6d2501586ae2,2024-03-13,7,"# Rune Cipher Swiss Army Knife The Rune Cipher Swiss Army Knife is a versatile cryptographic tool designed to work with Elder Futhark runes. It provides functionalities for transliteration, encryption"
+github,thomasandfriends/Cicada3301Runes,52e5c7e4827d,2015-01-09,200,
+github,turkerkurun/Liber_Primus_Tool,92c039c76f46,2020-01-27,1,# Liber_Primus_Tool Liber Primus PSD Analysis 
+github,tweqx/3301-hash-alarm,50aa8953d2d3,2021-04-14,45,"# 3301-hash-alarm [Get the add-on for Firefox 🦊 & Tor 🧅 !](https://addons.mozilla.org/en-US/firefox/addon/3301-hash-alarm/) On page 56 of Liber Primus, 3301's book, a message was deciphered : > Within"
+github,umanovskis/homophonic-solver,323d90176607,2014-02-03,20,homophonic-solver ================= Barebones solver for homophonic ciphers 
+github,vionorromanov/liber-primus-full,e880eaaa6f2e,2026-09-06,1,
+github,yrinapalomagurgel-star/Liber-Primus-Clues-D,97cb3a3ff49c,2026-08-30,2,# Liber-Primus-Clues-D My personal OSINT and cryptography diary for the Cicada 3301 mystery. 
+github,yyyyyyyxc/Liber-Primus-Investigator3301,f3e4a3d09ec0,2026-05-21,1,"<div align=""center""> <h1>LIBER PRIMUS INVESTIGATOR</h1> <h3>by vxt • 2026</h3> <p><strong>A tool for those who are still searching.</strong></p> </div> --- ### About the Project This tool was created "
+github,zerox-exe8/cicada-3301,c81ac89869e3,2026-09-26,300,"# ⚡ Kyro — Next-Generation Discord Infrastructure <div align=""center""> <img src=""./assets/branding/kyro_banner.webp"" alt=""Kyro Banner"" width=""100%"" style=""border-radius: 10px; margin-bottom: 20px;"" />"
+github,ztlw30813/cicada3301,144526c80af9,2026-07-16,10,# Cicada 3301 Liber Primus Decryptor A Python-based decryptor for the Cicada 3301 Liber Primus puzzle. ## Features - **Rune to Text Conversion**: Converts Elder Futhark runes to alphabetic text using 

@@ -1,0 +1,252 @@
+{
+ "n_keys": 836,
+ "magic_check": {
+  "saturn": true,
+  "jupiter": true,
+  "mars": true,
+  "sun": true,
+  "venus": true,
+  "mercury": true,
+  "moon": true
+ },
+ "top20": [
+  [
+   -3.3443384170532227,
+   "T59|moon|rows|mod29|fwd",
+   [
+    52,
+    77,
+    2
+   ]
+  ],
+  [
+   -3.3499255180358887,
+   "T58|THE TAO THAT CAN BE TOLD IS |GP|D2|fwd",
+   [
+    19,
+    2,
+    2
+   ]
+  ],
+  [
+   -3.3507463932037354,
+   "T58|THE TAO THAT CAN BE TOLD IS |LET|D1|fwd",
+   [
+    50,
+    4,
+    0
+   ]
+  ],
+  [
+   -3.3631162643432617,
+   "T58|DO WHAT THOU WILT SHALL BE T|GP|D5|fwd",
+   [
+    16,
+    21,
+    2
+   ]
+  ],
+  [
+   -3.3816354274749756,
+   "T58|ATMAN|LET|D3|fwd",
+   [
+    15,
+    4,
+    1
+   ]
+  ],
+  [
+   -3.3816354274749756,
+   "T58|ATMAN|GP|D3|fwd",
+   [
+    15,
+    4,
+    1
+   ]
+  ],
+  [
+   -3.3841044902801514,
+   "T59|moon|rows|minus1|fwd",
+   [
+    40,
+    67,
+    1
+   ]
+  ],
+  [
+   -3.384932279586792,
+   "T58|WHEN YOU COME TO KNOW YOURSE|GP|D5|rev",
+   [
+    70,
+    10,
+    0
+   ]
+  ],
+  [
+   -3.38516902923584,
+   "T58|WHAT YOU SEEK IS SEEKING YOU|LET|D3|fwd",
+   [
+    59,
+    15,
+    0
+   ]
+  ],
+  [
+   -3.3920414447784424,
+   "T58|THIRTY TWO PATHS OF WISDOM|GP|D1|rev",
+   [
+    57,
+    19,
+    1
+   ]
+  ],
+  [
+   -3.393254280090332,
+   "T58|WHEN YOU COME TO KNOW YOURSE|LET|D2|rev",
+   [
+    23,
+    39,
+    1
+   ]
+  ],
+  [
+   -3.3943660259246826,
+   "T58|THE TAO THAT CAN BE TOLD IS |GP|D5|rev",
+   [
+    59,
+    9,
+    2
+   ]
+  ],
+  [
+   -3.400919198989868,
+   "T58|THE TAO THAT CAN BE TOLD IS |LET|D2|rev",
+   [
+    15,
+    30,
+    2
+   ]
+  ],
+  [
+   -3.402937889099121,
+   "T58|DO WHAT THOU WILT SHALL BE T|LET|D1|fwd",
+   [
+    38,
+    35,
+    2
+   ]
+  ],
+  [
+   -3.4073970317840576,
+   "T59|sun|rows|mod29|fwd",
+   [
+    54,
+    26,
+    1
+   ]
+  ],
+  [
+   -3.4078238010406494,
+   "T58|WHOEVER FINDS THE INTERPRETA|LET|D5|fwd",
+   [
+    42,
+    52,
+    2
+   ]
+  ],
+  [
+   -3.4087648391723633,
+   "T58|I AM THE WAY THE TRUTH AND T|GP|D2|rev",
+   [
+    25,
+    15,
+    2
+   ]
+  ],
+  [
+   -3.4090640544891357,
+   "T58|WHOEVER FINDS THE INTERPRETA|LET|D1|fwd",
+   [
+    55,
+    18,
+    1
+   ]
+  ],
+  [
+   -3.41640043258667,
+   "T58|CICADA|LET|D5|rev",
+   [
+    70,
+    4,
+    0
+   ]
+  ],
+  [
+   -3.41640043258667,
+   "T58|CICADA|GP|D5|rev",
+   [
+    70,
+    4,
+    0
+   ]
+  ]
+ ],
+ "best_T58": [
+  [
+   -3.3499255180358887,
+   "T58|THE TAO THAT CAN BE TOLD IS |GP|D2|fwd",
+   [
+    19,
+    2,
+    2
+   ]
+  ],
+  [
+   -3.3507463932037354,
+   "T58|THE TAO THAT CAN BE TOLD IS |LET|D1|fwd",
+   [
+    50,
+    4,
+    0
+   ]
+  ],
+  [
+   -3.3631162643432617,
+   "T58|DO WHAT THOU WILT SHALL BE T|GP|D5|fwd",
+   [
+    16,
+    21,
+    2
+   ]
+  ]
+ ],
+ "best_T59": [
+  [
+   -3.3443384170532227,
+   "T59|moon|rows|mod29|fwd",
+   [
+    52,
+    77,
+    2
+   ]
+  ],
+  [
+   -3.3841044902801514,
+   "T59|moon|rows|minus1|fwd",
+   [
+    40,
+    67,
+    1
+   ]
+  ],
+  [
+   -3.4073970317840576,
+   "T59|sun|rows|mod29|fwd",
+   [
+    54,
+    26,
+    1
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,308 @@
+[
+ {
+  "year": 2012,
+  "step": "4chan image",
+  "published": "final.jpg on 4chan /x/, 4 Jan 2012, 509x503 px: 'There is a message hidden in this image'",
+  "technique": "stego-append; caesar",
+  "key_or_trick": "Text appended after the JPEG: 'TIBERIVS CLAVDIVS CAESAR says ...' = Caesar shift 4 -> imgur URL of a decoy image",
+  "how_found": "Hex editor; the Caesar name named the cipher; the decoy's words 'guess' + 'out' named OutGuess",
+  "source": "W: What Happened (2012)"
+ },
+ {
+  "year": 2012,
+  "step": "OutGuess 1",
+  "published": "OutGuess payload of final.jpg",
+  "technique": "stego-outguess; book-code",
+  "key_or_trick": "Book code line:char, 76 pairs, and a subreddit r/a2e7j6ic78h0j",
+  "how_found": "Running outguess -r on the original image",
+  "source": "W; S 2012"
+ },
+ {
+  "year": 2012,
+  "step": "Subreddit",
+  "published": "Posts in an unknown script (Mayan numerals header) by CageThrottleUs / ImagoOnNib (anagrams of Charlotte Guest / Mabinogion)",
+  "technique": "base-conversion; vigenere; self-key",
+  "key_or_trick": "Subreddit name + description read as base-36 digits (a=10...) -> letters (A=0) = key 'kcohtgsmhirathosotnabca'; Vigenere per post. The key also equals the first letters of the plaintext lines",
+  "how_found": "Header Mayan numerals equalled the name's digits; 'The key has always been right in front of your eyes' (signed hint)",
+  "source": "W; S the-key-has-always-been"
+ },
+ {
+  "year": 2012,
+  "step": "Mabinogion book code",
+  "published": "Decrypted posts = The Lady of the Fountain (Mabinogion, Guest translation)",
+  "technique": "book-code",
+  "key_or_trick": "The first book code over the 65 posted lines (full stops removed) -> 'call us at us telephone number two one four three nine oh nine six oh eight'",
+  "how_found": "Applying line:char to the posts",
+  "source": "W"
+ },
+ {
+  "year": 2012,
+  "step": "Phone",
+  "published": "(214) 390-9608 voicemail: three primes associated with final.jpg",
+  "technique": "number-theory; own-material",
+  "key_or_trick": "Image size 509 x 503 (consecutive primes) x 3301 = 845145127 -> 845145127.com (also the PGP key's name)",
+  "how_found": "Reading the image dimensions",
+  "source": "W; checks.txt"
+ },
+ {
+  "year": 2012,
+  "step": "Countdown site",
+  "published": "845145127.com: cicada image + countdown",
+  "technique": "stego-outguess",
+  "key_or_trick": "OutGuess: 'Patience is a virtue. Check back at 17:00 on 9 January'",
+  "how_found": "OutGuess on the site image",
+  "source": "W; S you-have-done-well"
+ },
+ {
+  "year": 2012,
+  "step": "Coordinates",
+  "published": "Site lists 14 GPS points in 5 countries (US, Poland, France, Korea, Australia)",
+  "technique": "physical",
+  "key_or_trick": "Posters with QR codes on poles -> 12-digit image names on 845145127.com",
+  "how_found": "Solvers visiting the sites",
+  "source": "W; S 52.216802"
+ },
+ {
+  "year": 2012,
+  "step": "Poster images",
+  "published": "Images 'everywhere' with OutGuess payloads",
+  "technique": "stego-outguess; book-code; riddle",
+  "key_or_trick": "Two riddled book codes. 'A poem of fading death, named for a king' = Agrippa (William Gibson) -> sq6wmgv2zcsrix6t.onion. 'In twenty-nine volumes' = Britannica 11th edition, 'Cicada' article (0-based lines) -> eq6emgv2ehsrix6t.onion. The edition number 11 = lines of the subreddit code left when the Mabinogion paused",
+  "how_found": "Web search of riddle keywords; counting the unused code lines",
+  "source": "W; S a-poem-of-fading-death, in-twenty-nine-volumes"
+ },
+ {
+  "year": 2012,
+  "step": "Second chance",
+  "published": "845145127.com whitespace; 1853143003544.tk; 33091839349.tk; The Lady of Shalott image",
+  "technique": "stego-whitespace; number-theory; stego-outguess; book-code",
+  "key_or_trick": "Tabs/spaces as binary -> 10 image numbers; sum of the largest ones -> .tk; DNS TXT 'go to my largest part' = largest prime factor 33091839349 -> imgur -> OutGuess -> book code in Blake's Marriage of Heaven and Hell -> cginiziglyaobyph.onion",
+  "how_found": "Binary whitespace; factoring; DNS records",
+  "source": "W: The second chance (2012); S 162667212858, miss-round-1"
+ },
+ {
+  "year": 2012,
+  "step": "RSA",
+  "published": "Per-person email number -> onion page with an RSA ciphertext (Crypt::RSA OAEP) and a 372-bit n",
+  "technique": "rsa-factoring; individual",
+  "key_or_trick": "Factor the small modulus (hours with msieve), decrypt with Perl Crypt::RSA; unique key per solver, sharing = disqualified",
+  "how_found": "Factoring software",
+  "source": "W; S this-message-will-only-be-displayed"
+ },
+ {
+  "year": 2012,
+  "step": "MIDI",
+  "published": "Per-person PGP-encrypted Cicada.mid + Blake's 'Chorus' (A Song of Liberty: 'For every thing that lives is Holy')",
+  "technique": "substitution; known-plaintext; individual",
+  "key_or_trick": "Track 2 plays the Chorus: (note, duration) -> letter table; shift one octave ('to the depths') and read track 1 -> instructions + 50 personal words",
+  "how_found": "Known-plaintext alignment with the given poem",
+  "source": "W; S the-song-is-your-own-path"
+ },
+ {
+  "year": 2012,
+  "step": "End",
+  "published": "Encrypted, signed word list sent back; invitation; 'Valete' message",
+  "technique": "pgp; individual",
+  "key_or_trick": "Final message has whitespace padding 2,3,5,7,11,13 then 11,7,5,3,2 and a P.S. 432-bit number that factors into two primes (never used)",
+  "how_found": "(never explained)",
+  "source": "W; S 2012-01-end-of-puzzle (measured here)"
+ },
+ {
+  "year": 2013,
+  "step": "4chan image",
+  "published": "Image on 4chan /b/ and /x/, 5 Jan 2013 (366 days after 2012)",
+  "technique": "stego-outguess; book-code; riddle",
+  "key_or_trick": "OutGuess -> book code chapter:line:char; riddle 'a book whose study is forbidden, once dictated to a beast' = Crowley, Liber AL vel Legis -> dropbox URL",
+  "how_found": "Riddle -> Crowley; spaces not counted, punctuation counted",
+  "source": "W: What Happened Part 1 (2013); S welcome-again"
+ },
+ {
+  "year": 2013,
+  "step": "Cicada OS",
+  "published": "130 MB bootable ISO: prints primes to 3301, 2 s pauses at 1033 and 3301; audio/761.mp3; data files 560.00-560.17; tmp/folly = tmp/wisdom",
+  "technique": "primes; own-material",
+  "key_or_trick": "Boot screen '@1231507051321 The key is all around you'. 761.mp3 ID3: 'The Instar Emergence' + poem 'Parable 1,595,277,641' (= 1259 x 1031 x 1229, the GP sums of the poem's three lines)",
+  "how_found": "Booting; hexdump of the MP3",
+  "source": "W; checks.txt"
+ },
+ {
+  "year": 2013,
+  "step": "Twitter",
+  "published": "@1231507051321 (a prime) tweets 65-byte hex chunks with offsets",
+  "technique": "xor; own-material",
+  "key_or_trick": "Assemble the tweets and XOR with 761.mp3 -> JPEG: the Gematria Primus table (29 runes, values = first 29 primes)",
+  "how_found": "An IRC solver tried the mp3 as the XOR pad",
+  "source": "W"
+ },
+ {
+  "year": 2013,
+  "step": "Gematria Primus image",
+  "published": "OutGuess payload of the rune table",
+  "technique": "stego-outguess; stego-whitespace",
+  "key_or_trick": "Tabs/spaces as binary -> 'Come to emiwp4muu2ktwknf.onion'",
+  "how_found": "OutGuess, then binary whitespace",
+  "source": "W"
+ },
+ {
+  "year": 2013,
+  "step": "Telnet onion",
+  "published": "Onion 1: 'Web browsers are useless here' (ASCII-art); telnet shell: factor numbers, count primes, 'hello', 'hint', 'primes'",
+  "technique": "xor; primes",
+  "key_or_trick": "'hello' hex -> signed msg -> xsxnaksict6egxkq.onion; 'hint' XOR 560.00 -> 'You can't see the forest when you're looking at the trees'",
+  "how_found": "Telnet over Tor; XOR with the ISO data file",
+  "source": "W; S very-good, you-cant-see-the-forest"
+ },
+ {
+  "year": 2013,
+  "step": "Ping",
+  "published": "Onion 2: 'Patience is a virtue', then 'knock on the sky and listen to the sound'",
+  "technique": "network-covert",
+  "key_or_trick": "Ping the host; the echo payload bytes spell a signed message -> pklmx2eeh6fjt7zf.onion",
+  "how_found": "Reading ICMP payloads",
+  "source": "W; S you-already-have-everything, well-done-you-have-come-far"
+ },
+ {
+  "year": 2013,
+  "step": "Posters",
+  "published": "Onion 3: 'standby for coordinates' -> 7 posters (Dallas, Okinawa, Moscow, Little Rock, Annapolis, Portland, Columbus); phone numbers end in 3301 or 1033",
+  "technique": "physical; gematria; xor",
+  "key_or_trick": "Access code converted with the Gematria Primus -> voice gives dataset/offset/hex; XOR with ISO file 560.13 or 560.17 -> per-city onion -> one SSSS share each",
+  "how_found": "Visiting, wardialling numbers ending in 1033",
+  "source": "W; S coordinates, ssss-*"
+ },
+ {
+  "year": 2013,
+  "step": "SSSS",
+  "published": "Shares 02-10 of Shamir secret sharing",
+  "technique": "secret-sharing",
+  "key_or_trick": "5 of 10 shares combine -> p7amjopgric7dfdi.onion (cookies named 167 and 761 with 256-bit values, never used)",
+  "how_found": "ssss-combine demo",
+  "source": "W"
+ },
+ {
+  "year": 2013,
+  "step": "Test",
+  "published": "Onion 5: 19 questions (True/False/Strange Loop/Self-referential...; 'I am the voice inside my head'; SSSS security; 'it' in 'it is dark')",
+  "technique": "philosophy; individual",
+  "key_or_trick": "Answers submitted individually",
+  "how_found": "-",
+  "source": "W: What Happened Part 2 (2013)"
+ },
+ {
+  "year": 2013,
+  "step": "TCP server",
+  "published": "Email: build a Tor TCP service with RAND, QUINE, BASE29, CODE, KOAN, DH, NEXT, GOODBYE",
+  "technique": "programming; individual",
+  "key_or_trick": "Spec example 'BASE29 3301 -> 3QO'; the servers were probed ~2 weeks later",
+  "how_found": "-",
+  "source": "W; S tcp-server"
+ },
+ {
+  "year": 2013,
+  "step": "End",
+  "published": "'DO NOT SHARE THIS INFORMATION' invitation (same text as 2012, signature dated 2013)",
+  "technique": "pgp",
+  "key_or_trick": "-",
+  "how_found": "-",
+  "source": "W; S do-not-share-this-information"
+ },
+ {
+  "year": 2014,
+  "step": "Twitter image",
+  "published": "@1231507051321 posts an imgur image, 6 Jan 2014",
+  "technique": "stego-outguess; book-code; riddle",
+  "key_or_trick": "OutGuess -> 'The work of a private man who wished to transcend, He trusted himself, to produce from within' = Emerson, Self-Reliance; code paragraph:sentence:word:letter -> auqgnxjtvdbll3pv.onion",
+  "how_found": "Riddle words -> Self-Reliance",
+  "source": "W: What Happened Part 1 (2014); R"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 1",
+  "published": "Blake collage 1033.jpg, page 'For every thing that lives is holy'",
+  "technique": "stego-outguess; rsa-factoring",
+  "key_or_trick": "OutGuess -> RSA OAEP ciphertext with a 432-bit n; community factored it with distributed GNFS -> cu343l33nqaekrnw.onion",
+  "how_found": "Distributed factoring over days",
+  "source": "W; R"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 2",
+  "published": "Hex string that grows one byte at a time; comment <!--Patience is a virtue--> changes to <!--761-->",
+  "technique": "gematria; bit-inversion; byte-reversal; own-material; atbash; transposition",
+  "key_or_trick": "761 = GP('Patience is a virtue'). Invert all bits -> 3 JPEGs (third byte-reversed): LP 00-02 (title, A WARNING, INTUS). Warning = Atbash on the Gematria Primus; each warning line's GP sum is prime. XOR of the three OutGuess hexes -> 5-letter groups; 14-column transposition -> 'GOOD WORK ULTIMATE TRUTH... JOIN US AT fv7lyucmeozzd5j4.onion'",
+  "how_found": "Recognising FF D8 after inversion; rearranged rune table; column transposition by trial",
+  "source": "W; R; D; checks.txt"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 3",
+  "published": "<!--1033--> growing hex; leaked Apache server-status carried JPEGs",
+  "technique": "byte-reversal; own-material; vigenere; self-key",
+  "key_or_trick": "Reversed JPEG copy differs by out-of-band bytes = the 1033 magic square, in which words stand for their GP sums. LP 05 (SOME WISDOM, primes and totient are sacred), LP 03-04 (WELCOME, Vigenere DIVINITY, F left bare). A small hidden image: Vigenere with key 'welcome pilgrim to the' (the book's own plaintext) -> avowyfgl5lkzfj3n.onion",
+  "how_found": "cmp of the two copies; key words from the 2013 Instar poem",
+  "source": "W; R; D; checks.txt"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 4",
+  "published": "<!--3301-->; later a gzip of 4 JPEGs",
+  "technique": "atbash; transposition",
+  "key_or_trick": "LP 06-09 A KOAN (Atbash + 3). OutGuess of one: columnar transposition, period 7, key 1736254 -> 'TO BELIEVE TRUTH IS TO DESTROY POSSIBILITY q4utgdi2n4m4uim5' (+ unexplained 9133)",
+  "how_found": "Transposition by trial",
+  "source": "W; R; D"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 5",
+  "published": "MP3 'Interconnectedness' (GP 772); then Goya portrait with Rasputin overlay",
+  "technique": "stego-openpuff; stego-outguess; book-code",
+  "key_or_trick": "Portrait OutGuess -> bzip -> hex -> Goedel image, Escher 'Eye', Bach trio sonata = Goedel, Escher, Bach; chapter-acronym:paragraph:line:letter book code -> ut3qtzbrvs7dtvzp.onion. The MP3 hides (OpenPuff) magicsquares.txt: squares summing to 3301 and 1033",
+  "how_found": "Recognising G-E-B from the three media",
+  "source": "W; R"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 6",
+  "published": "LP 10-13 THE LOSS OF DIVINITY (plain); OutGuess in each page: 'create a Tor hidden service with CGI upload; post three magic squares; work alone' with border digits 3,3,0,1",
+  "technique": "magic-squares; individual",
+  "key_or_trick": "Submit order-5 square summing to 3301 etc. -> LP 14-16 served as 107.jpg, 167.jpg, 229.jpg (28th, 39th, 50th primes): KOAN 2 (Vigenere FIRFUMFERENFE), AN INSTRUCTION + 3301 square",
+  "how_found": "Constructing magic squares; running a hidden service",
+  "source": "W; R; D"
+ },
+ {
+  "year": 2014,
+  "step": "Onion 7 / LP2",
+  "published": "message.txt.asc uploaded into each solver's own service (signed 2 Apr, delivered 2 May 2014): 'Your enlightenment awaits you. ky2khlqdf7qdznac.onion'",
+  "technique": "individual; stego-whitespace",
+  "key_or_trick": "Onion 7 (title 133, div 331) serves 0.jpg-57.jpg = LP2. Two pages solved later: AN END (totient of the primes stream), PARABLE (plain = the 2013 Instar poem). 56 pages unsolved",
+  "how_found": "(open)",
+  "source": "R; D; S 2014 final message"
+ },
+ {
+  "year": 2015,
+  "step": "Denial",
+  "published": "Twitter -> pastebin: not linked to attacks on Planned Parenthood",
+  "technique": "pgp; stego-whitespace",
+  "key_or_trick": "Community copies show whitespace runs 5,3,2,5,7 (not in our mirror copy, which is stripped)",
+  "how_found": "-",
+  "source": "W: 2015 Twitter Message; S 2015"
+ },
+ {
+  "year": 2016,
+  "step": "Hint",
+  "published": "Twitter image 4gq25.jpg, 563x569 px (consecutive primes, 103rd/104th), signed 31 Dec 2015 / posted 4-5 Jan 2016",
+  "technique": "stego-outguess",
+  "key_or_trick": "OutGuess: 'The path lies empty; epiphany seeks the devoted. Liber Primus is the way. Its words are the map, their meaning is the road, and their numbers are the direction. Seek and you will be found.' GP sums: sentences 1-3 = 2999 (prime), sentence 4 = 2819 (prime, 59 runes)",
+  "how_found": "OutGuess; no new step",
+  "source": "W: 2016 Message; checks.txt"
+ },
+ {
+  "year": 2017,
+  "step": "Warning",
+  "published": "Pastebin found by searching the key id, signed 4 Apr 2017",
+  "technique": "pgp",
+  "key_or_trick": "'Beware false paths. Always verify PGP signature from 7A35090F.' GP sum 2131 (prime). Last authenticated message",
+  "how_found": "-",
+  "source": "W; S 2017"
+ }
+]

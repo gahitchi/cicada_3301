@@ -1,0 +1,756 @@
+# Liber Primus Research Handoff — 2026-10-01
+## R10 — Current State, Latest Findings, Connections, and Research Priorities
+
+**Purpose:** superseding handoff for the current Liber Primus investigation as of 1 October 2026.
+
+This document consolidates the latest research after the 29–30 September checkpoint and the 1 October continuation. It explicitly distinguishes established/calibrated mechanisms, controlled structural findings, local anomalies, falsified/generalized hypotheses, external inputs that are still unexecuted, and the current research priority ordering.
+
+It should supersede earlier local handoffs where they conflict with the corrections below.
+
+---
+
+# 1. Executive state
+
+## 1.1 Main cryptanalytic status
+
+LP2 pages 0–54 remain **OTP-class**, not proven to be a literal one-time pad.
+
+"OTP-class" means the observed ciphertext statistics are compatible with an external pad and with some derived-keystream constructions that have not been fully exhausted. It does **not** mean that the text is information-theoretically proven unrecoverable.
+
+The major 2026 attack loop has already closed a very large number of ordinary key/cipher families, including broad seeded-PRNG, keytext, autokey, fractionation, number-channel, geometry-as-data, and several payload/cipher interpretations. The repository's standing verdict remains unchanged after Round 30.
+
+Sources:
+- https://github.com/Dukotah/cicada3301/blob/master/PICKUP-HERE.md
+- https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round30/SYNTHESIS.md
+
+## 1.2 Current research philosophy
+
+A methodological correction is now binding:
+
+> Solved pages are calibration/training material, not proof of a new universal rule.
+
+A hypothesis discovered on solved text must make a prediction on untouched data, an unsolved page, or a held-out artifact before it is promoted.
+
+This rule has already caused several attractive branches to be downgraded.
+
+## 1.3 Current strongest directions
+
+The active research is now concentrated on two very different fronts:
+
+1. **The author's historically demonstrated 2013 binary pad material** as an external cryptanalytic input that has not actually been fed through the corrected skip-aware LP2 decoder.
+2. **High-fidelity source/rendering provenance**, especially recovering the original PDF/PostScript source and identifying its exact Ghostscript/font toolchain.
+
+Structural/numerical research continues only where it can produce genuinely out-of-sample predictions.
+
+---
+
+# 2. Canonical operators currently trusted
+
+The following are treated as established/calibrated machinery rather than hypotheses.
+
+## 2.1 Gematria Primus mapping
+
+Runes map to the 29 GP indices 0–28.
+
+## 2.2 Frozen PDD-style handler
+
+For an integer n:
+
+- if n is prime: use its zero-based prime ordinal;
+- if n is composite: use Euler's totient φ(n);
+- reduce to the PDD address space as specified by the canonical implementation.
+
+The PDD pointer table is then applied to select another position/page.
+
+This mechanism is useful as a reproducible numerical transform, but it is **not** by itself proven to be an authorial navigation language.
+
+## 2.3 T17 mirror
+
+The fixed 17-triangular reflection is treated as a known mathematical operation in the existing research corpus.
+
+Important current use:
+- M(55) = 46
+- M(66) = 56
+- M(64) = 103
+- M(43) = 39
+
+## 2.4 IACS transform
+
+The IACS local transform is frozen as:
+
+Key:
+`IACS = [IA, C, S] = [27, 5, 15]`
+
+Application:
+`output[j] = key[j] - reversed_cipher[j] (mod 29)`
+
+with the repeated three-rune key.
+
+No key permutation, rotation, alternative sign, or post-hoc tuning is allowed in the current research lane.
+
+---
+
+# 3. Corrections that must be carried forward
+
+## 3.1 WRONG does NOT map to 58
+
+`WRONG` has GP value 116.
+
+Because:
+
+116 = 2² × 29
+
+φ(116) = 56
+
+Therefore:
+
+`WRONG -> 56`
+
+NOT:
+
+`WRONG -> 58`
+
+This correction restores the exact IACS mirror relation:
+
+`WRONG -> 56 = M(66)`
+
+## 3.2 T(6) does NOT equal 40
+
+Triangular T is:
+
+T(n) = n(n+1)/2
+
+Therefore:
+
+T(6) = 21
+
+not 40.
+
+The earlier route
+`240+231 -> 6 -> T(6)=40`
+is invalid.
+
+The valid observation is only:
+
+240+231 = 471 -> H = 6
+240-231 =   9 -> H = 6
+
+so the p39/p40 fold produces state 6.
+
+## 3.3 Do not silently retrofit these corrections into old claims
+
+When an older handoff calls a result "confirmed" using one of the wrong intermediate values, the corrected calculation supersedes it.
+
+---
+
+# 4. IACS — latest controlled results
+
+IACS remains one of the most structurally interesting local objects, but its role is still unresolved.
+
+## 4.1 Source geometry
+
+The p33/p39 aligned three-rune windows are:
+
+- p33: `CJIA`
+- p39: `IACS`
+
+They occur at the same source coordinate in the two pages' aligned heading/body geometry.
+
+The p39 geometry contains measured three-dot spacing that yields values 7 and 8.
+
+The arithmetic relation:
+
+7 + 8 = 15
+
+lands on an actual p39 word boundary.
+
+This is stronger than merely observing 7×8=56 because 7 and 8 themselves are not word starts, whereas 15 is.
+
+## 4.2 Frozen IACS outputs
+
+At source-derived p39 coordinates:
+
+`10 -> MWIBD -> RBCLS -> state 46 = M(55)`
+
+`15 -> GEOUL -> WRONG -> state 56 = M(66)`
+
+Additional tested coordinates:
+
+`27 -> YALDTHF -> IAONGWIE -> state 120`
+
+`57 -> NT -> JAE -> state 44 -> pointer 52 = WAY`
+
+`64 -> UPSTHICPSIW -> LAFXFCAEMTHY -> state 103 = CIRCUMFERENCES`
+
+The p33 matched-key controls did not reproduce these exact semantic states.
+
+## 4.3 What survives / what does not
+
+Survives:
+- the transform is reproducible;
+- the 15-position `WRONG` result is constrained by source geometry;
+- the 10/15 mirror pair is exact;
+- several additional source-selected coordinates produce established PDD states.
+
+Does not survive as a universal rule:
+- `page rune count -> IACS coordinate`;
+- "eventual entry into the Ouroboros cycle" as a success criterion;
+- arbitrary IACS-coordinate searches.
+
+The p39 `64 -> CIRCUMFERENCES` result was specifically downgraded after p33/other controls failed to show the same general page-size rule.
+
+---
+
+# 5. p40 — dimensional structure
+
+p40 remains a highly constrained solved-page structural object.
+
+Canonical values:
+
+F = 10
+L = 11
+W = 55
+R = 231
+
+and:
+
+T(10) = 55
+T(11) = 66
+T(21) = 231
+
+because:
+
+10 + 11 = 21
+
+There is also:
+
+231 -> φ(231) = 120
+
+and the p40 whole-page GP route independently reaches state 120.
+
+The unique line/section relation used in the earlier dispatcher is:
+
+`H(F)` selects the relevant physical line, and the target is exactly the T17 image of the READ start:
+
+`M(T(L)) = M(66) = 56`
+
+p40 remains the only page satisfying the complete combination of the triangular identities in the tested corpus.
+
+Interpretation limit:
+
+This remains a **solved-page structural anomaly / candidate control-page mechanism**. It is not yet proof that H(F) is an authorial physical-line selector.
+
+---
+
+# 6. p39/p40 sum-difference fold
+
+For all non-empty LP2 page pairs:
+
+S = H(R_i + R_j)
+D = H(|R_i - R_j|)
+
+The p39/p40 pair gives:
+
+240 + 231 = 471 -> 6
+240 - 231 =   9 -> 6
+
+so:
+
+`(39,40) -> 6`
+
+Only two nontrivial page pairs satisfy S = D in the complete pair scan:
+
+`(26,51) -> 39`
+`(39,40) -> 6`
+
+This is useful because the pair was selected from the unsolved corpus by a predefined arithmetic condition rather than by semantic inspection.
+
+Following the established PDD pointer:
+
+`6 -> 128`
+
+and the independently canonicalized CODE payload gives:
+
+`payload[128] = 193`
+
+Then:
+
+193 is prime.
+prime ordinal zero-based = 43.
+T17 mirror: M(43) = 39.
+
+Therefore:
+
+`39,40 -> 6 -> 128 -> 193 -> 43 -> 39`
+
+This is one of the strongest cross-artifact structural chains currently observed.
+
+Important limitation:
+the arithmetic fold itself has **not** been source-authenticated as an authorial universal operation.
+It is a controlled structural anomaly / candidate operator.
+
+The other equal-fold pair:
+
+`26,51 -> 39 -> 48 -> 76`
+
+does not produce the same complete payload-to-page closure.
+
+---
+
+# 7. p56 section-fold result
+
+For the solved p56 `AN END` page, the source-defined section lengths are:
+
+5 | 40 | 40
+
+The first pair satisfies:
+
+H(5 + 40) = H(45) = 24
+H(|5 - 40|) = H(35) = 24
+
+so:
+
+`p56 -> 24`
+
+Page 24 also has an independent PDD self-address:
+
+GP(page24) = 13678
+H(13678) = 42
+PDD(42) = 24
+
+Thus:
+
+`56 -> 24 -> 24`
+
+This is another example where two different carriers converge on one page.
+
+However, because p56 is solved, the result is calibration/structure generation, not proof of the underlying rule.
+
+---
+
+# 8. Mayfly / cuneiform convergence
+
+The corrected source-defined cuneiform family is:
+
+pages 33–39
+
+Full-page rune counts:
+
+214 + 261 + 271 + 238 + 228 + 228 + 240
+= 1680
+
+The predefined Mayfly set is:
+
+14, 24, 25, 26, 57
+
+Counts:
+
+137 + 270 + 273 + 265 + 95
+= 1040
+
+Then:
+
+φ(1680) = 384
+φ(1040) = 384
+
+So both source-defined sets share the same pre-modulo totient:
+
+`384`
+
+and therefore the same reduced PDD selector:
+
+`384 mod 153 = 78`
+
+PDD78 produces the token sequence:
+
+`N | NG | J | S`
+
+whose GP sum is 198.
+
+PDD76 produces:
+
+`M | P | P | EO`
+
+whose GP sum is also 198.
+
+The equality is genuine and reproducible.
+
+Control result already measured:
+sharing the same pre-modulo value is uncommon but not remotely impossible under broad combinatorial controls (~0.76% in the documented comparable control family).
+
+Therefore:
+
+**Status: interesting cross-figure convergence; not a decryption rule.**
+
+The historical finding is preserved because the page sets were source-defined before the arithmetic test.
+
+---
+
+# 9. READ / BRANCHES / LEFT / EAR / VOICE structure
+
+The 7×7 square analysis produced the typed-looking sequence:
+
+`READ -> BRANCHES -> LEFT -> 8`
+
+The Branches object then provided:
+
+`BRANCHES -> LEFT -> 3501 -> 33 -> EAR`
+
+The p39 IACS/body structure gave:
+
+`EAR -> 32 -> VOICE`
+
+Page 32 is the related-tree page with:
+
+`32 / 121 = EAR / VOICE`
+
+Page 55, the second tree member, is:
+
+`55 / 76 = READ / PATHS`
+
+and:
+
+121 + 76 = 197
+197 -> 44 -> 52 = WAY
+
+The existing mirror graph gives:
+
+`WAY -> READ`
+
+through the corresponding T17 relation.
+
+This produces a very coherent **typed control graph hypothesis**:
+
+READ
+→ BRANCHES
+→ LEFT
+→ EAR
+→ VOICE
+
+with a related tree route:
+
+EAR/VOICE + READ/PATHS
+→ WAY
+→ READ
+
+Important status:
+this is a structural hypothesis generated largely from solved/authored material. It is not yet a validated unsolved-page navigation algorithm.
+
+---
+
+# 10. p23/p24 reciprocal experiment — current status
+
+A section/sentence GP->PDD scan over the unsolved corpus found:
+
+p23 section 1:
+GP = 786
+φ(786) = 260
+260 mod 153 = 107
+PDD107 -> 24
+
+Therefore:
+
+`p23 -> p24`
+
+For p24 sentence 3:
+GP = 2062
+φ(2062) = 1030
+1030 mod 153 = 112
+PDD112 -> 23
+
+Therefore:
+
+`p24 -> p23`
+
+So:
+
+`23 <-> 24`
+
+This result is genuine.
+
+However, it does NOT establish a universal rule.
+
+A broader corpus scan also finds other reciprocal behavior, including 12↔46 and a p7 self-loop. Randomized whole-corpus controls produce adjacent reciprocal pairs often enough that p23↔24 cannot be promoted on its own.
+
+The correct status is:
+
+**controlled structural anomaly, not a validated navigation rule.**
+
+The p23->p24 branch therefore should not be recursively extended with arbitrary new carriers.
+
+---
+
+# 11. 2013 authored-pad frontier — highest-priority remaining cryptanalytic test
+
+This is now the most important unexecuted cryptanalytic branch.
+
+The repository identifies period-correct binary artifacts that the author demonstrably used in the 2013 puzzle:
+
+- `DATA/_560.00`
+- `DATA/560.17`
+- `DATA/560.13`
+- raw `761.MP3`
+- `twitter.txt`
+
+The exact public provenance is preserved in the repository's artifact manifests.
+
+Examples:
+
+`560.17`
+1183811 bytes
+SHA/blob:
+`49df8e57f8e6052eb2d5c2b483282461e53ef5ff`
+
+`_560.00`
+3992970 bytes
+SHA/blob:
+`81371f4440d850a059f91289179ca34afb8fcb3e`
+
+`761.MP3`
+4010732 bytes
+SHA/blob:
+`7e2bd299fbc7b96283219cf15e2904641daf631f`
+
+`twitter.txt`
+138252 bytes
+SHA/blob:
+`f9a381abdbd6ea81c84b931201f825abd562d4c1`
+
+The repository's PA-3 assessment identifies these binary pads as the highest-prior remaining external key/input branch because they are historically demonstrated pad material, not speculative text candidates.
+
+The missing experiment is:
+
+`2013 pad bytes -> mod-29 candidate stream -> corrected skip-aware LP2 decoder`
+
+with the existing decoder and existing adjudication rules.
+
+No new cipher family is to be invented for this run.
+
+Current tooling limitation:
+the available GitHub text interface can enumerate and verify the binary blobs but cannot return their raw binary contents; the current runtime also cannot directly fetch arbitrary binary URLs. Therefore this exact experiment has **not** been falsely claimed as executed.
+
+Sources:
+- https://github.com/Dukotah/cicada3301/blob/master/PICKUP-HERE.md
+- https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round10b/PA-3/ARTIFACT-INVENTORY.md
+
+---
+
+# 12. External PDF / PostScript frontier
+
+Round 29/30 moved the research toward the actual rendering pipeline.
+
+The current Round 30 synthesis reports:
+
+- LP2 is machine-rendered from a PDF;
+- the runic pages and base-60 payload use deterministic vector-font rendering;
+- glyph-variant and sub-pixel hypotheses were measured negative;
+- the six contested pp49–51 base-60 bytes were resolved from the render;
+- the canonical 256-byte payload remains unchanged;
+- the embedded ICC profile is byte-identical to Ghostscript 9.06's Artifex sRGB profile.
+
+This narrows the likely Ghostscript family to approximately 9.01–9.15, with 9.06 directly byte-confirmed as the ICC source.
+
+This is a real process-attribution result, NOT a cryptographic result.
+
+The live external-source questions are now:
+
+1. Recover the original source PDF/PostScript.
+2. Identify the exact `/BaseFont` subset/typeface.
+3. Inspect exact TJ/kerning/layout instructions unavailable in the rasterized JPEG corpus.
+4. Differentially render likely Ghostscript versions if the source is recovered.
+
+Source:
+https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round30/SYNTHESIS.md
+
+---
+
+# 13. pp49–51 payload status
+
+Round 30 render-aware adjudication resolved all six contested cells:
+
+idx 25  -> 3I = 18
+idx 175 -> 0I = 18
+idx 182 -> 2l = 47
+idx 199 -> 0l = 47
+idx 215 -> 1O = 84
+idx 237 -> 0W = 32
+
+The existing `canon_256.bin` is therefore confirmed unchanged.
+
+The decimal-preferred competing stream is falsified.
+
+This closes that ambiguity.
+
+The payload remains characterized as a structured 256-byte object, not plaintext and not a successfully identified key/ciphertext.
+
+Source:
+https://github.com/Dukotah/cicada3301/blob/master/liber-primus/analysis/round30/E1-render-reopen/RESULTS.json
+
+---
+
+# 14. Closed / rejected branches that should NOT be reopened without new information
+
+Do not return to these merely because a numerical coincidence looks interesting:
+
+- broad unrestricted English plaintext fishing;
+- generic Vigenère / running-key sweeps already covered by the ledger;
+- red-as-cipher hypotheses;
+- blind MP3 notch/Morse/bit sweeps;
+- previously closed 2012 P.S. rotate-90 claim;
+- pp49–51 payload as ordinary RSA/GPG object;
+- payload as direct external symmetric ciphertext;
+- Wulfic p18/p19 "full solve" claims treated as established;
+- global 27×27 mirror significance without independent movement/segment selection;
+- page-rune-count -> IACS coordinate as a universal selector;
+- "eventual Ouroboros entry" as a positive criterion;
+- p23↔24 as proof of a universal section/sentence navigation algorithm.
+
+The repository's elimination ledger remains the authoritative anti-repeat source.
+
+Source:
+https://github.com/Dukotah/cicada3301/blob/master/liber-primus/ELIMINATION-LEDGER.md
+
+---
+
+# 15. What the latest findings connect to
+
+## Connection A — structural controls
+
+The numerical discoveries connect:
+
+p23/p24
+p39/p40
+p56
+p33/p39
+p40
+7×7 square
+Branches
+the tree pair
+Mayfly/cuneiform
+
+through the same family of fixed GP/PDD/T17 operations.
+
+But the current evidence does NOT prove that the author intended all of these as one navigation language.
+
+Safe interpretation:
+
+**the corpus contains many unusually reusable numerical structures; only out-of-sample predictions can establish whether they are causally connected.**
+
+## Connection B — IACS
+
+IACS is connected to:
+- p39 self-addressing;
+- the 7:8 geometry;
+- the READ mirror states 55/66;
+- CIRCUMFERENCES state 103;
+- WAY state 52 via state 44;
+- the p39 local control body.
+
+But its universal selector role is unproven.
+
+## Connection C — p39/p40
+
+p39/p40 connects:
+- exact page lengths;
+- sum/difference fold -> state 6;
+- PDD6 -> payload position 128;
+- CODE payload byte 128 -> 193;
+- prime ordinal 43;
+- T17 -> p39.
+
+This is currently the cleanest unsolved-page-to-external-artifact loop.
+
+## Connection D — rendering provenance
+
+Round 30 connects the project to the original document-construction pipeline rather than to another cipher hypothesis.
+
+This is orthogonal to the PDD/IACS graph and should remain a separate research branch.
+
+## Connection E — 2013 pad material
+
+The 2013 binary-pad branch connects LP2 to a historically demonstrated cryptographic workflow from the same puzzle creator.
+
+This is the only current branch that directly attacks the central cryptanalytic question: whether the unknown LP2 stream can be produced from a known author-used external pad family.
+
+---
+
+# 16. Current state ranking
+
+This is the current conceptual priority ordering.
+
+## 1. 2013 authored binary pads -> corrected skip-aware LP2 test
+**Highest-value unexecuted cryptanalytic test.**
+
+Why:
+- historically demonstrated key/pad material;
+- external to LP2 solved-page numerical constructions;
+- directly tests the external-derived-key hypothesis;
+- uses an already validated decoder rather than inventing a new one.
+
+Current state:
+**OPEN / NOT YET EXECUTED**
+
+## 2. Recover the original LP source PDF/PostScript
+**Highest-value provenance/source-level investigation.**
+
+Why:
+- can expose exact TJ kerning arrays;
+- can expose the custom font subset name;
+- can distinguish true source-level structure from raster artifacts;
+- independent of the current numerical theories.
+
+Current state:
+**OPEN / EXTERNAL SOURCE HUNT**
+
+## 3. Further ciphertext-derived numerical structures
+**Lower priority and tightly controlled.**
+
+Only pursue:
+- source-defined carrier;
+- fixed operator;
+- preselected target;
+- held-out/out-of-sample prediction.
+
+Current state:
+**ACTIVE BUT RESTRICTED**
+
+## 4. Further solved-page extraction theories
+**Lowest priority unless they immediately generate an untouched-data prediction.**
+
+Solved-page structures remain useful for:
+- calibration;
+- generating hypotheses;
+- identifying possible operators.
+
+They should not be used as standalone proof.
+
+Current state:
+**CALIBRATION ONLY**
+
+---
+
+# 17. Recommended next operation
+
+The next practical action remains:
+
+**Acquire the exact 2013 pad binaries and run the existing skip-aware LP2 decoder.**
+
+The run should be pre-registered before reading the output:
+
+1. exact pad source and hash;
+2. byte-to-mod-29 conversion convention;
+3. forward/reverse variants allowed by the existing PA-3 specification;
+4. exact decoder transition rule;
+5. existing language-agnostic / English-register caveats;
+6. planted-control validation;
+7. full result log including nulls.
+
+If the pad branch is negative, that is a major narrowing.
+
+If it produces a genuine held-out decode above the existing controls, it is qualitatively more important than the entire current numerical-structure family.
+
+---
+
+# 18. One-sentence handoff
+
+**LP2 remains OTP-class; the numerical/figural structures now provide a set of reproducible, sometimes striking control graphs but no validated universal navigation rule, while the highest-value remaining cryptanalytic test is the author's own 2013 binary-pad material and the highest-value independent structural investigation is recovery of the original PDF/PostScript source.**

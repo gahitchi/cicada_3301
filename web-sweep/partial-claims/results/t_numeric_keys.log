@@ -1,0 +1,4 @@
+1432 {'key': [1, 4, 3, 2], 'real': 0.249, 'where': (12, 1, True), 'null_max': 0.415, 'null_median': 0.264, 'rank': 96, 'n_null': 150}
+2422826321411203 {'key': [2, 4, 2, 2, 8, 2, 6, 3, 2, 1, 4, 1, 1, 2, 0, 3], 'real': 0.255, 'where': (31, 0, False), 'null_max': 0.526, 'null_median': 0.258, 'rank': 80, 'n_null': 150}
+mirror 3021141236282242 {'key': [3, 0, 2, 1, 1, 4, 1, 2, 3, 6, 2, 8, 2, 2, 4, 2], 'real': 0.229, 'where': (54, 1, True), 'null_max': 0.476, 'null_median': 0.266, 'rank': 127, 'n_null': 150}
+4443223213 {'key': [4, 4, 4, 3, 2, 2, 3, 2, 1, 3], 'real': 0.281, 'where': (5, 0, True), 'null_max': 0.554, 'null_median': 0.263, 'rank': 46, 'n_null': 150}

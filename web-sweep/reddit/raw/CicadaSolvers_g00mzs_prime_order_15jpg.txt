@@ -1,0 +1,10 @@
+r/CicadaSolvers g00mzs  Artorias3301  2020-04-12  "The Prime-Order Recurrence Relation Interpretation of 15.jpg's Number Square"
+(verbatim selftext via arctic-shift)
+The Number Square found on 15.jpg is interpretable in various ways. Those who have read Mortlach's analyses (https://calypne.boards.net/thread/80/fibonacci-prime-spiral-zeckendorfs-theorem) may already be familiar with these. ... the items in the number square are mappable as a value array of entries constituting a prime-order recurrence relation:
+Abstract: The Number Square featured in 15.jpg is interpretable as a Prime-Order Recurrence Relation value array of the form: F(x+1) = f(x) + f(x-1)
+Section 1: Prime Order: 2=P0, 3=P1, 5=P2 ...
+Section 2: consider the given numerical values of 15.jpg's Number Square entries as differenced from 3301. 3299 is both the only red number and the only prime number of the table. It is also 2 less than 3301. The red '3299' item serves as our P0 starting point.
+Section 3: Label 3299 as P0 since 3301-3299=2=P0. Rightward 3298 -> P1 (3301-3298=3=P1). Down to 3296 -> P2. Continue along the directional spiral (path of decreasing numerical value) and you get prime orders {0,1,2,3,5,8,13,21,34,55,89,144,233,377...}
+Section 4: Anomalous Completion: The final two raw entries of the original 15.jpg table, 1206 and 4516, diverge from the rest of the pattern. To convert them, switch from [3301 - entry] to [3301 + entry]: gives primes 4507 and 7817, prime-order terms {...610, 987}.
+Final: {0,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987}  Q.E.D.
+"its relevancy to the 56 unsolved pages of the 58-page dump remains indeterminate."

@@ -1,0 +1,7 @@
+cipher SHEOGM(IA)F crib YOURSELF YOURSELF key c-p [18, 5, 17, 28, 20, 1, 7, 0]
+sequences 340691 windows of 8 11870811 expected chance hits per variant 2.4e-05
+c-p [18, 5, 17, 28, 20, 1, 7, 0] hits: [] 0
+p-c [11, 24, 12, 1, 9, 28, 22, 0] hits: [] 0
+c-p+1 (table lines) [19, 6, 18, 0, 21, 2, 8, 1] hits: [] 0
+control key (p56 first 8): [1, 2, 4, 6, 10, 12, 16, 18]
+control hits: 12 ['A006093', 'A075728', 'A085477', 'A131424', 'A146886', 'A176864', 'A178539', 'A229489', 'A248614', 'A249427']

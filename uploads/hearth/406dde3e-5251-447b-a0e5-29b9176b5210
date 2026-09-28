@@ -1,0 +1,61 @@
+# LP2 — landscape of remaining possibilities (2026-09-26)
+
+A map of every live explanation for the unsolved pages 0–54: what each predicts, what has tested it, and what it would cost to push further. Built on checkpoint v8 and tests T1–T16.
+
+---
+
+## 1. Hard constraints any explanation must satisfy
+
+| # | Constraint | Source |
+|---|---|---|
+| C1 | Rune frequencies perfectly flat: IoC·29 = 1.0000 ± 0.0006 | Dukotah; reproduced |
+| C2 | Adjacent repeats suppressed to 0.66% (vs 3.45%), soft (~80%), lag 1 only, across all punctuation; survivors random | Dukotah; D; D-01 |
+| C3 | No other transition structure: off-diagonal lag-1 z = 0.10; lags 2–200 max z 4.1 (P = 0.02, watch-list); pair feedback 0.8 | T16 |
+| C4 | No period ≤ 2000; no page-on-page key reuse | Dukotah |
+| C5 | No key restart at word, clause, line, section, segment or page | T10 |
+| C6 | No key that is a function of primes, φ, prime gaps, squares, triangular, Fibonacci or 2ⁿ mod m | T11 |
+| C7 | No natural-language key: plain, cumulative or layered with number streams | IoC; W; T14 |
+| C8 | **Plaintext word lengths look like English spelled letter by letter** (TH not one rune), in every third of the book | T12, T12f, T15 |
+| C9 | Clause punctuation, sections, illustrations and red runes are cleartext layout | images |
+
+**Implication:** under every structured family Cicada is known to have used, the key is per-rune uniform and unstructured, and the plaintext is real English-like text.
+
+---
+
+## 2. Live hypotheses
+
+Priors are my rough judgment, stated so they can be argued with.
+
+| ID | Hypothesis | Consistent with C1–C9? | Tested so far | What would test it further | Cost | Prior |
+|---|---|---|---|---|---|---|
+| H1 | **True one-time pad**, never published (private to 2014 winners, or destroyed) | yes, fully | untestable by design | external material only | — | **high (~50%)** |
+| H2 | **Seeded PRNG stream** (Python 2.7 MT, Perl, bash `$RANDOM`, TeX, LCGs) with a soft rejection loop | yes | Dukotah: many generators; Py2.7-MT seed tail at ~0.5%; several axes partial | exhaustive seed sweep with a skip-aware decoder; letter-level English model + "no ᚦ" pre-filter | CPU-days in C; hours for a slice | medium-low (~15%) |
+| H3 | **Cryptographic stream from a short secret** (hash-counter, RC4, AES-CTR keyed by a phrase) | yes | Dukotah B-04 slices (seed dictionaries), negative | larger phrase dictionaries; letter-level adjudication | moderate compute | low (~10%) |
+| H4 | **Pad = bytes of a published Cicada object**, reduced to 29 (Cicada OS DATA files, MP3, payloads, images) | yes (bytes mod 29 are ≈ uniform) | Dukotah R17 public-pad sweep incl. CicadaOS blobs, ~1.45e10 offsets (English scorer, mostly rigid decoder); folly as key (English only) | re-run with a skip-tolerant window detector (as in T13) and the letter-level model; add the reductions not tried | hours (small files); days (560.13 = 118 MB) | low (~5%) |
+| H5 | **Key hidden in the LP2 artwork/layout** (cuneiform numerals p33–39, dot figures, tree raster, border circles, red runes) turned into a stream by some rule | yes | Dukotah R11/R22/R23 read the "hinted" channels; our geometry facts (E4) | extract every numeric object *exactly*, write the candidate rules down first, test once each | moderate, mostly thinking | low (~5%) |
+| H6 | **Per-position random alphabets** (different permutation per position) | yes; equivalent to H1/H2 | — | same as H1/H2 | — | (subsumed) |
+| H7 | **Decoy / no message** | weakened by C8: a decoy would need real English word lengths | T12 | — | — | low (~5%) |
+| H8 | **Non-English or non-text plaintext** | contradicted by C8 (Latin, OE, German models fit worse) | T12 | — | — | very low |
+| H9 | **Hybrid: transposition + pad** | yes, but transposition inside words would keep lengths; still needs H1–H5 for the pad | — | only with a key candidate | — | (subsumed) |
+| H10 | **The unsolved pages depend on a later step never released** (AN END "page that hashes to…") | yes | Dukotah AN-END hunt: archival, null | archives, leaks | low cost, low yield | overlaps H1 |
+
+The priors add up to about 90%. The rest is "something nobody has thought of".
+
+---
+
+## 3. Action options
+
+| # | Action | Addresses | New value | Cost | Notes |
+|---|---|---|---|---|---|
+| A | **Seed-search slice** in C: Py2.7 `random.seed(n)` + `randint`/`random()*29` reductions, skip-aware window decoder, letter-level LM | H2 | moderate: extends Dukotah's 0.5% coverage with a different plaintext model | 1–2 days of build + CPU | Must copy Dukotah's exact generator spec to avoid overlap, or pick a clearly different axis (e.g. `random.choice(runes)` with 29 elements). |
+| B | **Cicada-object pads, skip-tolerant and letter-level** | H4 | low-moderate: the rigid decoders of the public-pad sweeps would miss skip-filtered text | hours for small files | The T13 machinery already exists; needs a byte→rune reduction list. |
+| C | **Exact numeric extraction from artwork** (cuneiform values, dot coordinates, tree raster, circle bits) → pre-written stream rules → one test each | H5 | moderate; this is where your earlier visual work had real facts | mostly thinking + light compute | Highest "insight per hour" of the options, and the most your own. |
+| D | **External/OSINT sweep**: new signed messages, archived onion copies, leaked keys, the 2014 winners' accounts | H1/H10 | low probability, very high payoff | low | Mostly searching and reading. |
+| E | **Share the key-free results** (T10–T16, T12 spelling) with the community / Dukotah | all | high for the field | low | You deferred this; the results are ready when you are. |
+| F | **Pause** until new material appears | — | — | — | A legitimate choice given H1's weight. |
+
+## 4. Watch-list (not findings)
+
+- Feedback blip at lag 142 (T16): z 4.1, family-wise P = 0.02, far too small for any key mechanism.
+- D-01 per-page under-dispersion: z −1.8.
+- Retest both on the extended community corpus if it becomes available.

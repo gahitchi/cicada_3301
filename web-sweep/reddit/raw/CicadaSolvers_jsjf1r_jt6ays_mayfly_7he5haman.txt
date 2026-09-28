@@ -1,0 +1,29 @@
+r/CicadaSolvers jsjf1r (2020-11-12) + jt6ays (2020-11-13) — 7he5haman — via arctic-shift comments/search (verbatim as returned by WebFetch)
+
+[jsjf1r comment 1605138153]
+1).The first image contains 4 black quadrilaterals which can be found in the bottom left of the Mayfly (see second image)
+2).It always struck me that those 4 black "dots" were somehow separate from the actual Mayfly image, and that they might be some sort of key.
+3).I noticed that the two black squares circled in red form a 58 x 58 square
+ - 58 is (iirc) the number of pages in the LP (so far)
+ - It is also 29 x 2 (i.e. twice the number of runes in GP)
+4).I decided to find the intersection points of the other two black dots (the ones not circled)
+5).The intersections are the yellow and blue blocks
+6).YELLOW block - this falls exactly on the diagonal between the red circled blocks
+7).BLUE block - this one's relationship with the other blocks is teaming with primes:
+ - Blue block and 1st circled square: creates a 17 x 29 rectangle
+ - Blue and 2nd circled square: a 71 x 83 rectangle
+ - Blue and the yellow square: a 55 x 67 rectangle
+8).Converting the above primes into letters per their GP value yields G N E M OE which is an anagram for "GENOME". This could be a coincidence.
+9).But the high number of primes from the blue block, and the placement of the yellow block on that diagonal, don't look like a coincidence to me.
+[1605141588] The co-ordinates of the top left point of the top left square are (100,75) [Taking (0,0) to be the bottom left corner of the entire Mayfly image.] The co-ordinates of the bottom right point of the bottom right square are (158, 17). 158-100, 75-17 -> 58x58 square.
+[1606923996] separate the image out according to block type: an image of the Mayfly with only the 4x4 blocks visible, another with only the 5x5 blocks, etc
+[1606924626] the isolation work ... has yielded two images which look very similar to genome imaging
+[1606925931] The only other irregular 4-block group ... the three on the far right of the image, just below the edge of the right wing. applying the above method yielded nothing
+
+[jt6ays 1605225252]
+lengths of the blocks in the green rectangle:
+1. left side of 1st black block to right side of 2nd black block (yellow block in the middle) is 263 (prime)
+2. yellow block to 3rd black block: 283 (prime)
+3. 2nd black block to 4th black block - 149 (prime)
+149 and 263 have popped up previously in the Fibonacci Spiral in 15.jpg
+EDIT 2 [HUGE STRETCH]: 149263283 = 13 x 149 x 263 x 293; 13149263293 is prime, the 590,977,199th prime (2 = 0th); 590,977,199 is also prime.

@@ -1,0 +1,41 @@
+url,site,title,author,date,fetched,notes
+https://github.com/Dukotah/cicada3301,github,Dukotah/cicada3301 (contains wiki export + boards.net Wayback captures + external-status sweep),Dukotah,2026-09-01,full (git clone),"Primary vehicle for wiki/forum content; EXTERNAL-STATUS-2026-08.md lists 53cr37-layer, Becker, harmonic key"
+http://cicada3301.boards.net/thread/11/page-first-word,boards.net (via Dukotah mirror),"Page 0, first word.",wetsand; Doro; phyt,2016-01-19..2016-04-19,full,"W-001, W-002"
+http://cicada3301.boards.net/thread/55/red-runes-key-search,boards.net (mirror),Red Runes Key Search,mortlach,2018-07-12,full,crib->key generator tool; no claimed plaintext
+http://cicada3301.boards.net/ (71 threads),boards.net (mirror),all mirrored threads scanned,various,2016-2025,full,only W-001/W-002 contain concrete decodes
+https://uncovering-cicada.fandom.com/wiki/Liber_Primus_Ideas_and_Suggestions,fandom wiki (via export),Liber Primus Ideas and Suggestions,various,2016-2019,full,"W-003 (p35 IT'S 3,2,1); CIRCUMFERENCE length-matching idea; DJUBEI"
+https://uncovering-cicada.fandom.com/wiki/User_blog:Gufe/Liber_Primus_-_Page_15_(DECODE_HINT),fandom wiki (via export),Liber Primus - Page 15 (DECODE HINT),Gufe,unknown,full,W-004
+https://uncovering-cicada.fandom.com/wiki/Talk:2016_Puzzle,fandom wiki (via export),comment 142.167.11.142 2016-04-08,Birdie,2016-04-08,full,W-005 DARWIN THE DIABLO
+https://uncovering-cicada.fandom.com/wiki/PROPOSAL:_THE_16-DIGIT_HARMONIC_KEY_(2422826321411203),fandom wiki (via export),PROPOSAL: THE 16-DIGIT HARMONIC KEY,anon,2026-03-02,full,W-006
+https://uncovering-cicada.fandom.com/wiki/User_talk:Naout3355,fandom wiki (via export),Insolved Liber Primus page (Solved),Naout3355,unknown,full,"W-007, W-008"
+https://unc0vering-cicada.fandom.com/wiki/53cr37-layer,fandom (lookalike wiki),53cr37-layer,unknown,2025-2026,snippet (secondary via Dukotah),W-009
+https://github.com/Echo446Ghq/Magic-Square-Solution,github,Liber Primus Magic Square: Complete Cryptanalytic Solution,Echo446Ghq,2025-06-16,full,W-010
+https://github.com/jens-wedin/liber-primus,github,"Liber Primus toolkit (REPORT.md, LOG.md, results/external_research_2026-08-23_sweep2.md)",jens-wedin,2026-08/09,full,"secondary source for Swedish Hill paper (W-011), Echo446, leorahross, Nabilhamidi; negative results"
+https://github.com/leorahross2015-afk/Full-Translation-of-Liber-Primus-Cicada-3301-,github,Full Translation of Liber Primus,leorahross2015-afk,2025-09-05,full,W-012
+https://github.com/Nabilhamidi-cell/Anarchy-0-the-Code-of-Liber-Primus-,github,Anarchy 0 the Code of Liber Primus,Nabilhamidi-cell,2025-12,full,W-013
+https://uncovering-cicada.fandom.com/wiki/Uncovering_Cicada_Wiki:Liber_Primus_keys,fandom wiki (via export),Liber Primus keys -> x.com/Jizseid/status/1875739692987248715,Jizseid,2025-01,snippet,W-014 (target blocked)
+https://www.reddit.com/r/cicada/comments/a1amfh/,reddit via arctic-shift,Are we still using Atbash and Vigenere...,ItsSofaKingGood,2018-11-28,full,W-015 p32 crib
+https://www.reddit.com/r/cicada/comments/fbczw4/,reddit via arctic-shift,Numbers are the direction,knowthatIknownothing,2020-02-29,full,"W-016 key 1,4,3,2"
+https://www.reddit.com/r/codes/comments/1v257kt/,reddit via arctic-shift,The Key to solving Cicada 3301 and Liber Primus is Doug Hofstadter's Books!,sdrowegnarts,2026-07-21,full,W-017
+https://www.reddit.com/r/puzzles/comments/1uhisn7/,reddit via arctic-shift,Cicada 3301's Liber Primus. The book is solved...,tamatea_,2026-06-28,snippet,W-018
+https://github.com/HhWolfling/Gematria-Primus-Lattice-Resonance,github,Gematria Primus Lattice Resonance,HhWolfling,2026,full,W-019 numerology
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&title=solved,reddit archive,title searches solved/translated/decrypt/jpg; r/CicadaSolvers listing; author searches,various,2014-2026,title-only,W-020..W-049 (bodies removed)
+https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=cicada&query=plaintext,reddit archive,full-text query 'plaintext',various,2015-2025,snippet,"1m9lm2a GP sums 3301/1033 (solved pages, known); no new decode"
+https://github.com/AegisTrustCore/Liber-Primus-HMS-Run-Time,github,HMS Run-Time (pages 32/72/73 dossiers),AegisTrustCore,2026-08-20,full,no plaintext claims; explicitly denies recovery
+https://github.com/TheronEagle/liber-primus-research,github,Liber Primus Research Log,TheronEagle,2026-09-24,full,negatives only (word-length pattern lead retracted)
+https://github.com/Pitchfork-and-Torch/liber-research,github,Liber Primus research lab notes,Pitchfork-and-Torch,2026-09-17,full,negatives; gauntlet scan found NO_NEW_METHOD
+https://github.com/Leo-Y-Zhang/LiberPrimusAnalysis,github,LiberPrimusAnalysis,Leo-Y-Zhang,2026-09,full,negatives only
+https://github.com/r4nd0mD3v3l0p3r/LiberPrimusSolver,github,LiberPrimusSolver (tasks.examples.txt),r4nd0mD3v3l0p3r/QualSeTu,2019-2023,full,tested Hill matrices / thou-ruff keys; no claims
+https://github.com/ralphatobe/cicada-3301,github,cicada-3301 OCR,ralphatobe,2018,full,no claims
+https://github.com/relikd/LiberPrayground,github,LiberPrayground,relikd,2021,full,used to verify p0 red runes and p35 PE'T
+https://github.com/Echo446Ghq/Cracked-Cicada-3301-Third-Puzzle-,github,Cracked Cicada 3301 (131-digit number),Echo446Ghq,2025-06-15,full,not LP runes; skipped
+https://github.com/ztlw30813/cicada3301,github,Liber Primus Decryptor,ztlw30813,2026-07-16,full,"generic tool, no claims"
+https://github.com/ToldByNun/Parcae,github,Parcae toolkit,ToldByNun,2026,full,"tool, no claims"
+https://zenodo.org/records/18199474,zenodo,Final and Complete Translation of the Liber Primus (IA Gemini),Bruno Becker,2026-01-09,snippet,already known (Becker) - not re-collected
+https://steemit.com/cicada3301/@j1337/cicada-3301-liber-primus-extra-notes-to-share,steemit,Cicada 3301 Liber Primus Extra Notes to Share,j1337,unknown,snippet,solved-page recap only
+https://www.cicadasolvers.com/wp-json/wp/v2/search?search=solved,cicadasolvers.com,WP search + LP2 section pages + quickstart,cicadasolvers,2023-2025,full,no partial-decode claims; DJUBEI repeat noted
+https://hn.algolia.com/api/v1/search?query=liber%20primus,hn,HN search,various,2018-2024,full,no claims
+https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22liber%20primus%22,bluesky,Bluesky search,various,2026,full,no decode claims; lead: YouTube 'The Compass Cipher - Cicada 3301 - Liber Primus' (38b7OVrbGoI) via ni-rah.com
+https://mastodon.social/api/v1/timelines/tag/cicada3301,mastodon,tag timelines cicada3301/liberprimus,various,2019-2026,full,no claims
+https://warosu.org/sci/?task=search2&search_text=liber+primus,warosu,/sci/ search,anon,2018-2026,snippet,no LP rune decodes
+https://www.youtube.com/watch?v=38b7OVrbGoI,youtube (title via search),The Compass Cipher - Cicada 3301 - Liber Primus,unknown,2026?,title-only,possible method video; description not readable

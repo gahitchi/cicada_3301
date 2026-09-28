@@ -1,0 +1,22 @@
+{
+ "prime_mod29_drift": {
+  "z_max": 17.67169485577595,
+  "argmax_end_offset": 1471,
+  "null_same_cell_max": 17.57906239372488
+ },
+ "phi_mod29_drift": {
+  "z_max": 17.923314264690195,
+  "argmax_end_offset": 587,
+  "null_same_cell_max": 17.236418951248986
+ },
+ "fibonacci_mod29_drift": {
+  "z_max": 9.688803989559881,
+  "argmax_end_offset": 386,
+  "null_same_cell_max": 9.446461986063566
+ },
+ "sigma_mod37_drift": {
+  "z_max": 18.278422442690104,
+  "argmax_end_offset": 809,
+  "null_same_cell_max": 17.806993608524706
+ }
+}
