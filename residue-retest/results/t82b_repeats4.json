@@ -1,0 +1,22 @@
+{
+ "real": {
+  "same4": 33,
+  "pairs4": 118,
+  "same5_merged": 4,
+  "pairs5_merged": 5
+ },
+ "DG": {
+  "same4_mean": 30.054,
+  "pairs4_mean": 118.0075,
+  "P_same4": 0.3258370814592704,
+  "same5_mean": 0.7105,
+  "P_same5_excl_DJUBEI": 0.028985507246376812
+ },
+ "posperm": {
+  "same4_mean": 28.1525,
+  "pairs4_mean": 110.564,
+  "P_same4": 0.19540229885057472,
+  "same5_mean": 0.6805,
+  "P_same5_excl_DJUBEI": 0.03648175912043978
+ }
+}

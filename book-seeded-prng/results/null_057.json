@@ -1,0 +1,38 @@
+{
+ "best": -0.33680108189582825,
+ "n_candidates": 110296296,
+ "n_hits": 2,
+ "top": [
+  {
+   "score": -0.33680108189582825,
+   "uni": -0.29688167572021484,
+   "orc": -11.975824356079102,
+   "norc": 67,
+   "start": 1860,
+   "mode": 1,
+   "prog": [
+    2,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "seed": "str:site and append a slash and then the number you received to this url."
+  },
+  {
+   "score": -0.34285786747932434,
+   "uni": -0.30325454473495483,
+   "orc": -11.880996704101562,
+   "norc": 79,
+   "start": 7307,
+   "mode": 2,
+   "prog": [
+    0,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "seed": "str:The man was gettng"
+  }
+ ],
+ "seconds": 82
+}

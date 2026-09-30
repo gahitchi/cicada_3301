@@ -1,0 +1,434 @@
+[
+ {
+  "j": 0,
+  "cfg": [
+   "inner",
+   "INSTAREMERGENCE",
+   1,
+   "restart"
+  ],
+  "key": "\u16cb\u16d6\u16da\u16a0\u2022\u16b1\u16d6\u16da\u16e1\u16be\u16b3\u16d6",
+  "stream": "rc4_drop768",
+  "prog": [
+   "b",
+   10,
+   8,
+   3
+  ],
+  "mode": 1,
+  "start": 3603,
+  "kind": "plain",
+  "best": 0.5712004899978638,
+  "bestioc": 1.8609141111373901,
+  "top": {
+   "score": 0.5712004899978638,
+   "ioc": 1.8609141111373901,
+   "start": 3603,
+   "sign": 1,
+   "stream": "rc4_drop768",
+   "prog": [
+    "b",
+    10,
+    8,
+    3
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 1,
+  "cfg": [
+   "outer",
+   "KOAN",
+   "enc",
+   null
+  ],
+  "key": "The loss of divinity / some wisdom / an instruction",
+  "stream": "sha512_ctr",
+  "prog": [
+   "b",
+   21,
+   8,
+   0
+  ],
+  "mode": 2,
+  "start": 1860,
+  "kind": "ana",
+  "best": 0.3830300271511078,
+  "bestioc": 1.8550947904586792,
+  "top": {
+   "score": 0.3830300271511078,
+   "ioc": 1.8550947904586792,
+   "start": 1860,
+   "sign": 2,
+   "stream": "sha512_ctr",
+   "prog": [
+    "b",
+    21,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 2,
+  "cfg": [
+   "inner",
+   "THETOTIENTFUNCTIONISSACRED",
+   1,
+   "restart"
+  ],
+  "key": "2014-01-rsa-oaep-challenge",
+  "stream": "rc4",
+  "prog": [
+   "b",
+   6,
+   8,
+   0
+  ],
+  "mode": 0,
+  "start": 7307,
+  "kind": "sub",
+  "best": -0.5508354306221008,
+  "bestioc": 1.7548718452453613,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.7548718452453613,
+   "start": 7307,
+   "sign": 0,
+   "stream": "rc4",
+   "prog": [
+    "b",
+    6,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 3,
+  "cfg": [
+   "outer",
+   "THETOTIENTFUNCTIONISSACRED",
+   "dec",
+   null
+  ],
+  "key": "AN INSTRUCTION + KNOW THIS square",
+  "stream": "rc4",
+  "prog": [
+   "b",
+   6,
+   8,
+   0
+  ],
+  "mode": 2,
+  "start": 5506,
+  "kind": "sub+ana",
+  "best": -0.48897993564605713,
+  "bestioc": 1.6792196035385132,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.6792196035385132,
+   "start": 5506,
+   "sign": 0,
+   "stream": "rc4",
+   "prog": [
+    "b",
+    6,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 4,
+  "cfg": [
+   "inner",
+   "THETOTIENTFUNCTIONISSACRED",
+   -1,
+   "global"
+  ],
+  "key": "Some Wisdom + Know This Square",
+  "stream": "md5_chain",
+  "prog": [
+   "wle",
+   10,
+   7,
+   0
+  ],
+  "mode": 1,
+  "start": 5506,
+  "kind": "plain",
+  "best": 0.6214866042137146,
+  "bestioc": 2.226243019104004,
+  "top": {
+   "score": 0.6214866042137146,
+   "ioc": 2.226243019104004,
+   "start": 5506,
+   "sign": 1,
+   "stream": "md5_chain",
+   "prog": [
+    "wle",
+    10,
+    7,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 5,
+  "cfg": [
+   "outer",
+   "FIRFUMFERENFE",
+   "enc",
+   null
+  ],
+  "key": "A KOAN (the I)",
+  "stream": "sha1_chain",
+  "prog": [
+   "b",
+   21,
+   8,
+   3
+  ],
+  "mode": 0,
+  "start": 12469,
+  "kind": "ana",
+  "best": 0.39581775665283203,
+  "bestioc": 1.835696816444397,
+  "top": {
+   "score": 0.39581775665283203,
+   "ioc": 1.835696816444397,
+   "start": 12469,
+   "sign": 0,
+   "stream": "sha1_chain",
+   "prog": [
+    "b",
+    21,
+    8,
+    3
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 6,
+  "cfg": [
+   "inner",
+   "GEMATRIAPRIMUS",
+   -1,
+   "restart"
+  ],
+  "key": "Self-Reliance",
+  "stream": "sha1_chain",
+  "prog": [
+   "wle",
+   10,
+   7,
+   3
+  ],
+  "mode": 2,
+  "start": 4833,
+  "kind": "sub",
+  "best": -0.5527697205543518,
+  "bestioc": 1.8518617153167725,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.8518617153167725,
+   "start": 4833,
+   "sign": 0,
+   "stream": "sha1_chain",
+   "prog": [
+    "wle",
+    10,
+    7,
+    3
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 7,
+  "cfg": [
+   "outer",
+   "CIRCUMFERENCE",
+   "dec",
+   null
+  ],
+  "key": "ky_2017-04-final-message",
+  "stream": "sha512_ctr",
+  "prog": [
+   "b",
+   10,
+   8,
+   0
+  ],
+  "mode": 2,
+  "start": 1860,
+  "kind": "sub+ana",
+  "best": -0.47873637080192566,
+  "bestioc": 1.7917280197143555,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.7917280197143555,
+   "start": 1860,
+   "sign": 0,
+   "stream": "sha512_ctr",
+   "prog": [
+    "b",
+    10,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 8,
+  "cfg": [
+   "inner",
+   "LIBERPRIMUSISTHEWAY",
+   1,
+   "restart"
+  ],
+  "key": "The totient function is sacred",
+  "stream": "md5_chain",
+  "prog": [
+   "b",
+   10,
+   8,
+   0
+  ],
+  "mode": 1,
+  "start": 1666,
+  "kind": "plain",
+  "best": 0.6715585589408875,
+  "bestioc": 1.8518617153167725,
+  "top": {
+   "score": 0.6715585589408875,
+   "ioc": 1.8518617153167725,
+   "start": 1666,
+   "sign": 1,
+   "stream": "md5_chain",
+   "prog": [
+    "b",
+    10,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 9,
+  "cfg": [
+   "outer",
+   "ALLTHINGSSHOULDBEENCRYPTED",
+   "enc",
+   null
+  ],
+  "key": "KNOWTHISsquare",
+  "stream": "rc4",
+  "prog": [
+   "wle",
+   10,
+   7,
+   3
+  ],
+  "mode": 2,
+  "start": 2129,
+  "kind": "ana",
+  "best": 0.4336642324924469,
+  "bestioc": 1.6604682207107544,
+  "top": {
+   "score": 0.4336642324924469,
+   "ioc": 1.6604682207107544,
+   "start": 2129,
+   "sign": 2,
+   "stream": "rc4",
+   "prog": [
+    "wle",
+    10,
+    7,
+    3
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 10,
+  "cfg": [
+   "inner",
+   "KOAN",
+   -1,
+   "global"
+  ],
+  "key": "\u16cb\u16a9\u16d7\u16d6\u2022\u16b9\u16c1\u16cb\u16de\u16a9\u16d7\u2022\u2022\u16be\u16a9\u16b9\u2022\u16a6\u16c1\u16cb\u2022\u16cb\u16a2\u16aa\u16b1\u16d6",
+  "stream": "rc4_drop768",
+  "prog": [
+   "wle",
+   10,
+   7,
+   0
+  ],
+  "mode": 0,
+  "start": 10144,
+  "kind": "sub",
+  "best": -0.5143129825592041,
+  "bestioc": 1.9753623008728027,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.9753623008728027,
+   "start": 10144,
+   "sign": 0,
+   "stream": "rc4_drop768",
+   "prog": [
+    "wle",
+    10,
+    7,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 11,
+  "cfg": [
+   "outer",
+   "LIBERPRIMUSISTHEWAY",
+   "dec",
+   null
+  ],
+  "key": "2013-01-knock-on-the-sky",
+  "stream": "rc4_drop768",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   0
+  ],
+  "mode": 1,
+  "start": 11233,
+  "kind": "sub+ana",
+  "best": -0.546847939491272,
+  "bestioc": 1.8285841941833496,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.8285841941833496,
+   "start": 11233,
+   "sign": 1,
+   "stream": "rc4_drop768",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    0
+   ]
+  },
+  "ok": true
+ }
+]

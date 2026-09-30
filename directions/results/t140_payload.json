@@ -1,0 +1,38 @@
+{
+ "fwd": {
+  "t130": {
+   "best": -0.44831421971321106,
+   "best_key": "res_h1",
+   "bestioc": 1.2537569999694824,
+   "bestioc_key": "res_h1",
+   "n_hits": 0,
+   "top": [],
+   "seconds": 2
+  },
+  "t120": {
+   "best": -0.5269088745117188,
+   "n_candidates": 111264,
+   "n_hits": 0,
+   "top": [],
+   "seconds": 0
+  }
+ },
+ "rev": {
+  "t130": {
+   "best": -0.436515748500824,
+   "best_key": "res_q2",
+   "bestioc": 1.2401783466339111,
+   "bestioc_key": "res_hex_upper",
+   "n_hits": 0,
+   "top": [],
+   "seconds": 2
+  },
+  "t120": {
+   "best": -0.5196586847305298,
+   "n_candidates": 113088,
+   "n_hits": 0,
+   "top": [],
+   "seconds": 0
+  }
+ }
+}

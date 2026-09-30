@@ -1,0 +1,174 @@
+[
+ {
+  "source": "kybalion_pg14209_user_upload.txt",
+  "n_words": 34302,
+  "letter": {
+   "forward": {
+    "run": 9,
+    "run_lp": 2515,
+    "run_src": 8562,
+    "win": 14,
+    "win_lp": 1435,
+    "win_src": 4732
+   },
+   "reversed": {
+    "run": 8,
+    "run_lp": 222,
+    "run_src": 8956,
+    "win": 15,
+    "win_lp": 2477,
+    "win_src": 4054
+   },
+   "null_run_max": 11,
+   "null_run_p99": 11.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.8756218905472637,
+   "p_win_fwd": 0.7661691542288557,
+   "p_run_rev": 1.0,
+   "p_win_rev": 0.05472636815920398,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 14882,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "ceases and the return"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 15615,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "but its weak point lies"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 79,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "The Principle"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 19680,
+     "null_max": 10,
+     "p": 0.9306930693069307,
+     "passage": "Secret Chamber of the Temple But this may be said here that those who"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 8164,
+     "null_max": 8,
+     "p": 1.0,
+     "passage": "Now do not become befogged nor frightened we are not trying to lead"
+    },
+    {
+     "best": 14,
+     "of": 34,
+     "at": 19234,
+     "null_max": 17,
+     "p": 0.8217821782178217,
+     "passage": "process of Evolution and Cosmic Progress Their occasional intervention and assistance in human affairs have led to the many legends beliefs religions and traditions of the race past and present They have superimposed their"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 1840,
+     "null_max": 9,
+     "p": 1.0,
+     "passage": "three hundred years in the flesh the Egyptians deified Hermes and made him one"
+    }
+   ],
+   "passage": "Life and Mind do you mean you ask The"
+  },
+  "book": {
+   "forward": {
+    "run": 9,
+    "run_lp": 2027,
+    "run_src": 11452,
+    "win": 13,
+    "win_lp": 218,
+    "win_src": 23921
+   },
+   "reversed": {
+    "run": 11,
+    "run_lp": 1265,
+    "run_src": 12202,
+    "win": 14,
+    "win_lp": 1265,
+    "win_src": 12202
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.9104477611940298,
+   "p_win_fwd": 1.0,
+   "p_run_rev": 0.009950248756218905,
+   "p_win_rev": 0.8109452736318408,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 8405,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "higher than its source"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 4444,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "who read these lines have"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 417,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "that venerable"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 30189,
+     "null_max": 10,
+     "p": 0.7821782178217822,
+     "passage": "largely bound up with their bodily nature they practically live there Some men even"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 2542,
+     "null_max": 9,
+     "p": 1.0,
+     "passage": "and precepts had been explained and exemplified by the Hermetic Initiates to their"
+    },
+    {
+     "best": 13,
+     "of": 34,
+     "at": 2330,
+     "null_max": 16,
+     "p": 1.0,
+     "passage": "When it was written down at all its meaning was veiled in terms of alchemy and astrology so that only those possessing the key could read it aright This was made necessary in order"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 4249,
+     "null_max": 10,
+     "p": 0.9900990099009901,
+     "passage": "degrees between the two poles of the phenomena Where does darkness leave off and"
+    }
+   ],
+   "passage": "view there is nothing Real except THE ALL no"
+  }
+ }
+]

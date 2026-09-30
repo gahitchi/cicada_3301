@@ -1,0 +1,9 @@
+{
+ "note": "written from t112rev.log after a JSON serialisation error; all four PASS",
+ "lines": [
+  "CONTROL english truth {'start': 3784, 'stream': 'p', 'W': None, 'o': 13531, 'dir': -1, 'a': 6, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} | top {'start': 3784, 'stream': 'p', 'W': None, 'o': 13531, 'dir': -1, 'a': 6, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} z 34.5 ioc 1.86 uni 0.41 rev -2.30 fwd -3.67 PASS",
+  "CONTROL anagram truth {'start': 12010, 'stream': 'p', 'W': None, 'o': 1811, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} | top {'start': 12010, 'stream': 'p', 'W': None, 'o': 1811, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} z 28.6 ioc 1.71 uni 0.35 rev -3.89 fwd -4.31 PASS",
+  "CONTROL substitution truth {'start': 5649, 'stream': 'p', 'W': None, 'o': 1485, 'dir': 1, 'a': 9, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} | top {'start': 5649, 'stream': 'p', 'W': None, 'o': 1485, 'dir': 1, 'a': 16, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} z 31.3 ioc 1.78 uni -0.36 rev -4.94 fwd -4.77 PASS",
+  "CONTROL latin truth {'start': 9344, 'stream': 'p', 'W': None, 'o': 14924, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 9344, 'stream': 'p', 'W': None, 'o': 14924, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} z 53.4 ioc 2.33 uni 0.57 rev -2.85 fwd -3.22 PASS"
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "real": {
+  "edges": 634,
+  "cycles3": 364,
+  "cycles2": 53,
+  "has_39_40_56": true
+ },
+ "edges_null_mean": 638.5625,
+ "P_edges": 0.9795,
+ "cycles3_null_mean": 418.183,
+ "P_cycles3": 0.921,
+ "cycles2_null_mean": 62.361,
+ "P_cycles2": 0.9615,
+ "seam_real": 1,
+ "seam_null_mean": 0.0675,
+ "P_seam": 0.066,
+ "tri_real": 3,
+ "tri_null_mean": 1.8735,
+ "P_tri": 0.285,
+ "edges_39": [
+  2,
+  3,
+  4,
+  6,
+  7,
+  11,
+  14,
+  15,
+  16,
+  24,
+  32,
+  40,
+  48
+ ],
+ "edges_40": [
+  4,
+  16,
+  18,
+  24,
+  32,
+  36,
+  54,
+  56
+ ],
+ "edges_56": [
+  2,
+  6,
+  14,
+  15,
+  16,
+  18,
+  20,
+  27,
+  30,
+  32,
+  39,
+  48
+ ],
+ "data": {
+  "0": {
+   "runes": 262,
+   "words": 59,
+   "F": 14,
+   "lines": 12,
+   "gp": 13356,
+   "selline": 1040
+  },
+  "1": {
+   "runes": 266,
+   "words": 63,
+   "F": 13,
+   "lines": 12,
+   "gp": 13539,
+   "selline": 1170
+  },
+  "2": {
+   "runes": 201,
+   "words": 38,
+   "F": 7,
+   "lines": 9,
+   "gp": 9886,
+   "selline": 1226
+  },
+  "3": {
+   "runes": 217,
+   "words": 44,
+   "F": 7,
+   "lines": 11,
+   "gp": 11462,
+   "selline": 1134
+  },
+  "4": {
+   "runes": 261,
+   "words": 61,
+   "F": 7,
+   "lines": 12,
+   "gp": 12998,
+   "selline": 1131
+  },
+  "5": {
+   "runes": 263,
+   "words": 59,
+   "F": 8,
+   "lines": 12,
+   "gp": 14383,
+   "selline": 1269
+  },
+  "6": {
+   "runes": 196,
+   "words": 45,
+   "F": 3,
+   "lines": 10,
+   "gp": 10581,
+   "selline": 1298
+  },
+  "7": {
+   "runes": 208,
+   "words": 50,
+   "F": 1,
+   "lines": 10,
+   "gp": 11251,
+   "selline": null
+  },
+  "8": {
+   "runes": 255,
+   "words": 51,
+   "F": 8,
+   "lines": 12,
+   "gp": 12771,
+   "selline": 1184
+  },
+  "9": {
+   "runes": 268,
+   "words": 57,
+   "F": 11,
+   "lines": 12,
+   "gp": 14331,
+   "selline": 1317
+  },
+  "10": {
+   "runes": 263,
+   "words": 65,
+   "F": 7,
+   "lines": 12,
+   "gp": 13496,
+   "selline": 1212
+  },
+  "11": {
+   "runes": 273,
+   "words": 55,
+   "F": 14,
+   "lines": 12,
+   "gp": 13031,
+   "selline": 986
+  },
+  "12": {
+   "runes": 261,
+   "words": 65,
+   "F": 12,
+   "lines": 12,
+   "gp": 12947,
+   "selline": 1047
+  },
+  "13": {
+   "runes": 272,
+   "words": 61,
+   "F": 12,
+   "lines": 12,
+   "gp": 14232,
+   "selline": 1142
+  },
+  "14": {
+   "runes": 137,
+   "words": 31,
+   "F": 2,
+   "lines": 7,
+   "gp": 7503,
+   "selline": null
+  },
+  "15": {
+   "runes": 159,
+   "words": 37,
+   "F": 7,
+   "lines": 8,
+   "gp": 7908,
+   "selline": 1027
+  },
+  "16": {
+   "runes": 267,
+   "words": 60,
+   "F": 10,
+   "lines": 12,
+   "gp": 14085,
+   "selline": 1066
+  },
+  "17": {
+   "runes": 273,
+   "words": 69,
+   "F": 12,
+   "lines": 12,
+   "gp": 13571,
+   "selline": 1036
+  },
+  "18": {
+   "runes": 260,
+   "words": 61,
+   "F": 10,
+   "lines": 12,
+   "gp": 13878,
+   "selline": 1198
+  },
+  "19": {
+   "runes": 271,
+   "words": 66,
+   "F": 12,
+   "lines": 12,
+   "gp": 13915,
+   "selline": 1319
+  },
+  "20": {
+   "runes": 269,
+   "words": 65,
+   "F": 7,
+   "lines": 12,
+   "gp": 14194,
+   "selline": 1247
+  },
+  "21": {
+   "runes": 273,
+   "words": 55,
+   "F": 8,
+   "lines": 12,
+   "gp": 14005,
+   "selline": 1269
+  },
+  "22": {
+   "runes": 131,
+   "words": 28,
+   "F": 6,
+   "lines": 6,
+   "gp": 6051,
+   "selline": 868
+  },
+  "23": {
+   "runes": 213,
+   "words": 46,
+   "F": 7,
+   "lines": 10,
+   "gp": 10884,
+   "selline": 834
+  },
+  "24": {
+   "runes": 270,
+   "words": 64,
+   "F": 12,
+   "lines": 12,
+   "gp": 13678,
+   "selline": 1225
+  },
+  "25": {
+   "runes": 273,
+   "words": 58,
+   "F": 9,
+   "lines": 12,
+   "gp": 13572,
+   "selline": 1373
+  },
+  "26": {
+   "runes": 265,
+   "words": 59,
+   "F": 9,
+   "lines": 12,
+   "gp": 13890,
+   "selline": 1143
+  },
+  "27": {
+   "runes": 234,
+   "words": 52,
+   "F": 11,
+   "lines": 11,
+   "gp": 12093,
+   "selline": 1004
+  },
+  "28": {
+   "runes": 269,
+   "words": 59,
+   "F": 12,
+   "lines": 12,
+   "gp": 14161,
+   "selline": 1142
+  },
+  "29": {
+   "runes": 277,
+   "words": 71,
+   "F": 8,
+   "lines": 12,
+   "gp": 14009,
+   "selline": 960
+  },
+  "30": {
+   "runes": 263,
+   "words": 61,
+   "F": 8,
+   "lines": 12,
+   "gp": 14443,
+   "selline": 887
+  },
+  "31": {
+   "runes": 269,
+   "words": 64,
+   "F": 9,
+   "lines": 12,
+   "gp": 13680,
+   "selline": 899
+  },
+  "32": {
+   "runes": 121,
+   "words": 22,
+   "F": 4,
+   "lines": 6,
+   "gp": 6045,
+   "selline": 1026
+  },
+  "33": {
+   "runes": 214,
+   "words": 53,
+   "F": 9,
+   "lines": 11,
+   "gp": 10765,
+   "selline": 976
+  },
+  "34": {
+   "runes": 261,
+   "words": 61,
+   "F": 6,
+   "lines": 12,
+   "gp": 13133,
+   "selline": 1126
+  },
+  "35": {
+   "runes": 271,
+   "words": 61,
+   "F": 4,
+   "lines": 12,
+   "gp": 14717,
+   "selline": 1299
+  },
+  "36": {
+   "runes": 238,
+   "words": 50,
+   "F": 8,
+   "lines": 11,
+   "gp": 12058,
+   "selline": 811
+  },
+  "37": {
+   "runes": 228,
+   "words": 53,
+   "F": 6,
+   "lines": 11,
+   "gp": 11926,
+   "selline": 1133
+  },
+  "38": {
+   "runes": 228,
+   "words": 47,
+   "F": 3,
+   "lines": 11,
+   "gp": 12511,
+   "selline": 1094
+  },
+  "39": {
+   "runes": 240,
+   "words": 55,
+   "F": 4,
+   "lines": 12,
+   "gp": 11786,
+   "selline": 1391
+  },
+  "40": {
+   "runes": 231,
+   "words": 55,
+   "F": 10,
+   "lines": 11,
+   "gp": 11857,
+   "selline": 1136
+  },
+  "41": {
+   "runes": 273,
+   "words": 62,
+   "F": 11,
+   "lines": 12,
+   "gp": 14142,
+   "selline": 1103
+  },
+  "42": {
+   "runes": 272,
+   "words": 58,
+   "F": 14,
+   "lines": 12,
+   "gp": 13360,
+   "selline": 1117
+  },
+  "43": {
+   "runes": 274,
+   "words": 59,
+   "F": 17,
+   "lines": 12,
+   "gp": 14169,
+   "selline": 1342
+  },
+  "44": {
+   "runes": 273,
+   "words": 57,
+   "F": 12,
+   "lines": 12,
+   "gp": 15103,
+   "selline": 1526
+  },
+  "45": {
+   "runes": 270,
+   "words": 64,
+   "F": 8,
+   "lines": 12,
+   "gp": 13396,
+   "selline": 1055
+  },
+  "46": {
+   "runes": 270,
+   "words": 61,
+   "F": 9,
+   "lines": 12,
+   "gp": 14011,
+   "selline": 986
+  },
+  "47": {
+   "runes": 274,
+   "words": 59,
+   "F": 9,
+   "lines": 12,
+   "gp": 14095,
+   "selline": 1147
+  },
+  "48": {
+   "runes": 271,
+   "words": 67,
+   "F": 14,
+   "lines": 12,
+   "gp": 13869,
+   "selline": 1187
+  },
+  "49": {
+   "runes": 66,
+   "words": 18,
+   "F": 2,
+   "lines": 3,
+   "gp": 3802,
+   "selline": null
+  },
+  "51": {
+   "runes": 92,
+   "words": 20,
+   "F": 4,
+   "lines": 4,
+   "gp": 5296,
+   "selline": 1349
+  },
+  "52": {
+   "runes": 263,
+   "words": 60,
+   "F": 10,
+   "lines": 12,
+   "gp": 13727,
+   "selline": 1074
+  },
+  "53": {
+   "runes": 179,
+   "words": 40,
+   "F": 5,
+   "lines": 9,
+   "gp": 8754,
+   "selline": 1042
+  },
+  "54": {
+   "runes": 232,
+   "words": 50,
+   "F": 3,
+   "lines": 11,
+   "gp": 12225,
+   "selline": 1261
+  },
+  "55": {
+   "runes": 76,
+   "words": 17,
+   "F": 3,
+   "lines": 4,
+   "gp": 3651,
+   "selline": 1213
+  },
+  "56": {
+   "runes": 85,
+   "words": 25,
+   "F": 5,
+   "lines": 5,
+   "gp": 4184,
+   "selline": 1048
+  },
+  "57": {
+   "runes": 95,
+   "words": 20,
+   "F": 3,
+   "lines": 5,
+   "gp": 3968,
+   "selline": 1044
+  }
+ }
+}

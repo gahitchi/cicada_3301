@@ -1,0 +1,15 @@
+null 0 6
+null 50 164
+null 100 317
+null 150 471
+null 200 626
+null 250 785
+null 300 944
+null 350 1100
+null 400 1253
+null 450 1402
+drift_book mean -0.05 sd 0.22 max 1.11
+drift_letter mean -0.11 sd 0.38 max 3.51
+drift_eq mean -0.98 sd 0.63 max 2.42
+exact_book mean 3.95 sd 0.33 max 5.26
+exact_eq mean 4.13 sd 0.36 max 5.52

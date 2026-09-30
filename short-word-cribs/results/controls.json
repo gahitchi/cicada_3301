@@ -1,0 +1,35 @@
+{
+ "T100": {
+  "best_variant": "vig",
+  "z": -0.0,
+  "beats_all_nulls": false,
+  "n_null": 20,
+  "n_short_words": 1866
+ },
+ "T101": {
+  "best_variant": "vig_anyf_c",
+  "z": 97.6,
+  "beats_all_nulls": true,
+  "n_null": 20,
+  "n_short_words": 1866
+ },
+ "T102": {
+  "best_variant": "vig_col_page",
+  "z": 342.0,
+  "beats_all_nulls": true,
+  "n_null": 20,
+  "n_short_words": 1866
+ },
+ "T103": {
+  "best_variant": "vig_primes_segment",
+  "z": 1829.5,
+  "beats_all_nulls": true,
+  "n_null": 5,
+  "n_short_words": 1866
+ },
+ "T100_vs_uniform_cipher_null": {
+  "z": 188.8,
+  "beats_all": true,
+  "n_null": 20
+ }
+}

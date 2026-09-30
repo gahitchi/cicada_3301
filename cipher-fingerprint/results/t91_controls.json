@@ -1,0 +1,141 @@
+{
+ "B3 periodic L=21": {
+  "own": "SURVIVES",
+  "own_worst": [
+   "x5",
+   2.3
+  ],
+  "iid": "EXCLUDED",
+  "iid_fails": [
+   [
+    "rep6",
+    271.1
+   ],
+   [
+    "rep5_samesplit",
+    244.0
+   ],
+   [
+    "rep5",
+    99.4
+   ],
+   [
+    "rep4",
+    56.7
+   ],
+   [
+    "uni_chi2",
+    52.0
+   ]
+  ],
+  "not_excluded_by": [
+   "B3 periodic L=21",
+   "B3 periodic L=34",
+   "F2 key reuse restart/line"
+  ],
+  "lag5_flag_by": [],
+  "in5": 0.9092636579572446,
+  "x5": 1.160427807486631
+ },
+ "C2 totient": {
+  "own": "SURVIVES",
+  "own_worst": [
+   "rep6",
+   2.4
+  ],
+  "iid": "EXCLUDED",
+  "iid_fails": [
+   [
+    "dchi1",
+    6.3
+   ]
+  ],
+  "not_excluded_by": [
+   "C2 totient",
+   "C2 totient rule=adv2",
+   "C2 totient rule=fresh",
+   "C2 totient rule=prevkey",
+   "C3 totient restart/page",
+   "C3 totient restart/segment",
+   "C4 primes mod 29",
+   "F2 key reuse restart/page",
+   "G4 Atbash then totient"
+  ],
+  "lag5_flag_by": [
+   "F3 in-word lag-5 key repeat r=0.6"
+  ],
+  "in5": 1.0883610451306414,
+  "x5": 0.9331550802139037
+ },
+ "D1 plain autokey L=3": {
+  "own": "SURVIVES",
+  "own_worst": [
+   "pos_chi2",
+   -2.4
+  ],
+  "iid": "EXCLUDED",
+  "iid_fails": [
+   [
+    "rep6",
+    1251.0
+   ],
+   [
+    "rep5_samesplit",
+    845.0
+   ],
+   [
+    "rep5",
+    330.6
+   ],
+   [
+    "rep4",
+    98.2
+   ],
+   [
+    "uni_chi2",
+    90.0
+   ]
+  ],
+  "not_excluded_by": [
+   "D1 plain autokey L=3"
+  ],
+  "lag5_flag_by": [],
+  "in5": 0.9505938242280285,
+  "x5": 1.03475935828877
+ },
+ "F3 in-word lag-5 key repeat r=0.6": {
+  "own": "SURVIVES",
+  "own_worst": [
+   "rep4",
+   -2.2
+  ],
+  "iid": "MARGINAL",
+  "iid_fails": [],
+  "not_excluded_by": [
+   "C2 totient",
+   "C3 totient restart/segment",
+   "C7 per-word step progressive",
+   "D3 in-word plain autokey L=10",
+   "D3 in-word plain autokey L=12",
+   "D3 in-word plain autokey L=6",
+   "D3 in-word plain autokey L=7",
+   "D3 in-word plain autokey L=8",
+   "F1 iid",
+   "F1 iid rule=fresh",
+   "F1 iid rule=prevkey",
+   "F3 in-word lag-5 key repeat r=0.3",
+   "F3 in-word lag-5 key repeat r=0.6",
+   "F3 in-word lag-5 key repeat r=0.9",
+   "F4 global lag-5 key repeat r=0.3",
+   "F5 per-word period-5 key"
+  ],
+  "lag5_flag_by": [
+   "F3 in-word lag-5 key repeat r=0.6",
+   "F3 in-word lag-5 key repeat r=0.9",
+   "F5 per-word period-5 key",
+   "F7 constant key per word"
+  ],
+  "in5": 1.4465558194774346,
+  "x5": 1.0026737967914439
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "truth": {
+  "fam": "py3",
+  "seed": "str:The man thought for a",
+  "prog": [
+   1,
+   0,
+   1
+  ],
+  "mode": 1,
+  "start": 5989
+ },
+ "top": [
+  {
+   "score": 0.5074568390846252,
+   "uni": 0.44133225083351135,
+   "orc": 19.837369918823242,
+   "norc": 47,
+   "start": 5989,
+   "mode": 1,
+   "prog": [
+    1,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "seed": "str:The man thought for a"
+  }
+ ],
+ "best": 0.5074568390846252,
+ "passed": true
+}

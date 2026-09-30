@@ -1,0 +1,96 @@
+CONTROL PASS plain ('inner', 'INSTAREMERGENCE', -1, 'restart') sha512_chain ('wbe', 10, 7, 2) 10023 best 0.521 ioc 1.822 top {'score': 0.5207723379135132, 'ioc': 1.8221181631088257, 'start': 10023, 'sign': 0, 'stream': 'sha512_chain', 'prog': ('wbe', 10, 7, 2)}
+CONTROL PASS sub ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'global') hmac_sha256_ctr ('wbe', 10, 7, 2) 6967 best -0.524 ioc 1.611 top {'score': -9.0, 'ioc': 1.610680103302002, 'start': 6967, 'sign': 0, 'stream': 'hmac_sha256_ctr', 'prog': ('wbe', 10, 7, 2)}
+CONTROL PASS ana ('outer', 'LIBERPRIMUS', 'enc', None) aes256_ctr_sha256key ('b', 21, 8, 0) 6429 best 0.444 ioc 1.920 top {'score': 0.44377389550209045, 'ioc': 1.9197547435760498, 'start': 6429, 'sign': 2, 'stream': 'aes256_ctr_sha256key', 'prog': ('b', 21, 8, 0)}
+CONTROL PASS plain ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'dec', None) sha256_chain ('wbe', 10, 7, 3) 2266 best 0.410 ioc 1.757 top {'score': 0.4099479019641876, 'ioc': 1.757458209991455, 'start': 2266, 'sign': 0, 'stream': 'sha256_chain', 'prog': ('wbe', 10, 7, 3)}
+controls 4/4
+1/90 ('inner', 'DIVINITY', 1, 'global') best -0.409 (ᛁᚾᛋᛏᚪᚱ•ᛖᛗᛖᚱᚷᛖᚾᚳᛖ) ioc 1.310 hits 0 87s
+2/90 ('inner', 'DIVINITY', -1, 'global') best -0.372 (A KOAN (the I)) ioc 1.287 hits 0 89s
+3/90 ('inner', 'DIVINITY', -1, 'restart') best -0.351 (gematria primus) ioc 1.287 hits 0 91s
+4/90 ('inner', 'DIVINITY', 1, 'restart') best -0.372 (Some Wisdom) ioc 1.298 hits 0 91s
+5/90 ('inner', 'FIRFUMFERENFE', 1, 'restart') best -0.359 (ky_2017-04-final-message) ioc 1.294 hits 0 88s
+6/90 ('inner', 'FIRFUMFERENFE', 1, 'global') best -0.410 (liberprimusistheway) ioc 1.264 hits 0 88s
+7/90 ('inner', 'FIRFUMFERENFE', -1, 'global') best -0.400 (LIBERPRIMUSISTHEWAY) ioc 1.271 hits 0 87s
+8/90 ('inner', 'FIRFUMFERENFE', -1, 'restart') best -0.345 (cicada) ioc 1.264 hits 0 90s
+9/90 ('inner', 'CIRCUMFERENCE', 1, 'global') best -0.396 (Koan) ioc 1.262 hits 0 85s
+10/90 ('inner', 'CIRCUMFERENCE', 1, 'restart') best -0.398 (ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩᛗ••ᚾᚩᚹ•ᚦᛁᛋ•ᛋᚢᚪᚱᛖ) ioc 1.275 hits 0 86s
+11/90 ('inner', 'CIRCUMFERENCE', -1, 'global') best -0.367 (Cicada 3301) ioc 1.273 hits 0 83s
+12/90 ('inner', 'CIRCUMFERENCE', -1, 'restart') best -0.334 (Firfumferenfe) ioc 1.273 hits 0 88s
+13/90 ('inner', 'CICADA', 1, 'global') best -0.362 (Cicada) ioc 1.261 hits 0 85s
+14/90 ('inner', 'CICADA', -1, 'global') best -0.372 (thelossofdivinity) ioc 1.251 hits 0 85s
+15/90 ('inner', 'CICADA', 1, 'restart') best -0.370 (cicada) ioc 1.268 hits 0 90s
+16/90 ('inner', 'CICADA', -1, 'restart') best -0.376 (A Koan (The I)) ioc 1.256 hits 0 88s
+17/90 ('inner', 'LIBERPRIMUS', 1, 'restart') best -0.386 (2013-cicada-os-message) ioc 1.283 hits 0 90s
+18/90 ('inner', 'LIBERPRIMUS', 1, 'global') best -0.386 (2013-cicada-os-message) ioc 1.258 hits 0 87s
+19/90 ('inner', 'LIBERPRIMUS', -1, 'global') best -0.342 (A Koan (The I)) ioc 1.289 hits 0 88s
+20/90 ('inner', 'LIBERPRIMUS', -1, 'restart') best -0.376 (an instruction) ioc 1.272 hits 0 91s
+21/90 ('inner', 'INSTAREMERGENCE', 1, 'global') best -0.349 (2015-07-planned-parenthood-den) ioc 1.285 hits 0 85s
+22/90 ('inner', 'INSTAREMERGENCE', 1, 'restart') best -0.378 (ᚪ•ᚩᚪᚾ•ᚦᛖ•ᛁ) ioc 1.262 hits 0 86s
+23/90 ('inner', 'INSTAREMERGENCE', -1, 'restart') best -0.375 (Cicada) ioc 1.270 hits 0 86s
+24/90 ('inner', 'INSTAREMERGENCE', -1, 'global') best -0.389 (know this square) ioc 1.287 hits 0 85s
+25/90 ('inner', 'KOAN', 1, 'global') best -0.367 (self-reliance) ioc 1.308 hits 0 83s
+26/90 ('inner', 'KOAN', -1, 'global') best -0.417 (ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩᛗ) ioc 1.284 hits 0 81s
+27/90 ('inner', 'KOAN', 1, 'restart') best -0.403 (cicada) ioc 1.308 hits 0 86s
+28/90 ('inner', 'KOAN', -1, 'restart') best -0.366 (AKOAN(theI)) ioc 1.259 hits 0 84s
+29/90 ('inner', 'INTUS', 1, 'restart') best -0.325 (WELCOME) ioc 1.270 hits 0 84s
+30/90 ('inner', 'INTUS', 1, 'global') best -0.368 (Know This) ioc 1.299 hits 0 82s
+31/90 ('inner', 'INTUS', -1, 'global') best -0.360 (Instar emergence) ioc 1.314 hits 0 82s
+32/90 ('inner', 'INTUS', -1, 'restart') best -0.392 (2014-01-fallen-behind-outguess) ioc 1.263 hits 0 86s
+33/90 ('inner', 'KNOWTHIS', 1, 'global') best -0.356 (primus) ioc 1.267 hits 0 84s
+34/90 ('inner', 'KNOWTHIS', 1, 'restart') best -0.325 (2012-01-key-in-front-of-you) ioc 1.302 hits 0 86s
+35/90 ('inner', 'KNOWTHIS', -1, 'restart') best -0.353 (Instar Emergence) ioc 1.264 hits 0 88s
+36/90 ('inner', 'KNOWTHIS', -1, 'global') best -0.353 (Instar Emergence) ioc 1.286 hits 0 86s
+37/90 ('inner', 'GEMATRIAPRIMUS', 1, 'global') best -0.249 (SELF-RELIANCE) ioc 1.278 hits 0 86s
+38/90 ('inner', 'GEMATRIAPRIMUS', 1, 'restart') best -0.402 (Know This) ioc 1.277 hits 0 87s
+39/90 ('inner', 'GEMATRIAPRIMUS', -1, 'global') best -0.364 (Welcome / Some Wisdom / An Ins) ioc 1.279 hits 0 87s
+40/90 ('inner', 'GEMATRIAPRIMUS', -1, 'restart') best -0.329 (somewisdom+knowthissquare) ioc 1.263 hits 0 88s
+41/90 ('inner', 'SELFRELIANCE', 1, 'global') best -0.396 (KNOW THIS) ioc 1.286 hits 0 87s
+42/90 ('inner', 'SELFRELIANCE', 1, 'restart') best -0.391 (EMERGENCE) ioc 1.329 hits 0 89s
+43/90 ('inner', 'SELFRELIANCE', -1, 'restart') best -0.372 (2014-01-let-the-text-guide-you) ioc 1.264 hits 0 89s
+44/90 ('inner', 'SELFRELIANCE', -1, 'global') best -0.377 (A KOAN / AN INSTRUCTION) ioc 1.281 hits 0 89s
+45/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', 1, 'global') best -0.381 (ᛁᚾᛋᛏᚪᚱ•ᛖᛗᛖᚱᚷᛖᚾᚳᛖ) ioc 1.293 hits 0 84s
+46/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', 1, 'restart') best -0.399 (find the divinity within and e) ioc 1.289 hits 0 87s
+47/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', -1, 'global') best -0.383 (THE LOSS OF DIVINITY) ioc 1.259 hits 0 84s
+48/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', -1, 'restart') best -0.382 (knowthis) ioc 1.288 hits 0 87s
+49/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'restart') best -0.340 (ky_2014-01-onion-welcome) ioc 1.309 hits 0 85s
+50/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'global') best -0.358 (firfumferenfe) ioc 1.308 hits 0 85s
+51/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', -1, 'global') best -0.398 (AN INSTRUCTION + KNOW THIS squ) ioc 1.307 hits 0 84s
+52/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', -1, 'restart') best -0.393 (2014-01-magic-square-upload-ou) ioc 1.310 hits 0 87s
+53/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', 1, 'global') best -0.387 (Cicada 3301) ioc 1.278 hits 0 83s
+54/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', 1, 'restart') best -0.408 (SOMEWISDOM) ioc 1.278 hits 0 86s
+55/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', -1, 'restart') best -0.373 (Liber Primus Is The Way) ioc 1.286 hits 0 89s
+56/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', -1, 'global') best -0.400 (2014-01-magic-square-upload-ou) ioc 1.276 hits 0 88s
+57/90 ('inner', 'LIBERPRIMUSISTHEWAY', 1, 'global') best -0.399 (ky_2012-01-second-chance) ioc 1.262 hits 0 86s
+58/90 ('inner', 'LIBERPRIMUSISTHEWAY', 1, 'restart') best -0.356 (A Warning) ioc 1.261 hits 0 90s
+59/90 ('inner', 'LIBERPRIMUSISTHEWAY', -1, 'global') best -0.393 (Cicada) ioc 1.280 hits 0 88s
+60/90 ('inner', 'LIBERPRIMUSISTHEWAY', -1, 'restart') best -0.401 (knowthissquare) ioc 1.269 hits 0 89s
+61/90 ('outer', 'DIVINITY', 'enc', None) best -0.328 (LIBERPRIMUS) ioc 1.284 hits 0 82s
+62/90 ('outer', 'DIVINITY', 'dec', None) best -0.369 (somewisdom) ioc 1.277 hits 0 82s
+63/90 ('outer', 'FIRFUMFERENFE', 'dec', None) best -0.381 (2012-01-end-of-puzzle) ioc 1.282 hits 0 81s
+64/90 ('outer', 'FIRFUMFERENFE', 'enc', None) best -0.346 (PARABLE) ioc 1.318 hits 0 83s
+65/90 ('outer', 'CIRCUMFERENCE', 'enc', None) best -0.335 (ᛁᚾᛏᚢᛋ) ioc 1.336 hits 0 84s
+66/90 ('outer', 'CIRCUMFERENCE', 'dec', None) best -0.349 (ᚩᚪᚾ) ioc 1.302 hits 0 83s
+67/90 ('outer', 'CICADA', 'enc', None) best -0.354 (2016-01-liber-primus) ioc 1.258 hits 0 84s
+68/90 ('outer', 'CICADA', 'dec', None) best -0.341 (emergence) ioc 1.270 hits 0 85s
+69/90 ('outer', 'LIBERPRIMUS', 'enc', None) best -0.401 (29) ioc 1.260 hits 0 81s
+70/90 ('outer', 'LIBERPRIMUS', 'dec', None) best -0.407 (the loss of divinity) ioc 1.296 hits 0 81s
+71/90 ('outer', 'INSTAREMERGENCE', 'enc', None) best -0.374 (Some Wisdom + Know This Square) ioc 1.252 hits 0 80s
+72/90 ('outer', 'INSTAREMERGENCE', 'dec', None) best -0.412 (THETOTIENTFUNCTIONISSACRED) ioc 1.295 hits 0 80s
+73/90 ('outer', 'KOAN', 'enc', None) best -0.399 (SOMEWISDOM) ioc 1.296 hits 0 82s
+74/90 ('outer', 'KOAN', 'dec', None) best -0.360 (self-reliance) ioc 1.309 hits 0 83s
+75/90 ('outer', 'INTUS', 'dec', None) best -0.400 (liber primus is the way) ioc 1.322 hits 0 81s
+76/90 ('outer', 'INTUS', 'enc', None) best -0.343 (Liber primus is the way) ioc 1.267 hits 0 82s
+77/90 ('outer', 'KNOWTHIS', 'enc', None) best -0.403 (Self reliance) ioc 1.270 hits 0 80s
+78/90 ('outer', 'KNOWTHIS', 'dec', None) best -0.380 (Some wisdom) ioc 1.307 hits 0 82s
+79/90 ('outer', 'GEMATRIAPRIMUS', 'enc', None) best -0.340 (SELFRELIANCE) ioc 1.329 hits 0 81s
+80/90 ('outer', 'GEMATRIAPRIMUS', 'dec', None) best -0.395 (welcome) ioc 1.269 hits 0 83s
+81/90 ('outer', 'SELFRELIANCE', 'enc', None) best -0.420 (ky_2014-05-liber-primus-releas) ioc 1.267 hits 0 83s
+82/90 ('outer', 'SELFRELIANCE', 'dec', None) best -0.355 (2014-01-magic-square-upload-ou) ioc 1.268 hits 0 85s
+83/90 ('outer', 'THETOTIENTFUNCTIONISSACRED', 'enc', None) best -0.407 (2014-01-magic-square-upload-ou) ioc 1.296 hits 0 84s
+84/90 ('outer', 'THETOTIENTFUNCTIONISSACRED', 'dec', None) best -0.392 (ᚠᛁᚾᛞ•ᚦᛖ•ᛞᛁᛁᚾᛁᛏᚣ•ᚹᛁᚦᛁᚾ•ᚪᚾᛞ•ᛖᛗᛖᚱ) ioc 1.273 hits 0 83s
+85/90 ('outer', 'ALLTHINGSSHOULDBEENCRYPTED', 'enc', None) best -0.356 (ᚦᛖ•ᛚᚩᛋᛋ•ᚩᚠ•ᛞᛁᛁᚾᛁᛏᚣ••ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩ) ioc 1.303 hits 0 85s
+86/90 ('outer', 'ALLTHINGSSHOULDBEENCRYPTED', 'dec', None) best -0.366 (SOMEWISDOM) ioc 1.302 hits 0 87s
+87/90 ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'enc', None) best -0.392 (find the divinity within and e) ioc 1.278 hits 0 86s
+88/90 ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'dec', None) best -0.364 (ᛞᛁᛁᚾᛁᛏᚣ) ioc 1.289 hits 0 86s
+89/90 ('outer', 'LIBERPRIMUSISTHEWAY', 'enc', None) best -0.351 (instar emergence) ioc 1.318 hits 0 86s
+90/90 ('outer', 'LIBERPRIMUSISTHEWAY', 'dec', None) best -0.400 (ANINSTRUCTION) ioc 1.273 hits 0 85s
+REAL best -0.249 (('inner', 'GEMATRIAPRIMUS', 1, 'global'), SELF-RELIANCE) best IoC 1.336 (('outer', 'CIRCUMFERENCE', 'enc', None)) candidates over the bars 0

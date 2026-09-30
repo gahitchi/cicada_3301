@@ -1,0 +1,416 @@
+[
+ {
+  "fam": "py3",
+  "range": "lt2^24",
+  "seed": 2929351,
+  "prog": [
+   1,
+   0,
+   1
+  ],
+  "mode": 2,
+  "top": {
+   "score": 0.5664728879928589,
+   "seed": 2929351,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "py3",
+  "range": "unix2012-2016",
+  "seed": 1409283114,
+  "prog": [
+   1,
+   0,
+   2
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.4614628553390503,
+   "seed": 1409283114,
+   "mode": 0,
+   "prog": [
+    1,
+    0,
+    2
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "php7",
+  "range": "lt2^24",
+  "seed": 12561917,
+  "prog": [
+   3,
+   1,
+   1
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.5919139981269836,
+   "seed": 12561917,
+   "mode": 1,
+   "prog": [
+    3,
+    1,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "php7",
+  "range": "unix2012-2016",
+  "seed": 1336481114,
+  "prog": [
+   3,
+   1,
+   3
+  ],
+  "mode": 2,
+  "top": {
+   "score": 0.6258460283279419,
+   "seed": 1336481114,
+   "mode": 2,
+   "prog": [
+    3,
+    1,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "php5",
+  "range": "lt2^24",
+  "seed": 6100236,
+  "prog": [
+   5,
+   1,
+   3
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.6471251249313354,
+   "seed": 6100236,
+   "mode": 1,
+   "prog": [
+    5,
+    1,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "php5",
+  "range": "unix2012-2016",
+  "seed": 1402254225,
+  "prog": [
+   5,
+   1,
+   3
+  ],
+  "mode": 2,
+  "top": {
+   "score": 0.46272754669189453,
+   "seed": 1402254225,
+   "mode": 2,
+   "prog": [
+    5,
+    1,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "ruby",
+  "range": "lt2^24",
+  "seed": 3616077,
+  "prog": [
+   1,
+   0,
+   3
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.5922832489013672,
+   "seed": 3616077,
+   "mode": 0,
+   "prog": [
+    1,
+    0,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "ruby",
+  "range": "unix2012-2016",
+  "seed": 1477680001,
+  "prog": [
+   6,
+   0,
+   3
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.5232955813407898,
+   "seed": 1477680001,
+   "mode": 0,
+   "prog": [
+    6,
+    0,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "rubyg",
+  "range": "lt2^24",
+  "seed": 10919768,
+  "prog": [
+   1,
+   0,
+   1
+  ],
+  "mode": 2,
+  "top": {
+   "score": 0.5185062885284424,
+   "seed": 10919768,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "rubyg",
+  "range": "unix2012-2016",
+  "seed": 1366717583,
+  "prog": [
+   6,
+   0,
+   1
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.6630807518959045,
+   "seed": 1366717583,
+   "mode": 0,
+   "prog": [
+    6,
+    0,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "java",
+  "range": "lt2^24",
+  "seed": 8734475,
+  "prog": [
+   7,
+   2,
+   1
+  ],
+  "mode": 2,
+  "top": {
+   "score": 0.4093336760997772,
+   "seed": 8734475,
+   "mode": 2,
+   "prog": [
+    7,
+    2,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "java",
+  "range": "unix2012-2016",
+  "seed": 1440155906,
+  "prog": [
+   7,
+   2,
+   1
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.6563833355903625,
+   "seed": 1440155906,
+   "mode": 1,
+   "prog": [
+    7,
+    2,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "perl",
+  "range": "lt2^24",
+  "seed": 12535910,
+  "prog": [
+   9,
+   3,
+   1
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.4679538905620575,
+   "seed": 12535910,
+   "mode": 1,
+   "prog": [
+    9,
+    3,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "perl",
+  "range": "unix2012-2016",
+  "seed": 1440987710,
+  "prog": [
+   9,
+   3,
+   3
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.3971579074859619,
+   "seed": 1440987710,
+   "mode": 1,
+   "prog": [
+    9,
+    3,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "glibc",
+  "range": "lt2^24",
+  "seed": 9975218,
+  "prog": [
+   11,
+   4,
+   3
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.5072095990180969,
+   "seed": 9975218,
+   "mode": 1,
+   "prog": [
+    11,
+    4,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "glibc",
+  "range": "unix2012-2016",
+  "seed": 1364696771,
+  "prog": [
+   10,
+   4,
+   1
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.5748761296272278,
+   "seed": 1364696771,
+   "mode": 0,
+   "prog": [
+    10,
+    4,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "msvc",
+  "range": "lt2^24",
+  "seed": 4303323,
+  "prog": [
+   13,
+   5,
+   1
+  ],
+  "mode": 0,
+  "top": {
+   "score": 0.6816754341125488,
+   "seed": 4303323,
+   "mode": 0,
+   "prog": [
+    13,
+    5,
+    1
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ },
+ {
+  "fam": "msvc",
+  "range": "unix2012-2016",
+  "seed": 1339111487,
+  "prog": [
+   13,
+   5,
+   3
+  ],
+  "mode": 1,
+  "top": {
+   "score": 0.6201114654541016,
+   "seed": 1339111487,
+   "mode": 1,
+   "prog": [
+    13,
+    5,
+    3
+   ]
+  },
+  "n_hits": 1,
+  "passed": true
+ }
+]

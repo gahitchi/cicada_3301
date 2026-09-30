@@ -1,0 +1,2284 @@
+{
+ "cicada": [
+  {
+   "phrase": "THEIR MEANING IS THE ROAD",
+   "group": "cicada",
+   "sources": [
+    "2016-01-liber-primus.asc"
+   ]
+  }
+ ],
+ "external": [
+  {
+   "phrase": "ANGEL SITTING AT THE TOMB",
+   "group": "external",
+   "sources": [
+    "extra_blake_marriage_heaven_hell_pg45315.txt"
+   ]
+  },
+  {
+   "phrase": "NOBLE REGIONS OF THY LIFE",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR ESSENCE IS NOT LESS",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "FORTH FRIENDS AS THE TREE",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "FINER HARVEST TO THE MIND",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "GREEK POETESS OF THE ANTE",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "LATIN ACCOUNT OF THE FALL",
+   "group": "external",
+   "sources": [
+    "extra_emerson_essays.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR DAGGERS OF THE BONE",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "BLACK SERPENT OF THE CARN",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "OUTER CHAMBER OF THE TENT",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "KNOWN WHETHER HE MAY LIVE",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR EYELIDS HE CUT THEM",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "CRAFT WHEREBY WE MAY GAIN",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "STORY RELATES HE WAS LORD",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "THESE PLAGUES NO ONE EVER",
+   "group": "external",
+   "sources": [
+    "extra_mabinogion_guest_pg5160.txt"
+   ]
+  },
+  {
+   "phrase": "BEING BECAUSE OF THE BODY",
+   "group": "external",
+   "sources": [
+    "gospel_of_thomas_lambdin.txt"
+   ]
+  },
+  {
+   "phrase": "THESE MASTERS DO NOT MAKE",
+   "group": "external",
+   "sources": [
+    "kybalion_pg14209_user_upload.txt"
+   ]
+  },
+  {
+   "phrase": "ROOTS VERSION OF THE MORE",
+   "group": "external",
+   "sources": [
+    "principia_discordia_javanicus.txt"
+   ]
+  },
+  {
+   "phrase": "WORLD EQUALLY IN THE DARK",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "BEING GRIEVED TO THE SOUL",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "THROW HIMSELF AT HER FEET",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "OTHER TIDINGS OF HIM THAN",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR REMOVAL IT HAD BEEN",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "BEING APPLIED TO FOR SOME",
+   "group": "external",
+   "sources": [
+    "pp.txt"
+   ]
+  },
+  {
+   "phrase": "FIXED JAVLINS IN HIS SIDE",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "BOATS HANGING TO THE SIDE",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "WHILE ENGAGED IN THE MOST",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "CABIN GANGWAY TO THE DECK",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "FIXED THREADS OF THE WARP",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "ERECT POSTURE IN HIS BOAT",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "JOLLY PUNCHES IN THE SIDE",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "WORLD RESTING ON HIM FROM",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "STILL PUFFING AT HIS PIPE",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "STUBB CHEERED ON HIS CREW",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "BLOOD VESSELS IN THE BOAT",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "FLASK DANCING UP AND DOWN",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "WHALE BEARING ON HIS BACK",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT MONSTER OF THE DEEP",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "UPPER SURFACE OF HIS HEAD",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR ABILITY AT ANY TIME",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "TERMS DECIDED TO WIT THAT",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "CHIEF OFFICER OF HIS SHIP",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL CONDUCT ME AND SHOW",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "STATE WHETHER IT WAS THUS",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "WHITE BUBBLES IN THE BLUE",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "STARS PECKING AT THE FLAG",
+   "group": "external",
+   "sources": [
+    "2701.txt",
+    "nltk_melville-moby_dick.txt"
+   ]
+  },
+  {
+   "phrase": "EVERY MORNING IN THE WEEK",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "THERE SITTING BY THE FIRE",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "WHOSE DISGUST IS TOO DEEP",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "FULLY DRESSED BY THE SIDE",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "WHITE CREASES OF HIS FACE",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "STILL SMILING IN THE MOST",
+   "group": "external",
+   "sources": [
+    "1661.txt",
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT CREASES OF HIS NECK",
+   "group": "external",
+   "sources": [
+    "1661.txt"
+   ]
+  },
+  {
+   "phrase": "CHILD HOWEVER HE WAS SOON",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "FIRST MEETING AT THE TIME",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "WHOLE EVENING BY TWO SUCH",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "JUDGE HOWEVER OF THE EVIL",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "OTHER PERSONS IN THE ROOM",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "STAID HOWEVER IT HAD BEEN",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "OTHER PARLOUR IN THE HOPE",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "ELTON SWELLED AT THE IDEA",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "QUITE UNHEARD OF BUT SOME",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "OTHER PARTNER IN THE ROOM",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "STILL LOOKING AT HIM WITH",
+   "group": "external",
+   "sources": [
+    "nltk_austen-emma.txt"
+   ]
+  },
+  {
+   "phrase": "AGAIN HIMSELF IT WAS ONLY",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "THOSE PERIODS OF HER LIFE",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "WHOLE HISTORY OF ALL THAT",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "CROFT HOWEVER AT ANY RATE",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "FOUND HERSELF AT THE VERY",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "BEING SECURED OF THE REAL",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "THOSE HOWEVER HE WAS VERY",
+   "group": "external",
+   "sources": [
+    "nltk_austen-persuasion.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR LETTERS TO AND FROM",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "EVERY MEETING OF THE KIND",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT DISLIKE OF ALL SUCH",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "THING STRANGE ON THE PART",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR CALLING AT THE PARK",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "LARGE PORTION OF THE YEAR",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR STATION AT THE PARK",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "HATED COMPANY OF ANY KIND",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "BEING SELFISH OF ANY BODY",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "ANGER AGAINST US AND LADY",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "ADDED LOOKING AT HER WITH",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "WORTH READING AT THE PARK",
+   "group": "external",
+   "sources": [
+    "nltk_austen-sense.txt"
+   ]
+  },
+  {
+   "phrase": "ABRAM DWELLED IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "JUDGE BETWEEN ME AND THEE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CHIEF CAPTAIN OF HIS HOST",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CHIEF CAPTAIN OF HIS ARMY",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WATCH BETWEEN ME AND THEE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CLOUD COVERED IT SIX DAYS",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL INHERIT IT FOR EVER",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HORNS THEREOF ON THE FOUR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WHITE REDDISH IN HIS BALD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THING WHEREON HE SAT THAT",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "DWELT THEREIN IN OLD TIME",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WATER BECAUSE OF ALL YOUR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL REJOICE IN ALL THAT",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALT INHERIT IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "FORTY STRIPES HE MAY GIVE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL SUCCEED IN THE NAME",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR SUBURBS AS THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR FATHERS BY THE HAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "ASKED COUNSEL OF THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "NAOMI BLESSED BE THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "BOWED HERSELF ON HER FACE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "DAVID PURSUED HE AND FOUR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "BOWED HIMSELF ON HIS FACE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "AMASA CAPTAIN OF THE HOST",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALT APPOINT ME AND WILL",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "EARTH NOTHING OF THE WORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "BURNT INCENSE IN THE HIGH",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "BURNT INCENSE ON THE HIGH",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THREE KEEPERS OF THE DOOR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THIRD CAPTAIN OF THE HOST",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "KINGS BECAUSE HE HAD DONE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR ACCOUNT BY THE HAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WHICH BUILDED ON THE WALL",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HANDS WROUGHT IN THE WORK",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR FATHERS IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL REJOICE IN THY NAME",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HEART DECLINE TO HER WAYS",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "FALSE BALANCE IS NOT GOOD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HADST REMOVED IT FAR UNTO",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL REJOICE IN THE HOLY",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL POSSESS IT FOR EVER",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WHICH DEGREES IT WAS GONE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALT REJOICE IN THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL PROSPER IN HIS HAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "ALONE BECAUSE OF THY HAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THINE ENEMIES IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "FIGHT AGAINST IT AND TAKE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "EVERY PURPOSE OF THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALT SCATTER IN THE WIND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL STRETCH IT OUT UPON",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT SHAKING IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL WORSHIP AT THE DOOR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "FOUND WRITTEN IN THE BOOK",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HOUSE BECAUSE OF THE ARMY",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THEIR ENEMIES IN THE MIRE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL REJOICE IN THE LORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "BEGAT SOLOMON OF HER THAT",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WOMAN BELIEVE ME THE HOUR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WATER STEPPED IN WAS MADE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CHIEF PRIESTS OF THE JEWS",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "PETER KNOCKED AT THE DOOR",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SEVEN NATIONS IN THE LAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "STAND UPRIGHT ON THY FEET",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CAUSE WHEREBY WE MAY GIVE",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "CHIEF CAPTAIN OF THE BAND",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "DIDST RECEIVE IT WHY DOST",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "THOSE MEMBERS OF THE BODY",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt",
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WHICH WORKETH IN YOU BOTH",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WHICH STUMBLE AT THE WORD",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "HEART CONDEMN US NOT THEN",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "FAITH PRAYING IN THE HOLY",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "SEVEN SPIRITS OF GOD SENT",
+   "group": "external",
+   "sources": [
+    "nltk_bible-kjv.txt"
+   ]
+  },
+  {
+   "phrase": "WASNT WEARING IT SHE KEPT",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "NEVER DOUBTED AT ALL THAT",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "WHITE CANDLES IN HIS ARMS",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "CHEEK INSTEAD OF THE SOFT",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT MEETING IN HIS CITY",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "AFTER ANOTHER TO SEE WHAT",
+   "group": "external",
+   "sources": [
+    "nltk_bryant-stories.txt"
+   ]
+  },
+  {
+   "phrase": "THOSE BERRIES TO THE LAST",
+   "group": "external",
+   "sources": [
+    "nltk_burgess-busterbrown.txt"
+   ]
+  },
+  {
+   "phrase": "DRIVE WHOEVER IT WAS AWAY",
+   "group": "external",
+   "sources": [
+    "nltk_burgess-busterbrown.txt"
+   ]
+  },
+  {
+   "phrase": "ALICE STARTED TO HER FEET",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "ALICE JUMPING UP AND DOWN",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "FOUND HERSELF IN THE LONG",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "HEAVY SOBBING OF THE MOCK",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "STILL RUNNING ON THE SONG",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "GRASS RUSTLED AT HER FEET",
+   "group": "external",
+   "sources": [
+    "nltk_carroll-alice.txt"
+   ]
+  },
+  {
+   "phrase": "HOUSE BECAUSE IT WAS MADE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "VERRA ANXIOUS TO KEN WHAR",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "JAMES DOUGLAS IN THE STAR",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "SWUNG HIMSELF UP THE HIGH",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "WORDS BUBBLED ON HIS LIPS",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "CLEAR COLOURS OF THE PLAN",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "STAND LOOKING AT HIM LONG",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT SUCCESS IN THE CASE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-ball.txt"
+   ]
+  },
+  {
+   "phrase": "HEARD TALKING IN THE ROOM",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "FLOOR BECAUSE HE HAD JUST",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "BREAK THROUGH IN ANY CASE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "GREAT BRIGAND IF YOU LIKE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "WOMEN SITTING ON THE LONG",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "STILL ALLOWED BY THE RICH",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "THUMB PRESSED ON THE PANE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "ABOUT NORMANS IF THE MANS",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "BROWN TURNING UP HIS COAT",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "MAJOR LOOKING AT HER VERY",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "AFTER ANOTHER OF THE MOST",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "CHAIR GASPING AS FOR LIFE",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "HEART PROPPED UP THE HEAD",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "BLACK WARNING IN HIS EYES",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-brown.txt"
+   ]
+  },
+  {
+   "phrase": "HAPPY HONESTY IS THE BEST",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "THERE CLANGED IN HIS MIND",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "STOOD OUTSIDE IN THE SNOW",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "WORMS BLINKED AT HIM WITH",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "STOOD LOOKING AT HIM WITH",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "SHORT REMARKS ON THE RAIL",
+   "group": "external",
+   "sources": [
+    "nltk_chesterton-thursday.txt"
+   ]
+  },
+  {
+   "phrase": "AMPLE ACCOUNT OF THE FIRE",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "LAURA HOLDING UP HER HALF",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "HANDS LOOKING AT THE MAID",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "STILL QUIETLY AT THE GATE",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "GRANT REFUSED TO CUT DOWN",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "STILL EXACTLY IN THE SPOT",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "UNCLE SMILING AT HIS LOOK",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "TRUTH TURNING UP HIS EYES",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "QUITE CROOKED IF SHE WERE",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "KNOWS NOTHING OF ALL THIS",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "NEVER FORGIVE US FOR THAT",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "WHERE GLUTTON DO YOU FIND",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "WHOLE HISTORY OF THE RULE",
+   "group": "external",
+   "sources": [
+    "nltk_edgeworth-parents.txt"
+   ]
+  },
+  {
+   "phrase": "IMAGE NIGNTLY BY THE MOON",
+   "group": "external",
+   "sources": [
+    "nltk_milton-paradise.txt"
+   ]
+  },
+  {
+   "phrase": "TURNS ATHEIST AS DID ELIS",
+   "group": "external",
+   "sources": [
+    "nltk_milton-paradise.txt"
+   ]
+  },
+  {
+   "phrase": "ABYSS PLUNGED IN THE WOMB",
+   "group": "external",
+   "sources": [
+    "nltk_milton-paradise.txt"
+   ]
+  },
+  {
+   "phrase": "NEVER LEAVING UP AND DOWN",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "THINK LIGHTLY OF THE LAWS",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "MASKD CLOTHED IN RED WITH",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "SHARP TONGUES OF THE AXES",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "KILLD UNKNOWN TO HER MATE",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "SHALL LIBERTY OR THE IDEA",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "NEVER PERHAPS TO SEE EACH",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "FORMD IMPELLD BY THE PAST",
+   "group": "external",
+   "sources": [
+    "nltk_whitman-leaves.txt"
+   ]
+  },
+  {
+   "phrase": "CIVIL DEFENSE IN THE CITY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THEIR HISTORY ON THE ROAD",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "HAPPY HITTING IF ITS TRUE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL RINGING IN HER EARS",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THREE MEMBERS OF THE CREW",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "QUICK RUNDOWN ON ART FROM",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "MARCH BROUGHT AN PER CENT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "MOVED OFFICES OF THE EAST",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WHOSE SUPPORT HE HAS ONLY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "LEAST CORRUPT IN OUR AREA",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "TRUCK DRIVERS IN THE CITY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THANT EMERGED AS THE ONLY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EVERY SOLDIER IN THE ARMY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "GREAT SINGERS OF OUR TIME",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "OTHER MEMBERS OF THE CAST",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SHORT READING OF THE HOLY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "OTHER CLASSES AT THE SHOW",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "UNDER CONTROL IN THE ROOM",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ROAST OYSTERS ON THE HALF",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STORM WINDOWS UP ALL YEAR",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WALLS ROOFING ON THE ROOF",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL BURNING ON THE PORT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WEIRD FEELING AS THE DEJA",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "PILOT BUNDLED IN THE OPEN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "NERVE NETWORK TO THE BONE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "MONTH JOURNEY IN THE DEAD",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SALLE THEATRE IN THE LOOP",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THREE FOURTHS OF THE DIET",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ABOUT PERCENT OF THE CORN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ABOUT PERCENT OF THE FARM",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FINDS HIMSELF AT THE VERY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL PICTURE OF THE SAME",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STATE PENNANT IN HIS HAND",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "TIMES BECAUSE OF THE FACT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "NEGRO SLAVERY AT THE TIME",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "BRIEF OUTLINE OF HIS LIFE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "RABBI JASTROW AT HIS HOME",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL PERHAPS BY THE MUTE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "NOTES WRITTEN ON THE BACK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "GROSS REACHED IN HIS DESK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL ARRIVES AT HIS GOAL",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "BEGAN WORKING ON THE PLAY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EARLY QUARREL IS THE KIND",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "LATER BOASTED OF HOW WELL",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FAITH PERHAPS AS THE CAVE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "POEMS RELYING ON HIS VERY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "OWNER THEREOF IN THE TOWN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ABOUT PERCENT OF THE LOSS",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ABOUT PERCENT OF THE LONG",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SINCE ORDERED UP AND DOWN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "OTHER TISSUES OF THE ROOT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ABOVE RESULTS WE CAN MAKE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "BEING LIMITED TO THE POOR",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "LIMIT PRICING ON KEY WAGE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "COURT APPLIED TO THE CASE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EIGHT RETURNS IN ALL WERE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STOCK FACTORY ON THE SITE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FIRST COLLAGE WE SEE THAT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EARLY MORNING AS THE WORK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "POEMS WRITTEN ON THE TRIP",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "HARDY USUALLY IS BUT WITH",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SEVEN DECADES OF THE TIME",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FORCE SYSTEMS IN THE CASE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EVERY ATTEMPT ON HIS PART",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "KEENE BRUSHED BY HIM WITH",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "GLOOM SNORING ON HIS BUNK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WATER BOILING ON THE FIRE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "CAMPS ERUPTED IN THE AREA",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "BEING SLAMMED IN HIS FACE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FIRST MARRIED HE HAD BEEN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL STACKED IN THE SINK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "LIKES WINSTON HE HAD SAID",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "EVERY PATIENT ON THE WARD",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "RAZOR FLASHED IN HIS HAND",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THOSE MINUTES IN HER ROOM",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "YOURE WEARING IT BUT THEN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "TODAY DOGTOWN IS THE ONLY",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STOCK BUMPING ON THE WOOD",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "JULIA FORTUNE IN HIS ARMS",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "THEIR BIVOUAC AT THE WEST",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SUSAN BOUNCED TO HER FEET",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "RIFLE CRADLED IN HIS ARMS",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "VAGUE FIGURES AT THE MOST",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WHITE TICKETS OF THE SORT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SOUND FALLING TO THE BARE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STRAY THOUGHT OF THE TYPE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "WOODS PLUCKED AT ITS BARK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "RIGID FIXTURE OF HER JAWS",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "BLIND CHASING OF THE TAIL",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "ASIDE DROPPED ON ONE KNEE",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "KNIFE SLASHES ON HER BACK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "FINER ASPECTS OF HIS TEXT",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "TIGHT FEELING AT THE BACK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "HOUSE LOOKING AT THE MOON",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "JOHNS SUCCESS AT HIS WORK",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SADLY SOBERLY IN THE COLD",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SANDY PUDDLES AT HIS FEET",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "STILL WALKING UP AND DOWN",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  },
+  {
+   "phrase": "SINCE BREVITY IS THE SOUL",
+   "group": "external",
+   "sources": [
+    "nltk_brown"
+   ]
+  }
+ ]
+}

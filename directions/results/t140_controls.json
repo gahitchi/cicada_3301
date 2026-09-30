@@ -1,0 +1,161 @@
+[
+ {
+  "j": 1,
+  "engine": "T130",
+  "dirn": "fwd",
+  "key": "res",
+  "kind": "plain",
+  "stream": "self_then_md5_chain",
+  "prog": [
+   "b",
+   21,
+   8,
+   0
+  ],
+  "sign": 0,
+  "start": 10416,
+  "best": 0.5630325078964233,
+  "bestioc": 1.781382441520691,
+  "top": {
+   "score": 0.5630325078964233,
+   "ioc": 1.781382441520691,
+   "start": 10416,
+   "sign": 0,
+   "stream": "self_then_md5_chain",
+   "prog": [
+    "b",
+    21,
+    8,
+    0
+   ],
+   "key": "res"
+  },
+  "passed": true
+ },
+ {
+  "j": 2,
+  "engine": "T130",
+  "dirn": "rev",
+  "key": "res",
+  "kind": "ana",
+  "stream": "rc4_drop768",
+  "prog": [
+   "wle",
+   10,
+   7,
+   2
+  ],
+  "sign": 0,
+  "start": 8394,
+  "best": 0.4846186935901642,
+  "bestioc": 1.929453730583191,
+  "top": {
+   "score": 0.4846186935901642,
+   "ioc": 1.929453730583191,
+   "start": 8394,
+   "sign": 0,
+   "stream": "rc4_drop768",
+   "prog": [
+    "wle",
+    10,
+    7,
+    2
+   ],
+   "key": "res"
+  },
+  "passed": true
+ },
+ {
+  "j": 3,
+  "engine": "T120",
+  "dirn": "rev",
+  "fam": "py3",
+  "seed": "int:848656...(2048 bits)",
+  "prog": [
+   1,
+   0,
+   2
+  ],
+  "mode": 0,
+  "start": 9762,
+  "best": 0.7663457989692688,
+  "top": {
+   "score": 0.7663457989692688,
+   "uni": 0.5263174772262573,
+   "orc": 72.00849151611328,
+   "norc": 95,
+   "start": 9762,
+   "mode": 0,
+   "prog": [
+    1,
+    0,
+    2
+   ],
+   "fam": "py3"
+  },
+  "passed": true
+ },
+ {
+  "j": 4,
+  "engine": "T120",
+  "dirn": "rev",
+  "fam": "java",
+  "seed": 3934,
+  "prog": [
+   7,
+   2,
+   2
+  ],
+  "mode": 0,
+  "start": 8123,
+  "best": 0.5821532011032104,
+  "top": {
+   "score": 0.5821532011032104,
+   "uni": 0.4674156606197357,
+   "orc": 34.42125701904297,
+   "norc": 76,
+   "start": 8123,
+   "mode": 0,
+   "prog": [
+    7,
+    2,
+    2
+   ],
+   "fam": "java"
+  },
+  "passed": true
+ },
+ {
+  "j": 5,
+  "engine": "T130",
+  "dirn": "rev",
+  "key": "1305",
+  "kind": "sub",
+  "stream": "md5_chain",
+  "prog": [
+   "b",
+   10,
+   8,
+   2
+  ],
+  "sign": 1,
+  "start": 6967,
+  "best": -0.5260475277900696,
+  "bestioc": 1.7768561840057373,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.7768561840057373,
+   "start": 6967,
+   "sign": 1,
+   "stream": "md5_chain",
+   "prog": [
+    "b",
+    10,
+    8,
+    2
+   ],
+   "key": "1305"
+  },
+  "passed": true
+ }
+]

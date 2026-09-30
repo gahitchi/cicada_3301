@@ -1,0 +1,155 @@
+real starts 62
+real92 0 / 620 stage1 best -3.912 1
+real92 20 / 620 stage1 best -3.625 10
+real92 40 / 620 stage1 best -3.625 21
+real92 60 / 620 stage1 best -3.625 33
+real92 80 / 620 stage1 best -3.449 43
+real92 100 / 620 stage1 best -3.449 55
+real92 120 / 620 stage1 best -3.449 67
+real92 140 / 620 stage1 best -3.449 79
+real92 160 / 620 stage1 best -3.449 91
+real92 180 / 620 stage1 best -3.449 102
+real92 200 / 620 stage1 best -3.449 114
+real92 220 / 620 stage1 best -3.449 126
+real92 240 / 620 stage1 best -3.449 138
+real92 260 / 620 stage1 best -3.449 150
+real92 280 / 620 stage1 best -3.449 161
+real92 300 / 620 stage1 best -3.449 174
+real92 320 / 620 stage1 best -3.449 186
+real92 340 / 620 stage1 best -3.449 198
+real92 360 / 620 stage1 best -3.449 210
+real92 380 / 620 stage1 best -3.449 221
+real92 400 / 620 stage1 best -3.449 233
+real92 420 / 620 stage1 best -3.449 246
+real92 440 / 620 stage1 best -3.449 258
+real92 460 / 620 stage1 best -3.449 269
+real92 480 / 620 stage1 best -3.449 282
+real92 500 / 620 stage1 best -3.449 294
+real92 520 / 620 stage1 best -3.449 307
+real92 540 / 620 stage1 best -3.449 318
+real92 560 / 620 stage1 best -3.449 330
+real92 580 / 620 stage1 best -3.449 342
+real92 600 / 620 stage1 best -3.449 354
+REAL stage1 best -3.449 stage2 best book -4.572 letter -4.400
+{'stage1': -3.54311203956604, 'book': -4.5719380378723145, 'letter': -4.411550521850586, 'skips': 1, 'start': 10559, 'W': None, 'o': 17595, 'dir': 1, 'a': 4, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1, 'text': '(TH)ECOH(AE)(AE)IYRALGY(EO)JGUSEWADRA(OE)YOBASAEBOEYUGYURDOSIEYHOJRMD(EA)STPFLCRMRIGTCN(AE)I(OE)CO(IA)(NG)GDUC(IA)N(EA)G(IA)HO(OE)TBUNORJTUX(EO)RD(EO)SELIMXSP(EA)WMLENTB(IA)L'}
+{'stage1': -3.5761516094207764, 'book': -4.578368186950684, 'letter': -4.417663097381592, 'skips': 2, 'start': 10559, 'W': None, 'o': 17594, 'dir': 1, 'a': 4, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1, 'text': 'XABN(EO)Y(AE)IYRALGY(EO)JGUSEWADRA(OE)YOBASAEBOEYUGYURDOSIEYHOJRMD(EA)STPFLCRMRIGTCN(AE)I(OE)CO(IA)(NG)GDUC(IA)N(EA)G(IA)HO(OE)TBUNORJTUX(EO)RD(EO)SELIMXSP(EA)WMLENTB(IA)L'}
+{'stage1': -3.449010133743286, 'book': -4.636938095092773, 'letter': -4.654685020446777, 'skips': 11, 'start': 1179, 'W': None, 'o': 3382, 'dir': 1, 'a': 19, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2, 'text': '(OE)MDUO(TH)SWEL(NG)AUACUME(TH)OEGA(NG)IBUT(EA)PSOSLUA(AE)UHNA(NG)B(AE)SX(IA)ULFWA(TH)GPSEBGYJ(IA)ULAYYJXA(EA)ME(NG)(NG)(NG)ISOPROR(EA)MIXCAMLG(EO)EDUU(EO)RN(EO)GDUP(OE)(EA)PPMG(AE)LXI(EA)W(EO)IN'}
+{'stage1': -3.5409929752349854, 'book': -4.641526222229004, 'letter': -4.4004364013671875, 'skips': 7, 'start': 10827, 'W': 'FIRFUMFERENFE', 'o': 749, 'dir': -1, 'a': 16, 'ws': 1, 'ph': 2, 'mode': 2, 'gap': 1, 'text': 'B(EO)M(NG)IROWRERWF(EA)IOOBC(EA)JRJXJ(IA)(OE)(IA)I(AE)(TH)X(IA)(EO)(OE)(EO)(OE)UYMNE(TH)GRULG(EA)(AE)(EO)RUSES(NG)(EA)IBEC(AE)A(OE)JF(TH)UTO(IA)(TH)FIA(IA)RPLLD(AE)(EO)IYCIHX(IA)F(IA)(AE)TSPUCIPMIYCB(EA)(OE)X(OE)(OE)GYHJGNXNG'}
+{'stage1': -3.5409929752349854, 'book': -4.641526222229004, 'letter': -4.4004364013671875, 'skips': 8, 'start': 10827, 'W': 'FIRFUMFERENFE', 'o': 750, 'dir': -1, 'a': 16, 'ws': 1, 'ph': 1, 'mode': 2, 'gap': 1, 'text': 'B(EO)M(NG)IROWRERWF(EA)IOOBC(EA)JRJXJ(IA)(OE)(IA)I(AE)(TH)X(IA)(EO)(OE)(EO)(OE)UYMNE(TH)GRULG(EA)(AE)(EO)RUSES(NG)(EA)IBEC(AE)A(OE)JF(TH)UTO(IA)(TH)FIA(IA)RPLLD(AE)(EO)IYCIHX(IA)F(IA)(AE)TSPUCIPMIYCB(EA)(OE)X(OE)(OE)GYHJGNXNG'}
+1/90 ('inner', 'DIVINITY', 1, 'global') best -0.409 (ᛁᚾᛋᛏᚪᚱ•ᛖᛗᛖᚱᚷᛖᚾᚳᛖ) ioc 1.310 hits 0 87s
+2/90 ('inner', 'DIVINITY', -1, 'global') best -0.372 (A KOAN (the I)) ioc 1.287 hits 0 89s
+3/90 ('inner', 'DIVINITY', -1, 'restart') best -0.351 (gematria primus) ioc 1.287 hits 0 91s
+4/90 ('inner', 'DIVINITY', 1, 'restart') best -0.372 (Some Wisdom) ioc 1.298 hits 0 91s
+5/90 ('inner', 'FIRFUMFERENFE', 1, 'restart') best -0.359 (ky_2017-04-final-message) ioc 1.294 hits 0 88s
+6/90 ('inner', 'FIRFUMFERENFE', 1, 'global') best -0.410 (liberprimusistheway) ioc 1.264 hits 0 88s
+7/90 ('inner', 'FIRFUMFERENFE', -1, 'global') best -0.400 (LIBERPRIMUSISTHEWAY) ioc 1.271 hits 0 87s
+8/90 ('inner', 'FIRFUMFERENFE', -1, 'restart') best -0.345 (cicada) ioc 1.264 hits 0 90s
+9/90 ('inner', 'CIRCUMFERENCE', 1, 'global') best -0.396 (Koan) ioc 1.262 hits 0 85s
+10/90 ('inner', 'CIRCUMFERENCE', 1, 'restart') best -0.398 (ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩᛗ••ᚾᚩᚹ•ᚦᛁᛋ•ᛋᚢᚪᚱᛖ) ioc 1.275 hits 0 86s
+11/90 ('inner', 'CIRCUMFERENCE', -1, 'global') best -0.367 (Cicada 3301) ioc 1.273 hits 0 83s
+12/90 ('inner', 'CIRCUMFERENCE', -1, 'restart') best -0.334 (Firfumferenfe) ioc 1.273 hits 0 88s
+13/90 ('inner', 'CICADA', 1, 'global') best -0.362 (Cicada) ioc 1.261 hits 0 85s
+14/90 ('inner', 'CICADA', -1, 'global') best -0.372 (thelossofdivinity) ioc 1.251 hits 0 85s
+15/90 ('inner', 'CICADA', 1, 'restart') best -0.370 (cicada) ioc 1.268 hits 0 90s
+16/90 ('inner', 'CICADA', -1, 'restart') best -0.376 (A Koan (The I)) ioc 1.256 hits 0 88s
+17/90 ('inner', 'LIBERPRIMUS', 1, 'restart') best -0.386 (2013-cicada-os-message) ioc 1.283 hits 0 90s
+18/90 ('inner', 'LIBERPRIMUS', 1, 'global') best -0.386 (2013-cicada-os-message) ioc 1.258 hits 0 87s
+19/90 ('inner', 'LIBERPRIMUS', -1, 'global') best -0.342 (A Koan (The I)) ioc 1.289 hits 0 88s
+20/90 ('inner', 'LIBERPRIMUS', -1, 'restart') best -0.376 (an instruction) ioc 1.272 hits 0 91s
+21/90 ('inner', 'INSTAREMERGENCE', 1, 'global') best -0.349 (2015-07-planned-parenthood-den) ioc 1.285 hits 0 85s
+22/90 ('inner', 'INSTAREMERGENCE', 1, 'restart') best -0.378 (ᚪ•ᚩᚪᚾ•ᚦᛖ•ᛁ) ioc 1.262 hits 0 86s
+23/90 ('inner', 'INSTAREMERGENCE', -1, 'restart') best -0.375 (Cicada) ioc 1.270 hits 0 86s
+24/90 ('inner', 'INSTAREMERGENCE', -1, 'global') best -0.389 (know this square) ioc 1.287 hits 0 85s
+25/90 ('inner', 'KOAN', 1, 'global') best -0.367 (self-reliance) ioc 1.308 hits 0 83s
+26/90 ('inner', 'KOAN', -1, 'global') best -0.417 (ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩᛗ) ioc 1.284 hits 0 81s
+27/90 ('inner', 'KOAN', 1, 'restart') best -0.403 (cicada) ioc 1.308 hits 0 86s
+28/90 ('inner', 'KOAN', -1, 'restart') best -0.366 (AKOAN(theI)) ioc 1.259 hits 0 84s
+29/90 ('inner', 'INTUS', 1, 'restart') best -0.325 (WELCOME) ioc 1.270 hits 0 84s
+30/90 ('inner', 'INTUS', 1, 'global') best -0.368 (Know This) ioc 1.299 hits 0 82s
+31/90 ('inner', 'INTUS', -1, 'global') best -0.360 (Instar emergence) ioc 1.314 hits 0 82s
+32/90 ('inner', 'INTUS', -1, 'restart') best -0.392 (2014-01-fallen-behind-outguess) ioc 1.263 hits 0 86s
+33/90 ('inner', 'KNOWTHIS', 1, 'global') best -0.356 (primus) ioc 1.267 hits 0 84s
+34/90 ('inner', 'KNOWTHIS', 1, 'restart') best -0.325 (2012-01-key-in-front-of-you) ioc 1.302 hits 0 86s
+35/90 ('inner', 'KNOWTHIS', -1, 'restart') best -0.353 (Instar Emergence) ioc 1.264 hits 0 88s
+36/90 ('inner', 'KNOWTHIS', -1, 'global') best -0.353 (Instar Emergence) ioc 1.286 hits 0 86s
+37/90 ('inner', 'GEMATRIAPRIMUS', 1, 'global') best -0.249 (SELF-RELIANCE) ioc 1.278 hits 0 86s
+38/90 ('inner', 'GEMATRIAPRIMUS', 1, 'restart') best -0.402 (Know This) ioc 1.277 hits 0 87s
+39/90 ('inner', 'GEMATRIAPRIMUS', -1, 'global') best -0.364 (Welcome / Some Wisdom / An Ins) ioc 1.279 hits 0 87s
+40/90 ('inner', 'GEMATRIAPRIMUS', -1, 'restart') best -0.329 (somewisdom+knowthissquare) ioc 1.263 hits 0 88s
+41/90 ('inner', 'SELFRELIANCE', 1, 'global') best -0.396 (KNOW THIS) ioc 1.286 hits 0 87s
+42/90 ('inner', 'SELFRELIANCE', 1, 'restart') best -0.391 (EMERGENCE) ioc 1.329 hits 0 89s
+43/90 ('inner', 'SELFRELIANCE', -1, 'restart') best -0.372 (2014-01-let-the-text-guide-you) ioc 1.264 hits 0 89s
+44/90 ('inner', 'SELFRELIANCE', -1, 'global') best -0.377 (A KOAN / AN INSTRUCTION) ioc 1.281 hits 0 89s
+45/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', 1, 'global') best -0.381 (ᛁᚾᛋᛏᚪᚱ•ᛖᛗᛖᚱᚷᛖᚾᚳᛖ) ioc 1.293 hits 0 84s
+46/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', 1, 'restart') best -0.399 (find the divinity within and e) ioc 1.289 hits 0 87s
+47/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', -1, 'global') best -0.383 (THE LOSS OF DIVINITY) ioc 1.259 hits 0 84s
+48/90 ('inner', 'THETOTIENTFUNCTIONISSACRED', -1, 'restart') best -0.382 (knowthis) ioc 1.288 hits 0 87s
+49/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'restart') best -0.340 (ky_2014-01-onion-welcome) ioc 1.309 hits 0 85s
+50/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'global') best -0.358 (firfumferenfe) ioc 1.308 hits 0 85s
+51/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', -1, 'global') best -0.398 (AN INSTRUCTION + KNOW THIS squ) ioc 1.307 hits 0 84s
+52/90 ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', -1, 'restart') best -0.393 (2014-01-magic-square-upload-ou) ioc 1.310 hits 0 87s
+53/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', 1, 'global') best -0.387 (Cicada 3301) ioc 1.278 hits 0 83s
+54/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', 1, 'restart') best -0.408 (SOMEWISDOM) ioc 1.278 hits 0 86s
+55/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', -1, 'restart') best -0.373 (Liber Primus Is The Way) ioc 1.286 hits 0 89s
+56/90 ('inner', 'FINDTHEDIVINITYWITHINANDEMERGE', -1, 'global') best -0.400 (2014-01-magic-square-upload-ou) ioc 1.276 hits 0 88s
+57/90 ('inner', 'LIBERPRIMUSISTHEWAY', 1, 'global') best -0.399 (ky_2012-01-second-chance) ioc 1.262 hits 0 86s
+58/90 ('inner', 'LIBERPRIMUSISTHEWAY', 1, 'restart') best -0.356 (A Warning) ioc 1.261 hits 0 90s
+59/90 ('inner', 'LIBERPRIMUSISTHEWAY', -1, 'global') best -0.393 (Cicada) ioc 1.280 hits 0 88s
+60/90 ('inner', 'LIBERPRIMUSISTHEWAY', -1, 'restart') best -0.401 (knowthissquare) ioc 1.269 hits 0 89s
+61/90 ('outer', 'DIVINITY', 'enc', None) best -0.328 (LIBERPRIMUS) ioc 1.284 hits 0 82s
+62/90 ('outer', 'DIVINITY', 'dec', None) best -0.369 (somewisdom) ioc 1.277 hits 0 82s
+63/90 ('outer', 'FIRFUMFERENFE', 'dec', None) best -0.381 (2012-01-end-of-puzzle) ioc 1.282 hits 0 81s
+64/90 ('outer', 'FIRFUMFERENFE', 'enc', None) best -0.346 (PARABLE) ioc 1.318 hits 0 83s
+65/90 ('outer', 'CIRCUMFERENCE', 'enc', None) best -0.335 (ᛁᚾᛏᚢᛋ) ioc 1.336 hits 0 84s
+66/90 ('outer', 'CIRCUMFERENCE', 'dec', None) best -0.349 (ᚩᚪᚾ) ioc 1.302 hits 0 83s
+67/90 ('outer', 'CICADA', 'enc', None) best -0.354 (2016-01-liber-primus) ioc 1.258 hits 0 84s
+68/90 ('outer', 'CICADA', 'dec', None) best -0.341 (emergence) ioc 1.270 hits 0 85s
+69/90 ('outer', 'LIBERPRIMUS', 'enc', None) best -0.401 (29) ioc 1.260 hits 0 81s
+70/90 ('outer', 'LIBERPRIMUS', 'dec', None) best -0.407 (the loss of divinity) ioc 1.296 hits 0 81s
+71/90 ('outer', 'INSTAREMERGENCE', 'enc', None) best -0.374 (Some Wisdom + Know This Square) ioc 1.252 hits 0 80s
+72/90 ('outer', 'INSTAREMERGENCE', 'dec', None) best -0.412 (THETOTIENTFUNCTIONISSACRED) ioc 1.295 hits 0 80s
+73/90 ('outer', 'KOAN', 'enc', None) best -0.399 (SOMEWISDOM) ioc 1.296 hits 0 82s
+74/90 ('outer', 'KOAN', 'dec', None) best -0.360 (self-reliance) ioc 1.309 hits 0 83s
+75/90 ('outer', 'INTUS', 'dec', None) best -0.400 (liber primus is the way) ioc 1.322 hits 0 81s
+76/90 ('outer', 'INTUS', 'enc', None) best -0.343 (Liber primus is the way) ioc 1.267 hits 0 82s
+77/90 ('outer', 'KNOWTHIS', 'enc', None) best -0.403 (Self reliance) ioc 1.270 hits 0 80s
+78/90 ('outer', 'KNOWTHIS', 'dec', None) best -0.380 (Some wisdom) ioc 1.307 hits 0 82s
+79/90 ('outer', 'GEMATRIAPRIMUS', 'enc', None) best -0.340 (SELFRELIANCE) ioc 1.329 hits 0 81s
+80/90 ('outer', 'GEMATRIAPRIMUS', 'dec', None) best -0.395 (welcome) ioc 1.269 hits 0 83s
+81/90 ('outer', 'SELFRELIANCE', 'enc', None) best -0.420 (ky_2014-05-liber-primus-releas) ioc 1.267 hits 0 83s
+82/90 ('outer', 'SELFRELIANCE', 'dec', None) best -0.355 (2014-01-magic-square-upload-ou) ioc 1.268 hits 0 85s
+83/90 ('outer', 'THETOTIENTFUNCTIONISSACRED', 'enc', None) best -0.407 (2014-01-magic-square-upload-ou) ioc 1.296 hits 0 84s
+84/90 ('outer', 'THETOTIENTFUNCTIONISSACRED', 'dec', None) best -0.392 (ᚠᛁᚾᛞ•ᚦᛖ•ᛞᛁᛁᚾᛁᛏᚣ•ᚹᛁᚦᛁᚾ•ᚪᚾᛞ•ᛖᛗᛖᚱ) ioc 1.273 hits 0 83s
+85/90 ('outer', 'ALLTHINGSSHOULDBEENCRYPTED', 'enc', None) best -0.356 (ᚦᛖ•ᛚᚩᛋᛋ•ᚩᚠ•ᛞᛁᛁᚾᛁᛏᚣ••ᛋᚩᛗᛖ•ᚹᛁᛋᛞᚩ) ioc 1.303 hits 0 85s
+86/90 ('outer', 'ALLTHINGSSHOULDBEENCRYPTED', 'dec', None) best -0.366 (SOMEWISDOM) ioc 1.302 hits 0 87s
+87/90 ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'enc', None) best -0.392 (find the divinity within and e) ioc 1.278 hits 0 86s
+88/90 ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'dec', None) best -0.364 (ᛞᛁᛁᚾᛁᛏᚣ) ioc 1.289 hits 0 86s
+89/90 ('outer', 'LIBERPRIMUSISTHEWAY', 'enc', None) best -0.351 (instar emergence) ioc 1.318 hits 0 86s
+90/90 ('outer', 'LIBERPRIMUSISTHEWAY', 'dec', None) best -0.400 (ANINSTRUCTION) ioc 1.273 hits 0 85s
+REAL best -0.249 (('inner', 'GEMATRIAPRIMUS', 1, 'global'), SELF-RELIANCE) best IoC 1.336 (('outer', 'CIRCUMFERENCE', 'enc', None)) candidates over the bars 0
+real starts 62
+real112 0 / 496 stage1 best IoC 1.342 27 s
+real112 25 / 496 stage1 best IoC 1.453 204 s
+real112 50 / 496 stage1 best IoC 1.484 401 s
+real112 75 / 496 stage1 best IoC 1.484 599 s
+real112 100 / 496 stage1 best IoC 1.484 808 s
+real112 125 / 496 stage1 best IoC 1.583 1009 s
+real112 150 / 496 stage1 best IoC 1.583 1195 s
+real112 175 / 496 stage1 best IoC 1.583 1394 s
+real112 200 / 496 stage1 best IoC 1.583 1611 s
+real112 225 / 496 stage1 best IoC 1.583 1801 s
+real112 250 / 496 stage1 best IoC 1.583 1992 s
+real112 275 / 496 stage1 best IoC 1.583 2193 s
+real112 300 / 496 stage1 best IoC 1.583 2409 s
+real112 325 / 496 stage1 best IoC 1.583 2594 s
+real112 350 / 496 stage1 best IoC 1.583 2791 s
+real112 375 / 496 stage1 best IoC 1.583 2992 s
+real112 400 / 496 stage1 best IoC 1.583 3175 s
+real112 425 / 496 stage1 best IoC 1.583 3399 s
+real112 450 / 496 stage1 best IoC 1.583 3593 s
+real112 475 / 496 stage1 best IoC 1.583 3780 s
+REAL stage1 best IoC 1.583 stage2 best {'z': np.float64(11.009929208172775), 'ioc': 1.2750947603121516, 'uni': -0.3884189524215055, 'rev': -4.410940377223812, 'fwd': -4.468489565671268} n>=250 {'uni': -0.3884189524215055, 'rev': -4.410940377223812, 'fwd': -4.468489565671268}
+best by z {'stage1': 1.562, 'start': 11749, 'stream': 'p', 'W': None, 'o': 9175, 'dir': 1, 'a': 0, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1, 'skips': 4, 'n': 300, 'ioc': 1.275, 'uni': -0.7, 'rev': -5.014, 'fwd': -5.099, 'text': 'BA(EO)(TH)WSYNN(TH)DGCNMMMBOSNSD(NG)G(AE)(TH)RG(EO)RBXFNGU(EA)(AE)THB(TH)BDGGS(IA)MSPGSPSBMS(TH)E(EA)JSSFO(AE)HSUIGRS(TH)BURMAGP(TH)E(TH)(EO)(EO)F(EO)SIEJW(EA)ENUC', 'z': np.float64(11.01)}
+best by uni {'stage1': 1.458, 'start': 1723, 'stream': 'p', 'W': None, 'o': 566, 'dir': 1, 'a': 1, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2, 'skips': 10, 'n': 300, 'ioc': 1.229, 'uni': -0.388, 'rev': -5.228, 'fwd': -5.011, 'text': 'ECWHMUCCEGWRLR(EO)HHHEHE(NG)RWF(OE)HLMHFRRTHUHA(EO)CIDSTLCOIUUGN(IA)DEI(OE)ECCGNBDRWOC(OE)EFCUFIDMHRHNASCH(TH)TRCNMMERFIOFCX', 'z': np.float64(9.147)}
+best by rev {'stage1': 1.5, 'start': 6195, 'stream': 'p', 'W': None, 'o': 14695, 'dir': 1, 'a': 5, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2, 'skips': 6, 'n': 300, 'ioc': 1.206, 'uni': -1.258, 'rev': -4.411, 'fwd': -4.468, 'text': 'TC(EO)S(IA)P(EA)JWJSIJBLHTMJWLRACS(IA)A(NG)RYSSIJ(AE)(IA)PA(IA)WODEBEN(EA)JPY(OE)(TH)S(IA)IJ(IA)DCX(IA)(NG)N(NG)HHJI(IA)(IA)(TH)JN(IA)E(IA)F(IA)ANG(IA)XD(EA)(EO)(NG)(EO)Y(IA)C(AE)C(IA)C(OE)NLTJ', 'z': np.float64(8.241)}
+best by fwd {'stage1': 1.5, 'start': 6195, 'stream': 'p', 'W': None, 'o': 14695, 'dir': 1, 'a': 5, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2, 'skips': 6, 'n': 300, 'ioc': 1.206, 'uni': -1.258, 'rev': -4.411, 'fwd': -4.468, 'text': 'TC(EO)S(IA)P(EA)JWJSIJBLHTMJWLRACS(IA)A(NG)RYSSIJ(AE)(IA)PA(IA)WODEBEN(EA)JPY(OE)(TH)S(IA)IJ(IA)DCX(IA)(NG)N(NG)HHJI(IA)(IA)(TH)JN(IA)E(IA)F(IA)ANG(IA)XD(EA)(EO)(NG)(EO)Y(IA)C(AE)C(IA)C(OE)NLTJ', 'z': np.float64(8.241)}

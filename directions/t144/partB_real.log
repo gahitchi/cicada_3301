@@ -1,0 +1,14 @@
+B1 primary THEIR MEANING IS THE ROAD {'9811': (0, 0, 0), '12522': (0, 0, 0)}
+  B1 0/321 3s
+  B1 40/321 7s
+  B1 80/321 14s
+  B1 120/321 19s
+  B1 160/321 24s
+  B1 200/321 30s
+  B1 240/321 37s
+  B1 280/321 42s
+  B1 320/321 47s
+B1: 321 phrases x 2 quotes, consistent states 25, reproducing all 21 runes 0, passing gate 0
+B2: 17334 key 13-grams looked up, exact hits 0 []
+B3: primary score -4.929 rank 272/321 z -1.03 (mode 1, book); max z 2.88 WORTH READING AT THE PARK
+oracle reading {'9811_IS': {'p_each': [0.1730000078678131, 0.011846153996884823], 'top': ['TH', 'E']}, '9811_THE': {'p_each': [0.09400000423192978, 0.13300000131130219, 0.15399999916553497], 'top': ['A', 'O', 'D']}, '12522_IS': {'p_each': [0.1730000078678131, 0.011846153996884823], 'top': ['TH', 'E']}, '12522_THE': {'p_each': [0.09400000423192978, 0.13300000131130219, 0.15399999916553497], 'top': ['A', 'O', 'D']}}

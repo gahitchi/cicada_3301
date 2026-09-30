@@ -1,0 +1,23 @@
+{
+ "best": -0.3209031820297241,
+ "n_candidates": 110296296,
+ "n_hits": 1,
+ "top": [
+  {
+   "score": -0.3209031820297241,
+   "uni": -0.2114248126745224,
+   "orc": -32.84351348876953,
+   "norc": 78,
+   "start": 3612,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "seed": "str:That is not who you are that"
+  }
+ ],
+ "seconds": 82
+}

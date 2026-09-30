@@ -1,0 +1,17 @@
+control-english 0 / 16 stage1 best IoC 1.391 49 s
+CONTROL english truth {'start': 6527, 'stream': 'p%1033', 'W': None, 'o': 3809, 'dir': -1, 'a': 24, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 6527, 'stream': 'p%1033', 'W': None, 'o': 3809, 'dir': -1, 'a': 24, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} ioc 1.88 uni 0.45 rev -3.47 fwd -2.44 | 2nd ioc 1.88 PASS
+control-anagram 0 / 16 stage1 best IoC 1.438 38 s
+CONTROL anagram truth {'start': 8435, 'stream': 'p%3301', 'W': None, 'o': 2082, 'dir': 1, 'a': 2, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} | top {'start': 8435, 'stream': 'p%3301', 'W': None, 'o': 2082, 'dir': 1, 'a': 2, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} ioc 1.78 uni 0.38 rev -4.20 fwd -4.07 | 2nd ioc 1.78 PASS
+control-columnar 0 / 16 stage1 best IoC 1.388 42 s
+CONTROL columnar truth {'start': 9871, 'stream': 'p%3301', 'W': None, 'o': 1283, 'dir': 1, 'a': 14, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 9871, 'stream': 'p%3301', 'W': None, 'o': 1283, 'dir': 1, 'a': 14, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} ioc 1.87 uni 0.39 rev -4.27 fwd -4.17 | 2nd ioc 1.87 PASS
+control-reversed 0 / 16 stage1 best IoC 1.391 28 s
+CONTROL reversed truth {'start': 5506, 'stream': 'p', 'W': 'DIVINITY', 'o': 16, 'dir': 1, 'a': 5, 'ws': 1, 'ph': 2, 'mode': 0, 'gap': 1} | top {'start': 5506, 'stream': 'p', 'W': 'DIVINITY', 'o': 16, 'dir': 1, 'a': 5, 'ws': 1, 'ph': 2, 'mode': 0, 'gap': 1} ioc 1.84 uni 0.40 rev -2.31 fwd -3.65 | 2nd ioc 1.84 PASS
+control-substitution 0 / 16 stage1 best IoC 1.349 38 s
+CONTROL substitution truth {'start': 3762, 'stream': 'p%1033', 'W': None, 'o': 2522, 'dir': -1, 'a': 3, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} | top {'start': 3762, 'stream': 'p%1033', 'W': None, 'o': 2522, 'dir': -1, 'a': 25, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} ioc 1.81 uni -0.20 rev -4.89 fwd -4.55 | 2nd ioc 1.81 PASS
+control-latin 0 / 16 stage1 best IoC 1.339 32 s
+CONTROL latin truth {'start': 1541, 'stream': 'p%3301', 'W': None, 'o': 2810, 'dir': 1, 'a': 15, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2} | top {'start': 1541, 'stream': 'p%3301', 'W': None, 'o': 2810, 'dir': 1, 'a': 15, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2} ioc 2.41 uni 0.51 rev -3.40 fwd -2.89 | 2nd ioc 2.41 PASS
+control-german 0 / 16 stage1 best IoC 1.391 31 s
+CONTROL german truth {'start': 7960, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 218, 'dir': 1, 'a': 9, 'ws': -1, 'ph': 6, 'mode': 1, 'gap': 1} | top {'start': 7960, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 218, 'dir': 1, 'a': 9, 'ws': -1, 'ph': 6, 'mode': 1, 'gap': 1} ioc 2.33 uni 0.56 rev -3.62 fwd -2.89 | 2nd ioc 2.33 PASS
+control-digits 0 / 16 stage1 best IoC 1.485 33 s
+CONTROL digits truth {'start': 9871, 'stream': 'p', 'W': None, 'o': 6163, 'dir': 1, 'a': 28, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2} | top {'start': 9871, 'stream': 'p', 'W': None, 'o': 6163, 'dir': 1, 'a': 5, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 2} ioc 2.86 uni 0.37 rev -4.95 fwd -5.05 | 2nd ioc 2.86 PASS
+ALL CONTROLS PASS

@@ -1,0 +1,83 @@
+{
+ "best": -0.33486267924308777,
+ "n_candidates": 110296296,
+ "n_hits": 5,
+ "top": [
+  {
+   "score": -0.33486267924308777,
+   "uni": -0.2756494879722595,
+   "orc": -17.76395606994629,
+   "norc": 80,
+   "start": 2660,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    0
+   ],
+   "fam": "py2",
+   "seed": "str:thngs each day"
+  },
+  {
+   "score": -0.3416389524936676,
+   "uni": -0.2805197238922119,
+   "orc": -18.335769653320312,
+   "norc": 57,
+   "start": 1874,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    0
+   ],
+   "fam": "py2",
+   "seed": "str:\u16d6\u16de\u16c1\u16cf"
+  },
+  {
+   "score": -0.3436037302017212,
+   "uni": -0.29747456312179565,
+   "orc": -13.838754653930664,
+   "norc": 73,
+   "start": 1470,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    3
+   ],
+   "fam": "py2",
+   "seed": "str:WE CONSUME TOO MUCH BECAUSE WE BELEIUE THE"
+  },
+  {
+   "score": -0.34368079900741577,
+   "uni": -0.2766782343387604,
+   "orc": -20.10076904296875,
+   "norc": 60,
+   "start": 9172,
+   "mode": 0,
+   "prog": [
+    0,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "seed": "str:That we shape ourselues and our realities"
+  },
+  {
+   "score": -0.34839197993278503,
+   "uni": -0.2903480529785156,
+   "orc": -17.413179397583008,
+   "norc": 43,
+   "start": 528,
+   "mode": 1,
+   "prog": [
+    11,
+    4,
+    3
+   ],
+   "fam": "glibc",
+   "seed": 1337
+  }
+ ],
+ "seconds": 160
+}

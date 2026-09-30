@@ -1,0 +1,300 @@
+[
+ {
+  "gen": "drand48",
+  "cm": 0,
+  "mode": 2,
+  "forced_event": false,
+  "phrase": "WATER STEPPED IN WAS MADE",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "drand48",
+   "mode": 2,
+   "cm": 0,
+   "events": [],
+   "state": 230363683079792,
+   "score": 0.5833052396774292,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "WATERSTEPPEDINWASMADEFRIENDNONEHASHISTHEMSUCHHAUESLEEPDAYSSI"
+  }
+ },
+ {
+  "gen": "drand48",
+  "cm": 0,
+  "mode": 2,
+  "forced_event": true,
+  "phrase": "SHALL STRETCH IT OUT UPON",
+  "passed": true,
+  "n_consistent": 1,
+  "top": {
+   "gen": "drand48",
+   "mode": 2,
+   "cm": 0,
+   "events": [
+    12
+   ],
+   "state": 249449890543238,
+   "score": 0.6009829044342041,
+   "crib21": true,
+   "crib_match": 20,
+   "plain": "SHALLSTRETCIITOUTUPONBOUGHTJUSTTHETHEMINDMADETHATYOUNGWILLLO"
+  }
+ },
+ {
+  "gen": "drand48",
+  "cm": 1,
+  "mode": 0,
+  "forced_event": false,
+  "phrase": "THEIR ESSENCE IS NOT LESS",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "drand48",
+   "mode": 0,
+   "cm": 1,
+   "events": [],
+   "state": 77032580358347,
+   "score": 0.5934884548187256,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "THEIRESSENCEISNOTLESSCLIENTEUERCABTHETONEJESTEYESALONEREADFA"
+  }
+ },
+ {
+  "gen": "drand48",
+  "cm": 1,
+  "mode": 0,
+  "forced_event": true,
+  "phrase": "NOTES WRITTEN ON THE BACK",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "drand48",
+   "mode": 0,
+   "cm": 1,
+   "events": [
+    10
+   ],
+   "state": 44784844039027,
+   "score": 0.6423892974853516,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "NOTESWRITTENONTHEBACCANSWERLIFEHASTHEHAUEWEREAUNTWATERMISSRE"
+  }
+ },
+ {
+  "gen": "drand48",
+  "cm": 3,
+  "mode": 0,
+  "forced_event": false,
+  "phrase": "SINCE ORDERED UP AND DOWN",
+  "passed": true,
+  "n_consistent": 4,
+  "top": {
+   "gen": "drand48",
+   "mode": 0,
+   "cm": 3,
+   "events": [],
+   "state": 224248067452644,
+   "score": 0.6170761585235596,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "SINCEORDEREDUPANDDOWNHOLMESBEENTOOWHOONLYBEENBACCLIGHTWITHRI"
+  }
+ },
+ {
+  "gen": "drand48",
+  "cm": 3,
+  "mode": 0,
+  "forced_event": true,
+  "phrase": "THREE MEMBERS OF THE CREW",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "drand48",
+   "mode": 0,
+   "cm": 3,
+   "events": [
+    3,
+    9
+   ],
+   "state": 2208516432997,
+   "score": 0.5886048674583435,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "THREEMEMBERSOFTHECREWHOLDERWESTHERSHEIDEATHATWERESTARCTHATAF"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 0,
+  "mode": 2,
+  "forced_event": false,
+  "phrase": "HAPPY HITTING IF ITS TRUE",
+  "passed": true,
+  "n_consistent": 6,
+  "top": {
+   "gen": "drand48",
+   "mode": 2,
+   "cm": 3,
+   "events": [],
+   "state": 138619064087842,
+   "score": 0.570140540599823,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "HAPPYHITTINGIFITSTRUEFATHERWITHTHETHECOLDDANCTHEYNEUERHAUEBR"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 0,
+  "mode": 0,
+  "forced_event": true,
+  "phrase": "JUDGE BETWEEN ME AND THEE",
+  "passed": true,
+  "n_consistent": 8,
+  "top": {
+   "gen": "drand48",
+   "mode": 0,
+   "cm": 3,
+   "events": [
+    9,
+    9
+   ],
+   "state": 148080798415578,
+   "score": 0.4675407409667969,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "JUDGEBETWEENMEANDTHEEDOUBLETHISTHEARESAIDFINDSUCHRIGHTGOODWH"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 1,
+  "mode": 0,
+  "forced_event": false,
+  "phrase": "CROFT HOWEVER AT ANY RATE",
+  "passed": true,
+  "n_consistent": 4,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 0,
+   "cm": 1,
+   "events": [],
+   "state": 259608672606586,
+   "score": 0.5981994271278381,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "CROFTHOWEUERATANYRATELOCCETMUSTAGOFORWIRECINGDOORLIUEDWHENWE"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 1,
+  "mode": 0,
+  "forced_event": true,
+  "phrase": "HEARD TALKING IN THE ROOM",
+  "passed": true,
+  "n_consistent": 1,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 0,
+   "cm": 1,
+   "events": [
+    1,
+    5
+   ],
+   "state": 256881981035059,
+   "score": 0.5645124316215515,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "HEARDTALCINGINTHEROOMRATHERHAUEANDHASTHATBANDFACTFORTHTHATTE"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 2,
+  "mode": 0,
+  "forced_event": false,
+  "phrase": "SHALL INHERIT IT FOR EVER",
+  "passed": true,
+  "n_consistent": 4,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 0,
+   "cm": 2,
+   "events": [],
+   "state": 221193735311541,
+   "score": 0.5570741295814514,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "SHALLINHERITITFOREUERSILENTTHEYWASTHEWEREFELTTHATPOINTCOMESI"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 2,
+  "mode": 1,
+  "forced_event": true,
+  "phrase": "UNDER CONTROL IN THE ROOM",
+  "passed": true,
+  "n_consistent": 1,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 1,
+   "cm": 2,
+   "events": [
+    2,
+    8
+   ],
+   "state": 81021359493817,
+   "score": 0.6091751456260681,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "UNDERCONTROLINTHEROOMEFFECTTHATTHELAYSAIDHAUEONLYGUESSTHENTH"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 3,
+  "mode": 0,
+  "forced_event": false,
+  "phrase": "STILL ARRIVES AT HIS GOAL",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 0,
+   "cm": 3,
+   "events": [],
+   "state": 53415442361891,
+   "score": 0.6610619425773621,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "STILLARRIUESATHISGOALMYSELFTHATWASANDSIDEROADPARCAFTERTHENTH"
+  }
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 3,
+  "mode": 0,
+  "forced_event": true,
+  "phrase": "SHALL SUCCEED IN THE NAME",
+  "passed": true,
+  "n_consistent": 2,
+  "top": {
+   "gen": "java_nextDouble",
+   "mode": 0,
+   "cm": 3,
+   "events": [
+    5
+   ],
+   "state": 127598306290743,
+   "score": 0.6582578420639038,
+   "crib21": true,
+   "crib_match": 21,
+   "plain": "SHALLSUCCEEDINTHENAMEWATSONLASTYOUTHEWEECLISTHAUEWATERBEENCN"
+  }
+ }
+]

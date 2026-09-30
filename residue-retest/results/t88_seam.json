@@ -1,0 +1,24 @@
+{
+ "instrument_check_LP2_runes": {
+  "real": 1,
+  "null_mean": 0.0678,
+  "P": 0.06718656268746251
+ },
+ "per_carrier": {
+  "words": 0,
+  "lines": 0,
+  "F": 0,
+  "gp_sum": 0
+ },
+ "T88_LP2_other_carriers": {
+  "real": 0,
+  "null_mean": 1.6632,
+  "P": 1.0
+ },
+ "T88_LP1_runes": {
+  "real": 0,
+  "null_mean": 0.0,
+  "P": 1.0
+ },
+ "seam_pages_other_carriers": []
+}

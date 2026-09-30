@@ -1,0 +1,16 @@
+CONTROL drand48          cm 0 mode 2 event False WATER STEPPED IN WAS MADE    -> PASS consistent 2 top ('drand48', 2, True, 0.583)
+CONTROL drand48          cm 0 mode 2 event True  SHALL STRETCH IT OUT UPON    -> PASS consistent 1 top ('drand48', 2, True, 0.601)
+CONTROL drand48          cm 1 mode 0 event False THEIR ESSENCE IS NOT LESS    -> PASS consistent 2 top ('drand48', 0, True, 0.593)
+CONTROL drand48          cm 1 mode 0 event True  NOTES WRITTEN ON THE BACK    -> PASS consistent 2 top ('drand48', 0, True, 0.642)
+CONTROL drand48          cm 3 mode 0 event False SINCE ORDERED UP AND DOWN    -> PASS consistent 4 top ('drand48', 0, True, 0.617)
+CONTROL drand48          cm 3 mode 0 event True  THREE MEMBERS OF THE CREW    -> PASS consistent 2 top ('drand48', 0, True, 0.589)
+CONTROL java_nextDouble  cm 0 mode 2 event False HAPPY HITTING IF ITS TRUE    -> PASS consistent 6 top ('drand48', 2, True, 0.57)
+CONTROL java_nextDouble  cm 0 mode 0 event True  JUDGE BETWEEN ME AND THEE    -> PASS consistent 8 top ('drand48', 0, True, 0.468)
+CONTROL java_nextDouble  cm 1 mode 0 event False CROFT HOWEVER AT ANY RATE    -> PASS consistent 4 top ('java_nextDouble', 0, True, 0.598)
+CONTROL java_nextDouble  cm 1 mode 0 event True  HEARD TALKING IN THE ROOM    -> PASS consistent 1 top ('java_nextDouble', 0, True, 0.565)
+CONTROL java_nextDouble  cm 2 mode 0 event False SHALL INHERIT IT FOR EVER    -> PASS consistent 4 top ('java_nextDouble', 0, True, 0.557)
+CONTROL java_nextDouble  cm 2 mode 1 event True  UNDER CONTROL IN THE ROOM    -> PASS consistent 1 top ('java_nextDouble', 1, True, 0.609)
+CONTROL java_nextDouble  cm 3 mode 0 event False STILL ARRIVES AT HIS GOAL    -> PASS consistent 2 top ('java_nextDouble', 0, True, 0.661)
+CONTROL java_nextDouble  cm 3 mode 0 event True  SHALL SUCCEED IN THE NAME    -> PASS consistent 2 top ('java_nextDouble', 0, True, 0.658)
+B2 planted running key found: True; B3 planted z 5.72 rank 1
+B1 controls 14/14

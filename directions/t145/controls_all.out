@@ -1,0 +1,40 @@
+c92-0 0 / 10 stage1 best -3.849 1
+CONTROL 0 truth {'start': 3556, 'W': None, 'o': 3115, 'dir': 1, 'a': 8, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} | top {'start': 3556, 'W': None, 'o': 3115, 'dir': 1, 'a': 8, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} book -2.289 PASS
+c92-1 0 / 10 stage1 best -3.931 1
+CONTROL 1 truth {'start': 8123, 'W': None, 'o': 1833, 'dir': 1, 'a': 7, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} | top {'start': 8123, 'W': None, 'o': 1833, 'dir': 1, 'a': 7, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} book -2.529 PASS
+c92-2 0 / 10 stage1 best -3.953 1
+CONTROL 2 truth {'start': 8654, 'W': 'DIVINITY', 'o': 934, 'dir': 1, 'a': 17, 'ws': -1, 'ph': 3, 'mode': 2, 'gap': 2} | top {'start': 8654, 'W': 'DIVINITY', 'o': 934, 'dir': 1, 'a': 17, 'ws': -1, 'ph': 3, 'mode': 2, 'gap': 2} book -2.447 PASS
+controls 3/3
+c112-english 0 / 8 stage1 best IoC 1.365 35 s
+CONTROL english truth {'start': 3784, 'stream': 'p', 'W': None, 'o': 13531, 'dir': -1, 'a': 6, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} | top {'start': 3784, 'stream': 'p', 'W': None, 'o': 13531, 'dir': -1, 'a': 6, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} z 34.5 ioc 1.86 uni 0.41 rev -2.30 fwd -3.67 PASS
+c112-anagram 0 / 8 stage1 best IoC 1.368 36 s
+CONTROL anagram truth {'start': 12010, 'stream': 'p', 'W': None, 'o': 1811, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} | top {'start': 12010, 'stream': 'p', 'W': None, 'o': 1811, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1} z 28.6 ioc 1.71 uni 0.35 rev -3.89 fwd -4.31 PASS
+c112-substitution 0 / 8 stage1 best IoC 1.944 30 s
+CONTROL substitution truth {'start': 5649, 'stream': 'p', 'W': None, 'o': 1485, 'dir': 1, 'a': 9, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} | top {'start': 5649, 'stream': 'p', 'W': None, 'o': 1485, 'dir': 1, 'a': 16, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1} z 31.3 ioc 1.78 uni -0.36 rev -4.94 fwd -4.77 PASS
+c112-latin 0 / 8 stage1 best IoC 1.321 30 s
+CONTROL latin truth {'start': 9344, 'stream': 'p', 'W': None, 'o': 14924, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 9344, 'stream': 'p', 'W': None, 'o': 14924, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} z 53.4 ioc 2.33 uni 0.57 rev -2.85 fwd -3.22 PASS
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/directions/scripts/t145_reversed.py", line 162, in <module>
+    globals()[sys.argv[1]]()
+  File "/mnt/attach/project-files/directions/scripts/t145_reversed.py", line 81, in controls112
+    json.dump(out, open(OUT + '/t112rev_controls.json', 'w'), indent=1); log('t112rev', 'controls %d/4' % sum(o['passed'] for o in out))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/usr/lib/python3.11/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/usr/lib/python3.11/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable
+CONTROL PASS plain ('inner', 'INSTAREMERGENCE', -1, 'restart') sha512_chain ('wbe', 10, 7, 2) 10023 best 0.521 ioc 1.822 top {'score': 0.5207723379135132, 'ioc': 1.8221181631088257, 'start': 10023, 'sign': 0, 'stream': 'sha512_chain', 'prog': ('wbe', 10, 7, 2)}
+CONTROL PASS sub ('inner', 'ALLTHINGSSHOULDBEENCRYPTED', 1, 'global') hmac_sha256_ctr ('wbe', 10, 7, 2) 6967 best -0.524 ioc 1.611 top {'score': -9.0, 'ioc': 1.610680103302002, 'start': 6967, 'sign': 0, 'stream': 'hmac_sha256_ctr', 'prog': ('wbe', 10, 7, 2)}
+CONTROL PASS ana ('outer', 'LIBERPRIMUS', 'enc', None) aes256_ctr_sha256key ('b', 21, 8, 0) 6429 best 0.444 ioc 1.920 top {'score': 0.44377389550209045, 'ioc': 1.9197547435760498, 'start': 6429, 'sign': 2, 'stream': 'aes256_ctr_sha256key', 'prog': ('b', 21, 8, 0)}
+CONTROL PASS plain ('outer', 'FINDTHEDIVINITYWITHINANDEMERGE', 'dec', None) sha256_chain ('wbe', 10, 7, 3) 2266 best 0.410 ioc 1.757 top {'score': 0.4099479019641876, 'ioc': 1.757458209991455, 'start': 2266, 'sign': 0, 'stream': 'sha256_chain', 'prog': ('wbe', 10, 7, 3)}
+controls 4/4

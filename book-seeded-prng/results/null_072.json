@@ -1,0 +1,23 @@
+{
+ "best": -0.33003440499305725,
+ "n_candidates": 110296296,
+ "n_hits": 1,
+ "top": [
+  {
+   "score": -0.33003440499305725,
+   "uni": -0.3234577775001526,
+   "orc": -1.972991704940796,
+   "norc": 60,
+   "start": 5506,
+   "mode": 1,
+   "prog": [
+    0,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "seed": "str:Of Anythng Else To Say So He Trailed"
+  }
+ ],
+ "seconds": 81
+}

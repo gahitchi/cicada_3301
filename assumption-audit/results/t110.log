@@ -1,0 +1,68 @@
+LP2 words 2896 hist [83, 448, 720, 513, 317, 256, 216, 156, 78, 52, 32, 18, 7]
+English/Holmes 108714 letter/none 137 letter/skip 200 letter/inse 105 book/none 289 book/skip 377 book/inse 216
+English/Moby-Dick 221281 letter/none 45 letter/skip 70 letter/inse 50 book/none 156 book/skip 213 book/inse 124
+English/Pride-Prejudice 125620 letter/none 77 letter/skip 98 letter/inse 73 book/none 127 book/skip 178 book/inse 99
+English/UD-EWT 21978 letter/none 126 letter/skip 156 letter/inse 133 book/none 188 book/skip 242 book/inse 169
+Latin/PROIEL 14109 letter/none 624 letter/skip 466 letter/inse 702 book/none 493 book/skip 381 book/inse 563
+Latin/Perseus 8931 letter/none 1227 letter/skip 971 letter/inse 1342 book/none 1044 book/skip 816 book/inse 1153
+Latin/ITTB 25578 letter/none 626 letter/skip 449 letter/inse 731 book/none 446 book/skip 330 book/inse 541
+German/GSD 13647 letter/none 1111 letter/skip 751 letter/inse 1190 book/none 1071 book/skip 703 book/inse 1148
+French/GSD 8420 letter/none 640 letter/skip 636 letter/inse 658 book/none 608 book/skip 610 book/inse 621
+Spanish/GSD 10272 letter/none 773 letter/skip 732 letter/inse 776 book/none 688 book/skip 672 book/inse 682
+Italian/ISDT 8378 letter/none 925 letter/skip 855 letter/inse 965 book/none 854 book/skip 788 book/inse 890
+Dutch/Alpino 9832 letter/none 650 letter/skip 544 letter/inse 681 book/none 590 book/skip 488 book/inse 625
+Welsh/CCG 15018 letter/none 928 letter/skip 917 letter/inse 942 book/none 944 book/skip 959 book/inse 921
+Irish/IDT 8999 letter/none 728 letter/skip 708 letter/inse 714 book/none 614 book/skip 630 book/inse 577
+Icelandic/IcePaHC 122956 letter/none 253 letter/skip 259 letter/inse 234 book/none 250 book/skip 258 book/inse 228
+Swedish/Talbanken 18139 letter/none 496 letter/skip 434 letter/inse 527 book/none 450 book/skip 390 book/inse 477
+Norwegian/Bokmaal 26295 letter/none 370 letter/skip 365 letter/inse 374 book/none 339 book/skip 341 book/inse 342
+Finnish/TDT 17725 letter/none 2551 letter/skip 2245 letter/inse 2686 book/none 2457 book/skip 2156 book/inse 2585
+OldEnglish/Cairo+langs 302 letter/none 567 letter/skip 316 letter/inse 820 book/none 529 book/skip 286 book/inse 762
+
+RANK (G, 12 df; lower = better fit)
+   44.9  English/Moby-Dick        letter none
+   50.0  English/Moby-Dick        letter insert-null
+   70.5  English/Moby-Dick        letter skip-plaintext
+   72.6  English/Pride-Prejudice  letter insert-null
+   76.8  English/Pride-Prejudice  letter none
+   97.5  English/Pride-Prejudice  letter skip-plaintext
+   99.4  English/Pride-Prejudice  book   insert-null
+  104.7  English/Holmes           letter insert-null
+  124.3  English/Moby-Dick        book   insert-null
+  126.0  English/UD-EWT           letter none
+  126.8  English/Pride-Prejudice  book   none
+  133.5  English/UD-EWT           letter insert-null
+  136.9  English/Holmes           letter none
+  155.5  English/UD-EWT           letter skip-plaintext
+  156.4  English/Moby-Dick        book   none
+  168.7  English/UD-EWT           book   insert-null
+  177.8  English/Pride-Prejudice  book   skip-plaintext
+  188.1  English/UD-EWT           book   none
+  199.9  English/Holmes           letter skip-plaintext
+  213.5  English/Moby-Dick        book   skip-plaintext
+  216.5  English/Holmes           book   insert-null
+  227.8  Icelandic/IcePaHC        book   insert-null
+  234.5  Icelandic/IcePaHC        letter insert-null
+  242.2  English/UD-EWT           book   skip-plaintext
+  249.5  Icelandic/IcePaHC        book   none
+
+BEST PER LANGUAGE
+   44.9  English/Moby-Dick        letter none
+  227.8  Icelandic/IcePaHC        book   insert-null
+  285.6  OldEnglish/Cairo+langs   book   skip-plaintext
+  330.0  Latin/ITTB               book   skip-plaintext
+  339.2  Norwegian/Bokmaal        book   none
+  389.5  Swedish/Talbanken        book   skip-plaintext
+  488.2  Dutch/Alpino             book   skip-plaintext
+  576.8  Irish/IDT                book   insert-null
+  608.4  French/GSD               book   none
+  672.1  Spanish/GSD              book   skip-plaintext
+  703.3  German/GSD               book   skip-plaintext
+  788.4  Italian/ISDT             book   skip-plaintext
+  916.8  Welsh/CCG                letter skip-plaintext
+ 2156.3  Finnish/TDT              book   skip-plaintext
+
+best English cell English/Moby-Dick letter none 44.9
+  variant none            G 44.9  delta vs none +0.0
+  variant skip-plaintext  G 70.5  delta vs none +25.6
+  variant insert-null     G 50.0  delta vs none +5.1

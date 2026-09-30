@@ -1,0 +1,46 @@
+real starts 62
+real 0 / 976 stage1 best IoC 1.323 29 s
+real 25 / 976 stage1 best IoC 1.466 274 s
+real 50 / 976 stage1 best IoC 1.546 581 s
+real 75 / 976 stage1 best IoC 1.546 816 s
+real 100 / 976 stage1 best IoC 1.607 1119 s
+real 125 / 976 stage1 best IoC 1.607 1391 s
+real 150 / 976 stage1 best IoC 1.651 1669 s
+real 175 / 976 stage1 best IoC 1.651 1977 s
+real 200 / 976 stage1 best IoC 1.651 2246 s
+real 225 / 976 stage1 best IoC 1.651 2556 s
+real 250 / 976 stage1 best IoC 1.651 2813 s
+real 275 / 976 stage1 best IoC 1.651 3122 s
+real 300 / 976 stage1 best IoC 1.651 3385 s
+real 325 / 976 stage1 best IoC 1.651 3670 s
+real 350 / 976 stage1 best IoC 1.651 3963 s
+real 375 / 976 stage1 best IoC 1.651 4237 s
+real 400 / 976 stage1 best IoC 1.651 4530 s
+real 425 / 976 stage1 best IoC 1.651 4760 s
+real 450 / 976 stage1 best IoC 1.651 5067 s
+real 475 / 976 stage1 best IoC 1.651 5332 s
+real 500 / 976 stage1 best IoC 1.651 5623 s
+real 525 / 976 stage1 best IoC 1.651 5903 s
+real 550 / 976 stage1 best IoC 1.651 6207 s
+real 575 / 976 stage1 best IoC 1.651 6510 s
+real 600 / 976 stage1 best IoC 1.651 6802 s
+real 625 / 976 stage1 best IoC 1.651 7118 s
+real 650 / 976 stage1 best IoC 1.651 7367 s
+real 675 / 976 stage1 best IoC 1.651 7663 s
+real 700 / 976 stage1 best IoC 1.651 7945 s
+real 725 / 976 stage1 best IoC 1.651 8235 s
+real 750 / 976 stage1 best IoC 1.651 8538 s
+real 775 / 976 stage1 best IoC 1.651 8818 s
+real 800 / 976 stage1 best IoC 1.651 9110 s
+real 825 / 976 stage1 best IoC 1.651 9346 s
+real 850 / 976 stage1 best IoC 1.651 9649 s
+real 875 / 976 stage1 best IoC 1.651 9906 s
+real 900 / 976 stage1 best IoC 1.651 10225 s
+real 925 / 976 stage1 best IoC 1.651 10525 s
+real 950 / 976 stage1 best IoC 1.651 10794 s
+real 975 / 976 stage1 best IoC 1.651 11097 s
+real stage1 best IoC 1.651 stage2 best {'ioc': 1.2608695652173914, 'uni': -0.4371073963898931, 'rev': -4.484798271983218, 'fwd': -4.4888433621601}
+best by ioc {'stage1': 1.529, 'start': 2397, 'stream': 'p', 'W': None, 'o': 12353, 'dir': 1, 'a': 0, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1, 'skips': 9, 'n': 300, 'ioc': 1.261, 'uni': -0.847, 'rev': -4.81, 'fwd': -5.001, 'text': 'NCGA(TH)PMPP(AE)DBHPNXJ(EO)BLIA(EO)JJPSUPGSXTMO(AE)ESAJEIPASMRWMFOHDJU(OE)(TH)OMDOOGPPONIUYPJJHJ(NG)R(EO)DAP(AE)(OE)(NG)(NG)MIMRNR(NG)(EO)BPFMJJ(AE)'}
+best by uni {'stage1': 1.497, 'start': 10416, 'stream': 'p', 'W': None, 'o': 11196, 'dir': -1, 'a': 19, 'ws': 0, 'ph': 0, 'mode': 0, 'gap': 1, 'skips': 10, 'n': 300, 'ioc': 1.194, 'uni': -0.437, 'rev': -4.928, 'fwd': -4.921, 'text': 'SMAWPBRYDGIIPG(EO)T(EO)FXJIYYJCYEEJDGFIDCFTLAIBYDJIIWORI(TH)HFR(AE)TMRBDRGB(TH)CIIYOFEEEHHIH(NG)R(AE)(TH)E(AE)WIDCB(EA)JDLOCUBH(TH)IH'}
+best by rev {'stage1': 1.531, 'start': 2397, 'stream': 'p', 'W': None, 'o': 17520, 'dir': 1, 'a': 23, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 1, 'skips': 10, 'n': 300, 'ioc': 1.231, 'uni': -1.133, 'rev': -4.485, 'fwd': -4.559, 'text': 'YBE(TH)D(EA)(NG)(IA)(IA)(OE)YDT(IA)BYT(IA)N(OE)S(OE)(IA)CWWCCP(AE)C(IA)IDWO(IA)EBGR(NG)AGDM(IA)U(IA)C(IA)UGIB(NG)U(AE)IIU(OE)RBCA(OE)R(OE)XD(IA)(NG)YF(TH)(OE)(OE)(AE)(EA)P(IA)Y(NG)FFXREMTEARGARB(AE)E'}
+best by fwd {'stage1': 1.487, 'start': 4562, 'stream': 'p', 'W': None, 'o': 3029, 'dir': -1, 'a': 27, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 2, 'skips': 4, 'n': 300, 'ioc': 1.163, 'uni': -1.152, 'rev': -4.612, 'fwd': -4.489, 'text': '(NG)JEOBT(NG)WCSOS(EO)PLCJRCJDJ(EA)CS(AE)S(IA)H(OE)E(OE)(IA)ADSU(EA)(AE)(TH)(IA)(TH)(TH)(EA)C(EA)(TH)CJTET(NG)C(NG)(OE)DB(IA)JBJWIFT(EA)S(AE)XIT(EO)EJSXJ(NG)C(OE)(NG)ECJROBS(TH)(NG)(TH)(EA)RCA(NG)HES'}

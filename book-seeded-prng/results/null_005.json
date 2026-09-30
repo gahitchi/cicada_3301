@@ -1,0 +1,23 @@
+{
+ "best": -0.3415840268135071,
+ "n_candidates": 110296296,
+ "n_hits": 1,
+ "top": [
+  {
+   "score": -0.3415840268135071,
+   "uni": -0.29274412989616394,
+   "orc": -14.651968955993652,
+   "norc": 53,
+   "start": 10690,
+   "mode": 0,
+   "prog": [
+    0,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "seed": "str:PILGRIMAGETHATWESHAPEOURSELUESAND"
+  }
+ ],
+ "seconds": 161
+}

@@ -1,0 +1,159 @@
+[
+ {
+  "source": "corpus_hermeticum_mead_user_device",
+  "n_words": 51522,
+  "from_lengths": true,
+  "letter": {
+   "forward": {
+    "run": 11,
+    "run_lp": 2514,
+    "run_src": 43198,
+    "win": 14,
+    "win_lp": 666,
+    "win_src": 28881
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 2157,
+    "run_src": 9496,
+    "win": 14,
+    "win_lp": 1222,
+    "win_src": 30172
+   },
+   "null_run_max": 12,
+   "null_run_p99": 11.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.05472636815920398,
+   "p_win_fwd": 0.9651741293532339,
+   "p_run_rev": 0.9701492537313433,
+   "p_win_rev": 0.9651741293532339,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 1245,
+     "null_max": 4,
+     "p": 1.0
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 772,
+     "null_max": 5,
+     "p": 1.0
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 52,
+     "null_max": 2,
+     "p": 1.0
+    },
+    {
+     "best": 11,
+     "of": 14,
+     "at": 2279,
+     "null_max": 10,
+     "p": 0.009900990099009901
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 20844,
+     "null_max": 8,
+     "p": 0.8910891089108911
+    },
+    {
+     "best": 15,
+     "of": 34,
+     "at": 11503,
+     "null_max": 17,
+     "p": 0.48514851485148514
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 6112,
+     "null_max": 9,
+     "p": 0.7326732673267327
+    }
+   ]
+  },
+  "book": {
+   "forward": {
+    "run": 10,
+    "run_lp": 1312,
+    "run_src": 23548,
+    "win": 15,
+    "win_lp": 1732,
+    "win_src": 35734
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 374,
+    "run_src": 38568,
+    "win": 15,
+    "win_lp": 642,
+    "win_src": 40507
+   },
+   "null_run_max": 12,
+   "null_run_p99": 11.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.5621890547263682,
+   "p_win_fwd": 0.4079601990049751,
+   "p_run_rev": 1.0,
+   "p_win_rev": 0.4079601990049751,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 1987,
+     "null_max": 4,
+     "p": 1.0
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 5419,
+     "null_max": 5,
+     "p": 1.0
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 52,
+     "null_max": 2,
+     "p": 1.0
+    },
+    {
+     "best": 10,
+     "of": 14,
+     "at": 51438,
+     "null_max": 10,
+     "p": 0.13861386138613863
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 6331,
+     "null_max": 9,
+     "p": 0.7623762376237624
+    },
+    {
+     "best": 16,
+     "of": 34,
+     "at": 22110,
+     "null_max": 16,
+     "p": 0.19801980198019803
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 13305,
+     "null_max": 10,
+     "p": 0.3564356435643564
+    }
+   ]
+  }
+ }
+]

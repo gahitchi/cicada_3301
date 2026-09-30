@@ -1,0 +1,12 @@
+control0 0 / 10 stage1 best -3.867 1
+CONTROL 0 truth {'start': 5506, 'W': None, 'o': 16914, 'dir': -1, 'a': 25, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 5506, 'W': None, 'o': 16914, 'dir': -1, 'a': 25, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} book -2.256 letter -2.838 PASS
+control1 0 / 10 stage1 best -3.894 1
+CONTROL 1 truth {'start': 12114, 'W': None, 'o': 19048, 'dir': 1, 'a': 19, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 12114, 'W': None, 'o': 19048, 'dir': 1, 'a': 19, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} book -2.499 letter -2.951 PASS
+control2 0 / 10 stage1 best -3.951 1
+CONTROL 2 truth {'start': 1860, 'W': None, 'o': 15762, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} | top {'start': 1860, 'W': None, 'o': 15762, 'dir': 1, 'a': 12, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2} book -2.275 letter -2.779 PASS
+control3 0 / 10 stage1 best -3.733 1
+CONTROL 3 truth {'start': 8174, 'W': None, 'o': 19714, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} | top {'start': 8174, 'W': None, 'o': 19714, 'dir': -1, 'a': 10, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 1} book -2.364 letter -2.887 PASS
+control4 0 / 10 stage1 best -3.895 1
+CONTROL 4 truth {'start': 2660, 'W': 'DIVINITY', 'o': 189, 'dir': 1, 'a': 10, 'ws': 1, 'ph': 2, 'mode': 0, 'gap': 1} | top {'start': 2660, 'W': 'DIVINITY', 'o': 189, 'dir': 1, 'a': 10, 'ws': 1, 'ph': 2, 'mode': 0, 'gap': 1} book -2.350 letter -2.930 PASS
+control5 0 / 10 stage1 best -4.009 1
+CONTROL 5 truth {'start': 5375, 'W': 'FIRFUMFERENFE', 'o': 806, 'dir': 1, 'a': 21, 'ws': -1, 'ph': 7, 'mode': 2, 'gap': 1} | top {'start': 5375, 'W': 'FIRFUMFERENFE', 'o': 806, 'dir': 1, 'a': 21, 'ws': -1, 'ph': 7, 'mode': 2, 'gap': 1} book -2.492 letter -2.950 PASS

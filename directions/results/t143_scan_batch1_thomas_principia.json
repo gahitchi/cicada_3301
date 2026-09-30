@@ -1,0 +1,346 @@
+[
+ {
+  "source": "gospel_of_thomas_lambdin_clean.txt",
+  "n_words": 5225,
+  "letter": {
+   "forward": {
+    "run": 8,
+    "run_lp": 71,
+    "run_src": 2386,
+    "win": 13,
+    "win_lp": 364,
+    "win_src": 2562
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 375,
+    "run_src": 792,
+    "win": 14,
+    "win_lp": 2032,
+    "win_src": 2978
+   },
+   "null_run_max": 12,
+   "null_run_p99": 11.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.9651741293532339,
+   "p_win_fwd": 0.9701492537313433,
+   "p_run_rev": 0.48258706467661694,
+   "p_win_rev": 0.43781094527363185,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 2699,
+     "null_max": 4,
+     "p": 0.9405940594059405,
+     "passage": "father and his mother"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 213,
+     "null_max": 5,
+     "p": 0.5742574257425742,
+     "passage": "and the same Jesus said"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 246,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "His disciples"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 814,
+     "null_max": 10,
+     "p": 0.43564356435643564,
+     "passage": "you and heal the sick among them For what goes into your mouth will"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 332,
+     "null_max": 8,
+     "p": 0.9702970297029703,
+     "passage": "consumes and the lion becomes man And he said The man is like"
+    },
+    {
+     "best": 13,
+     "of": 34,
+     "at": 3052,
+     "null_max": 17,
+     "p": 0.7920792079207921,
+     "passage": "divided he will be filled with darkness Jesus said It is to those who are worthy of my mysteries that I tell my mysteries Do not let your left hand know what your right"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 4218,
+     "null_max": 9,
+     "p": 0.7029702970297029,
+     "passage": "come to you and give to you those things you already have And you"
+    }
+   ],
+   "passage": "to drink new wine And new wine is"
+  },
+  "book": {
+   "forward": {
+    "run": 8,
+    "run_lp": 71,
+    "run_src": 2386,
+    "win": 15,
+    "win_lp": 1724,
+    "win_src": 1547
+   },
+   "reversed": {
+    "run": 10,
+    "run_lp": 935,
+    "run_src": 3631,
+    "win": 14,
+    "win_lp": 1273,
+    "win_src": 3079
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.9800995024875622,
+   "p_win_fwd": 0.06467661691542288,
+   "p_run_rev": 0.0945273631840796,
+   "p_win_rev": 0.5124378109452736,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 3512,
+     "null_max": 4,
+     "p": 0.8613861386138614,
+     "passage": "seized him and killed"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 666,
+     "null_max": 5,
+     "p": 0.5346534653465347,
+     "passage": "you are like Jesus said"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 246,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "His disciples"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 604,
+     "null_max": 10,
+     "p": 0.2376237623762376,
+     "passage": "James the righteous for whose sake heaven and earth came into being Jesus said"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 137,
+     "null_max": 8,
+     "p": 0.8613861386138614,
+     "passage": "known and you will realize that it is you who are the sons"
+    },
+    {
+     "best": 14,
+     "of": 34,
+     "at": 451,
+     "null_max": 16,
+     "p": 0.44554455445544555,
+     "passage": "choked the seed s and worms ate them And others fell on the good soil and it produced good fruit it bore sixty per measure and a hundred and twenty per measure Jesus said"
+    },
+    {
+     "best": 7,
+     "of": 14,
+     "at": 428,
+     "null_max": 9,
+     "p": 1.0,
+     "passage": "Others fell on the rock did not take root in the soil and did"
+    }
+   ],
+   "passage": "to drink new wine And new wine is"
+  }
+ },
+ {
+  "source": "principia_discordia_javanicus.txt",
+  "n_words": 20081,
+  "letter": {
+   "forward": {
+    "run": 10,
+    "run_lp": 2274,
+    "run_src": 347,
+    "win": 14,
+    "win_lp": 2513,
+    "win_src": 12154
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 2125,
+    "run_src": 3751,
+    "win": 13,
+    "win_lp": 676,
+    "win_src": 14408
+   },
+   "null_run_max": 11,
+   "null_run_p99": 11.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.15920398009950248,
+   "p_win_fwd": 0.5970149253731343,
+   "p_run_rev": 0.6865671641791045,
+   "p_win_rev": 0.9950248756218906,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 6161,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "YELLOW TIP And though"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 1212,
+     "null_max": 5,
+     "p": 0.9207920792079208,
+     "passage": "You One must still have"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 102,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "and gonfolons"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 2850,
+     "null_max": 10,
+     "p": 1.0,
+     "passage": "great truth is also true Neils Bohr Did you know that there is a"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 760,
+     "null_max": 8,
+     "p": 1.0,
+     "passage": "guerilla ontology For full benefit to the Head this book should be read"
+    },
+    {
+     "best": 15,
+     "of": 34,
+     "at": 17236,
+     "null_max": 17,
+     "p": 0.2079207920792079,
+     "passage": "for the POOP Gypsie Well for one night anyway The interview is in the PRINCIPIA REV DR OCCUPANT Malik was the only one he would ever let write for the POOP or get on"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 19146,
+     "null_max": 9,
+     "p": 0.3465346534653465,
+     "passage": "was but it was done Occupant See Gypsie Earlier you said that you met"
+    }
+   ],
+   "passage": "by the quotes from the PRINCIPIA with which we had"
+  },
+  "book": {
+   "forward": {
+    "run": 9,
+    "run_lp": 419,
+    "run_src": 14346,
+    "win": 13,
+    "win_lp": 1303,
+    "win_src": 13911
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 1807,
+    "run_src": 1489,
+    "win": 15,
+    "win_lp": 1802,
+    "win_src": 14227
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.7761194029850746,
+   "p_win_fwd": 1.0,
+   "p_run_rev": 0.7761194029850746,
+   "p_win_rev": 0.0945273631840796,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 5355,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "better than you whether"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 1212,
+     "null_max": 5,
+     "p": 0.9801980198019802,
+     "passage": "You One must still have"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 54,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "WPI Discordian"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 14298,
+     "null_max": 10,
+     "p": 0.7029702970297029,
+     "passage": "But some of them need peoples help to get started Plant your seeds Make"
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 3787,
+     "null_max": 9,
+     "p": 0.40594059405940597,
+     "passage": "Prettiest One and on the day of the fete She rolled it into"
+    },
+    {
+     "best": 16,
+     "of": 34,
+     "at": 11651,
+     "null_max": 16,
+     "p": 0.13861386138613863,
+     "passage": "being so much larger anyway to deny Her her small joy And so She made herself swell again to bear more things And She swore that no matter how many of her begotten that"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 5837,
+     "null_max": 10,
+     "p": 0.9306930693069307,
+     "passage": "Doubt get in Doubt Trip The POEE Baptismal Rite This Mysteree Rite is not"
+    }
+   ],
+   "passage": "pass this copy on to someone and perhaps they"
+  }
+ }
+]

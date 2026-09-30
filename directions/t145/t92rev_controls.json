@@ -1,0 +1,92 @@
+[
+ {
+  "truth": {
+   "start": 3556,
+   "W": null,
+   "o": 3115,
+   "dir": 1,
+   "a": 8,
+   "ws": 0,
+   "ph": 0,
+   "mode": 2,
+   "gap": 2
+  },
+  "top": {
+   "stage1": -2.565948724746704,
+   "book": -2.289125680923462,
+   "letter": -2.75842547416687,
+   "skips": 5,
+   "start": 3556,
+   "W": null,
+   "o": 3115,
+   "dir": 1,
+   "a": 8,
+   "ws": 0,
+   "ph": 0,
+   "mode": 2,
+   "gap": 2,
+   "text": "SEE(TH)SUEUIGYARPSEMLOHDIASTSERETNI(TH)IWEMLLIFUOYYLIMAFNWOYMNIDENEPPAHEUAHHCIHWESO(TH)NA(TH)STNEUEFONIAHCELBACILPXENIDNASU(IA)RETSYMER"
+  },
+  "passed": true
+ },
+ {
+  "truth": {
+   "start": 8123,
+   "W": null,
+   "o": 1833,
+   "dir": 1,
+   "a": 7,
+   "ws": 0,
+   "ph": 0,
+   "mode": 2,
+   "gap": 2
+  },
+  "top": {
+   "stage1": -2.3236520290374756,
+   "book": -2.5287721157073975,
+   "letter": -3.168165922164917,
+   "skips": 9,
+   "start": 8123,
+   "W": null,
+   "o": 1833,
+   "dir": 1,
+   "a": 7,
+   "ws": 0,
+   "ph": 0,
+   "mode": 2,
+   "gap": 2,
+   "text": "THGIREBOT(NG)(TH)ONSIERE(TH)THGIREBDNA(NG)OLEBNACEWOSNOS(EA)RWOLLOFEWROTHGIREBDNA(NG)OLEBNACEWTA(TH)OSAMGODWOLLOFEWECNEREHDA(NG)URESERP(TH)ROWTONER"
+  },
+  "passed": true
+ },
+ {
+  "truth": {
+   "start": 8654,
+   "W": "DIVINITY",
+   "o": 934,
+   "dir": 1,
+   "a": 17,
+   "ws": -1,
+   "ph": 3,
+   "mode": 2,
+   "gap": 2
+  },
+  "top": {
+   "stage1": -2.2948434352874756,
+   "book": -2.44700026512146,
+   "letter": -2.7117812633514404,
+   "skips": 5,
+   "start": 8654,
+   "W": "DIVINITY",
+   "o": 934,
+   "dir": 1,
+   "a": 17,
+   "ws": -1,
+   "ph": 3,
+   "mode": 2,
+   "gap": 2,
+   "text": "E(TH)FHPARGARAPNIDEBIRCSEDDNUFERROTNEMECALPERFOTHGIRE(TH)ROFTPECXESEGAMADFOREMIALCSIDYTNARRAWDETIMILFTNEMPIUCERUOYYBD(EA)REBTONNA"
+  },
+  "passed": true
+ }
+]

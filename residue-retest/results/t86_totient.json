@@ -1,0 +1,62 @@
+{
+ "instrument_check_original_unsolved": {
+  "real": 47,
+  "null_mean": 35.03665,
+  "null_sd": 5.124393308236596,
+  "P": 0.014899255037248137,
+  "pages": 55,
+  "cols": [
+   "runes",
+   "words",
+   "lines",
+   "clause_marks",
+   "ornaments",
+   "ornament_dots",
+   "word_dots",
+   "gp_sum",
+   "value_sum",
+   "lp2_start"
+  ]
+ },
+ "T86a_heldout_solved": {
+  "real": 9,
+  "null_mean": 7.88745,
+  "null_sd": 2.5075251738517004,
+  "P": 0.39168041597920106,
+  "pages": 17,
+  "cols": [
+   "runes",
+   "words",
+   "lines",
+   "clause_marks",
+   "ornaments",
+   "ornament_dots",
+   "word_dots",
+   "gp_sum",
+   "value_sum"
+  ]
+ },
+ "fresh_values_nonzero": {
+  "F_runes": 55,
+  "doublets": 42,
+  "one_rune_words": 41,
+  "red_runes": 13,
+  "split_words": 55,
+  "ticks": 11
+ },
+ "T86b_fresh_unsolved": {
+  "real": 15,
+  "null_mean": 17.086,
+  "null_sd": 3.621257240241295,
+  "P": 0.7586620668966552,
+  "pages": 55,
+  "cols": [
+   "F_runes",
+   "doublets",
+   "one_rune_words",
+   "red_runes",
+   "split_words",
+   "ticks"
+  ]
+ }
+}

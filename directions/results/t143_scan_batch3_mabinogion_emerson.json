@@ -1,0 +1,346 @@
+[
+ {
+  "source": "extra_mabinogion_guest_pg5160.txt",
+  "n_words": 107933,
+  "letter": {
+   "forward": {
+    "run": 11,
+    "run_lp": 665,
+    "run_src": 91671,
+    "win": 14,
+    "win_lp": 419,
+    "win_src": 105113
+   },
+   "reversed": {
+    "run": 9,
+    "run_lp": 347,
+    "run_src": 43057,
+    "win": 15,
+    "win_lp": 332,
+    "win_src": 11658
+   },
+   "null_run_max": 13,
+   "null_run_p99": 12.009999999999991,
+   "null_win_max": 16,
+   "p_run_fwd": 0.19402985074626866,
+   "p_win_fwd": 1.0,
+   "p_run_rev": 1.0,
+   "p_win_rev": 0.48258706467661694,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 3447,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "armour and six others"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 5779,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "and the meal which they"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 135,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "the Continent"
+    },
+    {
+     "best": 10,
+     "of": 14,
+     "at": 101547,
+     "null_max": 10,
+     "p": 0.3564356435643564,
+     "passage": "the drawing of the weir that year to see if good luck would ever"
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 35145,
+     "null_max": 8,
+     "p": 1.0,
+     "passage": "disputing about the head of the stag Gwenhwyvar said to Arthur My lord"
+    },
+    {
+     "best": 17,
+     "of": 34,
+     "at": 90982,
+     "null_max": 17,
+     "p": 0.2871287128712871,
+     "passage": "concerning the fine yellow haired boy I will cause this one to be baptized and Dylan is the name I will give him So they had the boy baptized and as they baptized him"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 46845,
+     "null_max": 9,
+     "p": 1.0,
+     "passage": "seemeth easiest to thee Then fearlessly and unhesitatingly Geraint dashed forward into the mist"
+    }
+   ],
+   "passage": "of work they can do So they came unto them And"
+  },
+  "book": {
+   "forward": {
+    "run": 11,
+    "run_lp": 1654,
+    "run_src": 26088,
+    "win": 14,
+    "win_lp": 651,
+    "win_src": 32126
+   },
+   "reversed": {
+    "run": 10,
+    "run_lp": 1743,
+    "run_src": 34503,
+    "win": 15,
+    "win_lp": 860,
+    "win_src": 76552
+   },
+   "null_run_max": 13,
+   "null_run_p99": 12.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.18407960199004975,
+   "p_win_fwd": 1.0,
+   "p_run_rev": 0.6965174129353234,
+   "p_win_rev": 0.5572139303482587,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 3520,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "mantle And they placed"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 1817,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "man But there exist also"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 318,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "not difficult"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 15170,
+     "null_max": 10,
+     "p": 1.0,
+     "passage": "about What art thou doing thus said Owain This iron coat said Peredur will"
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 90365,
+     "null_max": 9,
+     "p": 1.0,
+     "passage": "he arose and went out And when he came he beheld the three"
+    },
+    {
+     "best": 16,
+     "of": 34,
+     "at": 85750,
+     "null_max": 16,
+     "p": 0.4752475247524752,
+     "passage": "when he came there he found nothing but the bare straw Every one of the ears of the wheat was cut from off the stalk and all the ears carried entirely away and nothing"
+    },
+    {
+     "best": 10,
+     "of": 14,
+     "at": 95398,
+     "null_max": 10,
+     "p": 0.3465346534653465,
+     "passage": "story relates he was lord after this over Gwynedd And thus ends this portion"
+    }
+   ],
+   "passage": "one but the man who would fight with him Lady said"
+  }
+ },
+ {
+  "source": "extra_emerson_essays.txt",
+  "n_words": 92362,
+  "letter": {
+   "forward": {
+    "run": 10,
+    "run_lp": 2514,
+    "run_src": 66409,
+    "win": 15,
+    "win_lp": 2511,
+    "win_src": 9888
+   },
+   "reversed": {
+    "run": 11,
+    "run_lp": 2573,
+    "run_src": 49912,
+    "win": 14,
+    "win_lp": 2221,
+    "win_src": 10824
+   },
+   "null_run_max": 12,
+   "null_run_p99": 11.0,
+   "null_win_max": 16,
+   "p_run_fwd": 0.6865671641791045,
+   "p_win_fwd": 0.2537313432835821,
+   "p_run_rev": 0.05970149253731343,
+   "p_win_rev": 0.9900497512437811,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 1689,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "Seldom had the reaper"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 307,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "and was made class poet"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 125,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "the practical"
+    },
+    {
+     "best": 10,
+     "of": 14,
+     "at": 36407,
+     "null_max": 10,
+     "p": 0.27722772277227725,
+     "passage": "kneel But with my back toward thee tis the last duty This trunk can"
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 49383,
+     "null_max": 8,
+     "p": 0.9702970297029703,
+     "passage": "wine when all your oil and wine is mine which belief of mine"
+    },
+    {
+     "best": 15,
+     "of": 34,
+     "at": 29459,
+     "null_max": 17,
+     "p": 0.6336633663366337,
+     "passage": "wave The wave moves onward but the water of which it is composed does not The same particle does not rise from the valley to the ridge Its unity is only phenomenal The persons"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 7970,
+     "null_max": 9,
+     "p": 0.9702970297029703,
+     "passage": "trees Authors we have in numbers who have written out their vein and who"
+    }
+   ],
+   "passage": "the good man will be the wise man and the"
+  },
+  "book": {
+   "forward": {
+    "run": 9,
+    "run_lp": 280,
+    "run_src": 21740,
+    "win": 14,
+    "win_lp": 275,
+    "win_src": 21735
+   },
+   "reversed": {
+    "run": 11,
+    "run_lp": 2356,
+    "run_src": 21322,
+    "win": 15,
+    "win_lp": 371,
+    "win_src": 81817
+   },
+   "null_run_max": 13,
+   "null_run_p99": 12.0,
+   "null_win_max": 17,
+   "p_run_fwd": 1.0,
+   "p_win_fwd": 0.9900497512437811,
+   "p_run_rev": 0.06965174129353234,
+   "p_win_rev": 0.29850746268656714,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 5840,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "neither can any artist"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 13370,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "hath its sour every evil"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 245,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "was descended"
+    },
+    {
+     "best": 10,
+     "of": 14,
+     "at": 51371,
+     "null_max": 10,
+     "p": 0.24752475247524752,
+     "passage": "would be if they were not rich That they have some high fenced grove"
+    },
+    {
+     "best": 8,
+     "of": 13,
+     "at": 14036,
+     "null_max": 9,
+     "p": 0.9702970297029703,
+     "passage": "man Each new form repeats not only the main character of the type"
+    },
+    {
+     "best": 15,
+     "of": 34,
+     "at": 12843,
+     "null_max": 16,
+     "p": 0.7920792079207921,
+     "passage": "treat the related topics I think that our popular theology has gained in decorum and not in principle over the superstitions it has displaced But men are better than this theology Their daily life"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 31854,
+     "null_max": 10,
+     "p": 0.594059405940594,
+     "passage": "human heart The laws of friendship are great austere and eternal of one web"
+    }
+   ],
+   "passage": "high board Their virtues are penances I do not"
+  }
+ }
+]

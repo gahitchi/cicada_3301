@@ -1,0 +1,386 @@
+[
+ {
+  "j": 0,
+  "key": "\u16c1\u16cf\u2022\u16c1\u16cb\u2022\u16aa\u2022\u16a2\u16a9\u16c1\u16b3\u16d6",
+  "stream": "hmac_sha256_ctr",
+  "prog": [
+   "b",
+   6,
+   8,
+   3
+  ],
+  "sign": 2,
+  "start": 8944,
+  "kind": "plain",
+  "best": 0.47852808237075806,
+  "bestioc": 1.7509921789169312,
+  "nhits": 2,
+  "top": {
+   "score": 0.47852808237075806,
+   "ioc": 1.7509921789169312,
+   "start": 8944,
+   "sign": 2,
+   "stream": "hmac_sha256_ctr",
+   "prog": [
+    "b",
+    6,
+    8,
+    3
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 1,
+  "key": "belong and be right or we",
+  "stream": "openssl_aes256cbc_nosalt",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   3
+  ],
+  "sign": 0,
+  "start": 4302,
+  "kind": "ana",
+  "best": 0.47904205322265625,
+  "bestioc": 1.753578543663025,
+  "nhits": 1,
+  "top": {
+   "score": 0.47904205322265625,
+   "ioc": 1.753578543663025,
+   "start": 4302,
+   "sign": 0,
+   "stream": "openssl_aes256cbc_nosalt",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    3
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 2,
+  "key": "thatjustsaidyouhauenouoicein",
+  "stream": "sha512_ctr",
+  "prog": [
+   "b",
+   6,
+   8,
+   2
+  ],
+  "sign": 1,
+  "start": 8944,
+  "kind": "sub",
+  "best": -0.5120438933372498,
+  "bestioc": 1.9216945171356201,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.9216945171356201,
+   "start": 8944,
+   "sign": 1,
+   "stream": "sha512_ctr",
+   "prog": [
+    "b",
+    6,
+    8,
+    2
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 3,
+  "key": "471",
+  "stream": "sha1_chain",
+  "prog": [
+   "wle",
+   10,
+   7,
+   3
+  ],
+  "sign": 2,
+  "start": 12648,
+  "kind": "sub+ana",
+  "best": -0.5395379066467285,
+  "bestioc": 1.637190580368042,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.637190580368042,
+   "start": 12648,
+   "sign": 0,
+   "stream": "sha1_chain",
+   "prog": [
+    "wle",
+    10,
+    7,
+    3
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 4,
+  "key": "arethat",
+  "stream": "sha512_ctr",
+  "prog": [
+   "b",
+   10,
+   8,
+   0
+  ],
+  "sign": 1,
+  "start": 262,
+  "kind": "plain",
+  "best": 0.7313141822814941,
+  "bestioc": 1.9288071393966675,
+  "nhits": 1,
+  "top": {
+   "score": 0.7313141822814941,
+   "ioc": 1.9288071393966675,
+   "start": 262,
+   "sign": 1,
+   "stream": "sha512_ctr",
+   "prog": [
+    "b",
+    10,
+    8,
+    0
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 5,
+  "key": "NOT HAUE ENOUGH OR THERE IS NOT ENOUGH",
+  "stream": "sha256_chain",
+  "prog": [
+   "b",
+   10,
+   8,
+   0
+  ],
+  "sign": 2,
+  "start": 11233,
+  "kind": "ana",
+  "best": 0.4182679355144501,
+  "bestioc": 1.6307246685028076,
+  "nhits": 2,
+  "top": {
+   "score": 0.4182679355144501,
+   "ioc": 1.6307246685028076,
+   "start": 11233,
+   "sign": 2,
+   "stream": "sha256_chain",
+   "prog": [
+    "b",
+    10,
+    8,
+    0
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 6,
+  "key": "Thngs are not worth preserung",
+  "stream": "sha512_ctr",
+  "prog": [
+   "wle",
+   10,
+   7,
+   0
+  ],
+  "sign": 2,
+  "start": 4833,
+  "kind": "sub",
+  "best": -0.5700667500495911,
+  "bestioc": 1.7768561840057373,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.7768561840057373,
+   "start": 4833,
+   "sign": 0,
+   "stream": "sha512_ctr",
+   "prog": [
+    "wle",
+    10,
+    7,
+    0
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 7,
+  "key": "\u16d2\u16a3\u2022\u16da\u16a2\u16b3\u16b3\u2022\u16aa\u16be\u16de\u2022\u16b9\u16d6\u2022\u16b9\u16c1\u16da\u16da\u2022\u16be\u16a9\u16cf\u2022\u16d2\u16d6",
+  "stream": "sha1_chain",
+  "prog": [
+   "b",
+   10,
+   8,
+   2
+  ],
+  "sign": 2,
+  "start": 10690,
+  "kind": "sub+ana",
+  "best": -0.5266602039337158,
+  "bestioc": 1.9035897254943848,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.9035897254943848,
+   "start": 10690,
+   "sign": 0,
+   "stream": "sha1_chain",
+   "prog": [
+    "b",
+    10,
+    8,
+    2
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 8,
+  "key": "Asced by a student to explain",
+  "stream": "rc4_drop768",
+  "prog": [
+   "b",
+   21,
+   8,
+   2
+  ],
+  "sign": 2,
+  "start": 12597,
+  "kind": "plain",
+  "best": 0.5248938798904419,
+  "bestioc": 1.8350502252578735,
+  "nhits": 2,
+  "top": {
+   "score": 0.5248938798904419,
+   "ioc": 1.8350502252578735,
+   "start": 12597,
+   "sign": 2,
+   "stream": "rc4_drop768",
+   "prog": [
+    "b",
+    21,
+    8,
+    2
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 9,
+  "key": "ARE",
+  "stream": "aes256_ctr_sha256key",
+  "prog": [
+   "b",
+   22,
+   8,
+   0
+  ],
+  "sign": 0,
+  "start": 12469,
+  "kind": "ana",
+  "best": 0.429480642080307,
+  "bestioc": 1.8816053867340088,
+  "nhits": 1,
+  "top": {
+   "score": 0.429480642080307,
+   "ioc": 1.8816053867340088,
+   "start": 12469,
+   "sign": 0,
+   "stream": "aes256_ctr_sha256key",
+   "prog": [
+    "b",
+    22,
+    8,
+    0
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 10,
+  "key": "THNGS SHOULD BE ENCRYPTED",
+  "stream": "sha1_chain",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   3
+  ],
+  "sign": 1,
+  "start": 1207,
+  "kind": "sub",
+  "best": -0.48561036586761475,
+  "bestioc": 1.8809587955474854,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.8809587955474854,
+   "start": 1207,
+   "sign": 1,
+   "stream": "sha1_chain",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    3
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ },
+ {
+  "j": 11,
+  "key": "\u16d2\u16d6\u16da\u16a9\u16dd\u2022\u16aa\u16be\u16de\u2022\u16d2\u16d6\u2022\u16b1\u16c1\u16b7\u16bb\u16cf\u2022\u16a9\u16b1",
+  "stream": "hmac_sha256_ctr",
+  "prog": [
+   "b",
+   10,
+   8,
+   3
+  ],
+  "sign": 1,
+  "start": 10144,
+  "kind": "sub+ana",
+  "best": -0.5593065619468689,
+  "bestioc": 1.6656410694122314,
+  "nhits": 1,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.6656410694122314,
+   "start": 10144,
+   "sign": 1,
+   "stream": "hmac_sha256_ctr",
+   "prog": [
+    "b",
+    10,
+    8,
+    3
+   ]
+  },
+  "pass_": true,
+  "pass": true
+ }
+]

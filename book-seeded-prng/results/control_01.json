@@ -1,0 +1,32 @@
+{
+ "truth": {
+  "fam": "py2",
+  "seed": "str:\u16a2\u16a9\u16c1\u16b3\u16d6\u2022\u16a6\u16aa\u16cf\u2022\u16c4\u16a2\u16cb\u16cf\u2022\u16cb\u16aa\u16c1\u16de\u2022\u16a3\u16a9\u16a2",
+  "prog": [
+   1,
+   0,
+   2
+  ],
+  "mode": 2,
+  "start": 5506
+ },
+ "top": [
+  {
+   "score": 0.585595428943634,
+   "uni": 0.49666085839271545,
+   "orc": 26.680376052856445,
+   "norc": 60,
+   "start": 5506,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    2
+   ],
+   "fam": "py2",
+   "seed": "str:\u16a2\u16a9\u16c1\u16b3\u16d6\u2022\u16a6\u16aa\u16cf\u2022\u16c4\u16a2\u16cb\u16cf\u2022\u16cb\u16aa\u16c1\u16de\u2022\u16a3\u16a9\u16a2"
+  }
+ ],
+ "best": 0.585595428943634,
+ "passed": true
+}

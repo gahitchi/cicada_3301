@@ -1,0 +1,137 @@
+jobs 1503
+jobs 1503
+jobs 1503
+done 20/1503 best -0.305 0s
+done 40/1503 best -0.305 1s
+done 60/1503 best -0.305 1s
+done 80/1503 best -0.305 2s
+done 100/1503 best -0.305 2s
+done 120/1503 best -0.305 3s
+done 140/1503 best -0.305 3s
+done 160/1503 best -0.304 4s
+done 180/1503 best -0.304 4s
+done 200/1503 best -0.304 5s
+done 220/1503 best -0.282 6s
+done 240/1503 best -0.282 6s
+done 260/1503 best -0.282 7s
+done 280/1503 best -0.282 7s
+done 300/1503 best -0.282 8s
+done 320/1503 best -0.282 8s
+done 340/1503 best -0.281 9s
+done 360/1503 best -0.281 9s
+done 380/1503 best -0.281 10s
+done 400/1503 best -0.281 11s
+done 420/1503 best -0.281 12s
+done 440/1503 best -0.281 12s
+done 460/1503 best -0.281 13s
+done 480/1503 best -0.281 13s
+done 500/1503 best -0.281 14s
+done 520/1503 best -0.281 14s
+done 540/1503 best -0.281 15s
+done 560/1503 best -0.281 16s
+done 580/1503 best -0.280 17s
+done 600/1503 best -0.280 17s
+done 620/1503 best -0.280 18s
+done 640/1503 best -0.280 18s
+done 660/1503 best -0.280 19s
+done 680/1503 best -0.246 405s
+done 700/1503 best -0.246 1035s
+done 720/1503 best -0.246 1682s
+done 740/1503 best -0.246 2346s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/book-seeded-prng/scripts/t121.py", line 36, in job
+    os.replace(fn + '.tmp', fn); return fam, tag, best
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../results/t121/ruby_unix2012-2016_1481613824.json.tmp' -> '../results/t121/ruby_unix2012-2016_1481613824.json'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/book-seeded-prng/scripts/t121.py", line 74, in <module>
+    for fam, tag, b in p.imap_unordered(job, jobs):
+  File "/usr/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+FileNotFoundError: [Errno 2] No such file or directory: '../results/t121/ruby_unix2012-2016_1481613824.json.tmp' -> '../results/t121/ruby_unix2012-2016_1481613824.json'
+jobs 1503
+done 20/1503 best -0.305 0s
+done 40/1503 best -0.305 1s
+done 60/1503 best -0.305 2s
+done 80/1503 best -0.305 3s
+done 100/1503 best -0.305 4s
+done 120/1503 best -0.305 4s
+done 140/1503 best -0.305 5s
+done 160/1503 best -0.304 6s
+done 180/1503 best -0.304 6s
+done 200/1503 best -0.304 8s
+done 220/1503 best -0.282 8s
+done 240/1503 best -0.282 9s
+done 260/1503 best -0.282 9s
+done 280/1503 best -0.282 10s
+done 300/1503 best -0.282 11s
+done 320/1503 best -0.282 11s
+done 340/1503 best -0.281 12s
+done 360/1503 best -0.281 13s
+done 380/1503 best -0.281 14s
+done 400/1503 best -0.281 15s
+done 420/1503 best -0.281 16s
+done 440/1503 best -0.281 17s
+done 460/1503 best -0.281 18s
+done 480/1503 best -0.281 19s
+done 500/1503 best -0.281 20s
+done 520/1503 best -0.281 20s
+done 540/1503 best -0.281 21s
+done 560/1503 best -0.281 22s
+done 580/1503 best -0.280 22s
+done 600/1503 best -0.280 23s
+done 620/1503 best -0.280 24s
+done 640/1503 best -0.280 24s
+done 660/1503 best -0.280 26s
+done 680/1503 best -0.246 26s
+done 700/1503 best -0.246 27s
+done 720/1503 best -0.246 28s
+done 740/1503 best -0.246 28s
+done 760/1503 best -0.246 502s
+done 780/1503 best -0.246 1091s
+done 800/1503 best -0.246 1682s
+done 820/1503 best -0.246 2275s
+done 840/1503 best -0.246 2864s
+done 860/1503 best -0.246 3449s
+done 880/1503 best -0.246 4024s
+done 900/1503 best -0.246 4589s
+done 920/1503 best -0.246 5083s
+done 940/1503 best -0.246 5576s
+done 960/1503 best -0.246 6079s
+done 980/1503 best -0.246 6582s
+done 1000/1503 best -0.246 7082s
+done 1020/1503 best -0.246 7576s
+done 1040/1503 best -0.246 8066s
+done 1060/1503 best -0.246 8336s
+done 1080/1503 best -0.246 8500s
+done 1100/1503 best -0.246 8664s
+done 1120/1503 best -0.246 8824s
+done 1140/1503 best -0.246 8990s
+done 1160/1503 best -0.246 9156s
+done 1180/1503 best -0.246 9326s
+done 1200/1503 best -0.246 9498s
+done 1220/1503 best -0.246 9822s
+done 1240/1503 best -0.246 10140s
+done 1260/1503 best -0.246 10457s
+done 1280/1503 best -0.246 10772s
+done 1300/1503 best -0.246 11094s
+done 1320/1503 best -0.246 11410s
+done 1340/1503 best -0.246 11733s
+done 1360/1503 best -0.246 12037s
+done 1380/1503 best -0.246 12325s
+done 1400/1503 best -0.246 12616s
+done 1420/1503 best -0.246 12911s
+done 1440/1503 best -0.246 13218s
+done 1460/1503 best -0.246 13521s
+done 1480/1503 best -0.246 13830s
+done 1500/1503 best -0.246 14135s
+FINISHED best -0.246

@@ -1,0 +1,11 @@
+{
+ "null": "uniform random ciphertext, 1000",
+ "max_z": 0.28389269921837784,
+ "P_family": 0.6743256743256744,
+ "z": {
+  "vig": 0.06,
+  "beau": -0.78,
+  "vig_fskip": -0.19,
+  "beau_fskip": 0.28
+ }
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "j": 0,
+  "cfg": [
+   "inner",
+   "INSTAREMERGENCE",
+   -1,
+   "restart"
+  ],
+  "key": "GEMATRIAPRIMUS",
+  "stream": "sha512_chain",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   2
+  ],
+  "mode": 0,
+  "start": 10023,
+  "kind": "plain",
+  "best": 0.5207723379135132,
+  "bestioc": 1.8221181631088257,
+  "top": {
+   "score": 0.5207723379135132,
+   "ioc": 1.8221181631088257,
+   "start": 10023,
+   "sign": 0,
+   "stream": "sha512_chain",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    2
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 1,
+  "cfg": [
+   "inner",
+   "ALLTHINGSSHOULDBEENCRYPTED",
+   1,
+   "global"
+  ],
+  "key": "KNOW THIS",
+  "stream": "hmac_sha256_ctr",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   2
+  ],
+  "mode": 2,
+  "start": 6967,
+  "kind": "sub",
+  "best": -0.523915708065033,
+  "bestioc": 1.610680103302002,
+  "top": {
+   "score": -9.0,
+   "ioc": 1.610680103302002,
+   "start": 6967,
+   "sign": 0,
+   "stream": "hmac_sha256_ctr",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    2
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 2,
+  "cfg": [
+   "outer",
+   "LIBERPRIMUS",
+   "enc",
+   null
+  ],
+  "key": "Instar emergence",
+  "stream": "aes256_ctr_sha256key",
+  "prog": [
+   "b",
+   21,
+   8,
+   0
+  ],
+  "mode": 2,
+  "start": 6429,
+  "kind": "ana",
+  "best": 0.44377389550209045,
+  "bestioc": 1.9197547435760498,
+  "top": {
+   "score": 0.44377389550209045,
+   "ioc": 1.9197547435760498,
+   "start": 6429,
+   "sign": 2,
+   "stream": "aes256_ctr_sha256key",
+   "prog": [
+    "b",
+    21,
+    8,
+    0
+   ]
+  },
+  "ok": true
+ },
+ {
+  "j": 3,
+  "cfg": [
+   "outer",
+   "FINDTHEDIVINITYWITHINANDEMERGE",
+   "dec",
+   null
+  ],
+  "key": "selfreliance",
+  "stream": "sha256_chain",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   3
+  ],
+  "mode": 0,
+  "start": 2266,
+  "kind": "plain",
+  "best": 0.4099479019641876,
+  "bestioc": 1.757458209991455,
+  "top": {
+   "score": 0.4099479019641876,
+   "ioc": 1.757458209991455,
+   "start": 2266,
+   "sign": 0,
+   "stream": "sha256_chain",
+   "prog": [
+    "wbe",
+    10,
+    7,
+    3
+   ]
+  },
+  "ok": true
+ }
+]

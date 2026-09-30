@@ -1,0 +1,11 @@
+CONTROL 0 py3 str:The man thought for a prog (1, 0, 1) mode 1 start 5989 -> top ('py3', 'str:The man thought for a', [1, 0, 1], 1, 5989) score 0.507  PASS
+CONTROL 1 py2 str:ᚢᚩᛁᚳᛖ•ᚦᚪᛏ•ᛄᚢᛋᛏ•ᛋᚪᛁᛞ•ᚣᚩᚢ prog (1, 0, 2) mode 2 start 5506 -> top ('py2', 'str:ᛖᛉᚳᛖᛈᛏ•ᚹᚻᚪᛏ•ᚣᚩᚢ•ᚳᚾᚩᚹ•ᛏᚩ', [1, 0, 2], 2, 5506) score 0.587  FAIL
+CONTROL 2 php7 2094 prog (3, 1, 0) mode 0 start 10144 -> top ('php7', '2094', [3, 1, 0], 0, 10144) score 0.548  PASS
+CONTROL 3 php5 1306 prog (5, 1, 3) mode 1 start 3603 -> top ('php5', '1306', [5, 1, 3], 1, 3603) score 0.640  PASS
+CONTROL 4 ruby 2701 prog (1, 0, 0) mode 1 start 8051 -> top ('ruby', '2701', [1, 0, 0], 1, 8051) score 0.684  PASS
+CONTROL 5 rubyg 1758 prog (6, 0, 3) mode 0 start 2397 -> top ('rubyg', '1758', [6, 0, 3], 0, 2397) score 0.600  PASS
+CONTROL 6 java 1380 prog (7, 2, 2) mode 0 start 9871 -> top ('java', '1380', [7, 2, 2], 0, 9871) score 0.543  PASS
+CONTROL 7 perl 1026 prog (9, 3, 1) mode 2 start 10416 -> top ('perl', '1026', [9, 3, 1], 2, 10416) score 0.576  PASS
+CONTROL 8 glibc 98 prog (11, 4, 1) mode 0 start 9640 -> top ('glibc', '98', [11, 4, 1], 0, 9640) score 0.480  PASS
+CONTROL 9 msvc 2578 prog (13, 5, 3) mode 0 start 9871 -> top ('msvc', '2578', [13, 5, 3], 0, 9871) score 0.635  PASS
+CONTROL 1 py2 str:ᚢᚩᛁᚳᛖ•ᚦᚪᛏ•ᛄᚢᛋᛏ•ᛋᚪᛁᛞ•ᚣᚩᚢ prog (1, 0, 2) mode 2 start 5506 -> top ('py2', 'str:ᚢᚩᛁᚳᛖ•ᚦᚪᛏ•ᛄᚢᛋᛏ•ᛋᚪᛁᛞ•ᚣᚩᚢ', [1, 0, 2], 2, 5506) score 0.586  PASS

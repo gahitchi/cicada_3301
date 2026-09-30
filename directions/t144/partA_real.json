@@ -1,0 +1,948 @@
+{
+ "expected_false": 0.0007390979551071577,
+ "results": [
+  {
+   "stream": "nltk_brown|letter",
+   "n": 4750569,
+   "hits": []
+  },
+  {
+   "stream": "nltk_brown|letter|rev",
+   "n": 4750569,
+   "hits": []
+  },
+  {
+   "stream": "nltk_brown|book",
+   "n": 4511418,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bible-kjv|letter",
+   "n": 3224239,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bible-kjv|letter|rev",
+   "n": 3224239,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bible-kjv|book",
+   "n": 3007210,
+   "hits": []
+  },
+  {
+   "stream": "nltk_brown|book|rev",
+   "n": 4511418,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bible-kjv|book|rev",
+   "n": 3007210,
+   "hits": []
+  },
+  {
+   "stream": "primes",
+   "n": 3001134,
+   "hits": []
+  },
+  {
+   "stream": "prime_gaps",
+   "n": 3001133,
+   "hits": []
+  },
+  {
+   "stream": "primes_minus_1",
+   "n": 3001134,
+   "hits": []
+  },
+  {
+   "stream": "divisors_n",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "squares",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "cubes",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "totient_n",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "sigma_n",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "fp_2701|letter",
+   "n": 967709,
+   "hits": []
+  },
+  {
+   "stream": "fp_2701|letter|rev",
+   "n": 967709,
+   "hits": []
+  },
+  {
+   "stream": "triangular",
+   "n": 2999999,
+   "hits": []
+  },
+  {
+   "stream": "nltk_melville-moby_dick|letter",
+   "n": 951971,
+   "hits": []
+  },
+  {
+   "stream": "nltk_melville-moby_dick|letter|rev",
+   "n": 951971,
+   "hits": []
+  },
+  {
+   "stream": "fp_2701|book",
+   "n": 915463,
+   "hits": []
+  },
+  {
+   "stream": "fp_2701|book|rev",
+   "n": 915463,
+   "hits": []
+  },
+  {
+   "stream": "nltk_melville-moby_dick|book",
+   "n": 900399,
+   "hits": []
+  },
+  {
+   "stream": "nltk_melville-moby_dick|book|rev",
+   "n": 900399,
+   "hits": []
+  },
+  {
+   "stream": "nltk_edgeworth-parents|letter",
+   "n": 693532,
+   "hits": []
+  },
+  {
+   "stream": "nltk_edgeworth-parents|letter|rev",
+   "n": 693532,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-emma|letter",
+   "n": 684327,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-emma|letter|rev",
+   "n": 684327,
+   "hits": []
+  },
+  {
+   "stream": "nltk_edgeworth-parents|book",
+   "n": 661952,
+   "hits": []
+  },
+  {
+   "stream": "nltk_edgeworth-parents|book|rev",
+   "n": 661952,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-emma|book",
+   "n": 654939,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-emma|book|rev",
+   "n": 654939,
+   "hits": []
+  },
+  {
+   "stream": "fp_pp|letter",
+   "n": 551718,
+   "hits": []
+  },
+  {
+   "stream": "fp_pp|letter|rev",
+   "n": 551718,
+   "hits": []
+  },
+  {
+   "stream": "nltk_whitman-leaves|letter",
+   "n": 542291,
+   "hits": []
+  },
+  {
+   "stream": "nltk_whitman-leaves|letter|rev",
+   "n": 542291,
+   "hits": []
+  },
+  {
+   "stream": "fp_pp|book",
+   "n": 526408,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-sense|letter",
+   "n": 525129,
+   "hits": []
+  },
+  {
+   "stream": "fp_pp|book|rev",
+   "n": 526408,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-sense|letter|rev",
+   "n": 525129,
+   "hits": []
+  },
+  {
+   "stream": "nltk_whitman-leaves|book",
+   "n": 508863,
+   "hits": []
+  },
+  {
+   "stream": "nltk_whitman-leaves|book|rev",
+   "n": 508863,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-sense|book",
+   "n": 501740,
+   "hits": []
+  },
+  {
+   "stream": "fp_1661|letter|rev",
+   "n": 447185,
+   "hits": []
+  },
+  {
+   "stream": "fp_1661|letter",
+   "n": 447185,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-sense|book|rev",
+   "n": 501740,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_mabinogion_guest_pg5160|letter",
+   "n": 439056,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_mabinogion_guest_pg5160|letter|rev",
+   "n": 439056,
+   "hits": []
+  },
+  {
+   "stream": "fp_1661|book",
+   "n": 426302,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_emerson_essays|letter",
+   "n": 415176,
+   "hits": []
+  },
+  {
+   "stream": "fp_1661|book|rev",
+   "n": 426302,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_emerson_essays|letter|rev",
+   "n": 415176,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_mabinogion_guest_pg5160|book",
+   "n": 412743,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_mabinogion_guest_pg5160|book|rev",
+   "n": 412743,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_emerson_essays|book",
+   "n": 394218,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-persuasion|letter",
+   "n": 364897,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_emerson_essays|book|rev",
+   "n": 394218,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-persuasion|letter|rev",
+   "n": 364897,
+   "hits": []
+  },
+  {
+   "stream": "nltk_milton-paradise|letter",
+   "n": 359767,
+   "hits": []
+  },
+  {
+   "stream": "nltk_milton-paradise|letter|rev",
+   "n": 359767,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-ball|letter",
+   "n": 354139,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-ball|letter|rev",
+   "n": 354139,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-persuasion|book",
+   "n": 347864,
+   "hits": []
+  },
+  {
+   "stream": "nltk_austen-persuasion|book|rev",
+   "n": 347864,
+   "hits": []
+  },
+  {
+   "stream": "nltk_milton-paradise|book",
+   "n": 339934,
+   "hits": []
+  },
+  {
+   "stream": "nltk_milton-paradise|book|rev",
+   "n": 339934,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-ball|book",
+   "n": 335625,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-ball|book|rev",
+   "n": 335625,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-brown|letter",
+   "n": 311545,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-brown|letter|rev",
+   "n": 311545,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-brown|book|rev",
+   "n": 295679,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-brown|book",
+   "n": 295679,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-thursday|letter",
+   "n": 249109,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-thursday|letter|rev",
+   "n": 249109,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-thursday|book",
+   "n": 236688,
+   "hits": []
+  },
+  {
+   "stream": "nltk_chesterton-thursday|book|rev",
+   "n": 236688,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bryant-stories|letter",
+   "n": 184331,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bryant-stories|letter|rev",
+   "n": 184331,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bryant-stories|book",
+   "n": 174251,
+   "hits": []
+  },
+  {
+   "stream": "src_kybalion_pg14209_user_upload|letter",
+   "n": 159310,
+   "hits": []
+  },
+  {
+   "stream": "nltk_bryant-stories|book|rev",
+   "n": 174251,
+   "hits": []
+  },
+  {
+   "stream": "src_kybalion_pg14209_user_upload|letter|rev",
+   "n": 159310,
+   "hits": []
+  },
+  {
+   "stream": "src_kybalion_pg14209_user_upload|book",
+   "n": 149380,
+   "hits": []
+  },
+  {
+   "stream": "src_kybalion_pg14209_user_upload|book|rev",
+   "n": 149380,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-hamlet|letter",
+   "n": 122304,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-hamlet|letter|rev",
+   "n": 122304,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-hamlet|book",
+   "n": 116204,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-hamlet|book|rev",
+   "n": 116204,
+   "hits": []
+  },
+  {
+   "stream": "nltk_carroll-alice|letter",
+   "n": 107685,
+   "hits": []
+  },
+  {
+   "stream": "nltk_carroll-alice|letter|rev",
+   "n": 107685,
+   "hits": []
+  },
+  {
+   "stream": "nltk_carroll-alice|book",
+   "n": 102028,
+   "hits": []
+  },
+  {
+   "stream": "nltk_carroll-alice|book|rev",
+   "n": 102028,
+   "hits": []
+  },
+  {
+   "stream": "pi_decimal",
+   "n": 100001,
+   "hits": []
+  },
+  {
+   "stream": "src_principia_discordia_javanicus|letter",
+   "n": 92498,
+   "hits": []
+  },
+  {
+   "stream": "src_principia_discordia_javanicus|book",
+   "n": 87885,
+   "hits": []
+  },
+  {
+   "stream": "src_principia_discordia_javanicus|letter|rev",
+   "n": 92498,
+   "hits": []
+  },
+  {
+   "stream": "src_principia_discordia_javanicus|book|rev",
+   "n": 87885,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-caesar|letter",
+   "n": 83936,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-caesar|letter|rev",
+   "n": 83936,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-caesar|book",
+   "n": 79991,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-macbeth|letter",
+   "n": 75317,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-caesar|book|rev",
+   "n": 79991,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-macbeth|letter|rev",
+   "n": 75317,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-macbeth|book",
+   "n": 71513,
+   "hits": []
+  },
+  {
+   "stream": "nltk_shakespeare-macbeth|book|rev",
+   "n": 71513,
+   "hits": []
+  },
+  {
+   "stream": "nltk_burgess-busterbrown|letter",
+   "n": 63820,
+   "hits": []
+  },
+  {
+   "stream": "nltk_burgess-busterbrown|letter|rev",
+   "n": 63820,
+   "hits": []
+  },
+  {
+   "stream": "nltk_burgess-busterbrown|book",
+   "n": 60647,
+   "hits": []
+  },
+  {
+   "stream": "nltk_burgess-busterbrown|book|rev",
+   "n": 60647,
+   "hits": []
+  },
+  {
+   "stream": "base29_pi",
+   "n": 60000,
+   "hits": []
+  },
+  {
+   "stream": "base29_e",
+   "n": 60000,
+   "hits": []
+  },
+  {
+   "stream": "cicada_signed_messages|letter",
+   "n": 39019,
+   "hits": []
+  },
+  {
+   "stream": "base29_phi",
+   "n": 60000,
+   "hits": []
+  },
+  {
+   "stream": "base29_sqrt2",
+   "n": 60000,
+   "hits": []
+  },
+  {
+   "stream": "cicada_signed_messages|letter|rev",
+   "n": 39019,
+   "hits": []
+  },
+  {
+   "stream": "cicada_signed_messages|book",
+   "n": 38214,
+   "hits": []
+  },
+  {
+   "stream": "cicada_signed_messages|book|rev",
+   "n": 38214,
+   "hits": []
+  },
+  {
+   "stream": "nltk_blake-poems|letter",
+   "n": 27793,
+   "hits": []
+  },
+  {
+   "stream": "nltk_blake-poems|letter|rev",
+   "n": 27793,
+   "hits": []
+  },
+  {
+   "stream": "nltk_blake-poems|book",
+   "n": 26115,
+   "hits": []
+  },
+  {
+   "stream": "src_liber_al_vel_legis_sacredtexts|letter",
+   "n": 23617,
+   "hits": []
+  },
+  {
+   "stream": "nltk_blake-poems|book|rev",
+   "n": 26115,
+   "hits": []
+  },
+  {
+   "stream": "src_liber_al_vel_legis_sacredtexts|letter|rev",
+   "n": 23617,
+   "hits": []
+  },
+  {
+   "stream": "src_liber_al_vel_legis_sacredtexts|book|rev",
+   "n": 22122,
+   "hits": []
+  },
+  {
+   "stream": "src_liber_al_vel_legis_sacredtexts|book",
+   "n": 22122,
+   "hits": []
+  },
+  {
+   "stream": "fibonacci",
+   "n": 20002,
+   "hits": []
+  },
+  {
+   "stream": "src_gospel_of_thomas_lambdin|letter",
+   "n": 20527,
+   "hits": []
+  },
+  {
+   "stream": "src_gospel_of_thomas_lambdin|letter|rev",
+   "n": 20527,
+   "hits": []
+  },
+  {
+   "stream": "lucas",
+   "n": 20002,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_blake_marriage_heaven_hell_pg45315|letter",
+   "n": 19826,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_blake_marriage_heaven_hell_pg45315|letter|rev",
+   "n": 19826,
+   "hits": []
+  },
+  {
+   "stream": "src_gospel_of_thomas_lambdin|book",
+   "n": 19499,
+   "hits": []
+  },
+  {
+   "stream": "src_gospel_of_thomas_lambdin|book|rev",
+   "n": 19499,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_blake_marriage_heaven_hell_pg45315|book",
+   "n": 18627,
+   "hits": []
+  },
+  {
+   "stream": "src_extra_blake_marriage_heaven_hell_pg45315|book|rev",
+   "n": 18627,
+   "hits": []
+  },
+  {
+   "stream": "lp_solved_plain",
+   "n": 2977,
+   "hits": []
+  },
+  {
+   "stream": "lp_solved_plain|rev",
+   "n": 2977,
+   "hits": []
+  },
+  {
+   "stream": "src_emerald_tablet_newton_and_latin12c_sacredtexts|letter",
+   "n": 1978,
+   "hits": []
+  },
+  {
+   "stream": "src_emerald_tablet_newton_and_latin12c_sacredtexts|letter|rev",
+   "n": 1978,
+   "hits": []
+  },
+  {
+   "stream": "lp_all_ct",
+   "n": 15933,
+   "hits": [
+    {
+     "s": 1,
+     "w": 0,
+     "p1": 12608,
+     "p2": 15319
+    },
+    {
+     "s": 1,
+     "w": 1,
+     "p1": 12609,
+     "p2": 15320
+    },
+    {
+     "s": 1,
+     "w": 2,
+     "p1": 12610,
+     "p2": 15321
+    },
+    {
+     "s": 1,
+     "w": 3,
+     "p1": 12611,
+     "p2": 15322
+    },
+    {
+     "s": 1,
+     "w": 4,
+     "p1": 12612,
+     "p2": 15323
+    },
+    {
+     "s": 1,
+     "w": 5,
+     "p1": 12613,
+     "p2": 15324
+    },
+    {
+     "s": 1,
+     "w": 6,
+     "p1": 12614,
+     "p2": 15325
+    },
+    {
+     "s": 1,
+     "w": 7,
+     "p1": 12615,
+     "p2": 15326
+    },
+    {
+     "s": 1,
+     "w": 8,
+     "p1": 12616,
+     "p2": 15327
+    },
+    {
+     "s": -1,
+     "w": 0,
+     "p1": 15319,
+     "p2": 12608
+    },
+    {
+     "s": -1,
+     "w": 1,
+     "p1": 15320,
+     "p2": 12609
+    },
+    {
+     "s": -1,
+     "w": 2,
+     "p1": 15321,
+     "p2": 12610
+    },
+    {
+     "s": -1,
+     "w": 3,
+     "p1": 15322,
+     "p2": 12611
+    },
+    {
+     "s": -1,
+     "w": 4,
+     "p1": 15323,
+     "p2": 12612
+    },
+    {
+     "s": -1,
+     "w": 5,
+     "p1": 15324,
+     "p2": 12613
+    },
+    {
+     "s": -1,
+     "w": 6,
+     "p1": 15325,
+     "p2": 12614
+    },
+    {
+     "s": -1,
+     "w": 7,
+     "p1": 15326,
+     "p2": 12615
+    },
+    {
+     "s": -1,
+     "w": 8,
+     "p1": 15327,
+     "p2": 12616
+    }
+   ]
+  },
+  {
+   "stream": "src_emerald_tablet_newton_and_latin12c_sacredtexts|book",
+   "n": 1840,
+   "hits": []
+  },
+  {
+   "stream": "src_emerald_tablet_newton_and_latin12c_sacredtexts|book|rev",
+   "n": 1840,
+   "hits": []
+  },
+  {
+   "stream": "lp2_unsolved_ct",
+   "n": 12956,
+   "hits": [
+    {
+     "s": 1,
+     "w": 0,
+     "p1": 9811,
+     "p2": 12522
+    },
+    {
+     "s": 1,
+     "w": 1,
+     "p1": 9812,
+     "p2": 12523
+    },
+    {
+     "s": 1,
+     "w": 2,
+     "p1": 9813,
+     "p2": 12524
+    },
+    {
+     "s": 1,
+     "w": 3,
+     "p1": 9814,
+     "p2": 12525
+    },
+    {
+     "s": 1,
+     "w": 4,
+     "p1": 9815,
+     "p2": 12526
+    },
+    {
+     "s": 1,
+     "w": 5,
+     "p1": 9816,
+     "p2": 12527
+    },
+    {
+     "s": 1,
+     "w": 6,
+     "p1": 9817,
+     "p2": 12528
+    },
+    {
+     "s": 1,
+     "w": 7,
+     "p1": 9818,
+     "p2": 12529
+    },
+    {
+     "s": 1,
+     "w": 8,
+     "p1": 9819,
+     "p2": 12530
+    },
+    {
+     "s": -1,
+     "w": 0,
+     "p1": 12522,
+     "p2": 9811
+    },
+    {
+     "s": -1,
+     "w": 1,
+     "p1": 12523,
+     "p2": 9812
+    },
+    {
+     "s": -1,
+     "w": 2,
+     "p1": 12524,
+     "p2": 9813
+    },
+    {
+     "s": -1,
+     "w": 3,
+     "p1": 12525,
+     "p2": 9814
+    },
+    {
+     "s": -1,
+     "w": 4,
+     "p1": 12526,
+     "p2": 9815
+    },
+    {
+     "s": -1,
+     "w": 5,
+     "p1": 12527,
+     "p2": 9816
+    },
+    {
+     "s": -1,
+     "w": 6,
+     "p1": 12528,
+     "p2": 9817
+    },
+    {
+     "s": -1,
+     "w": 7,
+     "p1": 12529,
+     "p2": 9818
+    },
+    {
+     "s": -1,
+     "w": 8,
+     "p1": 12530,
+     "p2": 9819
+    }
+   ]
+  },
+  {
+   "stream": "oeis_concat",
+   "n": 14033736,
+   "hits": []
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+[
+ {
+  "source": "liber_al_vel_legis_sacredtexts.txt",
+  "n_words": 6003,
+  "letter": {
+   "forward": {
+    "run": 8,
+    "run_lp": 280,
+    "run_src": 5112,
+    "win": 13,
+    "win_lp": 842,
+    "win_src": 292
+   },
+   "reversed": {
+    "run": 8,
+    "run_lp": 1268,
+    "run_src": 4794,
+    "win": 13,
+    "win_lp": 1570,
+    "win_src": 1075
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.9701492537313433,
+   "p_win_fwd": 0.9850746268656716,
+   "p_run_rev": 0.9701492537313433,
+   "p_win_rev": 0.9850746268656716,
+   "quotes": [
+    {
+     "best": 3,
+     "of": 4,
+     "at": 187,
+     "null_max": 4,
+     "p": 1.0,
+     "passage": "winged globe the starry"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 1474,
+     "null_max": 5,
+     "p": 0.6732673267326733,
+     "passage": "the law love under will"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 25,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "The unveiling"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 1855,
+     "null_max": 10,
+     "p": 0.46534653465346537,
+     "passage": "of all in her love chant Sing the rapturous love song unto me Burn"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 1457,
+     "null_max": 8,
+     "p": 0.9702970297029703,
+     "passage": "clear light and some though not all in the dark Invoke me under"
+    },
+    {
+     "best": 13,
+     "of": 34,
+     "at": 2595,
+     "null_max": 17,
+     "p": 0.8712871287128713,
+     "passage": "rule at victorious armies at all the joy and there shall be in them a joy a million times greater than this Beware lest any force another King against King Love one another with"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 1047,
+     "null_max": 9,
+     "p": 0.7623762376237624,
+     "passage": "and none by the Book Abrogate are all rituals all ordeals all words and"
+    }
+   ],
+   "passage": "thou shalt know destroy the traitors I am"
+  },
+  "book": {
+   "forward": {
+    "run": 8,
+    "run_lp": 96,
+    "run_src": 5340,
+    "win": 14,
+    "win_lp": 1058,
+    "win_src": 863
+   },
+   "reversed": {
+    "run": 10,
+    "run_lp": 1059,
+    "run_src": 3721,
+    "win": 15,
+    "win_lp": 1574,
+    "win_src": 1079
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.9950248756218906,
+   "p_win_fwd": 0.42786069651741293,
+   "p_run_rev": 0.0845771144278607,
+   "p_win_rev": 0.03482587064676617,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 2614,
+     "null_max": 4,
+     "p": 0.8910891089108911,
+     "passage": "greater than this Beware"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 1827,
+     "null_max": 5,
+     "p": 0.6039603960396039,
+     "passage": "and her eyes shall burn"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 467,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "all penetrant"
+    },
+    {
+     "best": 7,
+     "of": 14,
+     "at": 124,
+     "null_max": 10,
+     "p": 1.0,
+     "passage": "that men adore both their Gods their men are fools Come forth o children"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 4468,
+     "null_max": 8,
+     "p": 0.9207920792079208,
+     "passage": "me This hath also another use let it be laid before me and"
+    },
+    {
+     "best": 15,
+     "of": 34,
+     "at": 5145,
+     "null_max": 16,
+     "p": 0.0891089108910891,
+     "passage": "seek to entrap thee to overthrow thee them attack without pity or quarter destroy them utterly Swift as a trodden serpent turn and strike Be thou yet deadlier than he Drag down their souls"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 4258,
+     "null_max": 9,
+     "p": 0.6237623762376238,
+     "passage": "Mercy let be off damn them who pity Kill and torture spare not be"
+    }
+   ],
+   "passage": "she see strike at the worship of Nu"
+  }
+ },
+ {
+  "source": "emerald_tablet_newton_and_latin12c_sacredtexts.txt",
+  "n_words": 469,
+  "letter": {
+   "forward": {
+    "run": 8,
+    "run_lp": 2551,
+    "run_src": 34,
+    "win": 11,
+    "win_lp": 9,
+    "win_src": 298
+   },
+   "reversed": {
+    "run": 7,
+    "run_lp": 887,
+    "run_src": 42,
+    "win": 12,
+    "win_lp": 2199,
+    "win_src": 292
+   },
+   "null_run_max": 10,
+   "null_run_p99": 9.0,
+   "null_win_max": 14,
+   "p_run_fwd": 0.24378109452736318,
+   "p_win_fwd": 1.0,
+   "p_run_rev": 0.7910447761194029,
+   "p_win_rev": 0.8805970149253731,
+   "quotes": [
+    {
+     "best": 3,
+     "of": 4,
+     "at": 293,
+     "null_max": 4,
+     "p": 0.9801980198019802,
+     "passage": "the Sun its mother"
+    },
+    {
+     "best": 4,
+     "of": 5,
+     "at": 461,
+     "null_max": 5,
+     "p": 0.8217821782178217,
+     "passage": "the Sun from the book"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 161,
+     "null_max": 2,
+     "p": 0.9306930693069307,
+     "passage": "all obscurity"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 33,
+     "null_max": 9,
+     "p": 0.33663366336633666,
+     "passage": "ye miracles of one only thing And as all things have been arose from"
+    },
+    {
+     "best": 6,
+     "of": 13,
+     "at": 84,
+     "null_max": 8,
+     "p": 0.801980198019802,
+     "passage": "its nourse The father of all perfection in ye whole world is here"
+    },
+    {
+     "best": 11,
+     "of": 34,
+     "at": 257,
+     "null_max": 17,
+     "p": 0.8514851485148515,
+     "passage": "below is like that which is above To make the miracle of the one thing And as all things were made from contemplation of one so all things were born from one adaptation Its"
+    },
+    {
+     "best": 6,
+     "of": 14,
+     "at": 155,
+     "null_max": 9,
+     "p": 0.9801980198019802,
+     "passage": "glory of ye whole world thereby all obscurity shall fly from you Its force"
+    }
+   ],
+   "passage": "miracles of one only thing And as all"
+  },
+  "book": {
+   "forward": {
+    "run": 7,
+    "run_lp": 2219,
+    "run_src": 164,
+    "win": 12,
+    "win_lp": 664,
+    "win_src": 291
+   },
+   "reversed": {
+    "run": 7,
+    "run_lp": 225,
+    "run_src": 269,
+    "win": 13,
+    "win_lp": 2777,
+    "win_src": 364
+   },
+   "null_run_max": 10,
+   "null_run_p99": 9.009999999999991,
+   "null_win_max": 14,
+   "p_run_fwd": 0.8109452736318408,
+   "p_win_fwd": 0.9203980099502488,
+   "p_run_rev": 0.8109452736318408,
+   "p_win_rev": 0.2935323383084577,
+   "quotes": [
+    {
+     "best": 3,
+     "of": 4,
+     "at": 82,
+     "null_max": 4,
+     "p": 0.9900990099009901,
+     "passage": "the earth its nourse"
+    },
+    {
+     "best": 3,
+     "of": 5,
+     "at": 3,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "c Tis true without lying"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 89,
+     "null_max": 2,
+     "p": 0.8613861386138614,
+     "passage": "all perfection"
+    },
+    {
+     "best": 9,
+     "of": 14,
+     "at": 33,
+     "null_max": 9,
+     "p": 0.039603960396039604,
+     "passage": "ye miracles of one only thing And as all things have been arose from"
+    },
+    {
+     "best": 5,
+     "of": 13,
+     "at": 2,
+     "null_max": 8,
+     "p": 1.0,
+     "passage": "Translation c Tis true without lying certain most true That wch is below"
+    },
+    {
+     "best": 13,
+     "of": 34,
+     "at": 257,
+     "null_max": 14,
+     "p": 0.1485148514851485,
+     "passage": "below is like that which is above To make the miracle of the one thing And as all things were made from contemplation of one so all things were born from one adaptation Its"
+    },
+    {
+     "best": 6,
+     "of": 14,
+     "at": 155,
+     "null_max": 8,
+     "p": 0.9801980198019802,
+     "passage": "glory of ye whole world thereby all obscurity shall fly from you Its force"
+    }
+   ],
+   "passage": "fly from you Its force is above"
+  }
+ },
+ {
+  "source": "extra_blake_marriage_heaven_hell_pg45315.txt",
+  "n_words": 4608,
+  "letter": {
+   "forward": {
+    "run": 7,
+    "run_lp": 23,
+    "run_src": 1003,
+    "win": 13,
+    "win_lp": 1249,
+    "win_src": 1966
+   },
+   "reversed": {
+    "run": 8,
+    "run_lp": 1098,
+    "run_src": 4551,
+    "win": 14,
+    "win_lp": 1308,
+    "win_src": 999
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 15,
+   "p_run_fwd": 1.0,
+   "p_win_fwd": 0.8955223880597015,
+   "p_run_rev": 0.9253731343283582,
+   "p_win_rev": 0.1890547263681592,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 2939,
+     "null_max": 4,
+     "p": 0.8316831683168316,
+     "passage": "Devils and are called"
+    },
+    {
+     "best": 4,
+     "of": 5,
+     "at": 592,
+     "null_max": 5,
+     "p": 1.0,
+     "passage": "and the Holy Ghost vacuum"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 224,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "and repulsion"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 791,
+     "null_max": 10,
+     "p": 0.9504950495049505,
+     "passage": "Drive your cart and your plough over the bones of the dead The road"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 740,
+     "null_max": 8,
+     "p": 0.8217821782178217,
+     "passage": "following sentence now perceived by the minds of men and read by them"
+    },
+    {
+     "best": 13,
+     "of": 34,
+     "at": 528,
+     "null_max": 17,
+     "p": 0.7920792079207921,
+     "passage": "This is shown in the Gospel where he prays to the Father to send the Comforter or desire that Reason may have ideas to build on the Jehovah of the Bible being no other"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 1368,
+     "null_max": 9,
+     "p": 0.7128712871287128,
+     "passage": "Genius Lift up thy head As the caterpillar chooses the fairest leaves to lay"
+    }
+   ],
+   "passage": "of God The wrath of the lion"
+  },
+  "book": {
+   "forward": {
+    "run": 8,
+    "run_lp": 1621,
+    "run_src": 1207,
+    "win": 13,
+    "win_lp": 2258,
+    "win_src": 3095
+   },
+   "reversed": {
+    "run": 8,
+    "run_lp": 1316,
+    "run_src": 3718,
+    "win": 12,
+    "win_lp": 112,
+    "win_src": 1122
+   },
+   "null_run_max": 11,
+   "null_run_p99": 10.0,
+   "null_win_max": 15,
+   "p_run_fwd": 0.900497512437811,
+   "p_win_fwd": 0.9502487562189055,
+   "p_run_rev": 0.900497512437811,
+   "p_win_rev": 1.0,
+   "quotes": [
+    {
+     "best": 4,
+     "of": 4,
+     "at": 2127,
+     "null_max": 4,
+     "p": 0.8415841584158416,
+     "passage": "cherub with his flaming"
+    },
+    {
+     "best": 5,
+     "of": 5,
+     "at": 4547,
+     "null_max": 5,
+     "p": 0.5643564356435643,
+     "passage": "lion and wolf shall cease"
+    },
+    {
+     "best": 2,
+     "of": 2,
+     "at": 232,
+     "null_max": 2,
+     "p": 1.0,
+     "passage": "are necessary"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 2819,
+     "null_max": 10,
+     "p": 0.8811881188118812,
+     "passage": "man but as we here remain behold thy lot which will soon appear when"
+    },
+    {
+     "best": 7,
+     "of": 13,
+     "at": 120,
+     "null_max": 9,
+     "p": 0.8514851485148515,
+     "passage": "The just man into barren climes Now the sneaking serpent walks In mild"
+    },
+    {
+     "best": 14,
+     "of": 34,
+     "at": 1936,
+     "null_max": 16,
+     "p": 0.38613861386138615,
+     "passage": "came to think that all nations would at last be subject to the Jews This said he like all firm persuasions is come to pass for all nations believe the Jews code and worship"
+    },
+    {
+     "best": 8,
+     "of": 14,
+     "at": 1631,
+     "null_max": 10,
+     "p": 0.44554455445544555,
+     "passage": "tales And at length they pronounced that the Gods had ordered such things Thus"
+    }
+   ],
+   "passage": "lion Think in the morning act in the"
+  }
+ }
+]

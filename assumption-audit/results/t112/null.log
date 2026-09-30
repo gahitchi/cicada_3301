@@ -1,0 +1,17 @@
+null starts 16
+null 0 / 256 stage1 best IoC 1.375 37 s
+null 25 / 256 stage1 best IoC 1.503 299 s
+null 50 / 256 stage1 best IoC 1.508 599 s
+null 75 / 256 stage1 best IoC 1.508 860 s
+null 100 / 256 stage1 best IoC 1.568 1167 s
+null 125 / 256 stage1 best IoC 1.568 1456 s
+null 150 / 256 stage1 best IoC 1.568 1745 s
+null 175 / 256 stage1 best IoC 1.568 2030 s
+null 200 / 256 stage1 best IoC 1.568 2288 s
+null 225 / 256 stage1 best IoC 1.568 2585 s
+null 250 / 256 stage1 best IoC 1.568 2865 s
+null stage1 best IoC 1.568 stage2 best {'ioc': 1.5032264889453084, 'uni': -0.3731060531559746, 'rev': -4.176774878080149, 'fwd': -4.207479526178372}
+best by ioc {'stage1': 1.503, 'start': 0, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 142, 'dir': -1, 'a': 0, 'ws': -1, 'ph': 10, 'mode': 0, 'gap': 1, 'skips': 5, 'n': 138, 'ioc': 1.503, 'uni': -1.143, 'rev': -4.994, 'fwd': -4.944, 'text': '(OE)C(OE)GD(EA)IJ(EO)M(TH)(OE)MGTTJ(AE)(OE)I(NG)(AE)WOSCEURM(OE)G(EO)(AE)(OE)HURXSMXABMM(OE)A(NG)YAC(NG)SBUM(OE)MM(IA)DXMY(IA)PTM(EA)D(EO)PYATMBI(IA)SO(OE)(TH)MXDOEMLTN(IA)(OE)XTCTY'}
+best by uni {'stage1': 1.457, 'start': 3762, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 105, 'dir': -1, 'a': 11, 'ws': 1, 'ph': 4, 'mode': 0, 'gap': 1, 'skips': 3, 'n': 103, 'ioc': 1.457, 'uni': -0.373, 'rev': -5.336, 'fwd': -5.427, 'text': 'IFBPFIOIMNFOSLDTMDHP(EO)LFUI(IA)RSLIIL(OE)(IA)HWIIWOSDAI(IA)YRIJ(IA)OIDMJSIIW(OE)CW(EO)YIGOUG(IA)LD(AE)CFF(OE)GICNXOSLLUYANPC(TH)LABMHW(NG)'}
+best by rev {'stage1': 1.503, 'start': 0, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 142, 'dir': -1, 'a': 15, 'ws': -1, 'ph': 10, 'mode': 2, 'gap': 1, 'skips': 5, 'n': 138, 'ioc': 1.503, 'uni': -1.986, 'rev': -4.177, 'fwd': -4.222, 'text': '(OE)I(OE)N(NG)TCRO(AE)P(OE)(AE)N(EA)(EA)RM(OE)CDMH(EO)FIYXJ(AE)(OE)NOM(OE)WXJUF(AE)UL(IA)(AE)(AE)(OE)LDELIDF(IA)X(AE)(OE)(AE)(AE)B(NG)U(AE)EB(TH)(EA)(AE)T(NG)O(TH)EL(EA)(AE)(IA)CBF(EO)(OE)P(AE)U(NG)(EO)Y(AE)A(EA)GB(OE)U(EA)I(EA)E'}
+best by fwd {'stage1': 1.503, 'start': 0, 'stream': 'p', 'W': 'FIRFUMFERENFE', 'o': 142, 'dir': -1, 'a': 23, 'ws': -1, 'ph': 10, 'mode': 0, 'gap': 1, 'skips': 5, 'n': 138, 'ioc': 1.503, 'uni': -1.708, 'rev': -4.377, 'fwd': -4.207, 'text': '(EA)J(EA)(EO)FCTBE(AE)H(EA)(AE)(EO)(OE)(OE)B(TH)(EA)T(IA)(TH)PN(NG)JAWI(AE)(EA)(EO)E(TH)(EA)XWIL(NG)(AE)LUD(AE)(AE)(EA)U(IA)OUJ(IA)(NG)DW(AE)(EA)(AE)(AE)RFL(AE)ORM(OE)(AE)CFEMOU(OE)(AE)DTR(NG)N(EA)H(AE)LFNA(AE)Y(OE)SR(EA)L(OE)J(OE)O'}

@@ -1,0 +1,123 @@
+{
+ "calibration": {
+  "english": -2.5053533732456916,
+  "random": -6.445777227196401,
+  "pass_threshold": -4.475565300221046
+ },
+ "A": {
+  "S33": {
+   "w7": [
+    "THOE",
+    false
+   ],
+   "w8": [
+    "JMEO",
+    false
+   ],
+   "w15": [
+    "EBPIA",
+    false
+   ],
+   "w56": [
+    "JPMLNGGR",
+    false
+   ]
+  },
+  "S39": {
+   "w7": [
+    "IAONGWIE",
+    false
+   ],
+   "w8": [
+    "M",
+    false
+   ],
+   "w15": [
+    "IUBEB",
+    false
+   ],
+   "w56": [
+    "(no such word)",
+    false
+   ]
+  }
+ },
+ "A_pass": [],
+ "B_z": {
+  "S33": {
+   "7": 0.7,
+   "8": -0.34,
+   "15": 1.1,
+   "56": -3.03
+  },
+  "S39": {
+   "7": -0.02,
+   "8": -0.15,
+   "15": -0.6,
+   "56": 0.36
+  }
+ },
+ "B_pass": [],
+ "CD_scores": {
+  "S33 C runes7,8 c-k": -6.451,
+  "S33 C runes7,8 c+k": -6.586,
+  "S33 C primes17,19 c-k": -6.482,
+  "S33 C primes17,19 c+k": -6.557,
+  "S33 D s=7 c-k skipF=False": -6.515,
+  "S33 D s=7 c-k skipF=True": -6.401,
+  "S33 D s=7 c+k skipF=False": -6.374,
+  "S33 D s=7 c+k skipF=True": -6.379,
+  "S33 D s=8 c-k skipF=False": -6.424,
+  "S33 D s=8 c-k skipF=True": -6.461,
+  "S33 D s=8 c+k skipF=False": -6.347,
+  "S33 D s=8 c+k skipF=True": -6.468,
+  "S33 D s=15 c-k skipF=False": -6.564,
+  "S33 D s=15 c-k skipF=True": -6.191,
+  "S33 D s=15 c+k skipF=False": -6.402,
+  "S33 D s=15 c+k skipF=True": -6.32,
+  "S33 D s=56 c-k skipF=False": -6.401,
+  "S33 D s=56 c-k skipF=True": -6.37,
+  "S33 D s=56 c+k skipF=False": -6.404,
+  "S33 D s=56 c+k skipF=True": -6.541,
+  "S39 C runes7,8 c-k": -6.282,
+  "S39 C runes7,8 c+k": -6.756,
+  "S39 C primes17,19 c-k": -6.676,
+  "S39 C primes17,19 c+k": -6.493,
+  "S39 D s=7 c-k skipF=False": -6.332,
+  "S39 D s=7 c-k skipF=True": -6.368,
+  "S39 D s=7 c+k skipF=False": -6.237,
+  "S39 D s=7 c+k skipF=True": -6.306,
+  "S39 D s=8 c-k skipF=False": -6.89,
+  "S39 D s=8 c-k skipF=True": -6.1,
+  "S39 D s=8 c+k skipF=False": -6.404,
+  "S39 D s=8 c+k skipF=True": -6.187,
+  "S39 D s=15 c-k skipF=False": -6.592,
+  "S39 D s=15 c-k skipF=True": -6.484,
+  "S39 D s=15 c+k skipF=False": -6.272,
+  "S39 D s=15 c+k skipF=True": -6.422,
+  "S39 D s=56 c-k skipF=False": -6.06,
+  "S39 D s=56 c-k skipF=True": -6.139,
+  "S39 D s=56 c+k skipF=False": -6.833,
+  "S39 D s=56 c+k skipF=True": -6.526
+ },
+ "CD_best": [
+  "S39 D s=56 c-k skipF=False",
+  -6.060022196128225
+ ],
+ "CD_pass": [],
+ "E": {
+  "S33": {
+   "words": 13,
+   "hits": 0,
+   "p99": 1,
+   "P": 1.0
+  },
+  "S39": {
+   "words": 10,
+   "hits": 0,
+   "p99": 1,
+   "P": 1.0
+  }
+ },
+ "E_pass": false
+}

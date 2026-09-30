@@ -1,0 +1,3791 @@
+{
+ "F1 iid|pp": {
+  "z": {
+   "indchi2": [
+    -0.9,
+    false
+   ],
+   "indchi3": [
+    -0.3,
+    false
+   ],
+   "indchi4": [
+    0.2,
+    false
+   ],
+   "indchi5": [
+    -0.5,
+    false
+   ],
+   "indchi6": [
+    0.2,
+    false
+   ],
+   "indchi7": [
+    -0.2,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 27.2,
+   "indchi3": 28.2,
+   "indchi4": 28.1,
+   "indchi5": 27.3,
+   "indchi6": 27.1,
+   "indchi7": 26.8
+  }
+ },
+ "F3 in-word lag-5 key repeat r=0.3|pp": {
+  "z": {
+   "indchi2": [
+    -0.9,
+    false
+   ],
+   "indchi3": [
+    -0.0,
+    false
+   ],
+   "indchi4": [
+    0.5,
+    false
+   ],
+   "indchi5": [
+    -1.3,
+    false
+   ],
+   "indchi6": [
+    0.2,
+    false
+   ],
+   "indchi7": [
+    -0.1,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 27.6,
+   "indchi3": 26.4,
+   "indchi4": 25.8,
+   "indchi5": 36.6,
+   "indchi6": 26.9,
+   "indchi7": 26.4
+  }
+ },
+ "F3 in-word lag-5 key repeat r=0.6|pp": {
+  "z": {
+   "indchi2": [
+    -0.6,
+    false
+   ],
+   "indchi3": [
+    -0.2,
+    false
+   ],
+   "indchi4": [
+    0.4,
+    false
+   ],
+   "indchi5": [
+    -2.4,
+    true
+   ],
+   "indchi6": [
+    -0.0,
+    false
+   ],
+   "indchi7": [
+    -0.4,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 25.4,
+   "indchi3": 27.6,
+   "indchi4": 26.4,
+   "indchi5": 66.3,
+   "indchi6": 28.5,
+   "indchi7": 28.6
+  }
+ },
+ "F5 per-word period-5 key|pp": {
+  "z": {
+   "indchi2": [
+    -0.8,
+    false
+   ],
+   "indchi3": [
+    -0.3,
+    false
+   ],
+   "indchi4": [
+    0.0,
+    false
+   ],
+   "indchi5": [
+    -2.7,
+    true
+   ],
+   "indchi6": [
+    0.1,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 25.9,
+   "indchi3": 28.1,
+   "indchi4": 29.3,
+   "indchi5": 108.2,
+   "indchi6": 28.0,
+   "indchi7": 27.4
+  }
+ },
+ "C2 totient|pp": {
+  "z": {
+   "indchi2": [
+    -1.3,
+    false
+   ],
+   "indchi3": [
+    -0.6,
+    false
+   ],
+   "indchi4": [
+    0.2,
+    false
+   ],
+   "indchi5": [
+    -0.7,
+    false
+   ],
+   "indchi6": [
+    -0.0,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 34.9,
+   "indchi3": 31.6,
+   "indchi4": 28.0,
+   "indchi5": 28.0,
+   "indchi6": 28.4,
+   "indchi7": 28.0
+  }
+ },
+ "C7 per-word step progressive|pp": {
+  "z": {
+   "indchi2": [
+    -1.1,
+    false
+   ],
+   "indchi3": [
+    -0.2,
+    false
+   ],
+   "indchi4": [
+    -0.1,
+    false
+   ],
+   "indchi5": [
+    -0.5,
+    false
+   ],
+   "indchi6": [
+    -0.1,
+    false
+   ],
+   "indchi7": [
+    -0.1,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 29.1,
+   "indchi3": 27.9,
+   "indchi4": 30.5,
+   "indchi5": 26.4,
+   "indchi6": 28.9,
+   "indchi7": 26.3
+  }
+ },
+ "F1 iid|lp": {
+  "z": {
+   "indchi2": [
+    -0.6,
+    false
+   ],
+   "indchi3": [
+    -0.2,
+    false
+   ],
+   "indchi4": [
+    0.3,
+    false
+   ],
+   "indchi5": [
+    -0.6,
+    false
+   ],
+   "indchi6": [
+    0.1,
+    false
+   ],
+   "indchi7": [
+    -0.2,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 25.8,
+   "indchi3": 27.9,
+   "indchi4": 27.5,
+   "indchi5": 28.0,
+   "indchi6": 27.8,
+   "indchi7": 26.8
+  }
+ },
+ "F3 in-word lag-5 key repeat r=0.3|lp": {
+  "z": {
+   "indchi2": [
+    -0.9,
+    false
+   ],
+   "indchi3": [
+    -0.1,
+    false
+   ],
+   "indchi4": [
+    0.2,
+    false
+   ],
+   "indchi5": [
+    -2.6,
+    true
+   ],
+   "indchi6": [
+    0.1,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 28.2,
+   "indchi3": 27.0,
+   "indchi4": 28.1,
+   "indchi5": 52.9,
+   "indchi6": 27.3,
+   "indchi7": 27.6
+  }
+ },
+ "F3 in-word lag-5 key repeat r=0.6|lp": {
+  "z": {
+   "indchi2": [
+    -0.9,
+    false
+   ],
+   "indchi3": [
+    -0.3,
+    false
+   ],
+   "indchi4": [
+    0.4,
+    false
+   ],
+   "indchi5": [
+    -5.5,
+    true
+   ],
+   "indchi6": [
+    0.1,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [
+   "indchi5"
+  ],
+  "means": {
+   "indchi2": 27.8,
+   "indchi3": 28.3,
+   "indchi4": 26.6,
+   "indchi5": 130.6,
+   "indchi6": 27.4,
+   "indchi7": 27.6
+  }
+ },
+ "F5 per-word period-5 key|lp": {
+  "z": {
+   "indchi2": [
+    -0.9,
+    false
+   ],
+   "indchi3": [
+    -0.1,
+    false
+   ],
+   "indchi4": [
+    -0.2,
+    false
+   ],
+   "indchi5": [
+    -10.8,
+    true
+   ],
+   "indchi6": [
+    0.3,
+    false
+   ],
+   "indchi7": [
+    -0.2,
+    false
+   ]
+  },
+  "excluded_by": [
+   "indchi5"
+  ],
+  "means": {
+   "indchi2": 28.5,
+   "indchi3": 26.6,
+   "indchi4": 31.1,
+   "indchi5": 258.6,
+   "indchi6": 26.6,
+   "indchi7": 26.8
+  }
+ },
+ "C2 totient|lp": {
+  "z": {
+   "indchi2": [
+    -2.9,
+    true
+   ],
+   "indchi3": [
+    -1.6,
+    false
+   ],
+   "indchi4": [
+    -0.4,
+    false
+   ],
+   "indchi5": [
+    -0.9,
+    false
+   ],
+   "indchi6": [
+    -0.1,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 64.7,
+   "indchi3": 42.9,
+   "indchi4": 33.4,
+   "indchi5": 30.6,
+   "indchi6": 28.8,
+   "indchi7": 27.9
+  }
+ },
+ "C7 per-word step progressive|lp": {
+  "z": {
+   "indchi2": [
+    -1.1,
+    false
+   ],
+   "indchi3": [
+    -0.3,
+    false
+   ],
+   "indchi4": [
+    0.4,
+    false
+   ],
+   "indchi5": [
+    -0.7,
+    false
+   ],
+   "indchi6": [
+    -0.2,
+    false
+   ],
+   "indchi7": [
+    -0.3,
+    false
+   ]
+  },
+  "excluded_by": [],
+  "means": {
+   "indchi2": 29.1,
+   "indchi3": 28.5,
+   "indchi4": 27.0,
+   "indchi5": 29.0,
+   "indchi6": 29.7,
+   "indchi7": 27.4
+  }
+ },
+ "control_F3_vs_F3": [
+  {
+   "indchi2": [
+    2.1,
+    false
+   ],
+   "indchi3": [
+    -0.7,
+    false
+   ],
+   "indchi4": [
+    -1.0,
+    false
+   ],
+   "indchi5": [
+    1.0,
+    false
+   ],
+   "indchi6": [
+    -0.0,
+    false
+   ],
+   "indchi7": [
+    -1.5,
+    false
+   ]
+  },
+  []
+ ],
+ "control_F3_vs_F1": [
+  {
+   "indchi2": [
+    1.9,
+    false
+   ],
+   "indchi3": [
+    -0.8,
+    false
+   ],
+   "indchi4": [
+    -1.4,
+    false
+   ],
+   "indchi5": [
+    7.6,
+    true
+   ],
+   "indchi6": [
+    0.1,
+    false
+   ],
+   "indchi7": [
+    -1.5,
+    false
+   ]
+  },
+  [
+   "indchi5"
+  ]
+ ],
+ "S1": {
+  "A1 plaintext": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -37.8
+     ],
+     [
+      "uni_chi2",
+      -37.6
+     ],
+     [
+      "ioc",
+      -37.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "ioc",
+      -207.3
+     ],
+     [
+      "uni_chi2",
+      -207.3
+     ],
+     [
+      "pos_chi2",
+      -178.4
+     ]
+    ],
+    false
+   ]
+  },
+  "A2 Atbash": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -40.5
+     ],
+     [
+      "F_frac",
+      38.4
+     ],
+     [
+      "ioc",
+      -37.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "F_frac",
+      201.9
+     ],
+     [
+      "ioc",
+      -193.4
+     ],
+     [
+      "uni_chi2",
+      -193.4
+     ]
+    ],
+    false
+   ]
+  },
+  "A3 Atbash+3": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -41.7
+     ],
+     [
+      "ioc",
+      -41.7
+     ],
+     [
+      "period_max_ioc",
+      -40.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "ioc",
+      -207.2
+     ],
+     [
+      "uni_chi2",
+      -207.2
+     ],
+     [
+      "period_max_ioc",
+      -170.1
+     ]
+    ],
+    false
+   ]
+  },
+  "B1 DIVINITY F-skip": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -30.5
+     ],
+     [
+      "uni_chi2",
+      -27.3
+     ],
+     [
+      "ioc",
+      -27.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -40.2
+     ],
+     [
+      "ioc",
+      -39.6
+     ],
+     [
+      "uni_chi2",
+      -39.6
+     ]
+    ],
+    false
+   ]
+  },
+  "B1 DIVINITY F-skip rule=adv2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -30.8
+     ],
+     [
+      "ioc",
+      -30.8
+     ],
+     [
+      "pos_chi2",
+      -30.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -43.4
+     ],
+     [
+      "ioc",
+      -43.4
+     ],
+     [
+      "pos_chi2",
+      -41.5
+     ]
+    ],
+    false
+   ]
+  },
+  "B1 DIVINITY F-skip rule=fresh": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -25.9
+     ],
+     [
+      "ioc",
+      -25.9
+     ],
+     [
+      "pos_chi2",
+      -25.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -36.0
+     ],
+     [
+      "ioc",
+      -32.5
+     ],
+     [
+      "uni_chi2",
+      -32.5
+     ]
+    ],
+    false
+   ]
+  },
+  "B1 DIVINITY F-skip rule=prevkey": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -27.5
+     ],
+     [
+      "uni_chi2",
+      -25.2
+     ],
+     [
+      "ioc",
+      -25.2
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -41.1
+     ],
+     [
+      "uni_chi2",
+      -41.1
+     ],
+     [
+      "ioc",
+      -41.1
+     ]
+    ],
+    false
+   ]
+  },
+  "B2 FIRFUMFERENFE F-skip": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -23.4
+     ],
+     [
+      "ioc",
+      -16.2
+     ],
+     [
+      "uni_chi2",
+      -16.2
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -35.5
+     ],
+     [
+      "pos_chi2",
+      -33.9
+     ],
+     [
+      "uni_chi2",
+      -20.3
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=13": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -11.2
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -29.4
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=21": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -8.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -24.6
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=34": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -6.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -18.7
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=55": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -7.2
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -15.3
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=5": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -11.8
+     ],
+     [
+      "x10",
+      -9.6
+     ],
+     [
+      "x5",
+      -8.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -43.6
+     ],
+     [
+      "x10",
+      -10.3
+     ],
+     [
+      "x5",
+      -9.7
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=8": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -10.2
+     ],
+     [
+      "x8",
+      -9.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -32.4
+     ],
+     [
+      "x8",
+      -10.8
+     ]
+    ],
+    false
+   ]
+  },
+  "B3 periodic L=97": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -5.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -10.4
+     ]
+    ],
+    false
+   ]
+  },
+  "B4 DIVINITY restart/clause": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "period_max_ioc",
+      -27.5
+     ],
+     [
+      "ioc",
+      -27.0
+     ],
+     [
+      "uni_chi2",
+      -27.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "ioc",
+      -36.8
+     ],
+     [
+      "uni_chi2",
+      -36.8
+     ],
+     [
+      "rep4",
+      -35.4
+     ]
+    ],
+    false
+   ]
+  },
+  "B4 DIVINITY restart/line": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -26.4
+     ],
+     [
+      "ioc",
+      -24.2
+     ],
+     [
+      "uni_chi2",
+      -24.2
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -43.1
+     ],
+     [
+      "uni_chi2",
+      -42.3
+     ],
+     [
+      "ioc",
+      -42.3
+     ]
+    ],
+    false
+   ]
+  },
+  "B4 DIVINITY restart/page": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -30.7
+     ],
+     [
+      "uni_chi2",
+      -27.9
+     ],
+     [
+      "ioc",
+      -27.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -42.5
+     ],
+     [
+      "uni_chi2",
+      -38.5
+     ],
+     [
+      "ioc",
+      -38.5
+     ]
+    ],
+    false
+   ]
+  },
+  "B4 DIVINITY restart/segment": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "ioc",
+      -27.6
+     ],
+     [
+      "uni_chi2",
+      -27.6
+     ],
+     [
+      "period_max_ioc",
+      -27.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -40.9
+     ],
+     [
+      "pos_chi2",
+      -36.7
+     ],
+     [
+      "ioc",
+      -35.0
+     ]
+    ],
+    false
+   ]
+  },
+  "B4 DIVINITY restart/word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -33.4
+     ],
+     [
+      "uni_chi2",
+      -20.1
+     ],
+     [
+      "ioc",
+      -20.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -104.9
+     ],
+     [
+      "ioc",
+      -87.6
+     ],
+     [
+      "uni_chi2",
+      -87.6
+     ]
+    ],
+    false
+   ]
+  },
+  "B5 DIVINITY no F-skip": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -26.2
+     ],
+     [
+      "uni_chi2",
+      -25.0
+     ],
+     [
+      "ioc",
+      -25.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -34.7
+     ],
+     [
+      "pos_chi2",
+      -34.5
+     ],
+     [
+      "ioc",
+      -34.0
+     ]
+    ],
+    false
+   ]
+  },
+  "C1 totient F-skip": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "F_frac",
+      -8.2
+     ],
+     [
+      "pos_chi2",
+      -5.0
+     ],
+     [
+      "uni_chi2",
+      -4.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "F_frac",
+      -9.2
+     ],
+     [
+      "pos_chi2",
+      -5.4
+     ],
+     [
+      "uni_chi2",
+      -4.9
+     ]
+    ],
+    false
+   ]
+  },
+  "C2 totient": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.6
+     ]
+    ],
+    false
+   ]
+  },
+  "C2 totient rule=adv2": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -4.3
+     ],
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "C2 totient rule=fresh": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -4.2
+     ],
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "C2 totient rule=prevkey": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.4
+     ],
+     [
+      "dchi1",
+      -4.3
+     ],
+     [
+      "lag5_contrast",
+      4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "C3 totient restart/clause": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -4.8
+     ],
+     [
+      "rep4",
+      -4.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -9.7
+     ],
+     [
+      "dchi1",
+      -7.1
+     ],
+     [
+      "in5",
+      5.1
+     ]
+    ],
+    false
+   ]
+  },
+  "C3 totient restart/line": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -9.0
+     ],
+     [
+      "rep4",
+      -7.9
+     ],
+     [
+      "ioc",
+      -7.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -22.1
+     ],
+     [
+      "dchi1",
+      -13.6
+     ],
+     [
+      "pos_chi2",
+      -9.7
+     ]
+    ],
+    false
+   ]
+  },
+  "C3 totient restart/page": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -4.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -6.6
+     ],
+     [
+      "rep4",
+      -5.5
+     ],
+     [
+      "in5",
+      4.9
+     ]
+    ],
+    false
+   ]
+  },
+  "C3 totient restart/segment": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.8
+     ],
+     [
+      "dchi1",
+      -4.3
+     ],
+     [
+      "lag5_contrast",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "C3 totient restart/word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -37.1
+     ],
+     [
+      "F_frac",
+      21.4
+     ],
+     [
+      "uni_chi2",
+      -17.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -80.4
+     ],
+     [
+      "first_chi2",
+      -61.2
+     ],
+     [
+      "uni_chi2",
+      -60.8
+     ]
+    ],
+    false
+   ]
+  },
+  "C4 fibonacci mod 29": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -17.7
+     ],
+     [
+      "uni_chi2",
+      -14.3
+     ],
+     [
+      "ioc",
+      -14.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -26.6
+     ],
+     [
+      "pos_chi2",
+      -18.6
+     ],
+     [
+      "ioc",
+      -14.2
+     ]
+    ],
+    false
+   ]
+  },
+  "C4 primes mod 29": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "C4 squares mod 29": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -12.1
+     ],
+     [
+      "ioc",
+      -9.8
+     ],
+     [
+      "uni_chi2",
+      -9.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -21.2
+     ],
+     [
+      "pos_chi2",
+      -12.2
+     ],
+     [
+      "ioc",
+      -9.0
+     ]
+    ],
+    false
+   ]
+  },
+  "C4 triangular mod 29": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -11.0
+     ],
+     [
+      "rep4",
+      -8.8
+     ],
+     [
+      "uni_chi2",
+      -8.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -21.7
+     ],
+     [
+      "pos_chi2",
+      -15.2
+     ],
+     [
+      "uni_chi2",
+      -10.2
+     ]
+    ],
+    false
+   ]
+  },
+  "C5 progressive continuous": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -10.5
+     ],
+     [
+      "dchi3",
+      -8.7
+     ],
+     [
+      "dchi5",
+      -8.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -19.3
+     ],
+     [
+      "dchi2",
+      -9.7
+     ],
+     [
+      "dchi3",
+      -9.4
+     ]
+    ],
+    false
+   ]
+  },
+  "C6 interrupted progressive per word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -9.8
+     ],
+     [
+      "dchi1",
+      -6.3
+     ],
+     [
+      "dchi2",
+      -4.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -17.1
+     ],
+     [
+      "dchi1",
+      -9.7
+     ],
+     [
+      "dchi2",
+      -8.7
+     ]
+    ],
+    false
+   ]
+  },
+  "C7 per-word step progressive": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "D1 plain autokey L=10": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -12.1
+     ],
+     [
+      "x10",
+      -12.0
+     ],
+     [
+      "ioc",
+      -10.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.9
+     ],
+     [
+      "ioc",
+      -13.3
+     ],
+     [
+      "uni_chi2",
+      -13.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=11": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x11",
+      -12.3
+     ],
+     [
+      "pos_chi2",
+      -11.7
+     ],
+     [
+      "uni_chi2",
+      -10.4
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x11",
+      -15.0
+     ],
+     [
+      "pos_chi2",
+      -15.0
+     ],
+     [
+      "uni_chi2",
+      -13.9
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=12": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -10.9
+     ],
+     [
+      "x12",
+      -10.8
+     ],
+     [
+      "uni_chi2",
+      -10.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -13.9
+     ],
+     [
+      "x12",
+      -12.5
+     ],
+     [
+      "uni_chi2",
+      -12.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -17.2
+     ],
+     [
+      "uni_chi2",
+      -11.7
+     ],
+     [
+      "ioc",
+      -11.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -64.6
+     ],
+     [
+      "rep4",
+      -58.3
+     ],
+     [
+      "last_chi2",
+      -50.7
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -15.1
+     ],
+     [
+      "ioc",
+      -15.1
+     ],
+     [
+      "pos_chi2",
+      -15.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -54.9
+     ],
+     [
+      "pos_chi2",
+      -53.6
+     ],
+     [
+      "last_chi2",
+      -29.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=3": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.7
+     ],
+     [
+      "uni_chi2",
+      -12.0
+     ],
+     [
+      "ioc",
+      -12.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -42.3
+     ],
+     [
+      "pos_chi2",
+      -34.1
+     ],
+     [
+      "ioc",
+      -18.6
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=4": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -13.3
+     ],
+     [
+      "x4",
+      -10.9
+     ],
+     [
+      "uni_chi2",
+      -10.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -26.2
+     ],
+     [
+      "pos_chi2",
+      -22.8
+     ],
+     [
+      "ioc",
+      -16.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=5": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "ioc",
+      -10.7
+     ],
+     [
+      "uni_chi2",
+      -10.7
+     ],
+     [
+      "pos_chi2",
+      -10.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -21.1
+     ],
+     [
+      "rep4",
+      -14.0
+     ],
+     [
+      "uni_chi2",
+      -13.7
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=6": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -11.2
+     ],
+     [
+      "x6",
+      -9.0
+     ],
+     [
+      "ioc",
+      -9.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -13.7
+     ],
+     [
+      "uni_chi2",
+      -12.8
+     ],
+     [
+      "ioc",
+      -12.8
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=7": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -13.5
+     ],
+     [
+      "ioc",
+      -13.5
+     ],
+     [
+      "pos_chi2",
+      -13.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -15.2
+     ],
+     [
+      "uni_chi2",
+      -13.4
+     ],
+     [
+      "ioc",
+      -13.4
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=8": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x8",
+      -12.1
+     ],
+     [
+      "pos_chi2",
+      -12.0
+     ],
+     [
+      "ioc",
+      -10.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -13.9
+     ],
+     [
+      "ioc",
+      -13.0
+     ],
+     [
+      "uni_chi2",
+      -13.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D1 plain autokey L=9": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -10.6
+     ],
+     [
+      "ioc",
+      -10.6
+     ],
+     [
+      "pos_chi2",
+      -10.4
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.6
+     ],
+     [
+      "uni_chi2",
+      -12.6
+     ],
+     [
+      "ioc",
+      -12.6
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=10": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x10",
+      6.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x10",
+      38.7
+     ],
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=11": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x11",
+      4.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x11",
+      23.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=12": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x12",
+      6.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x12",
+      29.4
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -38.8
+     ],
+     [
+      "rep4",
+      -18.3
+     ],
+     [
+      "dchi2",
+      -10.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -172.8
+     ],
+     [
+      "rep4",
+      -41.2
+     ],
+     [
+      "dchi2",
+      -32.4
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi2",
+      -35.7
+     ],
+     [
+      "dchi4",
+      -13.6
+     ],
+     [
+      "rep4",
+      -13.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi2",
+      -115.0
+     ],
+     [
+      "in2",
+      25.7
+     ],
+     [
+      "in4",
+      22.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=3": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi3",
+      -35.3
+     ],
+     [
+      "in3",
+      15.6
+     ],
+     [
+      "dchi6",
+      -11.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi3",
+      -132.5
+     ],
+     [
+      "x3",
+      27.8
+     ],
+     [
+      "in3",
+      20.4
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=4": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi4",
+      -37.6
+     ],
+     [
+      "in4",
+      12.0
+     ],
+     [
+      "x8",
+      5.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi4",
+      -139.0
+     ],
+     [
+      "x4",
+      27.3
+     ],
+     [
+      "in4",
+      23.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=5": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi5",
+      -42.7
+     ],
+     [
+      "in5",
+      13.0
+     ],
+     [
+      "lag5_contrast",
+      11.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi5",
+      -114.2
+     ],
+     [
+      "x5",
+      30.6
+     ],
+     [
+      "in5",
+      20.9
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=6": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi6",
+      -38.4
+     ],
+     [
+      "x6",
+      7.1
+     ],
+     [
+      "x12",
+      5.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi6",
+      -122.8
+     ],
+     [
+      "x6",
+      35.0
+     ],
+     [
+      "x12",
+      9.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=7": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in7",
+      12.2
+     ],
+     [
+      "x7",
+      5.3
+     ],
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x7",
+      34.3
+     ],
+     [
+      "in7",
+      5.5
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=8": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in8",
+      12.8
+     ],
+     [
+      "x8",
+      6.3
+     ],
+     [
+      "in5",
+      4.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x8",
+      32.4
+     ],
+     [
+      "in8",
+      8.3
+     ],
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D2 cipher autokey L=9": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in9",
+      9.5
+     ],
+     [
+      "x9",
+      7.4
+     ],
+     [
+      "in5",
+      4.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x9",
+      34.3
+     ],
+     [
+      "in9",
+      9.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=10": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=11": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=12": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -17.9
+     ],
+     [
+      "ioc",
+      -10.9
+     ],
+     [
+      "uni_chi2",
+      -10.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -69.8
+     ],
+     [
+      "last_chi2",
+      -68.5
+     ],
+     [
+      "rep4",
+      -60.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.7
+     ],
+     [
+      "last_chi2",
+      -9.4
+     ],
+     [
+      "ioc",
+      -8.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -57.9
+     ],
+     [
+      "rep4",
+      -53.5
+     ],
+     [
+      "last_chi2",
+      -27.7
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=3": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -8.6
+     ],
+     [
+      "uni_chi2",
+      -6.1
+     ],
+     [
+      "ioc",
+      -6.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -41.8
+     ],
+     [
+      "pos_chi2",
+      -35.3
+     ],
+     [
+      "last_chi2",
+      -10.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=4": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -4.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -22.1
+     ],
+     [
+      "pos_chi2",
+      -20.7
+     ],
+     [
+      "last_chi2",
+      -8.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=5": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.4
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.0
+     ],
+     [
+      "rep4",
+      -8.4
+     ],
+     [
+      "last_chi2",
+      -6.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=6": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=7": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "lag5_contrast",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=8": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D3 in-word plain autokey L=9": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=10": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in10",
+      5.2
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=11": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=12": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -32.3
+     ],
+     [
+      "rep4",
+      -14.0
+     ],
+     [
+      "dchi2",
+      -10.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -76.5
+     ],
+     [
+      "in2",
+      31.4
+     ],
+     [
+      "rep4",
+      -28.5
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi2",
+      -24.6
+     ],
+     [
+      "in2",
+      13.9
+     ],
+     [
+      "rep4",
+      -7.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi2",
+      -44.4
+     ],
+     [
+      "in2",
+      27.7
+     ],
+     [
+      "in4",
+      19.7
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=3": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi3",
+      -18.1
+     ],
+     [
+      "in3",
+      15.8
+     ],
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi3",
+      -27.3
+     ],
+     [
+      "in3",
+      20.3
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=4": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi4",
+      -14.5
+     ],
+     [
+      "in4",
+      13.4
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in4",
+      26.6
+     ],
+     [
+      "dchi4",
+      -18.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=5": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      12.8
+     ],
+     [
+      "lag5_contrast",
+      10.6
+     ],
+     [
+      "dchi5",
+      -9.6
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      20.0
+     ],
+     [
+      "lag5_contrast",
+      12.9
+     ],
+     [
+      "dchi5",
+      -11.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=6": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi6",
+      -6.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi6",
+      -7.5
+     ],
+     [
+      "in6",
+      4.5
+     ],
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=7": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in7",
+      14.6
+     ],
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in7",
+      5.1
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=8": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in8",
+      11.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in8",
+      10.2
+     ],
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "D4 in-word cipher autokey L=9": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in9",
+      8.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in9",
+      8.5
+     ]
+    ],
+    false
+   ]
+  },
+  "E1 running key English": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -12.2
+     ],
+     [
+      "ioc",
+      -11.0
+     ],
+     [
+      "uni_chi2",
+      -11.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "uni_chi2",
+      -12.8
+     ],
+     [
+      "ioc",
+      -12.8
+     ],
+     [
+      "pos_chi2",
+      -12.3
+     ]
+    ],
+    false
+   ]
+  },
+  "E2 running key solved LP": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -14.3
+     ],
+     [
+      "uni_chi2",
+      -13.9
+     ],
+     [
+      "ioc",
+      -13.9
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -16.6
+     ],
+     [
+      "uni_chi2",
+      -16.1
+     ],
+     [
+      "ioc",
+      -16.1
+     ]
+    ],
+    false
+   ]
+  },
+  "F1 iid": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ]
+  },
+  "F1 iid rule=adv2": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "F1 iid rule=fresh": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    false
+   ]
+  },
+  "F1 iid rule=plus1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "d1_pm1",
+      -10.8
+     ],
+     [
+      "dchi1",
+      -5.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "d1_pm1",
+      -10.7
+     ],
+     [
+      "dchi1",
+      -5.9
+     ]
+    ],
+    false
+   ]
+  },
+  "F1 iid rule=prevkey": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "F2 key reuse restart/line": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -9.0
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -22.4
+     ]
+    ],
+    false
+   ]
+  },
+  "F2 key reuse restart/page": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -6.4
+     ]
+    ],
+    false
+   ]
+  },
+  "F2 key reuse restart/word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -22.0
+     ],
+     [
+      "first_chi2",
+      -13.1
+     ],
+     [
+      "rep4",
+      -8.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -35.7
+     ],
+     [
+      "first_chi2",
+      -35.3
+     ],
+     [
+      "pos_chi2",
+      -25.1
+     ]
+    ],
+    false
+   ]
+  },
+  "F3 in-word lag-5 key repeat r=0.3": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "MARGINAL",
+    [],
+    true
+   ]
+  },
+  "F3 in-word lag-5 key repeat r=0.6": {
+   "pp": [
+    "SURVIVES",
+    [],
+    true
+   ],
+   "lp": [
+    "SURVIVES",
+    [],
+    false
+   ]
+  },
+  "F3 in-word lag-5 key repeat r=0.9": {
+   "pp": [
+    "SURVIVES",
+    [],
+    true
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      -5.5
+     ],
+     [
+      "lag5_contrast",
+      -4.8
+     ]
+    ],
+    false
+   ]
+  },
+  "F4 global lag-5 key repeat r=0.3": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x5",
+      -4.3
+     ]
+    ],
+    false
+   ]
+  },
+  "F4 global lag-5 key repeat r=0.6": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "x5",
+      -7.2
+     ],
+     [
+      "x10",
+      -4.9
+     ],
+     [
+      "dchi5",
+      -4.5
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "x5",
+      -7.8
+     ],
+     [
+      "dchi5",
+      -6.7
+     ],
+     [
+      "x10",
+      -5.2
+     ]
+    ],
+    false
+   ]
+  },
+  "F5 per-word period-5 key": {
+   "pp": [
+    "MARGINAL",
+    [],
+    true
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      -5.7
+     ],
+     [
+      "lag5_contrast",
+      -5.2
+     ]
+    ],
+    false
+   ]
+  },
+  "F6 position-locked key K[j]+o_w": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -5.6
+     ],
+     [
+      "dchi2",
+      -4.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "rep4",
+      -14.8
+     ],
+     [
+      "dchi2",
+      -4.1
+     ],
+     [
+      "dchi1",
+      -4.0
+     ]
+    ],
+    false
+   ]
+  },
+  "F7 constant key per word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -12.9
+     ],
+     [
+      "d1_pm1",
+      -12.4
+     ],
+     [
+      "rep4",
+      -8.9
+     ]
+    ],
+    true
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -37.9
+     ],
+     [
+      "d1_pm1",
+      -30.8
+     ],
+     [
+      "rep4",
+      -21.1
+     ]
+    ],
+    false
+   ]
+  },
+  "G1 totient + DIVINITY": {
+   "pp": [
+    "MARGINAL",
+    [],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.2
+     ]
+    ],
+    false
+   ]
+  },
+  "G2 plain autokey L5 then DIVINITY": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -6.6
+     ],
+     [
+      "uni_chi2",
+      -6.3
+     ],
+     [
+      "ioc",
+      -6.3
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -8.2
+     ],
+     [
+      "uni_chi2",
+      -6.4
+     ],
+     [
+      "ioc",
+      -6.4
+     ]
+    ],
+    false
+   ]
+  },
+  "G3 DIVINITY then cipher autokey L1": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -25.7
+     ],
+     [
+      "rep4",
+      -12.3
+     ],
+     [
+      "d1_pm1",
+      -11.7
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "dchi1",
+      -32.6
+     ],
+     [
+      "rep4",
+      -14.0
+     ],
+     [
+      "d1_pm1",
+      -12.5
+     ]
+    ],
+    false
+   ]
+  },
+  "G4 Atbash then totient": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.1
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "in5",
+      4.4
+     ]
+    ],
+    false
+   ]
+  },
+  "G5 DIVINITY then totient per word": {
+   "pp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -28.7
+     ],
+     [
+      "rep4",
+      -8.8
+     ],
+     [
+      "uni_chi2",
+      -8.8
+     ]
+    ],
+    false
+   ],
+   "lp": [
+    "EXCLUDED",
+    [
+     [
+      "pos_chi2",
+      -36.7
+     ],
+     [
+      "rep4",
+      -30.8
+     ],
+     [
+      "uni_chi2",
+      -15.1
+     ]
+    ],
+    false
+   ]
+  }
+ }
+}

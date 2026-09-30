@@ -1,0 +1,23 @@
+{
+ "best": -0.32037287950515747,
+ "n_candidates": 110296296,
+ "n_hits": 1,
+ "top": [
+  {
+   "score": -0.32037287950515747,
+   "uni": -0.2347763329744339,
+   "orc": -25.678964614868164,
+   "norc": 77,
+   "start": 848,
+   "mode": 1,
+   "prog": [
+    0,
+    0,
+    0
+   ],
+   "fam": "py3",
+   "seed": "str:rightorwefollowreasonsowecan"
+  }
+ ],
+ "seconds": 161
+}

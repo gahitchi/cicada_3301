@@ -1,0 +1,8325 @@
+{
+ "B1": [
+  {
+   "group": "primary",
+   "phrase": "THEIR MEANING IS THE ROAD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ANGEL SITTING AT THE TOMB",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NOBLE REGIONS OF THY LIFE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ESSENCE IS NOT LESS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORTH FRIENDS AS THE TREE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINER HARVEST TO THE MIND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREEK POETESS OF THE ANTE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LATIN ACCOUNT OF THE FALL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR DAGGERS OF THE BONE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLACK SERPENT OF THE CARN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OUTER CHAMBER OF THE TENT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNOWN WHETHER HE MAY LIVE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR EYELIDS HE CUT THEM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CRAFT WHEREBY WE MAY GAIN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STORY RELATES HE WAS LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THESE PLAGUES NO ONE EVER",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING BECAUSE OF THE BODY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THESE MASTERS DO NOT MAKE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ROOTS VERSION OF THE MORE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORLD EQUALLY IN THE DARK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING GRIEVED TO THE SOUL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THROW HIMSELF AT HER FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER TIDINGS OF HIM THAN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR REMOVAL IT HAD BEEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING APPLIED TO FOR SOME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIXED JAVLINS IN HIS SIDE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOATS HANGING TO THE SIDE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHILE ENGAGED IN THE MOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CABIN GANGWAY TO THE DECK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 1,
+     "cm": 1,
+     "events": [
+      4,
+      4
+     ],
+     "state": 62209449704268,
+     "score": -0.9092938303947449,
+     "crib21": false,
+     "crib_match": 6,
+     "plain": "CABIBGA(NG)I(EA)UGI(OE)DX(OE)XPTHEDHB(AE)FN(EO)EWI(EA)I(TH)XLE(NG)LNNNUHSYBYES(EO)P(IA)(EO)(EO)(AE)WC(OE)"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIXED THREADS OF THE WARP",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ERECT POSTURE IN HIS BOAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JOLLY PUNCHES IN THE SIDE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORLD RESTING ON HIM FROM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PUFFING AT HIS PIPE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STUBB CHEERED ON HIS CREW",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLOOD VESSELS IN THE BOAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FLASK DANCING UP AND DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHALE BEARING ON HIS BACK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT MONSTER OF THE DEEP",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "UPPER SURFACE OF HIS HEAD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ABILITY AT ANY TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TERMS DECIDED TO WIT THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 0,
+     "cm": 3,
+     "events": [
+      6,
+      9
+     ],
+     "state": 118466173157519,
+     "score": -0.8307443857192993,
+     "crib21": false,
+     "crib_match": 7,
+     "plain": "TERMSDNLAUGIH(OE)(AE)RY(OE)(EA)OTS(OE)D(IA)U(NG)OYSIXBHY(NG)(EO)SCD(IA)GI(TH)BAFO(EA)T(TH)(TH)F(AE)OA(EA)WCG"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF OFFICER OF HIS SHIP",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL CONDUCT ME AND SHOW",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STATE WHETHER IT WAS THUS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE BUBBLES IN THE BLUE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STARS PECKING AT THE FLAG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY MORNING IN THE WEEK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THERE SITTING BY THE FIRE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOSE DISGUST IS TOO DEEP",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FULLY DRESSED BY THE SIDE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE CREASES OF HIS FACE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL SMILING IN THE MOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT CREASES OF HIS NECK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHILD HOWEVER HE WAS SOON",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST MEETING AT THE TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE EVENING BY TWO SUCH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JUDGE HOWEVER OF THE EVIL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PERSONS IN THE ROOM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAID HOWEVER IT HAD BEEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PARLOUR IN THE HOPE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ELTON SWELLED AT THE IDEA",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUITE UNHEARD OF BUT SOME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PARTNER IN THE ROOM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL LOOKING AT HIM WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "AGAIN HIMSELF IT WAS ONLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE PERIODS OF HER LIFE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE HISTORY OF ALL THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CROFT HOWEVER AT ANY RATE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND HERSELF AT THE VERY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SECURED OF THE REAL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE HOWEVER HE WAS VERY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR LETTERS TO AND FROM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY MEETING OF THE KIND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT DISLIKE OF ALL SUCH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THING STRANGE ON THE PART",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR CALLING AT THE PARK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 0,
+     "cm": 3,
+     "events": [
+      2,
+      5
+     ],
+     "state": 120406442985029,
+     "score": -0.7079537510871887,
+     "crib21": false,
+     "crib_match": 2,
+     "plain": "THWR(TH)OCBTUCY(EA)CRL(AE)(EA)(OE)(OE)RSCOO(EA)GR(IA)WGH(EO)LFXRDFFCW(TH)SIAMWX(NG)TYT(IA)UE(AE)(OE)HS"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LARGE PORTION OF THE YEAR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR STATION AT THE PARK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HATED COMPANY OF ANY KIND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SELFISH OF ANY BODY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ANGER AGAINST US AND LADY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ADDED LOOKING AT HER WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORTH READING AT THE PARK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABRAM DWELLED IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 0,
+     "cm": 1,
+     "events": [
+      5,
+      8
+     ],
+     "state": 40287861909519,
+     "score": -0.9280433058738708,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "ABRAMIHG(EA)(EA)(EO)NAGBJT(AE)N(OE)IMSPRMPC(OE)E(TH)PUYBPMWCXWOORP(NG)JSF(EO)OH(EO)(OE)CG(EA)RL(EA)"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JUDGE BETWEEN ME AND THEE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF HIS HOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF HIS ARMY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATCH BETWEEN ME AND THEE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CLOUD COVERED IT SIX DAYS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL INHERIT IT FOR EVER",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HORNS THEREOF ON THE FOUR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE REDDISH IN HIS BALD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THING WHEREON HE SAT THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "DWELT THEREIN IN OLD TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER BECAUSE OF ALL YOUR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN ALL THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT INHERIT IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORTY STRIPES HE MAY GIVE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL SUCCEED IN THE NAME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR SUBURBS AS THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR FATHERS BY THE HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ASKED COUNSEL OF THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NAOMI BLESSED BE THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOWED HERSELF ON HER FACE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "DAVID PURSUED HE AND FOUR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOWED HIMSELF ON HIS FACE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "AMASA CAPTAIN OF THE HOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT APPOINT ME AND WILL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARTH NOTHING OF THE WORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BURNT INCENSE IN THE HIGH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BURNT INCENSE ON THE HIGH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE KEEPERS OF THE DOOR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THIRD CAPTAIN OF THE HOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KINGS BECAUSE HE HAD DONE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ACCOUNT BY THE HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH BUILDED ON THE WALL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 1,
+     "cm": 2,
+     "events": [
+      11,
+      11
+     ],
+     "state": 86711723358842,
+     "score": -0.6297608017921448,
+     "crib21": false,
+     "crib_match": 11,
+     "plain": "WHICHBUILDEACRFD(AE)IGGITDEF(EA)YRYNPN(NG)(IA)MRDBTBWM(IA)XAS(TH)SWTU(IA)(EO)(AE)FXCMSR"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HANDS WROUGHT IN THE WORK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR FATHERS IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THY NAME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART DECLINE TO HER WAYS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FALSE BALANCE IS NOT GOOD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HADST REMOVED IT FAR UNTO",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THE HOLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL POSSESS IT FOR EVER",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH DEGREES IT WAS GONE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT REJOICE IN THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL PROSPER IN HIS HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALONE BECAUSE OF THY HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THINE ENEMIES IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIGHT AGAINST IT AND TAKE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY PURPOSE OF THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT SCATTER IN THE WIND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL STRETCH IT OUT UPON",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SHAKING IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL WORSHIP AT THE DOOR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND WRITTEN IN THE BOOK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE BECAUSE OF THE ARMY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ENEMIES IN THE MIRE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THE LORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEGAT SOLOMON OF HER THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOMAN BELIEVE ME THE HOUR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER STEPPED IN WAS MADE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF PRIESTS OF THE JEWS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "PETER KNOCKED AT THE DOOR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN NATIONS IN THE LAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAND UPRIGHT ON THY FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CAUSE WHEREBY WE MAY GIVE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF THE BAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "DIDST RECEIVE IT WHY DOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE MEMBERS OF THE BODY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH WORKETH IN YOU BOTH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH STUMBLE AT THE WORD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART CONDEMN US NOT THEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FAITH PRAYING IN THE HOLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN SPIRITS OF GOD SENT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WASNT WEARING IT SHE KEPT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER DOUBTED AT ALL THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE CANDLES IN HIS ARMS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 2,
+     "cm": 2,
+     "events": [
+      7,
+      11
+     ],
+     "state": 67019782413938,
+     "score": -0.7597944140434265,
+     "crib21": false,
+     "crib_match": 8,
+     "plain": "WHITECANXD(AE)I(OE)WNMTG(OE)X(TH)LIA(EA)BTSMNT(AE)(EA)UJPATCWTG(OE)(EO)ITARGMRJ(NG)TSESWXO"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHEEK INSTEAD OF THE SOFT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT MEETING IN HIS CITY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "AFTER ANOTHER TO SEE WHAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE BERRIES TO THE LAST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "DRIVE WHOEVER IT WAS AWAY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALICE STARTED TO HER FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALICE JUMPING UP AND DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND HERSELF IN THE LONG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEAVY SOBBING OF THE MOCK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL RUNNING ON THE SONG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GRASS RUSTLED AT HER FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE BECAUSE IT WAS MADE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "VERRA ANXIOUS TO KEN WHAR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JAMES DOUGLAS IN THE STAR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SWUNG HIMSELF UP THE HIGH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORDS BUBBLED ON HIS LIPS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CLEAR COLOURS OF THE PLAN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAND LOOKING AT HIM LONG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SUCCESS IN THE CASE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEARD TALKING IN THE ROOM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FLOOR BECAUSE HE HAD JUST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BREAK THROUGH IN ANY CASE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT BRIGAND IF YOU LIKE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOMEN SITTING ON THE LONG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL ALLOWED BY THE RICH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THUMB PRESSED ON THE PANE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT NORMANS IF THE MANS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BROWN TURNING UP HIS COAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "MAJOR LOOKING AT HER VERY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "AFTER ANOTHER OF THE MOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHAIR GASPING AS FOR LIFE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART PROPPED UP THE HEAD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLACK WARNING IN HIS EYES",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HAPPY HONESTY IS THE BEST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THERE CLANGED IN HIS MIND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOOD OUTSIDE IN THE SNOW",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORMS BLINKED AT HIM WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOOD LOOKING AT HIM WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHORT REMARKS ON THE RAIL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "AMPLE ACCOUNT OF THE FIRE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LAURA HOLDING UP HER HALF",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HANDS LOOKING AT THE MAID",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL QUIETLY AT THE GATE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GRANT REFUSED TO CUT DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL EXACTLY IN THE SPOT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 0,
+     "cm": 3,
+     "events": [
+      4,
+      6
+     ],
+     "state": 127461578878771,
+     "score": -0.8788113594055176,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "STILXM(EA)(EA)GCMOI(AE)MG(NG)(EA)A(AE)S(EA)AHIWX(EO)RLO(IA)EAGUEBPBWWIP(EO)JS(TH)E(OE)EC(EA)(OE)YDIC(EA)T"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "UNCLE SMILING AT HIS LOOK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TRUTH TURNING UP HIS EYES",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUITE CROOKED IF SHE WERE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNOWS NOTHING OF ALL THIS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER FORGIVE US FOR THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHERE GLUTTON DO YOU FIND",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 0,
+     "cm": 1,
+     "events": [
+      3,
+      5
+     ],
+     "state": 220928200839302,
+     "score": -0.6885926723480225,
+     "crib21": false,
+     "crib_match": 4,
+     "plain": "WHEPDESA(IA)(EO)TGAAMJ(EO)TDJDCJL(EO)YSR(TH)YMAGTRYSC(AE)IGWEUURDMRFCNYCJSM(NG)RM"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE HISTORY OF THE RULE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "IMAGE NIGNTLY BY THE MOON",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TURNS ATHEIST AS DID ELIS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABYSS PLUNGED IN THE WOMB",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER LEAVING UP AND DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THINK LIGHTLY OF THE LAWS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "MASKD CLOTHED IN RED WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHARP TONGUES OF THE AXES",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KILLD UNKNOWN TO HER MATE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL LIBERTY OR THE IDEA",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER PERHAPS TO SEE EACH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORMD IMPELLD BY THE PAST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CIVIL DEFENSE IN THE CITY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR HISTORY ON THE ROAD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HAPPY HITTING IF ITS TRUE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL RINGING IN HER EARS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE MEMBERS OF THE CREW",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUICK RUNDOWN ON ART FROM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "MARCH BROUGHT AN PER CENT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "MOVED OFFICES OF THE EAST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOSE SUPPORT HE HAS ONLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LEAST CORRUPT IN OUR AREA",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TRUCK DRIVERS IN THE CITY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THANT EMERGED AS THE ONLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY SOLDIER IN THE ARMY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SINGERS OF OUR TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER MEMBERS OF THE CAST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHORT READING OF THE HOLY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER CLASSES AT THE SHOW",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "UNDER CONTROL IN THE ROOM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ROAST OYSTERS ON THE HALF",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STORM WINDOWS UP ALL YEAR",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WALLS ROOFING ON THE ROOF",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL BURNING ON THE PORT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WEIRD FEELING AS THE DEJA",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 1,
+     "cm": 1,
+     "events": [
+      5,
+      10
+     ],
+     "state": 72731934962436,
+     "score": -0.8458925485610962,
+     "crib21": false,
+     "crib_match": 7,
+     "plain": "WEIRD(EA)(AE)(EA)E(AE)THAJ(AE)HPTLFJ(OE)TOCIJL(OE)T(OE)Y(TH)Y(EO)PWYGO(TH)W(NG)NC(TH)YTFERDCAN(IA)C(OE)(IA)(AE)"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "PILOT BUNDLED IN THE OPEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NERVE NETWORK TO THE BONE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "MONTH JOURNEY IN THE DEAD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SALLE THEATRE IN THE LOOP",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 0,
+     "cm": 1,
+     "events": [
+      8,
+      8
+     ],
+     "state": 142237977743698,
+     "score": -0.7465888261795044,
+     "crib21": false,
+     "crib_match": 9,
+     "plain": "SALLETHETMEFOALL(EA)LISXI(AE)(AE)S(EO)(AE)ICSHXG(TH)DRU(OE)SAMDON(EA)NC(OE)L(EA)DYDWS(IA)SDN(EO)"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE FOURTHS OF THE DIET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE CORN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE FARM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINDS HIMSELF AT THE VERY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PICTURE OF THE SAME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STATE PENNANT IN HIS HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TIMES BECAUSE OF THE FACT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEGRO SLAVERY AT THE TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BRIEF OUTLINE OF HIS LIFE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "RABBI JASTROW AT HIS HOME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PERHAPS BY THE MUTE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "NOTES WRITTEN ON THE BACK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GROSS REACHED IN HIS DESK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL ARRIVES AT HIS GOAL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEGAN WORKING ON THE PLAY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 1,
+     "cm": 0,
+     "events": [
+      7
+     ],
+     "state": 175550936776666,
+     "score": -0.957236111164093,
+     "crib21": false,
+     "crib_match": 9,
+     "plain": "BEGANWO(EA)D(AE)R(TH)OCMNAPS(OE)H(IA)OTLYMJ(EO)(OE)RCXGNXYHUSD(OE)(EA)(EA)W(EA)PF(AE)SRAPTL(EA)(EA)CWL"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARLY QUARREL IS THE KIND",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 1,
+     "cm": 1,
+     "events": [
+      3,
+      8
+     ],
+     "state": 180790850669845,
+     "score": -0.8470864295959473,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "EARMPCDA(NG)NF(TH)UUXT(NG)WB(IA)IFYHSOSO(EA)HGH(EO)EREATSLXEGFISF(IA)SRTPRY(OE)(EO)(AE)(NG)YC"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LATER BOASTED OF HOW WELL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FAITH PERHAPS AS THE CAVE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "POEMS RELYING ON HIS VERY",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OWNER THEREOF IN THE TOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE LOSS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE LONG",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SINCE ORDERED UP AND DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER TISSUES OF THE ROOT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOVE RESULTS WE CAN MAKE",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 0,
+     "cm": 3,
+     "events": [
+      9,
+      11
+     ],
+     "state": 49196272646968,
+     "score": -0.6829612255096436,
+     "crib21": false,
+     "crib_match": 9,
+     "plain": "ABOUERESUEFC(OE)(AE)J(EO)PYUT(EO)N(EA)R(TH)GT(TH)RFWMITTO(OE)AN(OE)NH(NG)CJNSGHH(EO)XORTBPSPJ"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING LIMITED TO THE POOR",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 0,
+     "cm": 0,
+     "events": [
+      5,
+      9
+     ],
+     "state": 123623372580176,
+     "score": -0.9172455668449402,
+     "crib21": false,
+     "crib_match": 8,
+     "plain": "BEING(AE)IMIYFXURL(AE)DC(AE)UFT(TH)W(EO)A(AE)JYFNDAWWICTS(AE)LCOFXPE(TH)(AE)(EA)AT(AE)X(OE)(IA)ALG(NG)"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LIMIT PRICING ON KEY WAGE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "COURT APPLIED TO THE CASE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EIGHT RETURNS IN ALL WERE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOCK FACTORY ON THE SITE",
+   "q9811": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 2,
+     "cm": 2,
+     "events": [
+      3,
+      8
+     ],
+     "state": 151175713155221,
+     "score": -0.7655043601989746,
+     "crib21": false,
+     "crib_match": 3,
+     "plain": "STOPAD(TH)YGEM(TH)JC(EA)ASOEIOSRWP(OE)UP(EO)(EO)C(AE)ATHD(AE)SXUOCTI(EA)FNGR(IA)(OE)EPX(NG)(OE)IUC(EO)"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST COLLAGE WE SEE THAT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARLY MORNING AS THE WORK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "POEMS WRITTEN ON THE TRIP",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HARDY USUALLY IS BUT WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN DECADES OF THE TIME",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORCE SYSTEMS IN THE CASE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY ATTEMPT ON HIS PART",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KEENE BRUSHED BY HIM WITH",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "GLOOM SNORING ON HIS BUNK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER BOILING ON THE FIRE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "CAMPS ERUPTED IN THE AREA",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 0,
+     "cm": 0,
+     "events": [
+      5,
+      7
+     ],
+     "state": 227466997734579,
+     "score": -0.8824257254600525,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "CAMPSH(EA)GXJ(IA)OH(OE)MBXLBCN(IA)JITCGNNMTIRYDLBODA(IA)NAUDW(IA)OHT(AE)BP(TH)PCHM(AE)I"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SLAMMED IN HIS FACE",
+   "q9811": {
+    "n_consistent": 2,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "drand48",
+     "mode": 2,
+     "cm": 3,
+     "events": [
+      5,
+      9
+     ],
+     "state": 172183929444897,
+     "score": -0.7935321927070618,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "BEINGY(AE)JROA(NG)FD(NG)(TH)(OE)H(EO)(EA)I(EO)U(NG)ML(AE)SMRACJNDIUTDEP(EO)WOMNUCS(TH)JRAJAELL(EA)(NG)"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST MARRIED HE HAD BEEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL STACKED IN THE SINK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 1,
+     "cm": 3,
+     "events": [
+      4,
+      5
+     ],
+     "state": 164569874084895,
+     "score": -0.5713526010513306,
+     "crib21": false,
+     "crib_match": 5,
+     "plain": "STIL(OE)MB(IA)HCM(NG)H(OE)MUNA(OE)PRMBFHD(EA)HFCDOFIE(EA)NPURHE(OE)LASSSOLT(TH)NOB(EA)DFLN"
+    }
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "LIKES WINSTON HE HAD SAID",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY PATIENT ON THE WARD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "RAZOR FLASHED IN HIS HAND",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE MINUTES IN HER ROOM",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "YOURE WEARING IT BUT THEN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TODAY DOGTOWN IS THE ONLY",
+   "q9811": {
+    "n_consistent": 1,
+    "n_crib21": 0,
+    "passed": [],
+    "top": {
+     "gen": "java_nextDouble",
+     "mode": 0,
+     "cm": 2,
+     "events": [
+      8,
+      11
+     ],
+     "state": 132683870180027,
+     "score": -0.7718602418899536,
+     "crib21": false,
+     "crib_match": 8,
+     "plain": "TODAYDOGOJYSENWEHJ(EO)JFPUS(TH)M(EA)APOW(OE)(NG)OPIYAI(AE)IWUJ(EO)(EO)XCXXF(IA)GCLSCYUT"
+    }
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOCK BUMPING ON THE WOOD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JULIA FORTUNE IN HIS ARMS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR BIVOUAC AT THE WEST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SUSAN BOUNCED TO HER FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "RIFLE CRADLED IN HIS ARMS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "VAGUE FIGURES AT THE MOST",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE TICKETS OF THE SORT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SOUND FALLING TO THE BARE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STRAY THOUGHT OF THE TYPE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOODS PLUCKED AT ITS BARK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "RIGID FIXTURE OF HER JAWS",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLIND CHASING OF THE TAIL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "ASIDE DROPPED ON ONE KNEE",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNIFE SLASHES ON HER BACK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINER ASPECTS OF HIS TEXT",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "TIGHT FEELING AT THE BACK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE LOOKING AT THE MOON",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "JOHNS SUCCESS AT HIS WORK",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SADLY SOBERLY IN THE COLD",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SANDY PUDDLES AT HIS FEET",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL WALKING UP AND DOWN",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  },
+  {
+   "group": "corpus",
+   "phrase": "SINCE BREVITY IS THE SOUL",
+   "q9811": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   },
+   "q12522": {
+    "n_consistent": 0,
+    "n_crib21": 0,
+    "passed": [],
+    "top": null
+   }
+  }
+ ],
+ "B2": [],
+ "B2_queries": 17334,
+ "B3": [
+  {
+   "group": "primary",
+   "phrase": "THEIR MEANING IS THE ROAD",
+   "score": -4.929168418774064,
+   "mode": 1,
+   "model": "book",
+   "z": -1.0275947470076148,
+   "rank": 272
+  },
+  {
+   "group": "corpus",
+   "phrase": "ANGEL SITTING AT THE TOMB",
+   "score": -4.828260616803737,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6538885758082664,
+   "rank": 236
+  },
+  {
+   "group": "corpus",
+   "phrase": "NOBLE REGIONS OF THY LIFE",
+   "score": -4.566885827387618,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.31409774332151713,
+   "rank": 115
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ESSENCE IS NOT LESS",
+   "score": -4.937130570522555,
+   "mode": 2,
+   "model": "book",
+   "z": -1.0570821125664425,
+   "rank": 274
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORTH FRIENDS AS THE TREE",
+   "score": -4.145381221064052,
+   "mode": 1,
+   "model": "book",
+   "z": 1.875115518918183,
+   "rank": 11
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINER HARVEST TO THE MIND",
+   "score": -4.779830491330391,
+   "mode": 2,
+   "model": "book",
+   "z": -0.47453042502156784,
+   "rank": 221
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREEK POETESS OF THE ANTE",
+   "score": -4.647735337030328,
+   "mode": 1,
+   "model": "book",
+   "z": 0.014676290252836578,
+   "rank": 160
+  },
+  {
+   "group": "corpus",
+   "phrase": "LATIN ACCOUNT OF THE FALL",
+   "score": -4.67917006954981,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.1017404119560357,
+   "rank": 174
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR DAGGERS OF THE BONE",
+   "score": -5.109319050305069,
+   "mode": 0,
+   "model": "book",
+   "z": -1.694772125109593,
+   "rank": 309
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLACK SERPENT OF THE CARN",
+   "score": -4.9047282964837855,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.9370821766572106,
+   "rank": 265
+  },
+  {
+   "group": "corpus",
+   "phrase": "OUTER CHAMBER OF THE TENT",
+   "score": -4.724716273888703,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.2704181286816046,
+   "rank": 197
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNOWN WHETHER HE MAY LIVE",
+   "score": -4.223470806203975,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.585915285602549,
+   "rank": 19
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR EYELIDS HE CUT THEM",
+   "score": -5.099753134893862,
+   "mode": 0,
+   "model": "book",
+   "z": -1.6593453141739025,
+   "rank": 307
+  },
+  {
+   "group": "corpus",
+   "phrase": "CRAFT WHEREBY WE MAY GAIN",
+   "score": -5.01204750255859,
+   "mode": 1,
+   "model": "letter",
+   "z": -1.3345326097779588,
+   "rank": 289
+  },
+  {
+   "group": "corpus",
+   "phrase": "STORY RELATES HE WAS LORD",
+   "score": -4.818697767223256,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6184731189982184,
+   "rank": 233
+  },
+  {
+   "group": "corpus",
+   "phrase": "THESE PLAGUES NO ONE EVER",
+   "score": -4.8689569116497635,
+   "mode": 0,
+   "model": "book",
+   "z": -0.8046049350188307,
+   "rank": 255
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING BECAUSE OF THE BODY",
+   "score": -4.903569677246436,
+   "mode": 1,
+   "model": "book",
+   "z": -0.9327912977497982,
+   "rank": 264
+  },
+  {
+   "group": "corpus",
+   "phrase": "THESE MASTERS DO NOT MAKE",
+   "score": -4.090235795518044,
+   "mode": 0,
+   "model": "book",
+   "z": 2.0793433926560074,
+   "rank": 6
+  },
+  {
+   "group": "corpus",
+   "phrase": "ROOTS VERSION OF THE MORE",
+   "score": -4.442292274661092,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.775522713803443,
+   "rank": 67
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORLD EQUALLY IN THE DARK",
+   "score": -4.248942108958934,
+   "mode": 1,
+   "model": "book",
+   "z": 1.4915837984216662,
+   "rank": 25
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING GRIEVED TO THE SOUL",
+   "score": -4.7782989363906525,
+   "mode": 1,
+   "model": "book",
+   "z": -0.46885840044729904,
+   "rank": 217
+  },
+  {
+   "group": "corpus",
+   "phrase": "THROW HIMSELF AT HER FEET",
+   "score": -4.483840464761883,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.621651410101921,
+   "rank": 79
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER TIDINGS OF HIM THAN",
+   "score": -4.734695756823959,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.30737656287067416,
+   "rank": 205
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR REMOVAL IT HAD BEEN",
+   "score": -5.216305719374612,
+   "mode": 2,
+   "model": "letter",
+   "z": -2.0909910267868654,
+   "rank": 316
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING APPLIED TO FOR SOME",
+   "score": -4.771225926708503,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.4426639207781328,
+   "rank": 214
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIXED JAVLINS IN HIS SIDE",
+   "score": -4.5123228310013825,
+   "mode": 0,
+   "model": "book",
+   "z": 0.5161686245667555,
+   "rank": 92
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOATS HANGING TO THE SIDE",
+   "score": -5.060247501346916,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.5130384997813446,
+   "rank": 299
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHILE ENGAGED IN THE MOST",
+   "score": -4.627830448339315,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.0883928869442893,
+   "rank": 146
+  },
+  {
+   "group": "corpus",
+   "phrase": "CABIN GANGWAY TO THE DECK",
+   "score": -4.632869094835545,
+   "mode": 1,
+   "model": "book",
+   "z": 0.06973255292287492,
+   "rank": 151
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIXED THREADS OF THE WARP",
+   "score": -4.435061240150908,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.8023024292253076,
+   "rank": 65
+  },
+  {
+   "group": "corpus",
+   "phrase": "ERECT POSTURE IN HIS BOAT",
+   "score": -4.324609973828336,
+   "mode": 2,
+   "model": "book",
+   "z": 1.2113522651702606,
+   "rank": 46
+  },
+  {
+   "group": "corpus",
+   "phrase": "JOLLY PUNCHES IN THE SIDE",
+   "score": -4.455428671145516,
+   "mode": 2,
+   "model": "book",
+   "z": 0.7268728340350347,
+   "rank": 70
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORLD RESTING ON HIM FROM",
+   "score": -4.297733584190226,
+   "mode": 1,
+   "model": "book",
+   "z": 1.310887409838989,
+   "rank": 41
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PUFFING AT HIS PIPE",
+   "score": -4.737817531884729,
+   "mode": 1,
+   "model": "book",
+   "z": -0.31893787510348687,
+   "rank": 206
+  },
+  {
+   "group": "corpus",
+   "phrase": "STUBB CHEERED ON HIS CREW",
+   "score": -4.705001436884406,
+   "mode": 2,
+   "model": "book",
+   "z": -0.19740537734983535,
+   "rank": 187
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLOOD VESSELS IN THE BOAT",
+   "score": -4.643336237799379,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.030968098202507288,
+   "rank": 158
+  },
+  {
+   "group": "corpus",
+   "phrase": "FLASK DANCING UP AND DOWN",
+   "score": -4.2916474101630815,
+   "mode": 0,
+   "model": "book",
+   "z": 1.3334272010991923,
+   "rank": 38
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHALE BEARING ON HIS BACK",
+   "score": -4.33217682253675,
+   "mode": 0,
+   "model": "book",
+   "z": 1.183328881411512,
+   "rank": 48
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT MONSTER OF THE DEEP",
+   "score": -4.812376278299128,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.5950618527136796,
+   "rank": 229
+  },
+  {
+   "group": "corpus",
+   "phrase": "UPPER SURFACE OF HIS HEAD",
+   "score": -4.739481851152992,
+   "mode": 2,
+   "model": "book",
+   "z": -0.3251015846408214,
+   "rank": 207
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ABILITY AT ANY TIME",
+   "score": -4.5374349407618455,
+   "mode": 0,
+   "model": "book",
+   "z": 0.42316738773394813,
+   "rank": 102
+  },
+  {
+   "group": "corpus",
+   "phrase": "TERMS DECIDED TO WIT THAT",
+   "score": -4.845891170558699,
+   "mode": 2,
+   "model": "book",
+   "z": -0.7191823054430514,
+   "rank": 246
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF OFFICER OF HIS SHIP",
+   "score": -4.585831050604741,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.2439352118547252,
+   "rank": 124
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL CONDUCT ME AND SHOW",
+   "score": -5.037516153836766,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.4288542773689064,
+   "rank": 295
+  },
+  {
+   "group": "corpus",
+   "phrase": "STATE WHETHER IT WAS THUS",
+   "score": -5.098422057217587,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.6544157454759754,
+   "rank": 305
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE BUBBLES IN THE BLUE",
+   "score": -4.988222804323421,
+   "mode": 0,
+   "model": "book",
+   "z": -1.2462992265945334,
+   "rank": 286
+  },
+  {
+   "group": "corpus",
+   "phrase": "STARS PECKING AT THE FLAG",
+   "score": -4.800179734272752,
+   "mode": 1,
+   "model": "book",
+   "z": -0.5498926618189888,
+   "rank": 225
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY MORNING IN THE WEEK",
+   "score": -4.632218719098949,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.0721411816078568,
+   "rank": 150
+  },
+  {
+   "group": "corpus",
+   "phrase": "THERE SITTING BY THE FIRE",
+   "score": -4.813105564966962,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.5977627234394454,
+   "rank": 230
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOSE DISGUST IS TOO DEEP",
+   "score": -4.9792566749603315,
+   "mode": 1,
+   "model": "book",
+   "z": -1.2130936883771475,
+   "rank": 283
+  },
+  {
+   "group": "corpus",
+   "phrase": "FULLY DRESSED BY THE SIDE",
+   "score": -4.427485899138479,
+   "mode": 2,
+   "model": "book",
+   "z": 0.830357263737675,
+   "rank": 64
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE CREASES OF HIS FACE",
+   "score": -4.601748465973861,
+   "mode": 0,
+   "model": "book",
+   "z": 0.1849859905176788,
+   "rank": 133
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL SMILING IN THE MOST",
+   "score": -4.660284840300152,
+   "mode": 1,
+   "model": "book",
+   "z": -0.031800064655763176,
+   "rank": 166
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT CREASES OF HIS NECK",
+   "score": -4.782450462565075,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.4842333359922585,
+   "rank": 222
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHILD HOWEVER HE WAS SOON",
+   "score": -4.973644505431144,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.192309345185419,
+   "rank": 282
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST MEETING AT THE TIME",
+   "score": -4.189284687397668,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.712521586778625,
+   "rank": 16
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE EVENING BY TWO SUCH",
+   "score": -4.8315412916953715,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6660383643158292,
+   "rank": 237
+  },
+  {
+   "group": "corpus",
+   "phrase": "JUDGE HOWEVER OF THE EVIL",
+   "score": -5.221476252304953,
+   "mode": 1,
+   "model": "book",
+   "z": -2.1101397945404847,
+   "rank": 318
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PERSONS IN THE ROOM",
+   "score": -4.682179127735907,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.11288428380424843,
+   "rank": 176
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAID HOWEVER IT HAD BEEN",
+   "score": -5.162288105274766,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.8909399370949767,
+   "rank": 314
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PARLOUR IN THE HOPE",
+   "score": -4.952884816926999,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.1154270471401542,
+   "rank": 276
+  },
+  {
+   "group": "corpus",
+   "phrase": "ELTON SWELLED AT THE IDEA",
+   "score": -4.7052551672491685,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.19834505298720786,
+   "rank": 188
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUITE UNHEARD OF BUT SOME",
+   "score": -5.219141070398438,
+   "mode": 2,
+   "model": "book",
+   "z": -2.1014915842703377,
+   "rank": 317
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER PARTNER IN THE ROOM",
+   "score": -5.038944507840182,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.4341441032823778,
+   "rank": 296
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL LOOKING AT HIM WITH",
+   "score": -4.707189004575655,
+   "mode": 1,
+   "model": "book",
+   "z": -0.20550690696571577,
+   "rank": 190
+  },
+  {
+   "group": "corpus",
+   "phrase": "AGAIN HIMSELF IT WAS ONLY",
+   "score": -4.658884378055852,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.02661353424872383,
+   "rank": 165
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE PERIODS OF HER LIFE",
+   "score": -4.460680916507789,
+   "mode": 1,
+   "model": "book",
+   "z": 0.7074214490458789,
+   "rank": 73
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE HISTORY OF ALL THAT",
+   "score": -4.846127912864551,
+   "mode": 0,
+   "model": "book",
+   "z": -0.7200590667930513,
+   "rank": 247
+  },
+  {
+   "group": "corpus",
+   "phrase": "CROFT HOWEVER AT ANY RATE",
+   "score": -4.618013144661108,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.12475069969461422,
+   "rank": 140
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND HERSELF AT THE VERY",
+   "score": -4.081101533020403,
+   "mode": 1,
+   "model": "letter",
+   "z": 2.113171602150918,
+   "rank": 4
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SECURED OF THE REAL",
+   "score": -4.816151881233621,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6090445784203914,
+   "rank": 231
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE HOWEVER HE WAS VERY",
+   "score": -4.592610853278503,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.21882660727483602,
+   "rank": 128
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR LETTERS TO AND FROM",
+   "score": -5.328021202985532,
+   "mode": 0,
+   "model": "letter",
+   "z": -2.5047228178747076,
+   "rank": 321
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY MEETING OF THE KIND",
+   "score": -4.505520653742913,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.5413600921187837,
+   "rank": 90
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT DISLIKE OF ALL SUCH",
+   "score": -4.531657235634959,
+   "mode": 1,
+   "model": "book",
+   "z": 0.4445647823766601,
+   "rank": 98
+  },
+  {
+   "group": "corpus",
+   "phrase": "THING STRANGE ON THE PART",
+   "score": -4.672554727290182,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.07724087694737447,
+   "rank": 171
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR CALLING AT THE PARK",
+   "score": -5.043571671584408,
+   "mode": 1,
+   "model": "letter",
+   "z": -1.451280534882339,
+   "rank": 297
+  },
+  {
+   "group": "corpus",
+   "phrase": "LARGE PORTION OF THE YEAR",
+   "score": -4.705853609662722,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.20056134963311326,
+   "rank": 189
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR STATION AT THE PARK",
+   "score": -4.5916005957860815,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.22256803709538814,
+   "rank": 127
+  },
+  {
+   "group": "corpus",
+   "phrase": "HATED COMPANY OF ANY KIND",
+   "score": -4.635779701077466,
+   "mode": 1,
+   "model": "book",
+   "z": 0.058953292119464124,
+   "rank": 152
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SELFISH OF ANY BODY",
+   "score": -4.576127491038516,
+   "mode": 1,
+   "model": "book",
+   "z": 0.2798717799068656,
+   "rank": 119
+  },
+  {
+   "group": "corpus",
+   "phrase": "ANGER AGAINST US AND LADY",
+   "score": -4.680365235460346,
+   "mode": 2,
+   "model": "book",
+   "z": -0.10616663934037357,
+   "rank": 175
+  },
+  {
+   "group": "corpus",
+   "phrase": "ADDED LOOKING AT HER WITH",
+   "score": -4.241770116112488,
+   "mode": 1,
+   "model": "book",
+   "z": 1.5181448564784301,
+   "rank": 23
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORTH READING AT THE PARK",
+   "score": -3.874828287596466,
+   "mode": 1,
+   "model": "book",
+   "z": 2.8770925603233195,
+   "rank": 1
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABRAM DWELLED IN THE LAND",
+   "score": -4.477903590099825,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.643638279853582,
+   "rank": 76
+  },
+  {
+   "group": "corpus",
+   "phrase": "JUDGE BETWEEN ME AND THEE",
+   "score": -4.955701484823849,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.1258584127503322,
+   "rank": 278
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF HIS HOST",
+   "score": -4.197122130576604,
+   "mode": 0,
+   "model": "book",
+   "z": 1.6834960721484107,
+   "rank": 17
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF HIS ARMY",
+   "score": -4.590307846177305,
+   "mode": 0,
+   "model": "book",
+   "z": 0.22735566002624225,
+   "rank": 126
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATCH BETWEEN ME AND THEE",
+   "score": -5.126120615885005,
+   "mode": 2,
+   "model": "book",
+   "z": -1.7569957452899134,
+   "rank": 310
+  },
+  {
+   "group": "corpus",
+   "phrase": "CLOUD COVERED IT SIX DAYS",
+   "score": -4.831940148346509,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6675155067076308,
+   "rank": 238
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL INHERIT IT FOR EVER",
+   "score": -5.3255143428306955,
+   "mode": 2,
+   "model": "book",
+   "z": -2.495438807204535,
+   "rank": 320
+  },
+  {
+   "group": "corpus",
+   "phrase": "HORNS THEREOF ON THE FOUR",
+   "score": -4.622950493745222,
+   "mode": 1,
+   "model": "book",
+   "z": 0.10646551474289687,
+   "rank": 143
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE REDDISH IN HIS BALD",
+   "score": -4.535045893111752,
+   "mode": 0,
+   "model": "book",
+   "z": 0.4320150866501511,
+   "rank": 100
+  },
+  {
+   "group": "corpus",
+   "phrase": "THING WHEREON HE SAT THAT",
+   "score": -4.5749829796401675,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.28411041125369285,
+   "rank": 118
+  },
+  {
+   "group": "corpus",
+   "phrase": "DWELT THEREIN IN OLD TIME",
+   "score": -4.600463192871674,
+   "mode": 0,
+   "model": "book",
+   "z": 0.1897459246415552,
+   "rank": 131
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER BECAUSE OF ALL YOUR",
+   "score": -4.369649733838843,
+   "mode": 0,
+   "model": "book",
+   "z": 1.0445501355369777,
+   "rank": 54
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN ALL THAT",
+   "score": -4.584682356636243,
+   "mode": 2,
+   "model": "book",
+   "z": 0.2481893331066499,
+   "rank": 122
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT INHERIT IN THE LAND",
+   "score": -4.84180158168313,
+   "mode": 2,
+   "model": "book",
+   "z": -0.7040367510793016,
+   "rank": 244
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORTY STRIPES HE MAY GIVE",
+   "score": -4.871959244912116,
+   "mode": 1,
+   "model": "book",
+   "z": -0.8157239015033853,
+   "rank": 256
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL SUCCEED IN THE NAME",
+   "score": -5.155903040692635,
+   "mode": 1,
+   "model": "letter",
+   "z": -1.8672932220614822,
+   "rank": 312
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR SUBURBS AS THE LORD",
+   "score": -4.636809998644795,
+   "mode": 2,
+   "model": "book",
+   "z": 0.055137645047934634,
+   "rank": 154
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR FATHERS BY THE HAND",
+   "score": -5.087401238206596,
+   "mode": 0,
+   "model": "book",
+   "z": -1.6136007837419977,
+   "rank": 302
+  },
+  {
+   "group": "corpus",
+   "phrase": "ASKED COUNSEL OF THE LORD",
+   "score": -4.344585511913246,
+   "mode": 1,
+   "model": "book",
+   "z": 1.1373740225606968,
+   "rank": 52
+  },
+  {
+   "group": "corpus",
+   "phrase": "NAOMI BLESSED BE THE LORD",
+   "score": -4.378652096482583,
+   "mode": 2,
+   "model": "book",
+   "z": 1.011210409473682,
+   "rank": 56
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOWED HERSELF ON HER FACE",
+   "score": -4.240299778645868,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.5235901657042041,
+   "rank": 22
+  },
+  {
+   "group": "corpus",
+   "phrase": "DAVID PURSUED HE AND FOUR",
+   "score": -4.6065256687018135,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.16729389827459165,
+   "rank": 136
+  },
+  {
+   "group": "corpus",
+   "phrase": "BOWED HIMSELF ON HIS FACE",
+   "score": -4.379866945397525,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.0067112872281845,
+   "rank": 57
+  },
+  {
+   "group": "corpus",
+   "phrase": "AMASA CAPTAIN OF THE HOST",
+   "score": -4.784862617883496,
+   "mode": 1,
+   "model": "book",
+   "z": -0.4931666128131161,
+   "rank": 223
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT APPOINT ME AND WILL",
+   "score": -5.098820771825711,
+   "mode": 0,
+   "model": "book",
+   "z": -1.6558923618197432,
+   "rank": 306
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARTH NOTHING OF THE WORD",
+   "score": -4.335679727576223,
+   "mode": 1,
+   "model": "book",
+   "z": 1.1703560764864653,
+   "rank": 49
+  },
+  {
+   "group": "corpus",
+   "phrase": "BURNT INCENSE IN THE HIGH",
+   "score": -4.61440572975885,
+   "mode": 0,
+   "model": "book",
+   "z": 0.13811055081342807,
+   "rank": 139
+  },
+  {
+   "group": "corpus",
+   "phrase": "BURNT INCENSE ON THE HIGH",
+   "score": -4.631411418447087,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.07513097258262204,
+   "rank": 149
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE KEEPERS OF THE DOOR",
+   "score": -5.02878377337145,
+   "mode": 1,
+   "model": "book",
+   "z": -1.3965144145889339,
+   "rank": 292
+  },
+  {
+   "group": "corpus",
+   "phrase": "THIRD CAPTAIN OF THE HOST",
+   "score": -5.006806929779596,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.3151244535215627,
+   "rank": 288
+  },
+  {
+   "group": "corpus",
+   "phrase": "KINGS BECAUSE HE HAD DONE",
+   "score": -4.459538419045556,
+   "mode": 0,
+   "model": "book",
+   "z": 0.7116526218975241,
+   "rank": 72
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ACCOUNT BY THE HAND",
+   "score": -4.760731647621919,
+   "mode": 0,
+   "model": "book",
+   "z": -0.40379896900663215,
+   "rank": 212
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH BUILDED ON THE WALL",
+   "score": -5.0998813172874105,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.6598200302074777,
+   "rank": 308
+  },
+  {
+   "group": "corpus",
+   "phrase": "HANDS WROUGHT IN THE WORK",
+   "score": -4.46316483650529,
+   "mode": 1,
+   "model": "book",
+   "z": 0.6982223959131529,
+   "rank": 74
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR FATHERS IN THE LAND",
+   "score": -4.882682599316022,
+   "mode": 2,
+   "model": "book",
+   "z": -0.8554372203791223,
+   "rank": 258
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THY NAME",
+   "score": -4.839005717079647,
+   "mode": 0,
+   "model": "book",
+   "z": -0.6936824292552406,
+   "rank": 241
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART DECLINE TO HER WAYS",
+   "score": -4.71172042268985,
+   "mode": 1,
+   "model": "book",
+   "z": -0.22228875019778926,
+   "rank": 191
+  },
+  {
+   "group": "corpus",
+   "phrase": "FALSE BALANCE IS NOT GOOD",
+   "score": -4.505589297549733,
+   "mode": 1,
+   "model": "book",
+   "z": 0.5411058737756786,
+   "rank": 91
+  },
+  {
+   "group": "corpus",
+   "phrase": "HADST REMOVED IT FAR UNTO",
+   "score": -4.986598983849308,
+   "mode": 0,
+   "model": "book",
+   "z": -1.2402855019840782,
+   "rank": 285
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THE HOLY",
+   "score": -4.568990817481537,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.30630203503087045,
+   "rank": 116
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL POSSESS IT FOR EVER",
+   "score": -5.166610010516278,
+   "mode": 1,
+   "model": "book",
+   "z": -1.9069458615978885,
+   "rank": 315
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH DEGREES IT WAS GONE",
+   "score": -4.810282108055128,
+   "mode": 1,
+   "model": "book",
+   "z": -0.5873062151074327,
+   "rank": 228
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT REJOICE IN THE LORD",
+   "score": -4.779662665256293,
+   "mode": 2,
+   "model": "book",
+   "z": -0.4739088909245599,
+   "rank": 219
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL PROSPER IN HIS HAND",
+   "score": -4.030016340819836,
+   "mode": 2,
+   "model": "letter",
+   "z": 2.3023626380221645,
+   "rank": 2
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALONE BECAUSE OF THY HAND",
+   "score": -4.274291011391116,
+   "mode": 0,
+   "model": "letter",
+   "z": 1.397705613711802,
+   "rank": 32
+  },
+  {
+   "group": "corpus",
+   "phrase": "THINE ENEMIES IN THE LAND",
+   "score": -4.826458690237308,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.6472152456516874,
+   "rank": 234
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIGHT AGAINST IT AND TAKE",
+   "score": -4.759588287075144,
+   "mode": 2,
+   "model": "book",
+   "z": -0.3995645997716234,
+   "rank": 211
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY PURPOSE OF THE LORD",
+   "score": -4.751218675607538,
+   "mode": 1,
+   "model": "book",
+   "z": -0.3685682308594841,
+   "rank": 209
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALT SCATTER IN THE WIND",
+   "score": -4.731918964443976,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.2970928739162324,
+   "rank": 202
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL STRETCH IT OUT UPON",
+   "score": -5.238284807913198,
+   "mode": 2,
+   "model": "book",
+   "z": -2.172389301883789,
+   "rank": 319
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SHAKING IN THE LAND",
+   "score": -4.666766873479633,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.055805897245429135,
+   "rank": 169
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL WORSHIP AT THE DOOR",
+   "score": -4.9109328476272385,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.9600603706774529,
+   "rank": 267
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND WRITTEN IN THE BOOK",
+   "score": -4.693394279831372,
+   "mode": 1,
+   "model": "book",
+   "z": -0.1544189468053023,
+   "rank": 182
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE BECAUSE OF THE ARMY",
+   "score": -4.576459388522979,
+   "mode": 1,
+   "model": "book",
+   "z": 0.27864261689144515,
+   "rank": 120
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR ENEMIES IN THE MIRE",
+   "score": -4.841123929119751,
+   "mode": 0,
+   "model": "book",
+   "z": -0.7015271042539923,
+   "rank": 242
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL REJOICE IN THE LORD",
+   "score": -4.6051094995117445,
+   "mode": 2,
+   "model": "book",
+   "z": 0.17253859844105418,
+   "rank": 135
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEGAT SOLOMON OF HER THAT",
+   "score": -4.6240846525032655,
+   "mode": 2,
+   "model": "book",
+   "z": 0.10226522379685776,
+   "rank": 145
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOMAN BELIEVE ME THE HOUR",
+   "score": -4.726616671153846,
+   "mode": 1,
+   "model": "book",
+   "z": -0.2774561393393267,
+   "rank": 199
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER STEPPED IN WAS MADE",
+   "score": -4.503489936400345,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.5488807355978911,
+   "rank": 86
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF PRIESTS OF THE JEWS",
+   "score": -4.928791867849305,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.026200212575136,
+   "rank": 271
+  },
+  {
+   "group": "corpus",
+   "phrase": "PETER KNOCKED AT THE DOOR",
+   "score": -4.988915479973454,
+   "mode": 1,
+   "model": "book",
+   "z": -1.2488645105468408,
+   "rank": 287
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN NATIONS IN THE LAND",
+   "score": -4.414061448531413,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.8800739351829281,
+   "rank": 63
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAND UPRIGHT ON THY FEET",
+   "score": -4.713436745594693,
+   "mode": 1,
+   "model": "book",
+   "z": -0.228645052176296,
+   "rank": 193
+  },
+  {
+   "group": "corpus",
+   "phrase": "CAUSE WHEREBY WE MAY GIVE",
+   "score": -4.940648938324543,
+   "mode": 1,
+   "model": "letter",
+   "z": -1.0701121829324436,
+   "rank": 275
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHIEF CAPTAIN OF THE BAND",
+   "score": -4.636440783363954,
+   "mode": 0,
+   "model": "book",
+   "z": 0.05650501235013826,
+   "rank": 153
+  },
+  {
+   "group": "corpus",
+   "phrase": "DIDST RECEIVE IT WHY DOST",
+   "score": -4.594080544683768,
+   "mode": 1,
+   "model": "book",
+   "z": 0.21338369069968433,
+   "rank": 129
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE MEMBERS OF THE BODY",
+   "score": -5.159640279385654,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.881133868032907,
+   "rank": 313
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH WORKETH IN YOU BOTH",
+   "score": -4.969522614473816,
+   "mode": 0,
+   "model": "book",
+   "z": -1.177044161942034,
+   "rank": 280
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHICH STUMBLE AT THE WORD",
+   "score": -4.580926410807346,
+   "mode": 1,
+   "model": "book",
+   "z": 0.2620992598669413,
+   "rank": 121
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART CONDEMN US NOT THEN",
+   "score": -4.809704031863189,
+   "mode": 1,
+   "model": "book",
+   "z": -0.5851653435778504,
+   "rank": 227
+  },
+  {
+   "group": "corpus",
+   "phrase": "FAITH PRAYING IN THE HOLY",
+   "score": -4.677692255655854,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.09626741421679284,
+   "rank": 172
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN SPIRITS OF GOD SENT",
+   "score": -4.555038784008556,
+   "mode": 1,
+   "model": "book",
+   "z": 0.3579725789117682,
+   "rank": 109
+  },
+  {
+   "group": "corpus",
+   "phrase": "WASNT WEARING IT SHE KEPT",
+   "score": -4.340498898138338,
+   "mode": 1,
+   "model": "book",
+   "z": 1.1525085588123196,
+   "rank": 51
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER DOUBTED AT ALL THAT",
+   "score": -4.48565529513287,
+   "mode": 1,
+   "model": "book",
+   "z": 0.6149302914562376,
+   "rank": 80
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE CANDLES IN HIS ARMS",
+   "score": -5.02942096414341,
+   "mode": 2,
+   "model": "book",
+   "z": -1.3988742135248262,
+   "rank": 293
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHEEK INSTEAD OF THE SOFT",
+   "score": -4.289029232625228,
+   "mode": 0,
+   "model": "letter",
+   "z": 1.3431234692180756,
+   "rank": 35
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT MEETING IN HIS CITY",
+   "score": -4.440186129563587,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.7833226995826431,
+   "rank": 66
+  },
+  {
+   "group": "corpus",
+   "phrase": "AFTER ANOTHER TO SEE WHAT",
+   "score": -4.828215588480177,
+   "mode": 0,
+   "model": "book",
+   "z": -0.6537218160328602,
+   "rank": 235
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE BERRIES TO THE LAST",
+   "score": -4.685931166187214,
+   "mode": 1,
+   "model": "book",
+   "z": -0.12677973981906837,
+   "rank": 178
+  },
+  {
+   "group": "corpus",
+   "phrase": "DRIVE WHOEVER IT WAS AWAY",
+   "score": -4.6310824979625185,
+   "mode": 1,
+   "model": "book",
+   "z": 0.07634911045221088,
+   "rank": 147
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALICE STARTED TO HER FEET",
+   "score": -4.72593465776345,
+   "mode": 0,
+   "model": "book",
+   "z": -0.27493034244498193,
+   "rank": 198
+  },
+  {
+   "group": "corpus",
+   "phrase": "ALICE JUMPING UP AND DOWN",
+   "score": -4.654747264956746,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.011291976689277007,
+   "rank": 163
+  },
+  {
+   "group": "corpus",
+   "phrase": "FOUND HERSELF IN THE LONG",
+   "score": -4.084073516032072,
+   "mode": 1,
+   "model": "letter",
+   "z": 2.102165036053215,
+   "rank": 5
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEAVY SOBBING OF THE MOCK",
+   "score": -4.685570000640192,
+   "mode": 1,
+   "model": "book",
+   "z": -0.1254421842375242,
+   "rank": 177
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL RUNNING ON THE SONG",
+   "score": -4.919119548749833,
+   "mode": 0,
+   "model": "book",
+   "z": -0.9903793417732458,
+   "rank": 268
+  },
+  {
+   "group": "corpus",
+   "phrase": "GRASS RUSTLED AT HER FEET",
+   "score": -4.75095505927115,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.36759194310161597,
+   "rank": 208
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE BECAUSE IT WAS MADE",
+   "score": -4.732855596872506,
+   "mode": 0,
+   "model": "book",
+   "z": -0.3005616375980547,
+   "rank": 203
+  },
+  {
+   "group": "corpus",
+   "phrase": "VERRA ANXIOUS TO KEN WHAR",
+   "score": -4.980611632344083,
+   "mode": 1,
+   "model": "book",
+   "z": -1.218111694181784,
+   "rank": 284
+  },
+  {
+   "group": "corpus",
+   "phrase": "JAMES DOUGLAS IN THE STAR",
+   "score": -4.550702909064919,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.37403023939338814,
+   "rank": 106
+  },
+  {
+   "group": "corpus",
+   "phrase": "SWUNG HIMSELF UP THE HIGH",
+   "score": -4.778248311535516,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.4686709142429507,
+   "rank": 216
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORDS BUBBLED ON HIS LIPS",
+   "score": -4.391609024022814,
+   "mode": 2,
+   "model": "book",
+   "z": 0.9632251824939974,
+   "rank": 58
+  },
+  {
+   "group": "corpus",
+   "phrase": "CLEAR COLOURS OF THE PLAN",
+   "score": -4.5460020054140005,
+   "mode": 2,
+   "model": "book",
+   "z": 0.3914397624457116,
+   "rank": 104
+  },
+  {
+   "group": "corpus",
+   "phrase": "STAND LOOKING AT HIM LONG",
+   "score": -4.655840153754573,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.015339426739797034,
+   "rank": 164
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SUCCESS IN THE CASE",
+   "score": -4.374690467435434,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.0258820720608575,
+   "rank": 55
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEARD TALKING IN THE ROOM",
+   "score": -4.505244653462887,
+   "mode": 1,
+   "model": "book",
+   "z": 0.5423822430911025,
+   "rank": 89
+  },
+  {
+   "group": "corpus",
+   "phrase": "FLOOR BECAUSE HE HAD JUST",
+   "score": -4.311379040322771,
+   "mode": 0,
+   "model": "book",
+   "z": 1.2603522572938792,
+   "rank": 44
+  },
+  {
+   "group": "corpus",
+   "phrase": "BREAK THROUGH IN ANY CASE",
+   "score": -4.457918321861527,
+   "mode": 0,
+   "model": "book",
+   "z": 0.7176525575198686,
+   "rank": 71
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT BRIGAND IF YOU LIKE",
+   "score": -4.7217584757174365,
+   "mode": 1,
+   "model": "book",
+   "z": -0.25946409531469605,
+   "rank": 196
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOMEN SITTING ON THE LONG",
+   "score": -4.619389544545526,
+   "mode": 1,
+   "model": "book",
+   "z": 0.11965328283683556,
+   "rank": 141
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL ALLOWED BY THE RICH",
+   "score": -4.639678916099949,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.04451277623979401,
+   "rank": 155
+  },
+  {
+   "group": "corpus",
+   "phrase": "THUMB PRESSED ON THE PANE",
+   "score": -4.15307838857076,
+   "mode": 0,
+   "model": "book",
+   "z": 1.8466095070752346,
+   "rank": 12
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT NORMANS IF THE MANS",
+   "score": -4.789226158153217,
+   "mode": 1,
+   "model": "book",
+   "z": -0.5093267302196092,
+   "rank": 224
+  },
+  {
+   "group": "corpus",
+   "phrase": "BROWN TURNING UP HIS COAT",
+   "score": -4.4767455246317,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.647927107908905,
+   "rank": 75
+  },
+  {
+   "group": "corpus",
+   "phrase": "MAJOR LOOKING AT HER VERY",
+   "score": -4.156238517638247,
+   "mode": 2,
+   "model": "book",
+   "z": 1.834906153010962,
+   "rank": 14
+  },
+  {
+   "group": "corpus",
+   "phrase": "AFTER ANOTHER OF THE MOST",
+   "score": -4.494820756735095,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.5809865378934611,
+   "rank": 85
+  },
+  {
+   "group": "corpus",
+   "phrase": "CHAIR GASPING AS FOR LIFE",
+   "score": -4.688238490914811,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.13532478264853526,
+   "rank": 179
+  },
+  {
+   "group": "corpus",
+   "phrase": "HEART PROPPED UP THE HEAD",
+   "score": -4.184988197769544,
+   "mode": 2,
+   "model": "letter",
+   "z": 1.728433386036688,
+   "rank": 15
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLACK WARNING IN HIS EYES",
+   "score": -4.257939911776511,
+   "mode": 0,
+   "model": "book",
+   "z": 1.4582609594091573,
+   "rank": 27
+  },
+  {
+   "group": "corpus",
+   "phrase": "HAPPY HONESTY IS THE BEST",
+   "score": -4.534653949398372,
+   "mode": 1,
+   "model": "book",
+   "z": 0.43346662737934005,
+   "rank": 99
+  },
+  {
+   "group": "corpus",
+   "phrase": "THERE CLANGED IN HIS MIND",
+   "score": -4.44354190876982,
+   "mode": 0,
+   "model": "book",
+   "z": 0.7708947666174553,
+   "rank": 68
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOOD OUTSIDE IN THE SNOW",
+   "score": -4.631139225151093,
+   "mode": 1,
+   "model": "book",
+   "z": 0.07613902461116275,
+   "rank": 148
+  },
+  {
+   "group": "corpus",
+   "phrase": "WORMS BLINKED AT HIM WITH",
+   "score": -4.485784284422469,
+   "mode": 1,
+   "model": "book",
+   "z": 0.6144525871301022,
+   "rank": 81
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOOD LOOKING AT HIM WITH",
+   "score": -4.412792107754063,
+   "mode": 1,
+   "model": "book",
+   "z": 0.8847748648691202,
+   "rank": 62
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHORT REMARKS ON THE RAIL",
+   "score": -4.734172370795294,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.3054382331775028,
+   "rank": 204
+  },
+  {
+   "group": "corpus",
+   "phrase": "AMPLE ACCOUNT OF THE FIRE",
+   "score": -4.8384625015221285,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.6916706620561492,
+   "rank": 240
+  },
+  {
+   "group": "corpus",
+   "phrase": "LAURA HOLDING UP HER HALF",
+   "score": -4.553108822183278,
+   "mode": 1,
+   "model": "book",
+   "z": 0.36512008019712827,
+   "rank": 107
+  },
+  {
+   "group": "corpus",
+   "phrase": "HANDS LOOKING AT THE MAID",
+   "score": -4.26436473344076,
+   "mode": 2,
+   "model": "letter",
+   "z": 1.43446700633612,
+   "rank": 31
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL QUIETLY AT THE GATE",
+   "score": -4.8342427189045845,
+   "mode": 1,
+   "model": "book",
+   "z": -0.6760429427469953,
+   "rank": 239
+  },
+  {
+   "group": "corpus",
+   "phrase": "GRANT REFUSED TO CUT DOWN",
+   "score": -4.608085166056389,
+   "mode": 0,
+   "model": "book",
+   "z": 0.16151839059337844,
+   "rank": 137
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL EXACTLY IN THE SPOT",
+   "score": -5.032413591584683,
+   "mode": 1,
+   "model": "book",
+   "z": -1.4099572350659435,
+   "rank": 294
+  },
+  {
+   "group": "corpus",
+   "phrase": "UNCLE SMILING AT HIS LOOK",
+   "score": -4.488288637770088,
+   "mode": 1,
+   "model": "book",
+   "z": 0.6051778602745506,
+   "rank": 82
+  },
+  {
+   "group": "corpus",
+   "phrase": "TRUTH TURNING UP HIS EYES",
+   "score": -4.864906947868621,
+   "mode": 1,
+   "model": "book",
+   "z": -0.7896061298858862,
+   "rank": 254
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUITE CROOKED IF SHE WERE",
+   "score": -4.478262193289918,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.642310213811782,
+   "rank": 78
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNOWS NOTHING OF ALL THIS",
+   "score": -4.671911079510737,
+   "mode": 1,
+   "model": "book",
+   "z": -0.0748571648600981,
+   "rank": 170
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER FORGIVE US FOR THAT",
+   "score": -4.623777317359641,
+   "mode": 2,
+   "model": "book",
+   "z": 0.10340342161264798,
+   "rank": 144
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHERE GLUTTON DO YOU FIND",
+   "score": -4.717140789839001,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.24236276443902335,
+   "rank": 194
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOLE HISTORY OF THE RULE",
+   "score": -4.896846060293207,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.9078907737155802,
+   "rank": 261
+  },
+  {
+   "group": "corpus",
+   "phrase": "IMAGE NIGNTLY BY THE MOON",
+   "score": -5.138009380373229,
+   "mode": 1,
+   "model": "book",
+   "z": -1.801025092579548,
+   "rank": 311
+  },
+  {
+   "group": "corpus",
+   "phrase": "TURNS ATHEIST AS DID ELIS",
+   "score": -4.95565515182862,
+   "mode": 0,
+   "model": "book",
+   "z": -1.125686821199341,
+   "rank": 277
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABYSS PLUNGED IN THE WOMB",
+   "score": -4.604721781087896,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.17397449105639837,
+   "rank": 134
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER LEAVING UP AND DOWN",
+   "score": -4.883291163817844,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.8576910035897661,
+   "rank": 259
+  },
+  {
+   "group": "corpus",
+   "phrase": "THINK LIGHTLY OF THE LAWS",
+   "score": -5.0733272779199075,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.5614786910033553,
+   "rank": 300
+  },
+  {
+   "group": "corpus",
+   "phrase": "MASKD CLOTHED IN RED WITH",
+   "score": -4.600899579826448,
+   "mode": 1,
+   "model": "book",
+   "z": 0.18812979095470614,
+   "rank": 132
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHARP TONGUES OF THE AXES",
+   "score": -5.081181338121667,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.590565745810393,
+   "rank": 301
+  },
+  {
+   "group": "corpus",
+   "phrase": "KILLD UNKNOWN TO HER MATE",
+   "score": -4.898578398829864,
+   "mode": 1,
+   "model": "book",
+   "z": -0.9143063886543095,
+   "rank": 262
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHALL LIBERTY OR THE IDEA",
+   "score": -4.845730096399635,
+   "mode": 2,
+   "model": "book",
+   "z": -0.7185857766703734,
+   "rank": 245
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEVER PERHAPS TO SEE EACH",
+   "score": -4.233152021849704,
+   "mode": 1,
+   "model": "book",
+   "z": 1.5500614669594246,
+   "rank": 20
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORMD IMPELLD BY THE PAST",
+   "score": -4.1992782384781515,
+   "mode": 1,
+   "model": "book",
+   "z": 1.6755110520325536,
+   "rank": 18
+  },
+  {
+   "group": "corpus",
+   "phrase": "CIVIL DEFENSE IN THE CITY",
+   "score": -4.291534326065742,
+   "mode": 1,
+   "model": "book",
+   "z": 1.3338460014715632,
+   "rank": 37
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR HISTORY ON THE ROAD",
+   "score": -4.854984038530806,
+   "mode": 0,
+   "model": "book",
+   "z": -0.7528572127220413,
+   "rank": 250
+  },
+  {
+   "group": "corpus",
+   "phrase": "HAPPY HITTING IF ITS TRUE",
+   "score": -4.286164776567565,
+   "mode": 1,
+   "model": "book",
+   "z": 1.3537318155002849,
+   "rank": 34
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL RINGING IN HER EARS",
+   "score": -4.6989796103634855,
+   "mode": 1,
+   "model": "book",
+   "z": -0.17510389333354787,
+   "rank": 186
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE MEMBERS OF THE CREW",
+   "score": -5.026509523949107,
+   "mode": 1,
+   "model": "book",
+   "z": -1.3880918642273068,
+   "rank": 291
+  },
+  {
+   "group": "corpus",
+   "phrase": "QUICK RUNDOWN ON ART FROM",
+   "score": -5.088299779324387,
+   "mode": 0,
+   "model": "letter",
+   "z": -1.616928478471627,
+   "rank": 303
+  },
+  {
+   "group": "corpus",
+   "phrase": "MARCH BROUGHT AN PER CENT",
+   "score": -4.65041602284103,
+   "mode": 1,
+   "model": "book",
+   "z": 0.004748526383789621,
+   "rank": 161
+  },
+  {
+   "group": "corpus",
+   "phrase": "MOVED OFFICES OF THE EAST",
+   "score": -4.042933128153451,
+   "mode": 1,
+   "model": "book",
+   "z": 2.254526067961299,
+   "rank": 3
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHOSE SUPPORT HE HAS ONLY",
+   "score": -4.350015363909556,
+   "mode": 0,
+   "model": "letter",
+   "z": 1.117264881740083,
+   "rank": 53
+  },
+  {
+   "group": "corpus",
+   "phrase": "LEAST CORRUPT IN OUR AREA",
+   "score": -5.058966044918686,
+   "mode": 2,
+   "model": "book",
+   "z": -1.5082927004873175,
+   "rank": 298
+  },
+  {
+   "group": "corpus",
+   "phrase": "TRUCK DRIVERS IN THE CITY",
+   "score": -4.692524267506999,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.15119690680156578,
+   "rank": 181
+  },
+  {
+   "group": "corpus",
+   "phrase": "THANT EMERGED AS THE ONLY",
+   "score": -4.6963777620241505,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.16546809945092797,
+   "rank": 184
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY SOLDIER IN THE ARMY",
+   "score": -4.4068044489683675,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.9069498106667544,
+   "rank": 61
+  },
+  {
+   "group": "corpus",
+   "phrase": "GREAT SINGERS OF OUR TIME",
+   "score": -4.841261078193659,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.7020350278663665,
+   "rank": 243
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER MEMBERS OF THE CAST",
+   "score": -4.697297992237327,
+   "mode": 1,
+   "model": "book",
+   "z": -0.16887611848288758,
+   "rank": 185
+  },
+  {
+   "group": "corpus",
+   "phrase": "SHORT READING OF THE HOLY",
+   "score": -4.563970796539545,
+   "mode": 1,
+   "model": "book",
+   "z": 0.3248933903962772,
+   "rank": 112
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER CLASSES AT THE SHOW",
+   "score": -4.8564944616326,
+   "mode": 1,
+   "model": "book",
+   "z": -0.7584509767644741,
+   "rank": 251
+  },
+  {
+   "group": "corpus",
+   "phrase": "UNDER CONTROL IN THE ROOM",
+   "score": -4.640180553292609,
+   "mode": 1,
+   "model": "book",
+   "z": 0.04265499209486349,
+   "rank": 156
+  },
+  {
+   "group": "corpus",
+   "phrase": "ROAST OYSTERS ON THE HALF",
+   "score": -4.766104034920792,
+   "mode": 0,
+   "model": "book",
+   "z": -0.42369529266505807,
+   "rank": 213
+  },
+  {
+   "group": "corpus",
+   "phrase": "STORM WINDOWS UP ALL YEAR",
+   "score": -4.405701278855954,
+   "mode": 1,
+   "model": "book",
+   "z": 0.911035336967415,
+   "rank": 60
+  },
+  {
+   "group": "corpus",
+   "phrase": "WALLS ROOFING ON THE ROOF",
+   "score": -4.11762730357965,
+   "mode": 1,
+   "model": "book",
+   "z": 1.9779005368886313,
+   "rank": 10
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL BURNING ON THE PORT",
+   "score": -4.924734661137624,
+   "mode": 1,
+   "model": "book",
+   "z": -1.0111745836705197,
+   "rank": 269
+  },
+  {
+   "group": "corpus",
+   "phrase": "WEIRD FEELING AS THE DEJA",
+   "score": -4.092642015419337,
+   "mode": 1,
+   "model": "letter",
+   "z": 2.0704320973070103,
+   "rank": 7
+  },
+  {
+   "group": "corpus",
+   "phrase": "PILOT BUNDLED IN THE OPEN",
+   "score": -4.729442761737191,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.2879224013204863,
+   "rank": 200
+  },
+  {
+   "group": "corpus",
+   "phrase": "NERVE NETWORK TO THE BONE",
+   "score": -4.721553187163829,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.25870382110535306,
+   "rank": 195
+  },
+  {
+   "group": "corpus",
+   "phrase": "MONTH JOURNEY IN THE DEAD",
+   "score": -4.519998281007423,
+   "mode": 1,
+   "model": "book",
+   "z": 0.4877430422234515,
+   "rank": 95
+  },
+  {
+   "group": "corpus",
+   "phrase": "SALLE THEATRE IN THE LOOP",
+   "score": -4.849647428126898,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.7330933867117058,
+   "rank": 249
+  },
+  {
+   "group": "corpus",
+   "phrase": "THREE FOURTHS OF THE DIET",
+   "score": -4.758468679202666,
+   "mode": 1,
+   "model": "book",
+   "z": -0.3954181971833344,
+   "rank": 210
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE CORN",
+   "score": -4.4937352438973655,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.5850066715050809,
+   "rank": 84
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE FARM",
+   "score": -4.563095988834435,
+   "mode": 1,
+   "model": "book",
+   "z": 0.328133189813455,
+   "rank": 111
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINDS HIMSELF AT THE VERY",
+   "score": -4.477967843406953,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.6434003214705373,
+   "rank": 77
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PICTURE OF THE SAME",
+   "score": -4.900245765184201,
+   "mode": 0,
+   "model": "letter",
+   "z": -0.9204813828975621,
+   "rank": 263
+  },
+  {
+   "group": "corpus",
+   "phrase": "STATE PENNANT IN HIS HAND",
+   "score": -4.646624387631402,
+   "mode": 0,
+   "model": "book",
+   "z": 0.018790626688299252,
+   "rank": 159
+  },
+  {
+   "group": "corpus",
+   "phrase": "TIMES BECAUSE OF THE FACT",
+   "score": -4.566159666316092,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.31678703858328333,
+   "rank": 113
+  },
+  {
+   "group": "corpus",
+   "phrase": "NEGRO SLAVERY AT THE TIME",
+   "score": -4.729679251187363,
+   "mode": 2,
+   "model": "book",
+   "z": -0.2887982262341915,
+   "rank": 201
+  },
+  {
+   "group": "corpus",
+   "phrase": "BRIEF OUTLINE OF HIS LIFE",
+   "score": -4.2395678015163805,
+   "mode": 1,
+   "model": "book",
+   "z": 1.5263010003981037,
+   "rank": 21
+  },
+  {
+   "group": "corpus",
+   "phrase": "RABBI JASTROW AT HIS HOME",
+   "score": -4.527726427879136,
+   "mode": 1,
+   "model": "book",
+   "z": 0.45912230010537997,
+   "rank": 97
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL PERHAPS BY THE MUTE",
+   "score": -4.643204213458782,
+   "mode": 1,
+   "model": "book",
+   "z": 0.03145704266335375,
+   "rank": 157
+  },
+  {
+   "group": "corpus",
+   "phrase": "NOTES WRITTEN ON THE BACK",
+   "score": -4.6950541328991635,
+   "mode": 0,
+   "model": "book",
+   "z": -0.16056611602914778,
+   "rank": 183
+  },
+  {
+   "group": "corpus",
+   "phrase": "GROSS REACHED IN HIS DESK",
+   "score": -4.549131192638186,
+   "mode": 0,
+   "model": "book",
+   "z": 0.37985099969711567,
+   "rank": 105
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL ARRIVES AT HIS GOAL",
+   "score": -4.778764224859505,
+   "mode": 2,
+   "model": "book",
+   "z": -0.47058156920930627,
+   "rank": 218
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEGAN WORKING ON THE PLAY",
+   "score": -4.396993922852614,
+   "mode": 1,
+   "model": "book",
+   "z": 0.9432825231090248,
+   "rank": 59
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARLY QUARREL IS THE KIND",
+   "score": -4.263681412925895,
+   "mode": 2,
+   "model": "book",
+   "z": 1.4369976440898509,
+   "rank": 29
+  },
+  {
+   "group": "corpus",
+   "phrase": "LATER BOASTED OF HOW WELL",
+   "score": -4.779693219840853,
+   "mode": 2,
+   "model": "book",
+   "z": -0.4740220480500313,
+   "rank": 220
+  },
+  {
+   "group": "corpus",
+   "phrase": "FAITH PERHAPS AS THE CAVE",
+   "score": -4.105121954740899,
+   "mode": 1,
+   "model": "book",
+   "z": 2.024213368431786,
+   "rank": 9
+  },
+  {
+   "group": "corpus",
+   "phrase": "POEMS RELYING ON HIS VERY",
+   "score": -4.932877621335838,
+   "mode": 1,
+   "model": "book",
+   "z": -1.0413315627988364,
+   "rank": 273
+  },
+  {
+   "group": "corpus",
+   "phrase": "OWNER THEREOF IN THE TOWN",
+   "score": -4.818565418359104,
+   "mode": 0,
+   "model": "book",
+   "z": -0.6179829726832762,
+   "rank": 232
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE LOSS",
+   "score": -4.5738173226950565,
+   "mode": 1,
+   "model": "book",
+   "z": 0.28842735390216595,
+   "rank": 117
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOUT PERCENT OF THE LONG",
+   "score": -4.621900137911785,
+   "mode": 1,
+   "model": "book",
+   "z": 0.11035544643545281,
+   "rank": 142
+  },
+  {
+   "group": "corpus",
+   "phrase": "SINCE ORDERED UP AND DOWN",
+   "score": -4.690810023144474,
+   "mode": 0,
+   "model": "book",
+   "z": -0.1448483025835503,
+   "rank": 180
+  },
+  {
+   "group": "corpus",
+   "phrase": "OTHER TISSUES OF THE ROOT",
+   "score": -4.772694319699337,
+   "mode": 1,
+   "model": "book",
+   "z": -0.4481020287510107,
+   "rank": 215
+  },
+  {
+   "group": "corpus",
+   "phrase": "ABOVE RESULTS WE CAN MAKE",
+   "score": -4.5185892316457,
+   "mode": 1,
+   "model": "book",
+   "z": 0.4929613745200468,
+   "rank": 94
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING LIMITED TO THE POOR",
+   "score": -4.554258860456158,
+   "mode": 1,
+   "model": "letter",
+   "z": 0.3608609803921691,
+   "rank": 108
+  },
+  {
+   "group": "corpus",
+   "phrase": "LIMIT PRICING ON KEY WAGE",
+   "score": -4.712543401191233,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.22533660317571647,
+   "rank": 192
+  },
+  {
+   "group": "corpus",
+   "phrase": "COURT APPLIED TO THE CASE",
+   "score": -4.300649453319241,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.3000886582395546,
+   "rank": 43
+  },
+  {
+   "group": "corpus",
+   "phrase": "EIGHT RETURNS IN ALL WERE",
+   "score": -4.525287788945026,
+   "mode": 1,
+   "model": "book",
+   "z": 0.46815365745544707,
+   "rank": 96
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOCK FACTORY ON THE SITE",
+   "score": -4.585728681148271,
+   "mode": 0,
+   "model": "book",
+   "z": 0.24431433117828727,
+   "rank": 123
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST COLLAGE WE SEE THAT",
+   "score": -4.245523023026384,
+   "mode": 2,
+   "model": "book",
+   "z": 1.5042461841629646,
+   "rank": 24
+  },
+  {
+   "group": "corpus",
+   "phrase": "EARLY MORNING AS THE WORK",
+   "score": -4.300178670481209,
+   "mode": 1,
+   "model": "book",
+   "z": 1.301832175078014,
+   "rank": 42
+  },
+  {
+   "group": "corpus",
+   "phrase": "POEMS WRITTEN ON THE TRIP",
+   "score": -5.013598828724768,
+   "mode": 2,
+   "model": "letter",
+   "z": -1.3402778559385493,
+   "rank": 290
+  },
+  {
+   "group": "corpus",
+   "phrase": "HARDY USUALLY IS BUT WITH",
+   "score": -4.536073783778421,
+   "mode": 1,
+   "model": "book",
+   "z": 0.4282083533951213,
+   "rank": 101
+  },
+  {
+   "group": "corpus",
+   "phrase": "SEVEN DECADES OF THE TIME",
+   "score": -4.340331420467228,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.1531288026191395,
+   "rank": 50
+  },
+  {
+   "group": "corpus",
+   "phrase": "FORCE SYSTEMS IN THE CASE",
+   "score": -4.264262072370249,
+   "mode": 1,
+   "model": "book",
+   "z": 1.4348472056353105,
+   "rank": 30
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY ATTEMPT ON HIS PART",
+   "score": -4.278241676390084,
+   "mode": 0,
+   "model": "book",
+   "z": 1.3830745558388973,
+   "rank": 33
+  },
+  {
+   "group": "corpus",
+   "phrase": "KEENE BRUSHED BY HIM WITH",
+   "score": -4.561118425686599,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.3354569798262437,
+   "rank": 110
+  },
+  {
+   "group": "corpus",
+   "phrase": "GLOOM SNORING ON HIS BUNK",
+   "score": -4.2902833620426675,
+   "mode": 0,
+   "model": "book",
+   "z": 1.3384788739179254,
+   "rank": 36
+  },
+  {
+   "group": "corpus",
+   "phrase": "WATER BOILING ON THE FIRE",
+   "score": -4.678494327921703,
+   "mode": 1,
+   "model": "book",
+   "z": -0.09923784216827683,
+   "rank": 173
+  },
+  {
+   "group": "corpus",
+   "phrase": "CAMPS ERUPTED IN THE AREA",
+   "score": -4.860404737875486,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.772932457230081,
+   "rank": 253
+  },
+  {
+   "group": "corpus",
+   "phrase": "BEING SLAMMED IN HIS FACE",
+   "score": -4.25356955256864,
+   "mode": 2,
+   "model": "book",
+   "z": 1.4744463303561859,
+   "rank": 26
+  },
+  {
+   "group": "corpus",
+   "phrase": "FIRST MARRIED HE HAD BEEN",
+   "score": -4.80611312299067,
+   "mode": 0,
+   "model": "book",
+   "z": -0.5718666215794302,
+   "rank": 226
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL STACKED IN THE SINK",
+   "score": -4.326136147525114,
+   "mode": 2,
+   "model": "book",
+   "z": 1.2057001697160779,
+   "rank": 47
+  },
+  {
+   "group": "corpus",
+   "phrase": "LIKES WINSTON HE HAD SAID",
+   "score": -4.514608290453582,
+   "mode": 2,
+   "model": "book",
+   "z": 0.5077045585120417,
+   "rank": 93
+  },
+  {
+   "group": "corpus",
+   "phrase": "EVERY PATIENT ON THE WARD",
+   "score": -4.85964793785439,
+   "mode": 1,
+   "model": "letter",
+   "z": -0.7701296924019423,
+   "rank": 252
+  },
+  {
+   "group": "corpus",
+   "phrase": "RAZOR FLASHED IN HIS HAND",
+   "score": -4.099281819918462,
+   "mode": 2,
+   "model": "book",
+   "z": 2.0458419678182107,
+   "rank": 8
+  },
+  {
+   "group": "corpus",
+   "phrase": "THOSE MINUTES IN HER ROOM",
+   "score": -4.88581312589137,
+   "mode": 0,
+   "model": "book",
+   "z": -0.8670309433367905,
+   "rank": 260
+  },
+  {
+   "group": "corpus",
+   "phrase": "YOURE WEARING IT BUT THEN",
+   "score": -5.090336759470537,
+   "mode": 2,
+   "model": "book",
+   "z": -1.6244723158792682,
+   "rank": 304
+  },
+  {
+   "group": "corpus",
+   "phrase": "TODAY DOGTOWN IS THE ONLY",
+   "score": -4.491277576767559,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.5941084986703625,
+   "rank": 83
+  },
+  {
+   "group": "corpus",
+   "phrase": "STOCK BUMPING ON THE WOOD",
+   "score": -4.612344516560755,
+   "mode": 1,
+   "model": "book",
+   "z": 0.14574413391845076,
+   "rank": 138
+  },
+  {
+   "group": "corpus",
+   "phrase": "JULIA FORTUNE IN HIS ARMS",
+   "score": -4.66247843537943,
+   "mode": 2,
+   "model": "letter",
+   "z": -0.03992391635238348,
+   "rank": 167
+  },
+  {
+   "group": "corpus",
+   "phrase": "THEIR BIVOUAC AT THE WEST",
+   "score": -4.882188714702511,
+   "mode": 1,
+   "model": "book",
+   "z": -0.8536081474598278,
+   "rank": 257
+  },
+  {
+   "group": "corpus",
+   "phrase": "SUSAN BOUNCED TO HER FEET",
+   "score": -4.5900869321204425,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.22817380237740129,
+   "rank": 125
+  },
+  {
+   "group": "corpus",
+   "phrase": "RIFLE CRADLED IN HIS ARMS",
+   "score": -4.541021354530369,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.4098853130915358,
+   "rank": 103
+  },
+  {
+   "group": "corpus",
+   "phrase": "VAGUE FIGURES AT THE MOST",
+   "score": -4.263163806311324,
+   "mode": 1,
+   "model": "book",
+   "z": 1.4389145700593196,
+   "rank": 28
+  },
+  {
+   "group": "corpus",
+   "phrase": "WHITE TICKETS OF THE SORT",
+   "score": -4.927220967905384,
+   "mode": 1,
+   "model": "letter",
+   "z": -1.020382476067979,
+   "rank": 270
+  },
+  {
+   "group": "corpus",
+   "phrase": "SOUND FALLING TO THE BARE",
+   "score": -4.323466025285239,
+   "mode": 1,
+   "model": "letter",
+   "z": 1.2155888120154261,
+   "rank": 45
+  },
+  {
+   "group": "corpus",
+   "phrase": "STRAY THOUGHT OF THE TYPE",
+   "score": -4.848679263803211,
+   "mode": 1,
+   "model": "book",
+   "z": -0.7295078464915015,
+   "rank": 248
+  },
+  {
+   "group": "corpus",
+   "phrase": "WOODS PLUCKED AT ITS BARK",
+   "score": -4.503681705781854,
+   "mode": 1,
+   "model": "book",
+   "z": 0.5481705288555225,
+   "rank": 87
+  },
+  {
+   "group": "corpus",
+   "phrase": "RIGID FIXTURE OF HER JAWS",
+   "score": -4.97239015185704,
+   "mode": 2,
+   "model": "book",
+   "z": -1.187663919734108,
+   "rank": 281
+  },
+  {
+   "group": "corpus",
+   "phrase": "BLIND CHASING OF THE TAIL",
+   "score": -4.65453880761178,
+   "mode": 1,
+   "model": "book",
+   "z": -0.010519967045576976,
+   "rank": 162
+  },
+  {
+   "group": "corpus",
+   "phrase": "ASIDE DROPPED ON ONE KNEE",
+   "score": -4.663790627830493,
+   "mode": 0,
+   "model": "book",
+   "z": -0.04478354471796319,
+   "rank": 168
+  },
+  {
+   "group": "corpus",
+   "phrase": "KNIFE SLASHES ON HER BACK",
+   "score": -4.566373160644344,
+   "mode": 2,
+   "model": "letter",
+   "z": 0.31599637476516573,
+   "rank": 114
+  },
+  {
+   "group": "corpus",
+   "phrase": "FINER ASPECTS OF HIS TEXT",
+   "score": -4.293883462821862,
+   "mode": 2,
+   "model": "letter",
+   "z": 1.325146110228155,
+   "rank": 39
+  },
+  {
+   "group": "corpus",
+   "phrase": "TIGHT FEELING AT THE BACK",
+   "score": -4.154762227274477,
+   "mode": 1,
+   "model": "book",
+   "z": 1.8403735084448374,
+   "rank": 13
+  },
+  {
+   "group": "corpus",
+   "phrase": "HOUSE LOOKING AT THE MOON",
+   "score": -4.29592688425163,
+   "mode": 1,
+   "model": "book",
+   "z": 1.317578417901551,
+   "rank": 40
+  },
+  {
+   "group": "corpus",
+   "phrase": "JOHNS SUCCESS AT HIS WORK",
+   "score": -4.906675833775773,
+   "mode": 1,
+   "model": "book",
+   "z": -0.944294767660536,
+   "rank": 266
+  },
+  {
+   "group": "corpus",
+   "phrase": "SADLY SOBERLY IN THE COLD",
+   "score": -4.504333144255466,
+   "mode": 2,
+   "model": "book",
+   "z": 0.5457579643858569,
+   "rank": 88
+  },
+  {
+   "group": "corpus",
+   "phrase": "SANDY PUDDLES AT HIS FEET",
+   "score": -4.447181112050019,
+   "mode": 2,
+   "model": "book",
+   "z": 0.7574171890911996,
+   "rank": 69
+  },
+  {
+   "group": "corpus",
+   "phrase": "STILL WALKING UP AND DOWN",
+   "score": -4.959569699842769,
+   "mode": 0,
+   "model": "book",
+   "z": -1.1401841219211792,
+   "rank": 279
+  },
+  {
+   "group": "corpus",
+   "phrase": "SINCE BREVITY IS THE SOUL",
+   "score": -4.59915669579746,
+   "mode": 0,
+   "model": "letter",
+   "z": 0.19458446051047648,
+   "rank": 130
+  }
+ ],
+ "oracle": {
+  "9811_IS": {
+   "p_each": [
+    0.1730000078678131,
+    0.011846153996884823
+   ],
+   "top": [
+    "TH",
+    "E"
+   ]
+  },
+  "9811_THE": {
+   "p_each": [
+    0.09400000423192978,
+    0.13300000131130219,
+    0.15399999916553497
+   ],
+   "top": [
+    "A",
+    "O",
+    "D"
+   ]
+  },
+  "12522_IS": {
+   "p_each": [
+    0.1730000078678131,
+    0.011846153996884823
+   ],
+   "top": [
+    "TH",
+    "E"
+   ]
+  },
+  "12522_THE": {
+   "p_each": [
+    0.09400000423192978,
+    0.13300000131130219,
+    0.15399999916553497
+   ],
+   "top": [
+    "A",
+    "O",
+    "D"
+   ]
+  }
+ }
+}

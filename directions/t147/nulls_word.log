@@ -1,0 +1,17 @@
+{'a': 17, 'kind': 'wrong_a', 'mode': 'word', 'score': -596.9562930129562, 'S_final': 6365, 'moves': [1152, 150, 124], 'secs': 176}
+{'a': 13, 'kind': 'wrong_a', 'mode': 'word', 'score': -610.6357257759173, 'S_final': 6432, 'moves': [1159, 176, 91], 'secs': 178}
+{'a': 3, 'kind': 'wrong_a', 'mode': 'word', 'score': -620.9269879716295, 'S_final': 6397, 'moves': [1151, 164, 111], 'secs': 178}
+{'a': 8, 'kind': 'wrong_a', 'mode': 'word', 'score': -620.3958785275522, 'S_final': 6412, 'moves': [1144, 173, 109], 'secs': 179}
+{'a': 26, 'kind': 'wrong_a', 'mode': 'word', 'score': -580.6597838348251, 'S_final': 6389, 'moves': [1161, 159, 106], 'secs': 173}
+{'dS': 700, 'kind': 'wrong_centre', 'mode': 'word', 'score': -605.6701397165446, 'S_final': 7106, 'moves': [1155, 168, 103], 'secs': 173}
+{'dS': 1400, 'kind': 'wrong_centre', 'mode': 'word', 'score': -626.1057603232022, 'S_final': 7802, 'moves': [1141, 175, 110], 'secs': 176}
+{'dS': 2100, 'kind': 'wrong_centre', 'mode': 'word', 'score': -607.8366281326954, 'S_final': 8522, 'moves': [1142, 183, 101], 'secs': 175}
+{'dS': 2800, 'kind': 'wrong_centre', 'mode': 'word', 'score': -617.7357600419718, 'S_final': 9208, 'moves': [1126, 188, 112], 'secs': 172}
+{'dS': 3500, 'kind': 'wrong_centre', 'mode': 'word', 'score': -613.2314478144207, 'S_final': 9860, 'moves': [1152, 144, 130], 'secs': 175}
+{'dS': 4200, 'kind': 'wrong_centre', 'mode': 'word', 'score': -599.7008810557006, 'S_final': 10613, 'moves': [1133, 187, 106], 'secs': 175}
+{'seed': 2000, 'swin': (6318, 6350), 'acc_left': 0.10729312762973352, 'acc_right': 0.08573487031700289, 'kind': 'synth', 'mode': 'word', 'score': -618.6038928335716, 'S_final': 6360, 'moves': [1138, 163, 125], 'secs': 178}
+{'seed': 2002, 'swin': (6318, 6350), 'acc_left': 0.105890603085554, 'acc_right': 0.10619469026548672, 'kind': 'synth', 'mode': 'word', 'score': -592.1481918085952, 'S_final': 6416, 'moves': [1168, 164, 94], 'secs': 163}
+{'seed': 2001, 'swin': (6318, 6350), 'acc_left': 0.08695652173913043, 'acc_right': 0.09145880574452003, 'kind': 'synth', 'mode': 'word', 'score': -615.0949357965081, 'S_final': 6437, 'moves': [1149, 190, 87], 'secs': 178}
+{'seed': 2004, 'swin': (6318, 6350), 'acc_left': 0.091164095371669, 'acc_right': 0.11493411420204978, 'kind': 'synth', 'mode': 'word', 'score': -584.9038656868726, 'S_final': 6388, 'moves': [1152, 167, 107], 'secs': 174}
+{'seed': 2003, 'swin': (6318, 6350), 'acc_left': 0.09957924263674614, 'acc_right': 0.09097633136094675, 'kind': 'synth', 'mode': 'word', 'score': -624.3068907053154, 'S_final': 6396, 'moves': [1140, 180, 106], 'secs': 178}
+{'seed': 2005, 'swin': (6318, 6350), 'acc_left': 0.10378681626928471, 'acc_right': 0.09381818181818181, 'kind': 'synth', 'mode': 'word', 'score': -583.4696878520059, 'S_final': 6381, 'moves': [1151, 163, 112], 'secs': 163}

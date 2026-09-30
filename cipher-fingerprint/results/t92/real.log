@@ -1,0 +1,38 @@
+real starts 62
+real 0 / 620 stage1 best -3.777 1
+real 20 / 620 stage1 best -3.748 13
+real 40 / 620 stage1 best -3.652 25
+real 60 / 620 stage1 best -3.553 38
+real 80 / 620 stage1 best -3.553 51
+real 100 / 620 stage1 best -3.553 64
+real 120 / 620 stage1 best -3.553 78
+real 140 / 620 stage1 best -3.553 92
+real 160 / 620 stage1 best -3.457 105
+real 180 / 620 stage1 best -3.457 119
+real 200 / 620 stage1 best -3.457 132
+real 220 / 620 stage1 best -3.457 145
+real 240 / 620 stage1 best -3.457 159
+real 260 / 620 stage1 best -3.457 171
+real 280 / 620 stage1 best -3.457 186
+real 300 / 620 stage1 best -3.457 199
+real 320 / 620 stage1 best -3.457 212
+real 340 / 620 stage1 best -3.457 225
+real 360 / 620 stage1 best -3.457 239
+real 380 / 620 stage1 best -3.457 252
+real 400 / 620 stage1 best -3.457 266
+real 420 / 620 stage1 best -3.457 279
+real 440 / 620 stage1 best -3.457 292
+real 460 / 620 stage1 best -3.457 306
+real 480 / 620 stage1 best -3.457 319
+real 500 / 620 stage1 best -3.457 333
+real 520 / 620 stage1 best -3.457 347
+real 540 / 620 stage1 best -3.457 360
+real 560 / 620 stage1 best -3.457 373
+real 580 / 620 stage1 best -3.457 386
+real 600 / 620 stage1 best -3.457 400
+real stage1 best -3.457 stage2 best book -4.654 letter -4.373
+{'stage1': -3.5854625701904297, 'book': -4.65427303314209, 'letter': -4.380756378173828, 'skips': 7, 'start': 10416, 'W': 'DIVINITY', 'o': 572, 'dir': 1, 'a': 20, 'ws': -1, 'ph': 3, 'mode': 0, 'gap': 2, 'text': 'S(EA)RHITUDSECURX(OE)CHWDANREG(TH)N(OE)PNFON(TH)ERWWHYCANIAMINRYCERLYNMEJAMCM(AE)DX(EA)LME(IA)NUOHPB(AE)DFPO(IA)PL(OE)LXTRTARWBP(TH)JDUCU(AE)JHF(TH)(NG)PX(AE)TELXB(NG)FT(OE)(EO)'}
+{'stage1': -3.5530707836151123, 'book': -4.696181297302246, 'letter': -4.474567413330078, 'skips': 11, 'start': 946, 'W': None, 'o': 9002, 'dir': 1, 'a': 0, 'ws': 0, 'ph': 0, 'mode': 1, 'gap': 2, 'text': 'X(TH)OFOOGWARCOUTAHONSEANEBYPAG(EA)IBUNBLWA(EO)(EO)EBUTYEGB(EA)J(IA)MI(AE)GHUO(IA)(IA)CYS(NG)(EO)I(OE)HM(AE)(IA)FRREBSNXSUEMDM(NG)GGXPD(EO)NS(EO)T(OE)XFXJO(TH)(NG)SIDOS(IA)(TH)(OE)(IA)AWWUJYXR'}
+{'stage1': -3.475348949432373, 'book': -4.73533296585083, 'letter': -4.714592933654785, 'skips': 5, 'start': 6761, 'W': None, 'o': 3363, 'dir': -1, 'a': 5, 'ws': 0, 'ph': 0, 'mode': 2, 'gap': 2, 'text': 'JS(EO)B(AE)UFACEWFREUTTLTILDY(EA)(EO)TFALEBE(NG)(EA)(IA)(EO)YFOREHIFEEYUPT(TH)ICDGIDSMYXYIITFA(NG)GSDDD(EO)T(NG)(EA)ALE(TH)UETLX(AE)NHGS(EO)FNSOABWL(IA)OO(EA)IP(OE)MW(NG)UE(IA)P(TH)NIFHC'}
+{'stage1': -3.596702814102173, 'book': -4.735573768615723, 'letter': -4.466143608093262, 'skips': 7, 'start': 7839, 'W': 'DIVINITY', 'o': 490, 'dir': 1, 'a': 13, 'ws': -1, 'ph': 4, 'mode': 2, 'gap': 2, 'text': '(NG)M(NG)RACHALFMANYINTTX(OE)NMIN(IA)S(OE)X(OE)F(AE)(OE)J(OE)PGIDNTFEORSWILOTM(EO)JWRBLASLSL(EO)(IA)ECLO(OE)JXMYW(TH)X(TH)(AE)XU(EO)(AE)UU(OE)I(AE)YDE(OE)LRRA(AE)SXFBTGMATJ(TH)(EO)L(EO)P(NG)(EA)XTIOT(EO)N'}
+{'stage1': -3.4572913646698, 'book': -4.7492780685424805, 'letter': -4.640405654907227, 'skips': 6, 'start': 2660, 'W': 'DIVINITY', 'o': 959, 'dir': -1, 'a': 10, 'ws': -1, 'ph': 6, 'mode': 2, 'gap': 1, 'text': 'BBLEONI(NG)HWAYSJ(IA)(TH)(IA)(OE)SSERACOR(EA)H(EA)(OE)E(EO)(TH)(TH)OFSANDECTURSIDDL(AE)EMEALO(EA)SOSIBTNUTAXL(EO)XFXORX(TH)(OE)(IA)WH(TH)E(EA)RMERDBYP(OE)XGRP(AE)MMDL(TH)JGGXGLN(EA)(EO)HO(TH)FUDF'}

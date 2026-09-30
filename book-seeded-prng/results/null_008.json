@@ -1,0 +1,38 @@
+{
+ "best": -0.3432769179344177,
+ "n_candidates": 110296296,
+ "n_hits": 2,
+ "top": [
+  {
+   "score": -0.3432769179344177,
+   "uni": -0.2859214246273041,
+   "orc": -17.206653594970703,
+   "norc": 47,
+   "start": 5989,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    2
+   ],
+   "fam": "py2",
+   "seed": "str:easytripbutforthosewho"
+  },
+  {
+   "score": -0.343485563993454,
+   "uni": -0.29166531562805176,
+   "orc": -15.546072006225586,
+   "norc": 80,
+   "start": 8174,
+   "mode": 1,
+   "prog": [
+    1,
+    0,
+    1
+   ],
+   "fam": "py2",
+   "seed": "str:is not an easy trip but for those"
+  }
+ ],
+ "seconds": 151
+}

@@ -1,0 +1,23 @@
+{
+ "best": -0.349815309047699,
+ "n_candidates": 110296296,
+ "n_hits": 1,
+ "top": [
+  {
+   "score": -0.349815309047699,
+   "uni": -0.28950023651123047,
+   "orc": -18.094528198242188,
+   "norc": 79,
+   "start": 7307,
+   "mode": 0,
+   "prog": [
+    0,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "seed": "str:Not thinc of anythng else to say so"
+  }
+ ],
+ "seconds": 81
+}
