@@ -1,0 +1,38 @@
+{
+ "id": "T36-math",
+ "title": "In-word lag-5 excess and signed p15 grid key",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "R28"
+ ],
+ "question": "Is there a lag-5 rune repeat excess inside words that a key family could explain?",
+ "coverage": {},
+ "range": "lags 2-12 inside words; 2,000 matched nulls; plus signed 16-entry p15 grid key",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2,000 matched synthetic streams",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "difference-profile mechanism check underpowered"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "in-word lag-5 104 vs 73, P 0.007 over lags 2-12 (not significant over finders' wider search); p15 grid key NULL",
+ "residues": [
+  "R28"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Source: memory only. Open residue followed up by T37-math and T41-math. Number collides with community T36."
+}

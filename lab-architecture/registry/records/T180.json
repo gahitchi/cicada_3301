@@ -1,0 +1,60 @@
+{
+ "id": "T180",
+ "title": "LP2 drawings as key source (raster pads and drawing-derived seeds)",
+ "origin": "this project",
+ "thread": "Key hidden in the drawings",
+ "date_local": "2026-10-02 00:46",
+ "files": {
+  "prereg": "image-key/PREREG_T180_drawings_as_key.md",
+  "report": "image-key/REPORT_T180_drawings_as_key_2026-10-02.md",
+  "scripts": "image-key/scripts/",
+  "results": "image-key/results/t180*.json"
+ },
+ "map_rows": [],
+ "question": "A drawing read as a pad, or drawing names/motifs/counts/coordinates used as PRNG or crypto-stream seeds, would be the key.",
+ "coverage": {
+  "key_class": [
+   "published_pad",
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_drawings_stage_phrases",
+   "lp_numbers_artwork"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings"
+  ]
+ },
+ "range": "T180b: 47 drawings x 5 dpi x bits row/col + ink counts x fwd/rev = 2,000 pads, 61 starts, exact collision rule, 3 coin models, 6 maps, 3 signs. T180a: 595 words/phrases, 170 numbers, 582 strings as seeds of T120 (10 PRNGs, 4 coin models) and T130 (11 crypto streams)",
+ "instrument": [
+  "english_trigram",
+  "ioc"
+ ],
+ "null": "T180b: 20 surrogate searches; T180a: T120/T130 bars and real full-book list scores",
+ "controls": {
+  "planted": 12,
+  "recovered": 12,
+  "note": "T180b 6/6 incl. anagram and substitution; T180a 3/3 + 3/3"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "T180b best -0.501, IoC 1.261 (surrogates to -0.413/1.264); T180a best -0.418 (T120) / -0.383 (T130)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Fact: raster pads are far from flat (top key value 14.5-72% vs 3.4%), so no drawing is the pad read directly. Short direct number lists from drawings already excluded as periodic/reused keys (T111). Only Ghostscript renders held. 61 starts from T120 assumed to include page, segment and red-heading starts."
+}

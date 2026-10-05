@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:08",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T370",
+ "title": "Section-table column agreement: s5/s6-line pairing vs all pairings",
+ "origin": "coordinator note 10 Nov 23:06 under user standing continue as you please (ledger s13)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T370)",
+  "scripts": "lab-architecture/tests/T370/pairing.py"
+ },
+ "question": "Do s4-s7, s3-s8, s2-s9, s5-s6 share more table columns than other pairings?",
+ "range": "LP2 img 17-72",
+ "null": "all 105 pairings of s2-s9 and 945 of s1-s9 with one left out",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s5/s6-line pairing 23 of 48: 237 higher, 103 equal of 945 pairings (28 higher of 105 for s2-s9). s5-centred mirror (1-9,2-8,3-7,4-6) tops at 31 (tied 2); without the circular exception column 27, 6 higher of 945 - post-hoc hint only.",
+ "notes": ""
+}

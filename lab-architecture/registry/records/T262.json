@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "date_local": "2026-10-05 14:20",
+ "id": "T262",
+ "origin": "Side lane 'something quick while the lab works' (solved-template/), verified by the lab",
+ "title": "Red-opening rule: in the solved book every cipher run starts on a page whose first line is red",
+ "files": {
+  "report": "solved-template/REPORT_red_opening_rule_2026-10-05.md",
+  "scripts": "solved-template/scripts/red_opening.py",
+  "results": "solved-template/results/"
+ },
+ "question": "Which visible feature marks a cipher change in the 17 solved pages; where does it fall in LP2?",
+ "coverage": {
+  "stream_start": [
+   "section_starts"
+  ]
+ },
+ "range": "17 solved pages (0-14, 71, 72); LP2 pages 15-70",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "hypergeometric (perfect 9/17 split) with ~5 features tried",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "lab recheck from atomic/runes.csv: red runes on line 0 = 5-16 on all 9 run starts, 0 on all 8 continuation pages"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "post hoc on solved pages",
+  "a run boundary marked another way (run 8 spans 14 pages)"
+ ],
+ "result": "FACT",
+ "best": "17/17 (P 4.1e-5, ~2e-4 corrected); mid-page red headings (11) never change the cipher. LP2: 9 of 19 red heading events on a page's first line vs 1.88 expected",
+ "confidence": "medium",
+ "notes": "Predicted LP2 runs (master pages): 15-17 (729 runes), 18-22, 23-29, 30-37, 38-41, 42-47, 48-54, 55-68, 69-70. Tested by T260 (shared key restart) and T261 (cipher statistics)."
+}

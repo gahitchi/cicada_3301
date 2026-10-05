@@ -1,0 +1,79 @@
+{
+ "id": "T121",
+ "title": "Coin-aware page-0 sweep: seeds < 2^24 and Unix seconds 2012-2016",
+ "origin": "this project",
+ "thread": "Book-seeded random generator",
+ "date_local": "2026-10-01",
+ "files": {
+  "prereg": "book-seeded-prng/PREREG_T121_default_seeds_coin_aware.md",
+  "report": "book-seeded-prng/REPORT_T121_default_seeds_coin_aware_2026-10-01.md",
+  "scripts": "book-seeded-prng/scripts/t121.py, t122.py, bsp.c",
+  "results": "book-seeded-prng/results/t121/"
+ },
+ "map_rows": [
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "question": "A standard PRNG with a default-style seed and a same-generator coin produced LP2 from page 0.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "small_integer_seed",
+   "clock_dates"
+  ],
+  "generator": [
+   "py_mt",
+   "php7_mt",
+   "php5_mt",
+   "ruby_mt",
+   "java",
+   "drand48_perl",
+   "glibc",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "every seed < 2^24 and every Unix second 2012-01-01..2016-12-31 (174.6M seeds) x 9 generators x every same-generator-coin program (cm1-cm3) x 3 signs, page 0",
+ "instrument": [
+  "other",
+  "ioc"
+ ],
+ "null": "T120 surrogate P 0.61; English 300-rune IoC never below 1.49 (2,000 windows)",
+ "controls": {
+  "planted": 56,
+  "recovered": 56,
+  "note": "18 (v1) + 18 (v2) + 20 (v3: plain, in-word anagram, substitution, both, word reversal)"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "score -0.246 (Ruby 1.9-2.x seed 1410847163) vs bar 0.00; IoC 1.39 vs 1.40 (gibberish by selection)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "secret_order only in the sense of a plaintext letter substitution (IoC stage). Outside-coin programs were already swept at 2^32 by T24/T24b/T31. Remainder of 2^32 is T122 (not run)."
+}

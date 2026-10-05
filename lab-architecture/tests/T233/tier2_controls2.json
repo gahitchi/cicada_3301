@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "control",
+  "pad": "answering_mp3",
+  "rule": "rej232",
+  "start": 3612,
+  "score": 35.8200569152832,
+  "b": 7,
+  "endbyte": 120088,
+  "sign": "vig",
+  "recovered": true
+ },
+ {
+  "kind": "control",
+  "pad": "answering_mp3",
+  "rule": "high5",
+  "start": 9519,
+  "score": 43.932350158691406,
+  "b": 7,
+  "endbyte": 450084,
+  "sign": "vig",
+  "recovered": true
+ },
+ {
+  "kind": "control",
+  "pad": "phone_ogg",
+  "rule": "mod",
+  "start": 729,
+  "score": 36.21187973022461,
+  "b": 7,
+  "endbyte": 650082,
+  "sign": "vig",
+  "recovered": true
+ },
+ {
+  "kind": "control",
+  "pad": "phone_ogg",
+  "rule": "rej232",
+  "start": 12648,
+  "score": 33.30888748168945,
+  "b": 7,
+  "endbyte": 90083,
+  "sign": "vig",
+  "recovered": true
+ }
+]

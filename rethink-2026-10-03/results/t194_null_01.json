@@ -1,0 +1,56 @@
+{
+ "best": -0.3223409652709961,
+ "n_candidates": 932306704,
+ "n_hits": 16,
+ "top": [
+  {
+   "score": -0.3223409652709961,
+   "uni": -0.2918712794780731,
+   "orc": -9.140900611877441,
+   "off": 4313,
+   "start": 0,
+   "variant": 3,
+   "prog": [
+    0,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:be prepared to destroy all that you own"
+  },
+  {
+   "score": -0.3223409652709961,
+   "uni": -0.2918712794780731,
+   "orc": -9.140900611877441,
+   "off": 4314,
+   "start": 0,
+   "variant": 3,
+   "prog": [
+    0,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:be prepared to destroy all that you own"
+  },
+  {
+   "score": -0.32415175437927246,
+   "uni": -0.26671308279037476,
+   "orc": -17.231603622436523,
+   "off": 0,
+   "start": 3612,
+   "variant": 1,
+   "prog": [
+    2,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:THINCOF"
+  }
+ ],
+ "seconds": 1175
+}

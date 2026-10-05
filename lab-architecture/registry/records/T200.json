@@ -1,0 +1,63 @@
+{
+ "id": "T200",
+ "title": "Python 3 MT, all 32-bit seeds, coin drawn every loop test (cm3), page 0",
+ "origin": "this project",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-03 16:32",
+ "files": {
+  "prereg": "lab-architecture/tests/T200/prereg.md",
+  "report": "lab-architecture/tests/T200/result.json",
+  "scripts": "lab-architecture/tests/T200/"
+ },
+ "question": "",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "decoy_breaks"
+  ],
+  "key_class": [
+   "prng"
+  ],
+  "generator": [
+   "py_mt"
+  ],
+  "key_material": [
+   "small_integer_seed",
+   "clock_dates",
+   "full_seed_space"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "integer seeds 0..2^32-1 (random.seed(n)), maps randrange/int(random()*29), signs 3, q 0.8, cm3 only, start rune 0",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "keyspace: best 300-rune score over all 2^32 x 6 programs vs fixed bar -3.0 (random max -3.53 per 1e5)",
+ "blind_spots": [
+  "G1",
+  "G5"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 24,
+  "recovered": 24,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best 300-rune decode over all 2^32 seeds x 6 programs: -4.268 vs bar -3 (bar from controls (true paths -2.2 to -2.4) and random tail; 91 stage-1 survivors, best 40-rune -2.893)",
+ "residues": [],
+ "notes": "0 decodes >= -3.0 over 300 runes. cm1/cm2 not re-run here (decode3 audit 0.87-0.97 for most programs).",
+ "runtime_s": 0.0
+}

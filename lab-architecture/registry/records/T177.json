@@ -1,0 +1,37 @@
+{
+ "id": "T177",
+ "title": "Do LP2 word lengths carry a message?",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 21:05",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t177*.json"
+ },
+ "map_rows": [],
+ "question": "Word lengths would encode digits of a constant/number sequence or symbols (bits, bytes, Polybius, file magic).",
+ "coverage": {},
+ "range": "part 1 distribution; part 2 sequences (pi, e, phi, sqrt2, primes, Fibonacci, totients, 3301n, 1033n, 1/29, 1/1033, 1/3301, prime gaps; 3 transforms; fwd/rev); part 3 parity bits to bytes, base-14 pairs, Polybius, lengths as rune indexes, magic",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1,000 shuffled copies",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "40 pi digits (run 16), ASCII run, Polybius English; part 3 controls needed 2 amendments before LP2 was read"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "part 2 longest run 13 (digits of 1033 x 2154.., P 0.002) fails continuation (11/40 next words); part 3 longest letter run 7 P 0.58",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Formal pass in part 2 read as chance post hoc; logged lead. Coverage empty: key-free length-channel test."
+}

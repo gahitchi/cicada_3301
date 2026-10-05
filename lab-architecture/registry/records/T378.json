@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:19",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T378",
+ "title": "Words per sentence: LP2 groups vs LP1 as is and fixed-12-reordered",
+ "origin": "coordinator note 10 Nov 23:18 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T378)",
+  "scripts": "lab-architecture/tests/T378/sentlen.py"
+ },
+ "question": "Do LP2 sentence lengths look like prose or like a 12-block reorder with marks carried?",
+ "range": "LP2 img 17-72",
+ "null": "200 random fixed 12-block orders on LP1",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "LP1 clauses (mean 7.9) do not match LP2 sentences (17.1, 17.4); a 12-block reorder barely smears lengths (sd 5.5 to 6.3). s1-s6 longer tail (sd 17.8, max 129) than s7-s9 (13.6, 64). No power.",
+ "notes": ""
+}

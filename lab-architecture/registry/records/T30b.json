@@ -1,0 +1,56 @@
+{
+ "id": "T30b",
+ "title": "MINSTD / PostScript rand seeds",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "C10"
+ ],
+ "question": "LP2 key comes from MINSTD / PostScript rand.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "clock_dates",
+   "small_integer_seed"
+  ],
+  "generator": [
+   "minstd_postscript"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "same protocol as T30",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.925",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Controls not stated separately (T30 2/2)."
+}

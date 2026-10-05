@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 14:40",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T294",
+ "title": "LP2 halves A (img 17-44) and B (45-72) element by element",
+ "origin": "coordinator plan after user \"what's next?\" 15 Oct",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T294 section)",
+  "scripts": "inline"
+ },
+ "question": "Which layout elements have a counterpart in the other half, and do counterparts keep order?",
+ "range": "all frame elements, both halves",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Counterparts: red-ending page (24/70), 1-word line-6 heading (20/56), line-5 2nd title (32/50), run-in (25/57), small number set (27/53-55), block (32/66-68), one red number set each, paragraph ends 8/8. No counterpart: black ornament, line-4 title, red heading over block (A); 10-dot ornaments, red closing sentence (B). Order: A H E R n K T, B T n H R K E: neither same nor reversed.",
+ "notes": "Half split falls inside section 6 (img 44 in A). Two readings of img 24 kept."
+}

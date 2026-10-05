@@ -1,0 +1,94 @@
+{
+ "real_zmax": 2.35,
+ "real_W": 7,
+ "P": 0.48,
+ "null_zmax_q99": 3.78,
+ "n_null": 100,
+ "plants": [
+  {
+   "trueW": 37,
+   "zmax": 2.52,
+   "foundW": 3,
+   "ztrue": 0.72,
+   "recovered": false
+  },
+  {
+   "trueW": 28,
+   "zmax": 5.54,
+   "foundW": 53,
+   "ztrue": 1.31,
+   "recovered": false
+  },
+  {
+   "trueW": 54,
+   "zmax": 4.45,
+   "foundW": 57,
+   "ztrue": 3.02,
+   "recovered": false
+  },
+  {
+   "trueW": 21,
+   "zmax": 1.9,
+   "foundW": 2,
+   "ztrue": -2.01,
+   "recovered": false
+  },
+  {
+   "trueW": 40,
+   "zmax": 4.26,
+   "foundW": 18,
+   "ztrue": 0.41,
+   "recovered": false
+  },
+  {
+   "trueW": 45,
+   "zmax": 3.7,
+   "foundW": 40,
+   "ztrue": 2.01,
+   "recovered": false
+  },
+  {
+   "trueW": 53,
+   "zmax": 4.52,
+   "foundW": 47,
+   "ztrue": 4.29,
+   "recovered": false
+  },
+  {
+   "trueW": 47,
+   "zmax": 5.33,
+   "foundW": 43,
+   "ztrue": 3.16,
+   "recovered": false
+  },
+  {
+   "trueW": 55,
+   "zmax": 4.05,
+   "foundW": 53,
+   "ztrue": 2.41,
+   "recovered": false
+  },
+  {
+   "trueW": 16,
+   "zmax": 3.47,
+   "foundW": 16,
+   "ztrue": 3.47,
+   "recovered": false
+  },
+  {
+   "trueW": 18,
+   "zmax": 2.28,
+   "foundW": 18,
+   "ztrue": 2.28,
+   "recovered": false
+  },
+  {
+   "trueW": 46,
+   "zmax": 2.71,
+   "foundW": 51,
+   "ztrue": 0.64,
+   "recovered": false
+  }
+ ],
+ "plants_recovered": 0
+}

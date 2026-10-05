@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:25",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T382",
+ "title": "Apostrophes vs quote spans (distance in words)",
+ "origin": "coordinator note 10 Nov 23:25 under user approval until 01:00 local (ledger s14)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T382)",
+  "scripts": "lab-architecture/tests/T382/apos.py"
+ },
+ "question": "Do the s1-s6 apostrophes sit within 11 words of a quote span, as a local reorder might leave them?",
+ "range": "LP2 img 17-72",
+ "null": "200 random word positions per section",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s2 tick 120 words from nearest quote, s4 tick 62 (random in-section within 11: 19/200, 6/200); s7 266, s8 26. Not pointing; 4 cases; assumes apostrophes began near quotes.",
+ "notes": ""
+}

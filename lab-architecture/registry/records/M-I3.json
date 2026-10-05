@@ -1,0 +1,45 @@
+{
+ "id": "M-I3",
+ "title": "Marsaglia random CD",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "I3"
+ ],
+ "question": "The Marsaglia Random Number CD-ROM is the pad.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "not tested in v2",
+ "instrument": [
+  "web_or_archive_search"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NOT_RUN",
+ "best": "host unreachable in v2",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T34"
+ ],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Blocked, not closed, at v2. Later fetched from GitHub and swept as T34 (memory: 63 files x 3 reductions, every offset, page 0 + 54 page starts, best -3.92, control -2.13). key_material 'external_texts' is the closest factor value for an external byte pad."
+}

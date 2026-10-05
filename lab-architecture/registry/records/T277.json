@@ -1,0 +1,42 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 20:12",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "origin": "Block 7 (coordinator's three assumptions on the user's 'where would you move now?', run by the lab)",
+ "id": "T277",
+ "title": "Did the shuffle leave sentence-first words or quoted words in place (anchors)?",
+ "files": {
+  "prereg": "lab-architecture/tests/T275/prereg.md",
+  "scripts": "lab-architecture/tests/T277/anchors.py",
+  "results": "lab-architecture/tests/T277/result.json"
+ },
+ "question": "(a) Sentence-first word lengths follow the English sentence-initial profile; (b) words inside the 7 quote spans keep English adjacent-length structure.",
+ "range": "(a) 168 sentence-first words; (b) 7 spans, 86 words",
+ "null": "20,000 book-wide shuffles of LP2's lengths under its frame",
+ "controls": {
+  "planted": 600,
+  "recovered": 361,
+  "note": "English chunks: anchored first words found 76%; quotes kept in order found 43%"
+ },
+ "power": 0.6,
+ "power_basis": "controls",
+ "blind_spots": [
+  "(b) weak power"
+ ],
+ "result": "NULL",
+ "best": "(a) LLR -9.2 vs shuffle mean -13.6 (P 0.19; anchored English +5.1). (b) -1.7 vs -2.4 (P 0.40).",
+ "confidence": "medium",
+ "notes": "No anchors: sentence-first slots were shuffled too (T255 had the final slots); quotes undecided at low power."
+}

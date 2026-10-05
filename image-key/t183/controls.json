@@ -1,0 +1,128 @@
+[
+ {
+  "gen": "drand48",
+  "cm": 0,
+  "force": false,
+  "at": 729,
+  "crib": "US EMANCIPATES",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "drand48",
+  "cm": 0,
+  "force": true,
+  "at": 5506,
+  "crib": "OF ARTHUR THE COURT",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "drand48",
+  "cm": 1,
+  "force": false,
+  "at": 0,
+  "crib": "TOGETHER PUPIL",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "drand48",
+  "cm": 1,
+  "force": true,
+  "at": 6527,
+  "crib": "THE CHARACTERIZE",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "drand48",
+  "cm": 3,
+  "force": false,
+  "at": 1860,
+  "crib": "HE THAT ALL OF HAS",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "drand48",
+  "cm": 3,
+  "force": true,
+  "at": 1874,
+  "crib": "THAT RECORDED",
+  "n": 12,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 0,
+  "force": false,
+  "at": 1541,
+  "crib": "SAID I THEN HE",
+  "n": 11,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 0,
+  "force": true,
+  "at": 1874,
+  "crib": "LONG CWESTIAN",
+  "n": 12,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 1,
+  "force": false,
+  "at": 729,
+  "crib": "BY POSSESSIONS",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 1,
+  "force": true,
+  "at": 3612,
+  "crib": "THAT ME TELLS",
+  "n": 11,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 2,
+  "force": false,
+  "at": 729,
+  "crib": "AN ENVIRONMENT",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 2,
+  "force": true,
+  "at": 12597,
+  "crib": "MELLT WITH CAME",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 3,
+  "force": false,
+  "at": 5506,
+  "crib": "HE PILLAR AND STONE",
+  "n": 13,
+  "passed": true
+ },
+ {
+  "gen": "java_nextDouble",
+  "cm": 3,
+  "force": true,
+  "at": 729,
+  "crib": "FB CRUCIFIXION",
+  "n": 13,
+  "passed": true
+ }
+]

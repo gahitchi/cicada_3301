@@ -1,0 +1,40 @@
+{
+ "id": "T9",
+ "title": "Key-free clause parity of the unsolved text",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-24",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "F14"
+ ],
+ "question": "If LP2 plaintext keeps the prime-clause habit, unsolved clause lengths (minus F) would be biased to odd.",
+ "coverage": {},
+ "range": "211 unsolved clauses p0-54; T9 F-removed, T9b raw length",
+ "instrument": [
+  "prime_clause_oracle",
+  "structural_stat"
+ ],
+ "null": "one-sided binomial vs 0.5, alpha 0.01; calibrated on solved clauses (aphoristic 75% odd, narrative 49%)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "calibration only; F noise flips parity ~48% per clause, so a 75% signal drops to ~51%"
+ },
+ "power": null,
+ "power_basis": "estimate",
+ "blind_spots": [
+  "G9"
+ ],
+ "result": "NULL",
+ "best": "93/211 odd (p 0.96); raw 108/211 (p 0.39)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Uninformative rather than negative: power close to zero by the stated F-noise estimate. T9b folded in here. Addendum Part 8 N."
+}

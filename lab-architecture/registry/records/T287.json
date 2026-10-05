@@ -1,0 +1,42 @@
+{
+ "thread": "Fourier thread (filed by Architecting the research lab)",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "controls",
+ "power": 0.5,
+ "date_local": "2026-10-15 12:22",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T287",
+ "title": "Route-dependent frequency view of LP2 (8 page routes + 2D offset map)",
+ "origin": "Fourier thread, 15 Oct (relayed by coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "prereg": "see report",
+  "scripts": "fourier/scripts/",
+  "results": "fourier/REPORT_T287_routes_2026-10-15.md, fourier/t287_*.json"
+ },
+ "question": "Do rune identities, separators or word lengths show periodic structure along other page routes (columns, diagonals, 2D offsets)?",
+ "range": "8 page routes, 2D offset map, rune identity lags 1-400, separators vs within-page shuffles re-wrapped to the same line lengths, word-length lags",
+ "null": "within-page shuffles re-wrapped to the same line lengths",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "see report"
+ },
+ "blind_spots": [
+  "see report"
+ ],
+ "best": "Rune identity: only the reading-order neighbour gap (skip rule), reappearing at lag 12 on column/diagonal routes where they meet reading neighbours. Separators: 32 lines start with a separator vs 81-143 in shuffles (typesetting), number tables stack vertically. Word-length lag 12 in half A only.",
+ "notes": "Line-start separator deficit is a layout fact, not a cipher structure."
+}

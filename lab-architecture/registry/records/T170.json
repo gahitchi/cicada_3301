@@ -1,0 +1,43 @@
+{
+ "id": "T170",
+ "title": "LP2 word lengths have no English word order",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 19:50",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t170_*.json"
+ },
+ "map_rows": [],
+ "question": "LP2's word-length sequence would follow English word order like LP1 and English texts.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "trigram model of letter-level word lengths + clause marks, 2,896 LP2 words (atomic/words.csv), 1,000 within-clause shuffles + reversal; also MI, clause-edge and after-A features, per page and section",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1,000 within-clause shuffles (N) and reversal (D)",
+ "controls": {
+  "planted": 46,
+  "recovered": 46,
+  "note": "46/46 English 2,900-word chunks at P floor; LP1 zN 4.4-5.9"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "FACT",
+ "best": "LP2 zN -0.8, zD -0.6, P 0.80 (no English word order)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "G10+: cannot separate words reordered before encryption from decoy breaks. A first run with a line-end loader bug is kept as t170_real_BUGGY_linebreaks.json; only the corrected run counts."
+}

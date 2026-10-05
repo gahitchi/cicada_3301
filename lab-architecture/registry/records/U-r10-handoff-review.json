@@ -1,0 +1,39 @@
+{
+ "id": "U-r10-handoff-review",
+ "title": "Review of the user's R10 handoff",
+ "origin": "user prior research",
+ "thread": "Your r10 handoff",
+ "date_local": "2026-10-02 00:15",
+ "files": {
+  "prereg": null,
+  "report": null,
+  "scripts": null,
+  "memory": "MEMORY.md; state-machine-t70-t73.md"
+ },
+ "map_rows": [],
+ "question": "R10's claims (mirror state 103, equal-fold page pairs, Mayfly phi 384, CicadaOS pads) would hold up against prior tests and point to an untested route.",
+ "coverage": {},
+ "range": "checks: mirror M(64)=58 (not 103; 103 = M(94), 94 = CIRCUMFERENCES GP 451); equal-fold page pairs (26,51),(39,40) vs page lengths jittered +-20 (6.2 on average); Mayfly phi 384 = 0.76% control; CicadaOS pads (separate record)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "jittered page lengths +-20 for the fold count",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no new run"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "fold below chance (2 vs 6.2 expected); R8 '103' label comes from a second free choice (the mirror)",
+ "residues": [
+  "R7"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Review only. Pads part is U-cicadaos-pads-2013-review. Corrections given: M(64)=58; p39/p40 fold below chance; Mayfly phi 384 = 0.76% control (R7)."
+}

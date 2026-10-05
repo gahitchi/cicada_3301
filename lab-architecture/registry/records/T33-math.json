@@ -1,0 +1,74 @@
+{
+ "id": "T33-math",
+ "title": "Per-page crib test following redraw drift",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md",
+  "prereg": "scratchpad t33/PREREG_T33.md (ephemeral, not in shared folder)"
+ },
+ "map_rows": [
+  "J1"
+ ],
+ "question": "With windows restarting at each page and crib anchors, a number pad, OEIS sequence, p15 grid key or per-page-reseeded generator decodes LP2.",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "prng"
+  ],
+  "key_material": [
+   "none",
+   "lp_numbers_artwork",
+   "small_integer_seed"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php5_mt",
+   "glibc",
+   "drand48_perl",
+   "java",
+   "msvc",
+   "dotnet",
+   "bash_random",
+   "ansi_c",
+   "delphi",
+   "tex_pgf",
+   "minstd_postscript"
+  ],
+  "stream_start": [
+   "every_page",
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "windows at 54 page starts + 87 crib anchors; constants and number pads, 77k OEIS mod-29 sequences, 5 page-15 grid (R14) key variants, 18 generators restarting per page with seeds < 2^20",
+ "instrument": [
+  "english_trigram",
+  "crib_match"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "stage-2 -3.87",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Number collides with community-retry T33 (twisted periodicity): this record is the 'Mathematical analysis' T33, the other is T33-community. Controls not found in shared sources. Generator list inferred."
+}

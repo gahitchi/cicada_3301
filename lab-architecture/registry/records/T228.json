@@ -1,0 +1,60 @@
+{
+ "id": "T228",
+ "title": "Balanced key (shuffled 29-card deck, or no-repeat key) explains the T222 flatness (own assumption)",
+ "origin": "Claude (lab thread), own assumption from the R8 residue; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:47",
+ "files": [
+  "lab-architecture/tests/T228/test.py",
+  "lab-architecture/tests/T228/result.json",
+  "lab-architecture/tests/T228/sims.json"
+ ],
+ "question": "Is LP2's in-word difference flatness (T222, 3.1 sd low) produced by a deck key or a key that never repeats its previous value?",
+ "coverage": {
+  "key_class": [
+   "true_pad",
+   "hand_made"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "200 simulations each: random, deck, no-repeat key; T222 statistic and T207-B3 weighted lag repeats",
+ "instrument": [
+  "other"
+ ],
+ "null": "200 random-key encryptions of held-out English with the skip rule",
+ "blind_spots": [
+  "key reuse with drift from skip-rule desync longer than the window",
+  "pairs closer than 50 runes"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "model comparison by simulation; deck lag statistic separates from random by 2 sd"
+ },
+ "power": 0.5,
+ "power_basis": "deck vs random separation on lag statistic",
+ "result": "NULL",
+ "best": "deck and no-repeat keys give the same T222 value as a random key (-1058/-1061 vs -1059); LP2 -1142 below all (random P 0.005); log LR deck/random -0.5, no-repeat/random +1.0",
+ "residues": [],
+ "notes": "Balanced keys do not explain the T222 residue; deck stays slightly disfavoured on the lag statistic (P 0.915 of deck sims above LP2).",
+ "runtime_s": 1500
+}

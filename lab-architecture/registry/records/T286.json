@@ -1,0 +1,42 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "power_basis": "controls",
+ "power": 0,
+ "date_local": "2026-10-14 12:06",
+ "id": "T286",
+ "title": "LP2 openings from above: the nine section starts, commas, numeral 7 and list on one map",
+ "origin": "User 14 Oct 'where would you move now?'; coordinator: openings map, describe don't score",
+ "files": {
+  "prereg": "none (descriptive)",
+  "scripts": "inline (atomic data)",
+  "results": "lab-architecture/tests/T286/openings_map.md"
+ },
+ "question": "What repeats across the nine section starts and where do the commas, the 7 and the list sit?",
+ "range": "9 sections, images 17-72",
+ "null": "none (9 units, described only)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "descriptive"
+ },
+ "blind_spots": [
+  "no scoring by design (9 units)"
+ ],
+ "result": "FACT",
+ "best": "7/9 open with a red 2-4 word title + drop cap + long sentence (22-80 words); sections 3 and 8 open with red running into a short sentence, title on the page before; 2, 4, 7 have a second red title on line 5-6; pictures sit on first/last pages; 5 commas in 5 different sections, each past the middle.",
+ "confidence": "medium",
+ "notes": "Described from LP2 only, no outside yardstick. TWO READINGS (T292): img 24 red line may be a closing line of section 2 instead of section 3 title; statements tied to the run-in reading flagged in T290/REPORT.md."
+}

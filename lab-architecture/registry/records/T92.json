@@ -1,0 +1,71 @@
+{
+ "id": "T92",
+ "title": "Prime/totient streams with rule-aware beam decoder",
+ "origin": "this project",
+ "thread": "Which cipher fits the unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "cipher-fingerprint/PREREG_T92_prime_streams_rule_aware.md",
+  "report": "cipher-fingerprint/REPORT_T92_prime_streams_rule_aware_2026-09-30.md",
+  "scripts": "cipher-fingerprint/scripts/rab.c, t92.py",
+  "results": "cipher-fingerprint/results/t92/"
+ },
+ "map_rows": [
+  "B2",
+  "B3",
+  "J3"
+ ],
+ "question": "A prime or totient stream mod 29 (optionally + DIVINITY/FIRFUMFERENFE) under the exact collision rule decodes LP2.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none",
+   "solved_lp_text"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings",
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "primes mod 29, offsets 0-19,999 (0-999 with word key), both directions, 29 shifts, 3 signs, +-DIVINITY/FIRFUMFERENFE any phase; 62 page/segment/red-heading starts; beam 32; 300 runes",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "null ciphertext with random key, same search (best -4.55)",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "3 Holmes + 3 solved LP plants, -2.26 to -2.50"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "-4.65 (book model), -4.37 (letter) vs pass -3.0",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T112",
+  "T145"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "First run of the exact skip rule in a decoder (skip only where rejected output equals previous rune; adv and adv2). Shifts cover phi(p)=p-1 and Atbash layers. 'arbitrary_offset' limited to offsets < 20,000. Order-free rerun: T112; reversed direction: T145."
+}

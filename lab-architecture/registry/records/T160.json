@@ -1,0 +1,44 @@
+{
+ "id": "T160",
+ "title": "Same-spot page template and mirror keys",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:30",
+ "files": {
+  "prereg": "geometry/PREREG_T160-T164_geometric_key.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/",
+  "results": "geometry/results/"
+ },
+ "map_rows": [],
+ "question": "Runes at the same place on every page (or mirrored places) would share a key value.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "(line, column), (line, column from end), (line, x-bin); in-line left-right mirror, top-bottom, point symmetry, facing pages same spot and mirrored",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1,000 permutations of LP2 runes (keeps unigrams)",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "C1 page template z 83, C7 in-line mirror z 10, C8 anagram z 72, C9 substitution z 83; all P floor 1/101"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 1.16, family P 0.65",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Order-free, so the skip rule cannot hide it. Memory states controls 9/9 for T160-T164 together; per-test split inferred from the control list in the prereg."
+}

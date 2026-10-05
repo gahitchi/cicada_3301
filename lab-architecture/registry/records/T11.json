@@ -1,0 +1,54 @@
+{
+ "id": "T11",
+ "title": "Key = any f(S(i+o) mod m) for number sequences",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "B2"
+ ],
+ "question": "If key = f(S(i+o) mod m) for any f, grouping positions by S mod m makes groups monoalphabetic.",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ]
+ },
+ "range": "S in {primes, phi, prime gaps, squares, triangular, Fibonacci, 2^n}; m 2-60, 87, 153; offsets 0-999 (primes, phi) or 0-199; continuous or per-page; +-F; ~1.1M cells",
+ "instrument": [
+  "grouped_ioc"
+ ],
+ "null": "same scan on 13 shuffled-rune copies (max-z null)",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "random f(p mod 29) z 241.6; AN END totient per page with literal F z 16.6"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G8",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "max z 5.05 vs null 4.59-5.62",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Index = rune index (no redraw drift); drift-following versions are T34b/T37/T92. Addendum Part 11 P; results/t11_*.txt."
+}

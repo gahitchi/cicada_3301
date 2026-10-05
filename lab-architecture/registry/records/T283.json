@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "power_basis": "controls",
+ "power": 0.5,
+ "date_local": "2026-10-14 11:05",
+ "id": "T283",
+ "title": "Sentence frames from above: sizes, ticks, headings; whose writing",
+ "origin": "User 14 Oct 'today what?'; coordinator plan item 1 (observation first, keep only what holds on both halves)",
+ "files": {
+  "prereg": "none (observational; post-hoc items flagged)",
+  "scripts": "lab-architecture/tests/T283/",
+  "results": "lab-architecture/tests/T283/sentences.json, result.json"
+ },
+ "question": "What does LP2's sentence frame (which survives the word shuffle and the cipher) look like, and whose writing does it resemble?",
+ "range": "168 LP2 sentences (15 red headings), 95 LP1 solved sentences, 30+ English books; halves images 17-44 / 45-72",
+ "null": "KS distance between words-per-sentence distributions; first-after-heading: 20,000 random draws of sentences",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "descriptive"
+ },
+ "blind_spots": [
+  "LP has no commas: the frame is sentence marks, quote/apostrophe ticks, red ink, layout only",
+  "first-after-heading effect noticed before testing (post hoc), n=12"
+ ],
+ "result": "FACT",
+ "best": "LP2 sentences avg 21.4 words (median 17, max 141, 25% >= 30) on both halves (22.9 / 19.9), twice LP1's 10.2 (max 27; KS 0.39). Nearest profiles: Austen Sense and Sensibility (KS 0.048), Siddhartha, Moby-Dick, Chesterton, Persuasion. Lead (post hoc): the sentence right after a red heading is long, mean 40 vs 21 (P 0.0014; H1 P 0.03, H2 P 0.01); LP1 shows no such effect (P 0.72).",
+ "confidence": "medium",
+ "notes": "LP2's hidden text is not written like LP1's short aphoristic sentences; it is long-sentence narrative/essay prose; sections open with a long sentence."
+}

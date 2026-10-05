@@ -1,0 +1,63 @@
+{
+ "fam": "py2",
+ "seed": "str:\u16d2\u16a3\u2022\u16da\u16a2\u16b3\u16b3\u2022\u16aa\u16be\u16de\u2022\u16b9\u16d6\u2022\u16b9\u16c1\u16da\u16da",
+ "prog": [
+  1,
+  0,
+  3
+ ],
+ "variant": 7,
+ "off": 5753,
+ "start": 0,
+ "top": [
+  {
+   "score": 0.6619508266448975,
+   "uni": 0.5338767170906067,
+   "orc": 38.4222412109375,
+   "off": 5753,
+   "start": 0,
+   "variant": 7,
+   "prog": [
+    1,
+    0,
+    3
+   ],
+   "fam": "py2",
+   "part": "B",
+   "seed": "str:\u16d2\u16a3\u2022\u16da\u16a2\u16b3\u16b3\u2022\u16aa\u16be\u16de\u2022\u16b9\u16d6\u2022\u16b9\u16c1\u16da\u16da"
+  },
+  {
+   "score": 0.6275951862335205,
+   "uni": 0.49952101707458496,
+   "orc": 38.4222412109375,
+   "off": 5755,
+   "start": 0,
+   "variant": 7,
+   "prog": [
+    1,
+    0,
+    3
+   ],
+   "fam": "py2",
+   "part": "B",
+   "seed": "str:\u16d2\u16a3\u2022\u16da\u16a2\u16b3\u16b3\u2022\u16aa\u16be\u16de\u2022\u16b9\u16d6\u2022\u16b9\u16c1\u16da\u16da"
+  },
+  {
+   "score": 0.5991324186325073,
+   "uni": 0.47105830907821655,
+   "orc": 38.4222412109375,
+   "off": 5749,
+   "start": 0,
+   "variant": 7,
+   "prog": [
+    1,
+    0,
+    3
+   ],
+   "fam": "py2",
+   "part": "B",
+   "seed": "str:\u16d2\u16a3\u2022\u16da\u16a2\u16b3\u16b3\u2022\u16aa\u16be\u16de\u2022\u16b9\u16d6\u2022\u16b9\u16c1\u16da\u16da"
+  }
+ ],
+ "passed": true
+}

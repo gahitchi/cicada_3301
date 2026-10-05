@@ -1,0 +1,44 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ]
+ },
+ "power_basis": "controls",
+ "date_local": "2026-10-13 20:16",
+ "id": "T282",
+ "title": "Sacred-parameter shuffle chains of up to 3 steps",
+ "origin": "User 13 Oct: 'they must have linked it to something sacred to them'; coordinator: chains >2 steps, params from a pre-registered sacred list",
+ "files": {
+  "prereg": "lab-architecture/tests/T282/prereg.md",
+  "scripts": "lab-architecture/tests/T282/",
+  "results": "lab-architecture/tests/T282/res_*.json, view_tier3.json"
+ },
+ "question": "Printed order = up to 3 orderings (in sentences, in red sections, across the book, any order) with every parameter from Cicada's own numbers.",
+ "range": "sacred.py: 29 GP values, 3301, 1033, totients 3300/1032/28, 0x7A35090F, GP sums of DIVINITY/CIRCUMFERENCE/9 LP1 headings, key lengths, golden/pi/e; ops stride, columnar, keyed columnar, g^k mod 1033/3301, x^e mod 1033/3301, phi sort, primes-first, reversal. Tier1 core 3-step 2.9e6; tier2 full 2-step 2.2e6; tier3 full 3-step 2.47e8; post-hoc pass 2.7e6 (flagged).",
+ "null": "analytic single-chain null x chains (normal tail checked: tiers 1-2 empirical maxima 4.46-4.96 match)",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "exact chain returned; English chunks restored score z 4.6-17 (median ~11), above the tier-3 bar z 6.66 in 97.5%"
+ },
+ "power": 0.97,
+ "blind_spots": [
+  "moduli other than 1033/3301",
+  "4+ steps",
+  "steps keyed by secret material"
+ ],
+ "result": "NULL",
+ "best": "tier1 z 4.94 (nulls 4.68-4.96); tier2 4.43 (4.46-4.90); tier3 5.84 vs bar 6.66, P 0.65; post-hoc no new best",
+ "confidence": "medium",
+ "notes": "Top tier-3 chains share no step or number; they raise length MI 0.020->0.026-0.033 (English ~0.055) but leave sentence-closing words short and put 7-13 sentence marks side by side (printed 2)."
+}

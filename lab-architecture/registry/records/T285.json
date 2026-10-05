@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "power_basis": "controls",
+ "confidence": "medium",
+ "date_local": "2026-10-14 11:27",
+ "id": "T285",
+ "title": "Why LP2 has too few 2-rune words: deleted words or joined words?",
+ "origin": "Follow-up of T284 (new observation)",
+ "files": {
+  "prereg": "none (model fit, post hoc)",
+  "scripts": "lab-architecture/tests/T284/short.py",
+  "results": "lab-architecture/tests/T284/short_result.json"
+ },
+ "question": "Which simple change to English reproduces LP2's whole word-length mix?",
+ "range": "400,000 English words (32 books, rune spelling); models: delete a share of 2-rune words; join a share of any adjacent pairs; join a share of pairs containing a 1-2 rune word",
+ "null": "chi2 of LP2's length counts against each fitted model (12 length classes)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "model comparison"
+ },
+ "power": 0.5,
+ "blind_spots": [
+  "fit chosen after seeing the deficit",
+  "other causes: an author who avoids short words; Cicada spelling conventions"
+ ],
+ "result": "PARTIAL",
+ "best": "unchanged English chi2 204; delete 46% of 2-rune words 57; join any 8% of pairs 154; join 26% of pairs with a short word 30 (H1 17, H2 20), mean word length 4.56 vs LP2 4.47.",
+ "notes": "Lead: some word breaks next to short words look missing (short words joined to a neighbour). LP1 shows no deficit (24.1%)."
+}

@@ -1,0 +1,38 @@
+{
+ "id": "M-A13",
+ "title": "Repeated n-grams",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A13"
+ ],
+ "question": "Key reuse would give excess repeated 3-6-grams.",
+ "coverage": {},
+ "range": "3-, 4-, 5-, 6-gram repeats",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "at chance; DJU-BEI 6-rune repeat with identical word split",
+ "residues": [
+  "R8"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "R8 stays sub-threshold after residue retest (P 0.03 without DJU-BEI)."
+}

@@ -1,0 +1,66 @@
+{
+ "id": "T122",
+ "title": "Rest of 2^32 page-0 seeds, coin-aware",
+ "origin": "this project",
+ "thread": "Book-seeded random generator",
+ "date_local": "2026-09-30 (prereg; not run)",
+ "files": {
+  "prereg": "book-seeded-prng/PREREG_T122_page0_rest_coin_aware.md",
+  "report": null,
+  "scripts": "book-seeded-prng/scripts/t122.py",
+  "results": "book-seeded-prng/results/t122/ (HOLD, controls.json only)"
+ },
+ "map_rows": [
+  "C6",
+  "C7"
+ ],
+ "question": "A same-generator-coin PRNG program with a seed in 2^24..2^32 produced LP2 from page 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "py_mt",
+   "php7_mt",
+   "php5_mt",
+   "ruby_mt",
+   "java",
+   "drand48_perl",
+   "glibc",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ]
+ },
+ "range": "seeds 2^24..2^32-1, 9 generators, cm1-cm3 programs, 3 signs (planned; ~960 core-hours)",
+ "instrument": [
+  "other",
+  "ioc"
+ ],
+ "null": "as T121",
+ "controls": {
+  "planted": 20,
+  "recovered": 20,
+  "note": "engine controls only: 18/18 (v2) and 20/20 (v3); no real chunk run"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NOT_RUN",
+ "best": "none",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Stopped by user choice 2026-09-30 21:00 ('Stop tonight'). Resume: remove results/t122/HOLD, cd scripts; nohup python3 t122.py run 4 &."
+}

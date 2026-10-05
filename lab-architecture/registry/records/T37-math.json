@@ -1,0 +1,50 @@
+{
+ "id": "T37-math",
+ "title": "Per-word period-5 key",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 07:14",
+ "files": {
+  "prereg": "t37-t40/PREREG_T37.md",
+  "scripts": "t37-t40/t37.py",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "R28"
+ ],
+ "question": "Is the key inside each word K_w[i mod 5] (fresh per word), which would cause the lag-5 in-word excess?",
+ "coverage": {
+  "key_class": [
+   "word_level",
+   "periodic"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "words >= 8 runes; period 5 gated, 2..8 reported; sub/add/Beaufort; dictionary 31,547 words -> 44,033 rune spellings",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "1,000 synthetic streams with real word breaks and doublet rate",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "Moby-Dick in runes, f=0.2 and f=0.45 of words keyed: detected by a wide margin"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1"
+ ],
+ "result": "NULL",
+ "best": "H=63 vs 71.1 +- 6.8, P 0.93",
+ "residues": [
+  "R28"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Excluded above ~3% of words. Number collides with community T37 (OEIS)."
+}

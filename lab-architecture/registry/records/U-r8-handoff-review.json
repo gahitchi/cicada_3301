@@ -1,0 +1,45 @@
+{
+ "id": "U-r8-handoff-review",
+ "title": "Review of the user's R8 handoff (R7 page-size selector)",
+ "origin": "user prior research",
+ "thread": "Your 1 October handoff",
+ "date_local": "2026-10-01 21:30",
+ "files": {
+  "prereg": null,
+  "report": null,
+  "scripts": null,
+  "memory": "state-machine-t70-t73.md; MEMORY.md"
+ },
+ "map_rows": [
+  "F1",
+  "F2"
+ ],
+ "question": "The R7 selector (p39 H(240)=64 -> IACS word at body offset 64 -> GP 514 -> state 103) would transfer to p33 and point at key material.",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork",
+   "lp_headings"
+  ]
+ },
+ "range": "reproduction of p39 numbers on atomic data; user's held-out p33 test; handler mapping of CIRCUMFERENCES; base rate of a word start at the selected offset",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "base rate: 28 word starts in 118 body runes (24%)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no new run"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "fails on p33 (user's own held-out test); CIRCUMFERENCES maps to 94 not 103; p39 hit base rate 24%",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Review only, no new run. User downgraded it to a local anomaly. Remaining 'keep' offsets 10, 15, 27, 57 are post-hoc picks; T72 already failed offset 15. Map change log line 2026-10-01 21:30."
+}

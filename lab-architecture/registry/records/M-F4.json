@@ -1,0 +1,41 @@
+{
+ "id": "M-F4",
+ "title": "Named-state landings and chains with P/M/T steps",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth), Parts C/E/J"
+ },
+ "map_rows": [
+  "F4"
+ ],
+ "question": "Do page numbers land on named states more than in shuffled orders?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "300 page-order shuffles",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "page-order shuffles",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "1218 vs 1250 +- 26; 3208 vs 3228 +- 32; 294 vs 327 +- 18",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

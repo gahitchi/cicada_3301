@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:30",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T368",
+ "title": "Odd-section exceptions: what each is, shared property?",
+ "origin": "user via coordinator 10 Nov 22:27 (continue as you please): short queue #3",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T368)",
+  "scripts": "lab-architecture/tests/T368/t368.py"
+ },
+ "question": "Do img 17, 31, 40, 71 share a measurable property that matching even-section pages lack?",
+ "range": "LP2 img 17-72",
+ "null": "matching even-section openings 20, 32, 44, 57 and last pages 24, 39, 49, 70",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "No property of 15 shared by all four and absent from the 8 matching pages; four different kinds of break. Observation (post hoc): opening exceptions s1, s5, s9 and last-page exceptions s3, s5, s7, both mirrored about s5 (2 of 10 possible triples are).",
+ "notes": ""
+}

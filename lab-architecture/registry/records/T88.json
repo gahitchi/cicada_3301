@@ -1,0 +1,39 @@
+{
+ "id": "T88",
+ "title": "39|40 seam rule on other carriers",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t88_seam.py",
+  "results": "residue-retest/results/t88_seam.json"
+ },
+ "map_rows": [
+  "F3"
+ ],
+ "question": "The h(a+b)=h(|a-b|) seam between adjacent pages is designed and recurs on other page counts.",
+ "coverage": {},
+ "range": "word, line, F counts and page GP sum on LP2 pages; rune counts on LP1 pages 0-14",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "page-order shuffles",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none; rule never fires on LP1 (no power there)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "0 seams vs 1.66 expected, P 1.0",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Seam came from the R5 review (original P 0.066); no R number."
+}

@@ -1,0 +1,43 @@
+{
+ "id": "M-F7",
+ "title": "p15 grid readings (grey 3299, READ ROAD, LEFT|40)",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth), handler-family calibration"
+ },
+ "map_rows": [
+  "F7"
+ ],
+ "question": "Do the p15 grid readings beat handler-family chance?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": null,
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "handler family calibration",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "at chance",
+ "residues": [
+  "R14"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Grid = 3301 - p_{F(n)+1} is FACT (R14); key versions tested in T44/J1."
+}

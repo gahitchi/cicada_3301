@@ -1,0 +1,43 @@
+{
+ "id": "T271",
+ "origin": "Own assumption: structure first (block 6)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 12:30",
+ "title": "Was LP2's word shuffle done inside each red-opening run, or across the whole book?",
+ "files": {
+  "scripts": "lab-architecture/tests/T271/runs_mix.py",
+  "results": "lab-architecture/tests/T271/result.json"
+ },
+ "question": "The 9 red-opening runs keep different word-length mixes (as passages of English do), i.e. words were shuffled only inside runs.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "run x length-class chi2 (7 classes), 9 runs of 66-669 words; 2,000 global shuffles of LP2; 200 English chunks cut to the same run sizes",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "LP2's own lengths shuffled across the book",
+ "controls": {
+  "planted": 200,
+  "recovered": 200,
+  "note": "English chunks: z median 2.18, 5th percentile -0.20; 0/200 as low as LP2"
+ },
+ "power": 0.95,
+ "power_basis": "controls",
+ "blind_spots": [
+  "a source with no style drift between passages"
+ ],
+ "result": "NULL",
+ "best": "LP2 z -1.55 (P upper 0.95): runs are as alike as a book-wide shuffle makes them, unlike English passages (0/200 English chunks that low)",
+ "confidence": "high",
+ "notes": "Supports a book-wide shuffle (T265) at the run level, as T192 did at 100-word blocks. Both z about -1.5 (slightly MORE uniform than random): logged, not a lead.",
+ "map_rows": [],
+ "residues": [
+  "LP2 run and block mixes slightly under-dispersed (z -1.55 here, -1.44 in T192)"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

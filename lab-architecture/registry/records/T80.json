@@ -1,0 +1,45 @@
+{
+ "id": "T80",
+ "title": "Lag-142 feedback blip split-half replication",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t80_lag142.py",
+  "results": "residue-retest/results/t80_lag142.json"
+ },
+ "map_rows": [
+  "A9"
+ ],
+ "question": "R3: the T16 lag-142 ciphertext-feedback excess would replicate in both halves of the stream.",
+ "coverage": {
+  "key_class": [
+   "feedback_autokey"
+  ]
+ },
+ "range": "lag 142 (whole-stream argmax of lags 2-200); halves of unsolved LP2 stream (12,956 runes)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1000 DG streams, each scanned for its own argmax lag (selection-conditioned), min-half z",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "planted lag-142 feedback on 15% of positions: min-half z 51"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "min-half z 1.62 (halves 1.71/1.62), P 0.13; residual-matrix corr 0.11, P 0.067",
+ "residues": [
+  "R3"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

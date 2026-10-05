@@ -1,0 +1,57 @@
+{
+ "id": "T70",
+ "title": "PDTH composite closures vs all 29^3 keys (descriptive)",
+ "origin": "this project",
+ "thread": "State-machine methodology",
+ "date_local": "2026-09-30 07:00",
+ "files": {
+  "prereg": "state-machine/PREREG_T70-T72.md",
+  "report": "state-machine/REPORT_state_machine_2026-09-30.md",
+  "scripts": "state-machine/scripts/t70_pdd_composite.py",
+  "results": "state-machine/results/t70_keys.json",
+  "memory": "silo/state-machine-t70-t73.md"
+ },
+ "map_rows": [
+  "F1",
+  "F2"
+ ],
+ "question": "How often do random 3-rune keys give PDTH's READ/WAY and GAP closures?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "lp_headings"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "all 24,389 keys; wordfreq top-20k, >= 3 runes",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "all keys",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "descriptive; anchors reproduced"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "16.9% of keys give route closure, 0.95% GAP, 0.22% both",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T71"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Shapes chosen after seeing PDTH, so descriptive only."
+}

@@ -1,0 +1,410 @@
+runtime 1599 image 1201 new 401 missing 3
+NEW drwxr-xr-x 420 /dev/block
+NEW lrwxrwxrwx 6 /dev/block/11:0
+NEW lrwxrwxrwx 7 /dev/block/1:0
+NEW lrwxrwxrwx 7 /dev/block/1:1
+NEW lrwxrwxrwx 7 /dev/block/1:2
+NEW lrwxrwxrwx 7 /dev/block/1:3
+NEW lrwxrwxrwx 7 /dev/block/1:4
+NEW lrwxrwxrwx 7 /dev/block/1:5
+NEW lrwxrwxrwx 7 /dev/block/1:6
+NEW lrwxrwxrwx 7 /dev/block/1:7
+NEW lrwxrwxrwx 8 /dev/block/253:0
+NEW lrwxrwxrwx 6 /dev/block/2:0
+NEW lrwxrwxrwx 8 /dev/block/7:0
+NEW lrwxrwxrwx 8 /dev/block/7:1
+NEW lrwxrwxrwx 8 /dev/block/7:2
+NEW lrwxrwxrwx 8 /dev/block/7:3
+NEW lrwxrwxrwx 8 /dev/block/7:4
+NEW lrwxrwxrwx 8 /dev/block/7:5
+NEW lrwxrwxrwx 8 /dev/block/7:6
+NEW lrwxrwxrwx 8 /dev/block/7:7
+NEW drwxr-xr-x 60 /dev/bsg
+NEW crw------- 253,   0 /dev/bsg/1:0:0:0
+NEW lrwxrwxrwx 8 /dev/cdrom
+NEW drwxr-xr-x 2200 /dev/char
+NEW lrwxrwxrwx 6 /dev/char/108:0
+NEW lrwxrwxrwx 8 /dev/char/10:1
+NEW lrwxrwxrwx 11 /dev/char/10:130
+NEW lrwxrwxrwx 8 /dev/char/10:144
+NEW lrwxrwxrwx 10 /dev/char/10:200
+NEW lrwxrwxrwx 7 /dev/char/10:228
+NEW lrwxrwxrwx 7 /dev/char/10:229
+NEW lrwxrwxrwx 11 /dev/char/10:231
+NEW lrwxrwxrwx 21 /dev/char/10:57
+NEW lrwxrwxrwx 18 /dev/char/10:58
+NEW lrwxrwxrwx 18 /dev/char/10:59
+NEW lrwxrwxrwx 6 /dev/char/10:60
+NEW lrwxrwxrwx 18 /dev/char/10:61
+NEW lrwxrwxrwx 9 /dev/char/10:62
+NEW lrwxrwxrwx 14 /dev/char/10:63
+NEW lrwxrwxrwx 15 /dev/char/13:32
+NEW lrwxrwxrwx 13 /dev/char/13:63
+NEW lrwxrwxrwx 15 /dev/char/13:64
+NEW lrwxrwxrwx 15 /dev/char/13:65
+NEW lrwxrwxrwx 15 /dev/char/13:66
+NEW lrwxrwxrwx 15 /dev/char/13:67
+NEW lrwxrwxrwx 6 /dev/char/1:1
+NEW lrwxrwxrwx 7 /dev/char/1:11
+NEW lrwxrwxrwx 7 /dev/char/1:3
+NEW lrwxrwxrwx 7 /dev/char/1:4
+NEW lrwxrwxrwx 7 /dev/char/1:5
+NEW lrwxrwxrwx 7 /dev/char/1:7
+NEW lrwxrwxrwx 9 /dev/char/1:8
+NEW lrwxrwxrwx 10 /dev/char/1:9
+NEW lrwxrwxrwx 6 /dev/char/21:0
+NEW lrwxrwxrwx 14 /dev/char/253:0
+NEW lrwxrwxrwx 7 /dev/char/254:0
+NEW lrwxrwxrwx 7 /dev/char/4:0
+NEW lrwxrwxrwx 7 /dev/char/4:1
+NEW lrwxrwxrwx 8 /dev/char/4:10
+NEW lrwxrwxrwx 8 /dev/char/4:11
+NEW lrwxrwxrwx 8 /dev/char/4:12
+NEW lrwxrwxrwx 8 /dev/char/4:13
+NEW lrwxrwxrwx 8 /dev/char/4:14
+NEW lrwxrwxrwx 8 /dev/char/4:15
+NEW lrwxrwxrwx 8 /dev/char/4:16
+NEW lrwxrwxrwx 8 /dev/char/4:17
+NEW lrwxrwxrwx 8 /dev/char/4:18
+NEW lrwxrwxrwx 8 /dev/char/4:19
+NEW lrwxrwxrwx 7 /dev/char/4:2
+NEW lrwxrwxrwx 8 /dev/char/4:20
+NEW lrwxrwxrwx 8 /dev/char/4:21
+NEW lrwxrwxrwx 8 /dev/char/4:22
+NEW lrwxrwxrwx 8 /dev/char/4:23
+NEW lrwxrwxrwx 8 /dev/char/4:24
+NEW lrwxrwxrwx 8 /dev/char/4:25
+NEW lrwxrwxrwx 8 /dev/char/4:26
+NEW lrwxrwxrwx 8 /dev/char/4:27
+NEW lrwxrwxrwx 8 /dev/char/4:28
+NEW lrwxrwxrwx 8 /dev/char/4:29
+NEW lrwxrwxrwx 7 /dev/char/4:3
+NEW lrwxrwxrwx 8 /dev/char/4:30
+NEW lrwxrwxrwx 8 /dev/char/4:31
+NEW lrwxrwxrwx 8 /dev/char/4:32
+NEW lrwxrwxrwx 8 /dev/char/4:33
+NEW lrwxrwxrwx 8 /dev/char/4:34
+NEW lrwxrwxrwx 8 /dev/char/4:35
+NEW lrwxrwxrwx 8 /dev/char/4:36
+NEW lrwxrwxrwx 8 /dev/char/4:37
+NEW lrwxrwxrwx 8 /dev/char/4:38
+NEW lrwxrwxrwx 8 /dev/char/4:39
+NEW lrwxrwxrwx 7 /dev/char/4:4
+NEW lrwxrwxrwx 8 /dev/char/4:40
+NEW lrwxrwxrwx 8 /dev/char/4:41
+NEW lrwxrwxrwx 8 /dev/char/4:42
+NEW lrwxrwxrwx 8 /dev/char/4:43
+NEW lrwxrwxrwx 8 /dev/char/4:44
+NEW lrwxrwxrwx 8 /dev/char/4:45
+NEW lrwxrwxrwx 8 /dev/char/4:46
+NEW lrwxrwxrwx 8 /dev/char/4:47
+NEW lrwxrwxrwx 8 /dev/char/4:48
+NEW lrwxrwxrwx 8 /dev/char/4:49
+NEW lrwxrwxrwx 7 /dev/char/4:5
+NEW lrwxrwxrwx 8 /dev/char/4:50
+NEW lrwxrwxrwx 8 /dev/char/4:51
+NEW lrwxrwxrwx 8 /dev/char/4:52
+NEW lrwxrwxrwx 8 /dev/char/4:53
+NEW lrwxrwxrwx 8 /dev/char/4:54
+NEW lrwxrwxrwx 8 /dev/char/4:55
+NEW lrwxrwxrwx 8 /dev/char/4:56
+NEW lrwxrwxrwx 8 /dev/char/4:57
+NEW lrwxrwxrwx 8 /dev/char/4:58
+NEW lrwxrwxrwx 8 /dev/char/4:59
+NEW lrwxrwxrwx 7 /dev/char/4:6
+NEW lrwxrwxrwx 8 /dev/char/4:60
+NEW lrwxrwxrwx 8 /dev/char/4:61
+NEW lrwxrwxrwx 8 /dev/char/4:62
+NEW lrwxrwxrwx 8 /dev/char/4:63
+NEW lrwxrwxrwx 8 /dev/char/4:64
+NEW lrwxrwxrwx 8 /dev/char/4:65
+NEW lrwxrwxrwx 8 /dev/char/4:66
+NEW lrwxrwxrwx 8 /dev/char/4:67
+NEW lrwxrwxrwx 7 /dev/char/4:7
+NEW lrwxrwxrwx 7 /dev/char/4:8
+NEW lrwxrwxrwx 7 /dev/char/4:9
+NEW lrwxrwxrwx 6 /dev/char/5:0
+NEW lrwxrwxrwx 10 /dev/char/5:1
+NEW lrwxrwxrwx 7 /dev/char/5:2
+NEW lrwxrwxrwx 6 /dev/char/7:0
+NEW lrwxrwxrwx 7 /dev/char/7:1
+NEW lrwxrwxrwx 7 /dev/char/7:128
+NEW lrwxrwxrwx 8 /dev/char/7:129
+NEW lrwxrwxrwx 11 /dev/char/99:0
+NEW crw------- 10,  59 /dev/cpu_dma_latency
+NEW drwxr-xr-x 60 /dev/disk
+NEW drwxr-xr-x 60 /dev/disk/by-path
+NEW lrwxrwxrwx 9 /dev/disk/by-path/pci-0000:00:01.1-scsi-1:0:0:0
+NEW lrwxrwxrwx 8 /dev/dvd
+NEW crw-rw-rw- 10, 229 /dev/fuse
+NEW crw------- 10, 228 /dev/hpet
+NEW drwxr-xr-x 120 /dev/input/by-path
+NEW lrwxrwxrwx 9 /dev/input/by-path/platform-i8042-serio-0-event-kbd
+NEW lrwxrwxrwx 9 /dev/input/by-path/platform-i8042-serio-1-event-mouse
+NEW lrwxrwxrwx 9 /dev/input/by-path/platform-i8042-serio-1-mouse
+NEW lrwxrwxrwx 9 /dev/input/by-path/platform-pcspkr-event-spkr
+NEW crw-r----- 13,  67 /dev/input/event3
+NEW crw------- 1,  11 /dev/kmsg
+NEW crw------- 10,  58 /dev/network_latency
+NEW crw------- 10,  57 /dev/network_throughput
+NEW crw-rw---- 99,   0 /dev/parport0
+NEW drwxr-xr-x 60 /dev/pktcdvd
+NEW crw-rw---- 10,  61 /dev/pktcdvd/control
+NEW crw-r--r-- 10,  62 /dev/rfkill
+NEW lrwxrwxrwx 4 /dev/rtc
+NEW crw-r--r-- 254,   0 /dev/rtc0
+NEW lrwxrwxrwx 3 /dev/scd0
+NEW crw-rw---- 21,   0 /dev/sg0
+NEW crw------- 10, 231 /dev/snapshot
+NEW crw------- 10,  60 /dev/tgt
+NEW crw--w---- 4,  10 /dev/tty10
+NEW crw--w---- 4,  11 /dev/tty11
+NEW crw--w---- 4,  12 /dev/tty12
+NEW crw--w---- 4,  13 /dev/tty13
+NEW crw--w---- 4,  14 /dev/tty14
+NEW crw--w---- 4,  15 /dev/tty15
+NEW crw--w---- 4,  16 /dev/tty16
+NEW crw--w---- 4,  17 /dev/tty17
+NEW crw--w---- 4,  18 /dev/tty18
+NEW crw--w---- 4,  19 /dev/tty19
+NEW crw--w---- 4,  20 /dev/tty20
+NEW crw--w---- 4,  21 /dev/tty21
+NEW crw--w---- 4,  22 /dev/tty22
+NEW crw--w---- 4,  23 /dev/tty23
+NEW crw--w---- 4,  24 /dev/tty24
+NEW crw--w---- 4,  25 /dev/tty25
+NEW crw--w---- 4,  26 /dev/tty26
+NEW crw--w---- 4,  27 /dev/tty27
+NEW crw--w---- 4,  28 /dev/tty28
+NEW crw--w---- 4,  29 /dev/tty29
+NEW crw--w---- 4,  30 /dev/tty30
+NEW crw--w---- 4,  31 /dev/tty31
+NEW crw--w---- 4,  32 /dev/tty32
+NEW crw--w---- 4,  33 /dev/tty33
+NEW crw--w---- 4,  34 /dev/tty34
+NEW crw--w---- 4,  35 /dev/tty35
+NEW crw--w---- 4,  36 /dev/tty36
+NEW crw--w---- 4,  37 /dev/tty37
+NEW crw--w---- 4,  38 /dev/tty38
+NEW crw--w---- 4,  39 /dev/tty39
+NEW crw--w---- 4,  40 /dev/tty40
+NEW crw--w---- 4,  41 /dev/tty41
+NEW crw--w---- 4,  42 /dev/tty42
+NEW crw--w---- 4,  43 /dev/tty43
+NEW crw--w---- 4,  44 /dev/tty44
+NEW crw--w---- 4,  45 /dev/tty45
+NEW crw--w---- 4,  46 /dev/tty46
+NEW crw--w---- 4,  47 /dev/tty47
+NEW crw--w---- 4,  48 /dev/tty48
+NEW crw--w---- 4,  49 /dev/tty49
+NEW crw--w---- 4,  50 /dev/tty50
+NEW crw--w---- 4,  51 /dev/tty51
+NEW crw--w---- 4,  52 /dev/tty52
+NEW crw--w---- 4,  53 /dev/tty53
+NEW crw--w---- 4,  54 /dev/tty54
+NEW crw--w---- 4,  55 /dev/tty55
+NEW crw--w---- 4,  56 /dev/tty56
+NEW crw--w---- 4,  57 /dev/tty57
+NEW crw--w---- 4,  58 /dev/tty58
+NEW crw--w---- 4,  59 /dev/tty59
+NEW crw--w---- 4,  60 /dev/tty60
+NEW crw--w---- 4,  61 /dev/tty61
+NEW crw--w---- 4,  62 /dev/tty62
+NEW crw--w---- 4,  63 /dev/tty63
+NEW crw--w---- 4,   8 /dev/tty8
+NEW crw--w---- 4,   9 /dev/tty9
+NEW crw-rw---- 4,  65 /dev/ttyS1
+NEW crw-rw---- 4,  66 /dev/ttyS2
+NEW crw-rw---- 4,  67 /dev/ttyS3
+NEW crw------- 10,  63 /dev/vga_arbiter
+NEW crw------- 10, 130 /dev/watchdog
+NEW brw------- 253,   0 /dev/zram0
+NEW -rw-r--r-- 2 /etc/sysconfig/backup
+NEW -rw-r--r-- 9 /etc/sysconfig/cdroms
+NEW -rw-r--r-- 10 /etc/sysconfig/keymap
+NEW -rw-r--r-- 7 /etc/sysconfig/language
+NEW -rw-r--r-- 7 /etc/sysconfig/mydata
+NEW -rw-r--r-- 0 /etc/sysconfig/superuser
+NEW lrwxrwxrwx 8 /etc/sysconfig/tcedir
+NEW -rw-r--r-- 3 /etc/sysconfig/tcuser
+NEW -rw-rw-r-- 294 /etc/udev/rules.d/98-tc.rules
+NEW -rw-rw-r-- 417 /home/tc/.ash_history
+NEW -rw-rw-r-- 272 /home/tc/.ashrc
+NEW drwxr-sr-x 60 /home/tc/.local
+NEW drwxr-sr-x 40 /home/tc/.local/bin
+NEW -rw-rw-r-- 966 /home/tc/.profile
+NEW drwxr-xr-x 40 /mnt/fd0
+NEW drwxr-xr-x 40 /mnt/sr0
+NEW drwxr-xr-x 2700 /run/udev/data
+NEW -rw-r--r-- 98 /run/udev/data/+input:input0
+NEW -rw-r--r-- 153 /run/udev/data/+input:input1
+NEW -rw-r--r-- 133 /run/udev/data/+input:input2
+NEW -rw-r--r-- 100 /run/udev/data/+input:input3
+NEW -rw-r--r-- 165 /run/udev/data/b11:0
+NEW -rw-r--r-- 21 /run/udev/data/b1:0
+NEW -rw-r--r-- 21 /run/udev/data/b1:1
+NEW -rw-r--r-- 21 /run/udev/data/b1:2
+NEW -rw-r--r-- 21 /run/udev/data/b1:3
+NEW -rw-r--r-- 21 /run/udev/data/b1:4
+NEW -rw-r--r-- 21 /run/udev/data/b1:5
+NEW -rw-r--r-- 21 /run/udev/data/b1:6
+NEW -rw-r--r-- 22 /run/udev/data/b1:7
+NEW -rw-r--r-- 23 /run/udev/data/b253:0
+NEW -rw-r--r-- 0 /run/udev/data/b2:0
+NEW -rw-r--r-- 23 /run/udev/data/b7:0
+NEW -rw-r--r-- 23 /run/udev/data/b7:1
+NEW -rw-r--r-- 23 /run/udev/data/b7:2
+NEW -rw-r--r-- 23 /run/udev/data/b7:3
+NEW -rw-r--r-- 23 /run/udev/data/b7:4
+NEW -rw-r--r-- 23 /run/udev/data/b7:5
+NEW -rw-r--r-- 23 /run/udev/data/b7:6
+NEW -rw-r--r-- 23 /run/udev/data/b7:7
+NEW -rw-r--r-- 0 /run/udev/data/c108:0
+NEW -rw-r--r-- 0 /run/udev/data/c10:1
+NEW -rw-r--r-- 0 /run/udev/data/c10:130
+NEW -rw-r--r-- 0 /run/udev/data/c10:144
+NEW -rw-r--r-- 0 /run/udev/data/c10:200
+NEW -rw-r--r-- 0 /run/udev/data/c10:228
+NEW -rw-r--r-- 0 /run/udev/data/c10:229
+NEW -rw-r--r-- 0 /run/udev/data/c10:231
+NEW -rw-r--r-- 0 /run/udev/data/c10:57
+NEW -rw-r--r-- 0 /run/udev/data/c10:58
+NEW -rw-r--r-- 0 /run/udev/data/c10:59
+NEW -rw-r--r-- 0 /run/udev/data/c10:60
+NEW -rw-r--r-- 0 /run/udev/data/c10:61
+NEW -rw-r--r-- 0 /run/udev/data/c10:62
+NEW -rw-r--r-- 0 /run/udev/data/c10:63
+NEW -rw-r--r-- 193 /run/udev/data/c13:32
+NEW -rw-r--r-- 0 /run/udev/data/c13:63
+NEW -rw-r--r-- 113 /run/udev/data/c13:64
+NEW -rw-r--r-- 217 /run/udev/data/c13:65
+NEW -rw-r--r-- 199 /run/udev/data/c13:66
+NEW -rw-r--r-- 158 /run/udev/data/c13:67
+NEW -rw-r--r-- 0 /run/udev/data/c1:1
+NEW -rw-r--r-- 0 /run/udev/data/c1:11
+NEW -rw-r--r-- 0 /run/udev/data/c1:3
+NEW -rw-r--r-- 0 /run/udev/data/c1:4
+NEW -rw-r--r-- 0 /run/udev/data/c1:5
+NEW -rw-r--r-- 0 /run/udev/data/c1:7
+NEW -rw-r--r-- 0 /run/udev/data/c1:8
+NEW -rw-r--r-- 0 /run/udev/data/c1:9
+NEW -rw-r--r-- 0 /run/udev/data/c21:0
+NEW -rw-r--r-- 0 /run/udev/data/c253:0
+NEW -rw-r--r-- 23 /run/udev/data/c254:0
+NEW -rw-r--r-- 0 /run/udev/data/c4:0
+NEW -rw-r--r-- 0 /run/udev/data/c4:1
+NEW -rw-r--r-- 0 /run/udev/data/c4:10
+NEW -rw-r--r-- 0 /run/udev/data/c4:11
+NEW -rw-r--r-- 0 /run/udev/data/c4:12
+NEW -rw-r--r-- 0 /run/udev/data/c4:13
+NEW -rw-r--r-- 0 /run/udev/data/c4:14
+NEW -rw-r--r-- 0 /run/udev/data/c4:15
+NEW -rw-r--r-- 0 /run/udev/data/c4:16
+NEW -rw-r--r-- 0 /run/udev/data/c4:17
+NEW -rw-r--r-- 0 /run/udev/data/c4:18
+NEW -rw-r--r-- 0 /run/udev/data/c4:19
+NEW -rw-r--r-- 0 /run/udev/data/c4:2
+NEW -rw-r--r-- 0 /run/udev/data/c4:20
+NEW -rw-r--r-- 0 /run/udev/data/c4:21
+NEW -rw-r--r-- 0 /run/udev/data/c4:22
+NEW -rw-r--r-- 0 /run/udev/data/c4:23
+NEW -rw-r--r-- 0 /run/udev/data/c4:24
+NEW -rw-r--r-- 0 /run/udev/data/c4:25
+NEW -rw-r--r-- 0 /run/udev/data/c4:26
+NEW -rw-r--r-- 0 /run/udev/data/c4:27
+NEW -rw-r--r-- 0 /run/udev/data/c4:28
+NEW -rw-r--r-- 0 /run/udev/data/c4:29
+NEW -rw-r--r-- 0 /run/udev/data/c4:3
+NEW -rw-r--r-- 0 /run/udev/data/c4:30
+NEW -rw-r--r-- 0 /run/udev/data/c4:31
+NEW -rw-r--r-- 0 /run/udev/data/c4:32
+NEW -rw-r--r-- 0 /run/udev/data/c4:33
+NEW -rw-r--r-- 0 /run/udev/data/c4:34
+NEW -rw-r--r-- 0 /run/udev/data/c4:35
+NEW -rw-r--r-- 0 /run/udev/data/c4:36
+NEW -rw-r--r-- 0 /run/udev/data/c4:37
+NEW -rw-r--r-- 0 /run/udev/data/c4:38
+NEW -rw-r--r-- 0 /run/udev/data/c4:39
+NEW -rw-r--r-- 0 /run/udev/data/c4:4
+NEW -rw-r--r-- 0 /run/udev/data/c4:40
+NEW -rw-r--r-- 0 /run/udev/data/c4:41
+NEW -rw-r--r-- 0 /run/udev/data/c4:42
+NEW -rw-r--r-- 0 /run/udev/data/c4:43
+NEW -rw-r--r-- 0 /run/udev/data/c4:44
+NEW -rw-r--r-- 0 /run/udev/data/c4:45
+NEW -rw-r--r-- 0 /run/udev/data/c4:46
+NEW -rw-r--r-- 0 /run/udev/data/c4:47
+NEW -rw-r--r-- 0 /run/udev/data/c4:48
+NEW -rw-r--r-- 0 /run/udev/data/c4:49
+NEW -rw-r--r-- 0 /run/udev/data/c4:5
+NEW -rw-r--r-- 0 /run/udev/data/c4:50
+NEW -rw-r--r-- 0 /run/udev/data/c4:51
+NEW -rw-r--r-- 0 /run/udev/data/c4:52
+NEW -rw-r--r-- 0 /run/udev/data/c4:53
+NEW -rw-r--r-- 0 /run/udev/data/c4:54
+NEW -rw-r--r-- 0 /run/udev/data/c4:55
+NEW -rw-r--r-- 0 /run/udev/data/c4:56
+NEW -rw-r--r-- 0 /run/udev/data/c4:57
+NEW -rw-r--r-- 0 /run/udev/data/c4:58
+NEW -rw-r--r-- 0 /run/udev/data/c4:59
+NEW -rw-r--r-- 0 /run/udev/data/c4:6
+NEW -rw-r--r-- 0 /run/udev/data/c4:60
+NEW -rw-r--r-- 0 /run/udev/data/c4:61
+NEW -rw-r--r-- 0 /run/udev/data/c4:62
+NEW -rw-r--r-- 0 /run/udev/data/c4:63
+NEW -rw-r--r-- 0 /run/udev/data/c4:64
+NEW -rw-r--r-- 0 /run/udev/data/c4:65
+NEW -rw-r--r-- 0 /run/udev/data/c4:66
+NEW -rw-r--r-- 0 /run/udev/data/c4:67
+NEW -rw-r--r-- 0 /run/udev/data/c4:7
+NEW -rw-r--r-- 0 /run/udev/data/c4:8
+NEW -rw-r--r-- 0 /run/udev/data/c4:9
+NEW -rw-r--r-- 0 /run/udev/data/c5:0
+NEW -rw-r--r-- 0 /run/udev/data/c5:1
+NEW -rw-r--r-- 0 /run/udev/data/c5:2
+NEW -rw-r--r-- 0 /run/udev/data/c7:0
+NEW -rw-r--r-- 0 /run/udev/data/c7:1
+NEW -rw-r--r-- 0 /run/udev/data/c7:128
+NEW -rw-r--r-- 0 /run/udev/data/c7:129
+NEW -rw-r--r-- 0 /run/udev/data/c99:0
+NEW -rw-r--r-- 0 /run/udev/data/n1
+NEW -rw-r--r-- 0 /run/udev/data/n2
+NEW drwxr-xr-x 180 /run/udev/links
+NEW drwxr-xr-x 60 /run/udev/links/rtc
+NEW -r--r--r-- 0 /run/udev/links/rtc/c254:0
+NEW drwxr-xr-x 60 /run/udev/links/scd0
+NEW -r--r--r-- 0 /run/udev/links/scd0/b11:0
+NEW -rw-r--r-- 8 /run/udev/queue.bin
+NEW drwxr-xr-x 40 /run/udev/rules.d
+NEW drwxr-xr-x 380 /run/udev/watch
+NEW lrwxrwxrwx 4 /run/udev/watch/10
+NEW lrwxrwxrwx 4 /run/udev/watch/11
+NEW lrwxrwxrwx 4 /run/udev/watch/12
+NEW lrwxrwxrwx 4 /run/udev/watch/13
+NEW lrwxrwxrwx 4 /run/udev/watch/14
+NEW lrwxrwxrwx 4 /run/udev/watch/15
+NEW lrwxrwxrwx 4 /run/udev/watch/16
+NEW lrwxrwxrwx 4 /run/udev/watch/17
+NEW lrwxrwxrwx 4 /run/udev/watch/18
+NEW lrwxrwxrwx 6 /run/udev/watch/20
+NEW lrwxrwxrwx 4 /run/udev/watch/3
+NEW lrwxrwxrwx 4 /run/udev/watch/4
+NEW lrwxrwxrwx 4 /run/udev/watch/5
+NEW lrwxrwxrwx 4 /run/udev/watch/6
+NEW lrwxrwxrwx 4 /run/udev/watch/7
+NEW lrwxrwxrwx 4 /run/udev/watch/8
+NEW lrwxrwxrwx 4 /run/udev/watch/9
+NEW -rw-r--r-- 0 /tmp/k5_skip
+NEW drwxrwxr-x 60 /tmp/tce
+NEW drwxr-xr-x 40 /tmp/tce/optional
+NEW drwxrwxr-x 40 /tmp/tcloop
+NEW lrwxrwxrwx 14 /usr/lib/libsudo_noexec.so
+NEW -rw-r--r-- 0 /var/log/autologin
+GONE 0o40775 0 /proc
+GONE 0o40775 0 /sys
+GONE 0o100664 294 /tmp/98-tc.rules
+CHANGED /etc/fstab 273 -> 494
+CHANGED /etc/hosts 24 -> 274
+CHANGED /etc/ld.so.cache 2297 -> 1996
+CHANGED /var/log/wtmp 0 -> 1920
+CHANGED /var/run/utmp 0 -> 384

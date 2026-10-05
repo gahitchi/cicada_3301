@@ -1,0 +1,45 @@
+{
+ "id": "T184",
+ "title": "AN END hash preimage from in-book material and held files",
+ "origin": "this project",
+ "thread": "AN END page inside the book",
+ "date_local": "2026-10-02 02:08",
+ "files": {
+  "prereg": null,
+  "report": "image-key/t184/REPORT_T184_anend_preimage_2026-10-02.md",
+  "scripts": "image-key/t184/t184_anend_preimage.py",
+  "results": "image-key/t184/t184_result.json"
+ },
+ "map_rows": [
+  "J14"
+ ],
+ "question": "The AN END deep-web page would be a page, section, clause or text form of the book, or a file we hold.",
+ "coverage": {
+  "key_material": [
+   "an_end_page"
+  ]
+ },
+ "range": "24,300 renderings (runes, Latin, GP idx/primes, separators, cases, line forms, CRLF, solved plaintext, translation lines, JPEG bytes fwd/rev) + 1,239 held files x SHA-512, SHA3-512, BLAKE2b, Whirlpool, Streebog-512 = 126,456 hashes",
+ "instrument": [
+  "hash_match"
+ ],
+ "null": "exact hash match",
+ "controls": {
+  "planted": 13,
+  "recovered": 13,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0 hits",
+ "residues": [],
+ "supersedes": [
+  "T57"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Extends T57/J14, Dukotah, jens-wedin, Leo. Do not rerun; hash is a verifier for any full candidate decrypt."
+}

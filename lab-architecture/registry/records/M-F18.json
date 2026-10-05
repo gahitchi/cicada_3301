@@ -1,0 +1,41 @@
+{
+ "id": "M-F18",
+ "title": "Tree raster (p32, p55) as a convolution kernel",
+ "origin": "this project",
+ "thread": "prior chat research / images",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "memory lp-images-forensics"
+ },
+ "map_rows": [
+  "F18"
+ ],
+ "question": "Is the tree raster an image operation kernel?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "Laplacian, gradient, blur fits; held-out R^2",
+ "instrument": [
+  "other"
+ ],
+ "null": "held-out fit",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "negative held-out R^2; 400/72 px = DPI conversion",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Only listed kernel models excluded."
+}

@@ -1,0 +1,506 @@
+[
+{
+"img": 17,
+"page": 15,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "7",
+"par": "13"
+},
+{
+"img": 19,
+"page": 17,
+"line": 8,
+"type": "B13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "7",
+"par": "13"
+},
+{
+"img": 20,
+"page": 18,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "8",
+"par": "14"
+},
+{
+"img": 20,
+"page": 18,
+"line": 5,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "8",
+"par": "14"
+},
+{
+"img": 20,
+"page": 18,
+"line": 6,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "8",
+"par": "15"
+},
+{
+"img": 23,
+"page": 21,
+"line": 3,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "8",
+"par": "15"
+},
+{
+"img": 23,
+"page": 21,
+"line": 4,
+"type": "B13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "8",
+"par": "16"
+},
+{
+"img": 24,
+"page": 22,
+"line": 8,
+"type": "A13",
+"red": false,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"rune"
+],
+"next_rune_red": true,
+"next_dropcap": false,
+"seg": "8",
+"par": "16"
+},
+{
+"img": 24,
+"page": 22,
+"line": 9,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": true,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "8",
+"par": "16"
+},
+{
+"img": 31,
+"page": 29,
+"line": 6,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": false,
+"seg": "9",
+"par": "17"
+},
+{
+"img": 32,
+"page": 30,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": true,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"digit"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "10",
+"par": "18"
+},
+{
+"img": 32,
+"page": 30,
+"line": 5,
+"type": "B13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "11",
+"par": "19"
+},
+{
+"img": 39,
+"page": 37,
+"line": 5,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "11",
+"par": "19"
+},
+{
+"img": 40,
+"page": 38,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": true,
+"next_kinds": [
+"clause_sep",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "12",
+"par": "20"
+},
+{
+"img": 43,
+"page": 41,
+"line": 11,
+"type": "B13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "12",
+"par": "20"
+},
+{
+"img": 44,
+"page": 42,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": true,
+"next_kinds": [
+"clause_sep",
+"rune",
+"line_end"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "13",
+"par": "21"
+},
+{
+"img": 49,
+"page": 47,
+"line": 5,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "13",
+"par": "21"
+},
+{
+"img": 50,
+"page": 48,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"word_sep"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "13",
+"par": "22"
+},
+{
+"img": 50,
+"page": 48,
+"line": 4,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "13",
+"par": "22"
+},
+{
+"img": 50,
+"page": 48,
+"line": 5,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "14",
+"par": "23"
+},
+{
+"img": 53,
+"page": 51,
+"line": 4,
+"type": "C10",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"line_end",
+"digit",
+"word_sep"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "14",
+"par": "23"
+},
+{
+"img": 56,
+"page": 54,
+"line": 5,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "14",
+"par": "23"
+},
+{
+"img": 56,
+"page": 54,
+"line": 6,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "14",
+"par": "24"
+},
+{
+"img": 56,
+"page": 54,
+"line": 11,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "14",
+"par": "24"
+},
+{
+"img": 66,
+"page": 64,
+"line": 2,
+"type": "C10",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"line_end",
+"paragraph_end",
+"digit"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "15",
+"par": "25"
+},
+{
+"img": 70,
+"page": 68,
+"line": 8,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": true,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": true,
+"next_dropcap": true,
+"seg": "15",
+"par": "27"
+},
+{
+"img": 71,
+"page": 69,
+"line": 0,
+"type": "A13",
+"red": true,
+"after": "clause_sep",
+"after_red": false,
+"next_kinds": [
+"rune",
+"rune",
+"rune"
+],
+"next_rune_red": false,
+"next_dropcap": false,
+"seg": "15",
+"par": "28"
+},
+{
+"img": 72,
+"page": 70,
+"line": 3,
+"type": "A13",
+"red": true,
+"after": "rune",
+"after_red": false,
+"next_kinds": [
+"clause_sep",
+"line_end",
+"paragraph_end"
+],
+"next_rune_red": null,
+"next_dropcap": null,
+"seg": "15",
+"par": "28"
+}
+]

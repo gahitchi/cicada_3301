@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 18:20",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T308",
+ "title": "Drawing motifs by section kind",
+ "origin": "user \"do all the cheap ones you find.\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T308, T309)",
+  "scripts": "scratchpad dots.py (copied to tests/T290/dots.py)"
+ },
+ "question": "Drawing motifs by section kind",
+ "range": "img 1-16, 73-74, LP2",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Three-tailed front-view insect only in plain s5 and s11; cicada side view and wing only plain s1, s6; single-section motifs in marked s2, s3, s4, s7; stipple only s11.",
+ "notes": ""
+}

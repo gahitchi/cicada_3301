@@ -1,0 +1,39 @@
+{
+ "id": "M-F19",
+ "title": "Numbered list 1-5 (p51-53) as a 'WE...' crib",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9"
+ },
+ "map_rows": [
+  "F19"
+ ],
+ "question": "Does the LP1 numbered-list pattern give a crib for p51-53?",
+ "coverage": {},
+ "range": "first-word lengths 4,4,3,7,6",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "n/a",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "pattern does not carry over",
+ "residues": [
+  "R16"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

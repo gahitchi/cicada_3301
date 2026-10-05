@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 14:12",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T359",
+ "title": "Reach of the word scramble (quotes, commas, list items, titles, sentences, paragraphs, sections)",
+ "origin": "user approval via coordinator 10 Nov: three checks, #3",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T359)",
+  "scripts": "lab-architecture/tests/T359/reach.py"
+ },
+ "question": "At what scale is word order destroyed?",
+ "range": "LP2 img 17-72",
+ "null": "2,000 book-wide shuffles of word lengths, frames fixed",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "No unit keeps words together: inside-minus-edge adjacent length product and unit-mean spread inside 2,000 book-wide shuffles for all 7 unit types, both halves; most extreme 89-175/2,000 among ~20 tests. Scramble is book-wide down to quotes and comma pieces.",
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "M-F8",
+ "title": "p53 red partition fingerprints",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth)"
+ },
+ "map_rows": [
+  "F8"
+ ],
+ "question": "Are the p53 red partitions meaningful?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": null,
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "handler family calibration",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "at chance; red count 51 correct",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

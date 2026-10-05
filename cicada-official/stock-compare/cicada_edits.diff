@@ -1,0 +1,33 @@
+--- r477/etc/init.d/tc-config	2016-11-18 22:09:08.000000000 +0000
++++ /tmp/claude-0/-home-claude/4d8feb0b-db77-59db-bf9e-041b4a68cd4d/scratchpad/iso/full/etc/init.d/tc-config	2026-10-19 09:06:13.230322103 +0000
+@@ -1,9 +1,8 @@
+-#!/bin/busybox ash
++#!/bin/sh
+ # RC Script for Tiny Core Linux
+ # (c) Robert Shingledecker 2004-2012
+ # Several modifications for speed by Curaga
+ . /etc/init.d/tc-functions
+-useBusybox
+ 
+ USER="tc"
+ TCEDIR="/tmp/tce"
+@@ -247,9 +246,9 @@
+ fi
+ echo "$USER" > /etc/sysconfig/tcuser
+ mkdir -p /home/"$USER"
+-if [ -n "$SUPERUSER" ]; then
++#if [ -n "$SUPERUSER" ]; then
+ 	touch /etc/sysconfig/superuser
+-fi
++#fi
+ 
+ # Setup base directories for TCE Applicatons 
+ [ -d "$TCEINSTALLED" ] || mkdir "$TCEINSTALLED"
+--- r477/etc/passwd	2016-11-18 22:09:08.000000000 +0000
++++ /tmp/claude-0/-home-claude/4d8feb0b-db77-59db-bf9e-041b4a68cd4d/scratchpad/iso/full/etc/passwd	2026-10-19 09:06:13.231250640 +0000
+@@ -1,4 +1,4 @@
+-root:x:0:0:root:/root:/bin/sh
++root:x:0:0:root:/root:/usr/local/bin/cicada
+ lp:x:7:7:lp:/var/spool/lpd:/bin/sh
+ nobody:x:65534:65534:nobody:/nonexistent:/bin/false
+ tc:x:1001:50:Linux User,,,:/home/tc:/bin/sh

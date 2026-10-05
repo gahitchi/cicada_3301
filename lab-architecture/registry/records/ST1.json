@@ -1,0 +1,39 @@
+{
+ "thread": "What the solved pages teach",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "ST1",
+ "title": "Centre-out / ends-in word orders; mirror about the book centre; middle; prime counts",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "solved-template/statements/STATEMENTS_as_lenses_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Centre-out / ends-in word orders; mirror about the book centre; middle; prime counts",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "48 reorders inside own-random range both halves; layout mirror about img 44.5: 2 pairs, 46/60 centres as many; middle rune img 43 l9; prime rune counts only s5, s6 (logged).",
+ "notes": "filed by lab thread from the report"
+}

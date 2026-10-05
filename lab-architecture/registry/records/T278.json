@@ -1,0 +1,42 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 20:12",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "origin": "Block 7 (coordinator's three assumptions on the user's 'where would you move now?', run by the lab)",
+ "id": "T278",
+ "title": "Were the sentences reordered too (consecutive sentence sizes)?",
+ "files": {
+  "prereg": "lab-architecture/tests/T275/prereg.md",
+  "scripts": "lab-architecture/tests/T278/",
+  "results": "lab-architecture/tests/T278/result*.json"
+ },
+ "question": "Consecutive LP2 sentence sizes are correlated like real prose (sentence order kept).",
+ "range": "168 sentences (151 without red-heading sentences); Spearman lag 1 and mean of lags 1-3",
+ "null": "20,000 permutations of LP2's sentence sizes",
+ "controls": {
+  "planted": 300,
+  "recovered": 150,
+  "note": "ordered English chunks pass the 99% bar 50% of the time"
+ },
+ "power": 0.5,
+ "power_basis": "controls",
+ "blind_spots": [
+  "power 0.5"
+ ],
+ "result": "NULL",
+ "best": "all sentences: lag1 -0.10 (P 0.90), lags 1-3 -0.01 (P 0.55; English ordered median +0.11, 10% of English as low). Without headings: +0.03 (P 0.20).",
+ "confidence": "low",
+ "notes": "Undecided: LP2 sits between shuffled sentences and ordered prose. Headings alone make the lag-1 value negative."
+}

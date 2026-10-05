@@ -1,0 +1,68 @@
+{
+ "id": "T21",
+ "title": "Small seeds, 10 generators, 59 stream starts",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-27",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t21_*.txt"
+ },
+ "map_rows": [
+  "C4"
+ ],
+ "question": "LP2 key is one of 10 validated PRNGs seeded < 2^20 starting at a page, section or segment start.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "small_integer_seed"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php5_mt",
+   "glibc",
+   "drand48_perl",
+   "java",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "py3 randrange, py2.7 random()*29, MT%29, Ruby, PHP 5.2-7.0 mt_rand, glibc %29, glibc scaled, Perl drand48, Java, MSVC; seeds 0..2^20-1; 59 starts; 3 modes (6.2e8 seeds)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 40,
+  "recovered": 40,
+  "note": "4 per generator (2 keyskip, 2 skip_by_two, literal F, q 0.8) at -2.10..-2.22"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G6"
+ ],
+ "result": "NULL",
+ "best": "-3.779 (php5mt, start 4833, seed 451587: gibberish)",
+ "residues": [],
+ "supersedes": [
+  "T19"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "T120 audit: with the coin drawn from the same generator this decoder recovers only 3-13% of true seeds, 0% for a coin at every loop test."
+}

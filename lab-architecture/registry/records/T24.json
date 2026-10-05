@@ -1,0 +1,60 @@
+{
+ "id": "T24",
+ "title": "Full 2^32 seeds, 5 generators, page 0",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-27",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/t24-full-seed-sweep.md"
+ },
+ "map_rows": [
+  "C6"
+ ],
+ "question": "LP2 key is py3/MT/Ruby/Perl/MSVC output from any 32-bit seed starting at page 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "drand48_perl",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "py3, MT%29, Ruby, Perl, MSVC x 3 modes x all 2^32 seeds; page 0",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 20,
+  "recovered": 20,
+  "note": "soft q 0.8 filter, keyskip, skip_by_two, literal F; stage-1 abandon loses ~0.5% of true keys"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4",
+  "G6"
+ ],
+ "result": "NULL",
+ "best": "-3.83",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Power ~0.99 per memory estimate. T120 audit: same-generator coin recovered 13-97% by the rescoring decoder, 0% for coin at every loop test; T121 covers coin-aware seeds < 2^24 only; T122 (rest of 2^32 coin-aware) on HOLD. Scripts were in ephemeral scratchpad t24/."
+}

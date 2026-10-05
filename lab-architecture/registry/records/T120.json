@@ -1,0 +1,88 @@
+{
+ "id": "T120",
+ "title": "Book/message seeds x 10 PRNGs as literal cipher programs",
+ "origin": "this project",
+ "thread": "Book-seeded random generator",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "book-seeded-prng/PREREG_T120_book_seeded_prng.md",
+  "report": "book-seeded-prng/REPORT_T120_book_seeded_prng_2026-09-30.md",
+  "scripts": "book-seeded-prng/scripts/ (bsp.c, bsplib.py)",
+  "results": "book-seeded-prng/results/"
+ },
+ "map_rows": [
+  "C1",
+  "C2",
+  "C4",
+  "C6",
+  "C7"
+ ],
+ "question": "A standard PRNG seeded with a book/signed-message phrase or number, run as a literal program with the collision filter, produced LP2.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "cicada_strings_hints",
+   "small_integer_seed",
+   "clock_dates",
+   "lp_numbers_artwork"
+  ],
+  "generator": [
+   "py_mt",
+   "php7_mt",
+   "php5_mt",
+   "ruby_mt",
+   "java",
+   "drand48_perl",
+   "glibc",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "pre_encryption_reorder": [
+   "none"
+  ]
+ },
+ "range": "25,817 seeds (21,507 strings for py3/py2; 4,310 numbers for all 10: 0-4,096, 1595277641, Cicada products/powers, PGP id, rune counts, printed numbers, 55 signature timestamps, Jan 4/5 2012-2017, GP sums) x 10 generators (CPython 3/2, PHP 7+/5, Ruby 3.x/1.9, Java, Perl, glibc, MSVC) x 16-60 programs x 4 coin models x 61 starts x 3 signs (~110M decodes), 300 runes",
+ "instrument": [
+  "other",
+  "crib_match"
+ ],
+ "null": "100 surrogate searches (i.i.d. key + redraw on held-out Holmes): maxima -0.359..-0.259, P 0.61",
+ "controls": {
+  "planted": 10,
+  "recovered": 10,
+  "note": "0.48-0.68, exact seed/program/sign/start"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "-0.336 (PHP mt_rand seed 272, start 9871) vs bar 0.00",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Scorer: order-free letter unigram + short-word oracle (so word-order shuffles are covered; letter substitution is not). Audit: earlier sweeps T17-T33 recover 0-13% (T21) / 13-97% (T24 rescore) of true seeds with a same-generator coin, 0% with a coin at every loop test. ruby_mt covers Ruby 3.x and 1.9-2.x; py_mt covers CPython 3 and 2."
+}

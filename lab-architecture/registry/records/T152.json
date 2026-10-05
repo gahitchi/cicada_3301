@@ -1,0 +1,59 @@
+{
+ "id": "T152",
+ "title": "Sacred arithmetic streams under the exact skip rule",
+ "origin": "this project",
+ "thread": "Sacred numbers key",
+ "date_local": "2026-10-01 20:25",
+ "files": {
+  "prereg": "sacred-numbers/PREREG_T150-T151.md",
+  "report": "sacred-numbers/REPORT_sacred_numbers_2026-10-01.md",
+  "scripts": "sacred-numbers/scripts/",
+  "results": "sacred-numbers/results/t152/"
+ },
+ "map_rows": [],
+ "question": "The key would be one of 25 number-theoretic streams (m*p_n, p_n^e, phi(n), sigma(n), running prime sums, super-primes, p_n*p_n+1) plus a shift, under redraw drift.",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts",
+   "every_page",
+   "reversed_direction"
+  ]
+ },
+ "range": "25 streams; offsets 0-19,999; both directions and signs; any shift a; adv/adv2; 61 T112 starts with 150-rune window",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "same search on one i.i.d.-key Holmes ciphertext at every 4th start (16 starts)",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "z 27-42 (English, anagram, substitution, Latin)"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "real best IoC z 13.1 (p^3 at rune 729) vs null best 14.45",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Language-free rule-aware beam (sgab.c). Null used only a quarter of the starts (Amendment 4 rule: real below null best = NULL). The 61 starts are T112's page/segment/heading starts; 'every_page' assumed from that list, check T112."
+}

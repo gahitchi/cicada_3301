@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 17:25",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T301",
+ "title": "Solved end pages (AN END, PARABLE) ornaments; 10-dot pair LP1 vs LP2",
+ "origin": "coordinator cross-link from atomic report",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T301 section)",
+  "scripts": "inline"
+ },
+ "question": "Does img 73 carry a 10-dot grid at its hash block, and does LP1 list+block order match LP2 list+base-60?",
+ "range": "img 73-74 + LP2 66-68",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "img 73: red 10-dot grid closes the sentence right before the black hex block, as at LP2 img 66 before base-60. img 73-74 use 13-dot grids (corrects T300 LP1=11-dot to img 1-16 only); img 74 has a unique 23-dot grid. Order list->block same in LP1 and LP2; spacing differs.",
+ "notes": "Corrects T300."
+}

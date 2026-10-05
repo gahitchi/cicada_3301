@@ -1,0 +1,12 @@
+{
+ "n_sentences": 168,
+ "lp2_lag1": -0.10151811132879252,
+ "lp2_lag1to3": -0.011987141408594207,
+ "P_lag1": 0.89695,
+ "P_lag1to3": 0.54715,
+ "english_ordered_lag1_median": 0.1790620408470055,
+ "english_ordered_lag1to3_median": 0.10730633141116797,
+ "english_shuffled_lag1to3_median": -0.011072334959304382,
+ "power_lag1to3": 0.5,
+ "english_ordered_frac_below_lp2": 0.1
+}

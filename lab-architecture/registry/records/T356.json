@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 01:43",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T356",
+ "title": "Where the escaped doublets sit",
+ "origin": "user approval via coordinator 9 Nov: doublet leaks vs lag-5 echo",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T356)",
+  "scripts": "lab-architecture/tests/T356/doublets.py"
+ },
+ "question": "Do escaped doublets sit at particular places relative to words, and do they overlap the lag-5 echo words?",
+ "range": "LP2 img 17-72",
+ "null": "even avoidance by slot; 80 boundary shifts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "86 doublets: in-word 63 vs 66.6 even share, word dot 21 vs 17.2, sentence 1, line 1, page 0; shift control in-word 63 vs median 67 (18/80 as low; A 36 vs 35, B 27 vs 32, 4/80); 4 touch lag-5 echo words vs 5.5 even.",
+ "notes": ""
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 14:05",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T293",
+ "title": "LP2 number material as its own layer",
+ "origin": "coordinator plan after user \"now what?\" 15 Oct",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T293 section)",
+  "scripts": "inline, atomic/chars.csv"
+ },
+ "question": "Where does LP2 number material sit, and does it form an order of its own?",
+ "range": "digit 7, img 32 block, list 1-5, base-60 block",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Numbers in two pairs of neighbouring marked sections, one per half: s3 (7 in text) + s4 (4x4 block); s7 (list 1-5 in text) + s8 (base-60 block). One red number set per pair (3299; list numerals). Comma vs number order not shared.",
+ "notes": "Observation; pairing named after seeing it (post hoc). The two red-ending pages border the pairs: img 24 just before pair A (s3-s4), img 70 closes pair B (s7-s8)."
+}

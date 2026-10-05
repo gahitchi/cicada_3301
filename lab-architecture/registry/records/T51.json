@@ -1,0 +1,42 @@
+{
+ "id": "T51",
+ "title": "Prime-clause habit in Cicada's signed messages",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 18:28",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t51.py",
+  "results": "map-road-direction/results/t51.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J11"
+ ],
+ "question": "Do Cicada's own English messages carry prime sentence sums?",
+ "coverage": {},
+ "range": "78 distinct sentences 2012-2017; GP and letter-level spelling",
+ "instrument": [
+  "prime_clause_oracle"
+ ],
+ "null": "word shuffle across sentences 10,000x",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "pipeline on solved aphoristic text P 0.0002; negative control IRC P 0.81"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G9"
+ ],
+ "result": "NULL",
+ "best": "12/78 vs 10.8, P 0.39 (letter-level P 0.11)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

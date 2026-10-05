@@ -1,0 +1,41 @@
+{
+ "id": "M-G2",
+ "title": "OutGuess with passphrases",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (addendum Part 5)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "G2"
+ ],
+ "question": "An OutGuess passphrase extracts data from an LP image.",
+ "coverage": {
+  "key_material": [
+   "cicada_strings_hints"
+  ]
+ },
+ "range": "920 passphrases x 58 images = 53,360 extractions",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "DIVINITY in image 30 recovered"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0 flagged",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

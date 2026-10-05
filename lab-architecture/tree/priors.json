@@ -1,0 +1,34 @@
+{
+  "_about": "Prior beliefs over how LP2 was made, BEFORE any test. Judgement, not measurement. Two columns: 'ours' (the lab's) and 'user' (gahitchi's stated beliefs: key inside the book, math-pattern based, layered path to the key; see memory). Within a key class, axes are treated as independent marginals (a stated simplification). Every number here can be changed; lab.py recomputes everything from this file and the registry.",
+  "plaintext": {
+    "ours": {"english_ordered": 0.55, "english_global_shuffle": 0.12, "english_local_reorder": 0.10, "decoy_breaks": 0.10, "non_english": 0.05, "no_text": 0.08},
+    "user": {"english_ordered": 0.40, "english_global_shuffle": 0.20, "english_local_reorder": 0.25, "decoy_breaks": 0.10, "non_english": 0.03, "no_text": 0.02}
+  },
+  "key_class": {
+    "ours": {"prng": 0.20, "crypto_stream": 0.08, "math_sequence": 0.04, "published_pad": 0.04, "running_text": 0.02, "feedback_autokey": 0.01, "hand_made": 0.02, "periodic": 0.01, "word_level": 0.01, "block_cipher": 0.01, "classic_machine": 0.01, "unmodelled_derivation": 0.10, "unpublished_material": 0.20, "true_pad": 0.25},
+    "user": {"prng": 0.15, "crypto_stream": 0.15, "math_sequence": 0.30, "published_pad": 0.05, "running_text": 0.03, "feedback_autokey": 0.01, "hand_made": 0.01, "periodic": 0.01, "word_level": 0.01, "block_cipher": 0.01, "classic_machine": 0.01, "unmodelled_derivation": 0.20, "unpublished_material": 0.04, "true_pad": 0.02}
+  },
+  "untestable_classes": ["unmodelled_derivation", "unpublished_material", "true_pad"],
+  "class_axes": {
+    "prng": ["generator", "key_material", "stream_start", "coin_model", "alphabet"],
+    "crypto_stream": ["generator", "key_material", "stream_start", "coin_model", "alphabet"],
+    "math_sequence": ["key_material", "stream_start", "coin_model", "alphabet"],
+    "published_pad": ["key_material", "stream_start", "coin_model", "alphabet"],
+    "running_text": ["key_material", "alphabet"],
+    "feedback_autokey": [], "hand_made": [], "periodic": [], "word_level": [], "block_cipher": [], "classic_machine": []
+  },
+  "axes": {
+    "generator@prng": {"py_mt": 0.18, "php7_mt": 0.05, "php5_mt": 0.07, "ruby_mt": 0.05, "glibc": 0.12, "msvc": 0.05, "java": 0.08, "drand48_perl": 0.08, "minstd_postscript": 0.03, "tex_pgf": 0.02, "dotnet": 0.04, "bash_random": 0.02, "ansi_c": 0.03, "delphi": 0.01, "mathematica": 0.06, "matlab": 0.04, "excel": 0.02, "other_generator": 0.05},
+    "generator@crypto_stream": {"rc4": 0.25, "aes_ctr": 0.20, "chacha_salsa": 0.10, "hash_chain": 0.25, "kdf_pbkdf2_scrypt": 0.10, "other_generator": 0.10},
+    "key_material@prng": {"solved_lp_text": 0.12, "lp_numbers_artwork": 0.12, "lp_headings": 0.04, "lp_drawings_stage_phrases": 0.03, "lp_payload_pp49_51": 0.03, "cicada_strings_hints": 0.06, "clock_dates": 0.15, "small_integer_seed": 0.10, "full_seed_space": 0.25, "unpublished": 0.10},
+    "key_material@crypto_stream": {"solved_lp_text": 0.25, "lp_numbers_artwork": 0.05, "lp_headings": 0.05, "lp_drawings_stage_phrases": 0.05, "lp_payload_pp49_51": 0.05, "cicada_strings_hints": 0.15, "external_texts": 0.10, "unpublished": 0.30},
+    "key_material@math_sequence": {"lp_numbers_artwork": 0.5, "solved_lp_text": 0.2, "external_texts": 0.1, "unpublished": 0.2},
+    "key_material@published_pad": {"cicada_published_files": 0.5, "external_texts": 0.3, "an_end_page": 0.2},
+    "key_material@running_text": {"solved_lp_text": 0.4, "external_texts": 0.6},
+    "stream_start": {"page0": 0.40, "section_starts": 0.15, "red_headings": 0.08, "every_page": 0.10, "arbitrary_offset": 0.22, "reversed_direction": 0.05},
+    "coin_model": {"independent_coin": 0.35, "same_generator_coin": 0.35, "locked_doublet": 0.10, "rigid_skip": 0.02, "no_skip_model": 0.18},
+    "alphabet": {"gp_order": 0.85, "secret_order": 0.15}
+  },
+  "seed_space_le_32bit": ["glibc", "msvc", "minstd_postscript", "ansi_c", "php7_mt", "php5_mt", "delphi", "bash_random", "dotnet", "tex_pgf"],
+  "unknown_power_default": 0.5
+}

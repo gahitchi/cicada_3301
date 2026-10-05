@@ -1,0 +1,46 @@
+{
+ "id": "M-E3",
+ "title": "Cicada OS internal XOR (Part 10)",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (addendum Part 10)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "E3"
+ ],
+ "question": "XOR of two disc objects (or a header crib) reveals ASCII.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ]
+ },
+ "range": "1- and 2-way XOR of every disc object fwd/rev at offset 0; header cribs at any offset; FFT 7-bit scan at every offset",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "max z 6.1 (ASCII would be ~58)",
+ "residues": [
+  "R12"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Not an LP2 key test as such; disc forensics. folly = wisdom and 560.17 role unexplained (R12)."
+}

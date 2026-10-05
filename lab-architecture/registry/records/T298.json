@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 16:50",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T298",
+ "title": "Red closing lines of LP2 vs LP1 red lines: word-length shapes",
+ "origin": "user asked for <1 h low-token tests; coordinator pick",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T298 section)",
+  "scripts": "inline"
+ },
+ "question": "Does any LP2 red closing line (img 24, img 70) share an exact word-length shape with an LP1 red line or sentence?",
+ "range": "LP2 img 24 and 70 red lines vs 17 LP1 red lines and all LP1 sentences",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "No exact shape match; only [2,4] as prefix of THE LOSS OF DIVINITY [2,4,2,8].",
+ "notes": "Titles were covered earlier (connected-roads); this covers closing lines."
+}

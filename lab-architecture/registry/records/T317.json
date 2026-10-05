@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:25",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T317",
+ "title": "Picture placement in unframed sections 4 and 6",
+ "origin": "user \"what now?\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T317)",
+  "scripts": "inline (crops + lines.csv)"
+ },
+ "question": "Picture placement in unframed sections 4 and 6",
+ "range": "LP2 img 17-74 (+LP1 for T318)",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Last pages s4 (img 39) and s6 (img 49): 6 lines from y 730, one upright picture below, centred x 1161-1200 = layout copy. First pages differ (img 32 loop mid-page under title/block, img 44 wing at top): no copy, flip or mirror.",
+ "notes": ""
+}

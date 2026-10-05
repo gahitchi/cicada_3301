@@ -1,0 +1,36 @@
+{
+ "id": "M-A14",
+ "title": "Line-start glyph bias",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A14"
+ ],
+ "question": "Wide glyphs at line starts might be a signal.",
+ "coverage": {},
+ "range": "rune distribution at line starts vs ends",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "EXPLAINED",
+ "best": "wide glyphs over-represented at line starts only",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Map v2: fixed advances + greedy wrap. Later T166 (2026-10-01): greedy CHARACTER wrap with glyph-width truncation explains it (chi2 20.0, P 0.85)."
+}

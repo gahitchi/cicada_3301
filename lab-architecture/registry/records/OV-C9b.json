@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "RETRACTED",
+ "id": "OV-C9b",
+ "title": "Reflection axes per group",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Reflection axes per group",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Withdrawn in 10c: s2 scrolls are left-right mirrors (N6). Top-bottom flip and 180 turn remain G1 only; mirroring and scaling occur in both groups.",
+ "notes": "filed by lab thread from the report"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "M-F6",
+ "title": "Wulfic p18/p19 hill-climbed keys",
+ "origin": "community",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9; community-retry REPORT §2 #15"
+ },
+ "map_rows": [
+  "F6"
+ ],
+ "question": "Do Wulfic's p18/p19 keys read outside the fitted key cycle?",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ]
+ },
+ "range": "readability beyond first key cycle; word dividers",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "n/a",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "OVERFIT",
+ "best": "noise after rune 53/47; ignores dividers",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

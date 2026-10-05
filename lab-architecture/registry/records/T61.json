@@ -1,0 +1,44 @@
+{
+ "id": "T61",
+ "title": "Acrostic / telestich in the solved text",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 21:31",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t61*.py",
+  "results": "map-road-direction/results/t61*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J15"
+ ],
+ "question": "Do word or clause initials/finals of the solved text spell English?",
+ "coverage": {
+  "key_material": [
+   "solved_lp_text"
+  ]
+ },
+ "range": "first rune of words, last rune of words, first rune of clauses; 9 sections",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "2,000 word-order shuffles per section; post-hoc calibration on 100 War and Peace passages",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "fake hidden-acrostic section P 0.0005"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "last-rune P 0.007 vs shuffle but calibrated P 0.18; first P 0.63",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Map J15 labels this T67 and the reversed sequences T66; PREREG/REPORT number them T61 and T63. Lesson: word-shuffle null too weak for last-letter streams (English passes 14%)."
+}

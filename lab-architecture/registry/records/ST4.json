@@ -1,0 +1,39 @@
+{
+ "thread": "What the solved pages teach",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "ST4",
+ "title": "Prime sentence sizes; centred lines",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "solved-template/statements/STATEMENTS_as_lenses_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Prime sentence sizes; centred lines",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Prime sentence sizes NULL (halves disagree). LP2 has two centred red lines (img 24 l9, img 32 l0), both half A, both with 13-dot grids both sides, like LP1 img 4 l12.",
+ "notes": "filed by lab thread from the report"
+}

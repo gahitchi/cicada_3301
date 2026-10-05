@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:30",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T353",
+ "title": "Exact deviations of img 17, 31, 56",
+ "origin": "coordinator relay: open questions from Everything connected",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T353)",
+  "scripts": "inline (lines.csv, originals)"
+ },
+ "question": "Do the three unexplained exceptions share an operation?",
+ "range": "LP2 img 17-72",
+ "null": "observation",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "17: opens 244 higher (730 vs 974); 31: mayfly centroid x 1427 vs 1191-1221 (+206..236, not a 244 step); 56: s8 opens on L6 after one 244 step, same as 24 l9 (section openings mid-page take 244, second titles 488). No shared operation.",
+ "notes": ""
+}

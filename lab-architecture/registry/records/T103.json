@@ -1,0 +1,64 @@
+{
+ "id": "T103",
+ "title": "Key = a*s[n]+b for number sequences with redraw-drift DP",
+ "origin": "this project",
+ "thread": "Key values from short words",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "short-word-cribs/PREREG_T100-T103.md",
+  "report": "short-word-cribs/REPORT_short_word_cribs_2026-09-30.md",
+  "scripts": "short-word-cribs/scripts/",
+  "results": "short-word-cribs/results/"
+ },
+ "map_rows": [
+  "B2",
+  "J1",
+  "J3"
+ ],
+ "question": "The key is an affine map of primes, prime-of-prime, prime cumsum, n^2, T_n or n, drifting under redraw.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "a*s[n]+b, s in {primes, prime-of-prime, prime cumsum, n^2, T_n, n}; restarts book/segment/paragraph/page; drift band 0.028*o +- 3 sigma + 5",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "100 nulls",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "phi(p_n) per segment with 81% redraw: z 1,830"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "max z 1.99 (Vigenere, primes per segment, a=5, b=10), P 0.80",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Cribs: 1,251 unsolved 1-3-rune words (3,139 crib runes); priors from solved LP + KJV OT words, top 80 per length. Short-word cribs do not need word order. No F-skip; redraw rules that skip plaintext or insert nulls not modelled. Partial key stream: results/key_posterior_{vig,beau}.csv."
+}

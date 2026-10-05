@@ -1,0 +1,39 @@
+{
+ "id": "T12",
+ "title": "Skeleton stylometry: what kind of text is LP2 plaintext",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "§1 C8"
+ ],
+ "question": "The cleartext word-length sequence identifies the plaintext language and spelling.",
+ "coverage": {},
+ "range": "LP2 2,911 words vs length-bigram models: English/Cicada English/Latin/Old English/German in GP spelling, plus T12b orthography variants V0-V4",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "calibration on 8 held-out 2,911-word chunks per class (8/8); 1,200 V0-English chunks for LLR",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "calibration accuracy 8/8 per class"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "LLR(V1 vs V0) +0.030/word vs V0 English max +0.010; 2-rune words 15.8% vs 24-28%",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T12f"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Key-free; covers every key. T12b (exploratory orthography follow-up) folded in. Established C8/E3: LP2 plaintext spelled letter by letter (TH not one rune). Addendum Part 12 S-T."
+}

@@ -1,0 +1,10 @@
+{
+ "n_streams": 2000,
+ "best": -0.5013392567634583,
+ "best_stream": "i41_y1919_x2001|400|row|bits|rev",
+ "bestioc": 1.2608696222305298,
+ "bestioc_stream": "i17_y1678_x0051|150|row|bits|rev",
+ "n_hits": 0,
+ "top": [],
+ "sec": 3
+}

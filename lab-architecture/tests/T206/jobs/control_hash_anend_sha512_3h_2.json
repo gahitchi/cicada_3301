@@ -1,0 +1,1 @@
+{"score": 72.71915435791016, "b": 10, "end": [9200, 20631], "sign": "varb", "kind": "control", "name": "hash_anend_sha512", "rule": "3h", "k": 2, "secs": 30, "start": 20000, "n": 200, "at": 9000, "sign_plant": "varb", "b_plant": 19, "keep": [5, 13, 6], "end_plant": [9199, 20628]}

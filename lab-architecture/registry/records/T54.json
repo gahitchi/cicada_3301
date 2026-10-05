@@ -1,0 +1,64 @@
+{
+ "id": "T54",
+ "title": "2016 message as a repeating key",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 18:45",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t54.py",
+  "results": "map-road-direction/results/t54_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J9"
+ ],
+ "question": "Is the 2016 'words map / meaning road / numbers direction' message itself LP2's key?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "cicada_strings_hints"
+  ]
+ },
+ "range": "216 keys: FULL, CORE and 8 sentences; GP and letter spelling; D1-D5 (runes, primes, totients, word sums, running sums); fwd/rev; all phases; modes c-k, c+k, k-c; 56-rune windows at every page start",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams + 200 shuffled-key copies",
+ "controls": {
+  "planted": 10,
+  "recovered": 10,
+  "note": "5 derivations x (page start, mid-text): -2.00..-2.49"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.319 vs nulls -3.307/-3.333/-3.355, shuffled keys -3.351",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

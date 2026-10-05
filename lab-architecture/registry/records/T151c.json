@@ -1,0 +1,42 @@
+{
+ "id": "T151c",
+ "title": "Mirrored key per page and per section (known centre)",
+ "origin": "this project",
+ "thread": "Sacred numbers key",
+ "date_local": "2026-10-01 20:25",
+ "files": {
+  "prereg": "sacred-numbers/PREREG_T150-T151.md",
+  "report": "sacred-numbers/REPORT_sacred_numbers_2026-10-01.md",
+  "scripts": "sacred-numbers/scripts/",
+  "results": "sacred-numbers/results/t151/b_*.json"
+ },
+ "map_rows": [],
+ "question": "Each page's (or section's) key would read the same from both ends, with the centre fixed by the unit's start and end.",
+ "coverage": {
+  "stream_start": [
+   "every_page",
+   "section_starts"
+  ]
+ },
+ "range": "58 forms; per page and per segment, HMM over pair sums within +-12 of n-1 (Amendment 2, mr.c mlr2)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "500 i.i.d.-key streams (as T151)",
+ "controls": {
+  "planted": 12,
+  "recovered": 10,
+  "note": "page level 8/9, section level 2/3"
+ },
+ "power": 0.83,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "page P 0.024 (best sum a=22), section P 0.19; gate P < 0.005",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Replaced T151b (no power, Amendment 2; never run on real data). Power 10/12 pooled; section level only 2/3."
+}

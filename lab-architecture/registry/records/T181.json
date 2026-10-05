@@ -1,0 +1,52 @@
+{
+ "id": "T181",
+ "title": "Picture words as keys of the red headings",
+ "origin": "this project",
+ "thread": "Key hidden in the drawings",
+ "date_local": "2026-10-02 01:05",
+ "files": {
+  "prereg": "image-key/PREREG_T180_drawings_as_key.md",
+  "report": "image-key/REPORT_T180_drawings_as_key_2026-10-02.md",
+  "scripts": "image-key/scripts/",
+  "results": "image-key/results/t181.json"
+ },
+ "map_rows": [],
+ "question": "Each picture's name or synonym, as a Vigenere key (or LP1 Atbash/shift family), would decrypt the red headings of its pages.",
+ "coverage": {
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "lp_drawings_stage_phrases"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "red_headings"
+  ]
+ },
+ "range": "17 red headings on picture pages; picture names and synonyms, every offset, both signs; Atbash/shift family",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "300 random-word key sets per heading, scored by dictionary words",
+ "controls": {
+  "planted": 10,
+  "recovered": 10,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "min P 0.62",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Addendum to T180 report; also checked fact: LP2 picture-run starts = drop caps 8/13 (P 1e-4, post hoc)."
+}

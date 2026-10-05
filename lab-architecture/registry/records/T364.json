@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:01",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "T364",
+ "title": "img 43 and 56: filled to the brim?",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T364)",
+  "scripts": "lab-architecture/tests/T360/t364.py"
+ },
+ "question": "Are img 43 and 56 (no closing picture) squeezed compared with other full pages?",
+ "range": "LP2 img 17-72",
+ "null": "other 12-line pages and other section-last pages",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Both are ordinary 12-line pages (36 of 56 pages are 12-line); only section-last pages with 12 lines (others 4-10, picture below); chars 324 and 295 vs 12-line range 271-347 (median 328.5); text bottom 2,802 and 2,856 vs 2,802-2,922. Not squeezed; no room for a picture.",
+ "notes": ""
+}

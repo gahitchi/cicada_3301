@@ -1,0 +1,63 @@
+{
+ "id": "T202",
+ "title": "Math key streams with a multiplier (k = a*term + b) from any term at any rune, with the skip rule",
+ "origin": "this project",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-03 23:17",
+ "files": {
+  "prereg": "lab-architecture/tests/T202/prereg.md",
+  "report": "lab-architecture/tests/T202/result.json",
+  "scripts": "lab-architecture/tests/T202/"
+ },
+ "question": "Is any stretch of LP2 encrypted by a*term+b mod 29 of a classic number sequence from an arbitrary term?",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "18 streams (T211 set), terms 0..49,999, every LP2 rune, a = 1..28, every b, 3 signs",
+ "instrument": [
+  "other"
+ ],
+ "null": "synthetic ciphertexts x8 vs 3 streams (24 maxima), Gumbel best-of-18",
+ "blind_spots": [
+  "secret alphabet",
+  "terms beyond 50,000",
+  "non-affine maps",
+  "unigram scorer: needs ~100+ runes of one alignment"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best of 18 streams (primes-1 (phi of primes), a=12): 29.97 vs null mean 29.73, max 37.62, z 0.24, P 0.34 (gate 0.01/1)",
+ "residues": [],
+ "notes": "Null maxima (24): mean 27.4, max 30.3. Controls: collatz steps a=17 52.6; pi base-29 digits a=11 45.4; prime gaps a=28 92.5; primes a=2 71.2; sigma(n) a=23 153.7; totient phi(n) a=5 79.4. Per stream: primes-1 (phi of primes) 30.0; primes 30.0; primes mod 3301 30.0; primes mod 1033 29.6; e base-29 digits 29.5; sigma(n) 28.5; partitions p(n) 28.5; prime running sum 28.0; prime gaps 27.3; sqrt2 base-29 digits 26.9; pi base-29 digits 26.2; phi base-29 digits 26.1; totient phi(n) 25.5; collatz steps 24.2; prime index pi(n) 23.8; beatty n*e 23.0; beatty n*phi 21.8; beatty n*pi 19.5.",
+ "runtime_s": 0.0
+}

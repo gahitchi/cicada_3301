@@ -1,0 +1,51 @@
+{
+ "n": 1926,
+ "real_max": 3.3385444684592973,
+ "real_best": "clause:BOOC/gp:inv bwd",
+ "top10": [
+  [
+   3.3385444684592973,
+   "clause:BOOC/gp:inv bwd"
+  ],
+  [
+   3.304806451523099,
+   "page:REPLIED/lat:fwd fwd"
+  ],
+  [
+   2.994839450582687,
+   "clause:DUTY/gp:inv bwd"
+  ],
+  [
+   2.9127621207300964,
+   "clause:NAME/lat:inv bwd"
+  ],
+  [
+   2.8424299154114383,
+   "clause:FIND/lat:inv bwd"
+  ],
+  [
+   2.7062604687156453,
+   "clause:RAISED/lat:inv bwd"
+  ],
+  [
+   2.6581510168770635,
+   "clause:CNOW/lat:inv bwd"
+  ],
+  [
+   2.579217812426238,
+   "clause:NOTHNG/lat:inv bwd"
+  ],
+  [
+   2.5616881443541164,
+   "text:OBSCURA/lat:fwd fwd"
+  ],
+  [
+   2.5541955959914047,
+   "clause:COME/lat:inv bwd"
+  ]
+ ],
+ "null_max_mean": 3.3296458111954625,
+ "null_max_sd": 0.36781271976124863,
+ "null_max_max": 4.558518618138247,
+ "P": 0.49019607843137253
+}

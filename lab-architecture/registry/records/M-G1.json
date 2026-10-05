@@ -1,0 +1,37 @@
+{
+ "id": "M-G1",
+ "title": "OutGuess default key on LP2 images",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (addendum Part 4 G)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "G1"
+ ],
+ "question": "OutGuess default-key extraction from LP2 pages holds data.",
+ "coverage": {},
+ "range": "all LP2 images; blank-page and synthetic-rectangle controls",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "blank page reproduces header; synthetic page reproduces 1417-byte prefix"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "EXPLAINED",
+ "best": "header (seed 41408, len 58152) and 1417-byte prefix come from the white margin",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

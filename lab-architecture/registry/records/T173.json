@@ -1,0 +1,41 @@
+{
+ "id": "T173",
+ "title": "Simple word reorderings restoring English order",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 21:00",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t173.json"
+ },
+ "map_rows": [],
+ "question": "A simple reordering (reversal, interleave, middle-out, rotation within clause; clause/page order reversed) would restore English word order.",
+ "coverage": {
+  "pre_encryption_reorder": [
+   "local_reorder"
+  ]
+ },
+ "range": "12 within-clause reorderings + 3 cross-clause/page; forward and backward length models",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "T170 zN within-clause shuffle null",
+ "controls": {
+  "planted": 11,
+  "recovered": 11,
+  "note": "English scrambled by each inverse restored to z 20.7"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 0.6 (rot+1, backward model)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

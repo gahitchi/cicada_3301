@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:58",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T323",
+ "title": "LP2 layout rule set applied to every page",
+ "origin": "user \"tell me what could be next\" (coordinator pick: layout rules)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/LAYOUT_RULES_2026-10-19.md",
+  "scripts": "inline (strips_data.json, atomic csv)"
+ },
+ "question": "Do the found layout rules predict every page img 17-74, and where do they fail?",
+ "range": "img 17-74; LP1 as template",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "14 rules; exceptions: img 17 (s1 P opens at 730; crosses neither copy nor mirror), 31 (mayfly off-centre), 40 (frame run starts at 41), 43 (no closing picture), 56 (no closing picture; s8 heading after 244 not 488), 71 (vines continue from s8). New: every 224 px line gap (21/21) follows a line carrying a tick (quote/apostrophe) or digit.",
+ "notes": "R4 mechanism check: tick/digit ink lies inside the rune band (y-34..y+6 vs runes y-57..y+57); every tick/digit line (not last on page) is followed by 224 px in LP2 and LP1 (img 1 uses 216-217 pitch, no extra). Inferred: line box grows for glyphs from another font = typesetting effect, not a designed pattern."
+}

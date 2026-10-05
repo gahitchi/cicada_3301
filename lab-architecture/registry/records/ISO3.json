@@ -1,0 +1,39 @@
+{
+ "thread": "Official Cicada files",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "ISO3",
+ "title": "Boot image vs stock TinyCore byte match",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md (section 12), stock-compare/",
+  "scripts": "see report"
+ },
+ "question": "Boot image vs stock TinyCore byte match",
+ "range": "3301.img vs Docker chazzam/tinycore:4.7.7-x86; vmlinuz, isolinux.bin indirect",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "612 files: 558 identical to stock, 7 added (cicada, prime_echo, message.txt(.asc), folly, wisdom), 48 differ of which only tc-config (SUPERUSER test commented out) and /etc/passwd (root shell = cicada) are Cicada changes; rest is 4.7.2->4.7.7 churn. vmlinuz and isolinux.bin: no stock copy reachable; build string and 401 modules match stock.",
+ "notes": "Lane covered for the root file system; vmlinuz/isolinux byte match still open (needs stock 4.7.2)."
+}

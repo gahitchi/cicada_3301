@@ -1,0 +1,69 @@
+{
+ "id": "T251",
+ "title": "13 red-drop-cap sections share one key restarted at each drop cap with an arbitrary per-section shift: word-scored depth attack on section heads",
+ "origin": "Open item from T238/T223/T224; own instrument from LP2's preserved word breaks",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 08:56",
+ "files": [
+  "lab-architecture/tests/T251/prereg.md",
+  "lab-architecture/tests/T251/test.py",
+  "lab-architecture/tests/T251/wordhead.py",
+  "lab-architecture/tests/T251/wordscore.py",
+  "lab-architecture/tests/T251/trihead.py",
+  "lab-architecture/tests/T251/jobs.jsonl",
+  "lab-architecture/tests/T251/result.json"
+ ],
+ "question": "Do the 13 drop-cap sections restart one shared key (plus a constant per section)?",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "first 24 runes of each of the 13 drop-cap sections (278 runes in whole words); shift 0-28 per section; signs vig, beau",
+ "instrument": [
+  "other"
+ ],
+ "null": "N1: 100 flat random ciphertexts with LP2's exact head word spans; N2: 20 held-out-English flat-key heads for control calibration",
+ "blind_spots": [
+  "redraws inside a 24-rune head (about 0.7 expected) lose the rest of that head",
+  "the 5 picture-run starts that are not drop caps",
+  "dictionary = two training books; rare or archaic words fall back to trigrams"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 5,
+  "recovered": 4,
+  "note": "plants -522 to -733 vs N2 max -978 and N1 max -1,000 (one plant stuck at -1,072)"
+ },
+ "power": 0.8,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "vig -1,016.7 (N1 mean -1,019.2, max -1,000.5, P 0.36); beau -1,023.5 (P 0.69)",
+ "warmth": {
+  "metric": "word score over 278 runes",
+  "real_vig": -1016.7,
+  "null_mean": -1019.2,
+  "control_median": -711.7
+ },
+ "residues": [],
+ "notes": "Letter-trigram and unigram depth attacks cannot decide 13 units (noise fits beat the true key); scoring whole English words of the printed lengths does (English -1.3 vs random -6.3 nats per rune). Closes T238's undecided drop-cap case and the T223/T224 arbitrary-shift variant at 0.8 power.",
+ "runtime_s": 3000
+}

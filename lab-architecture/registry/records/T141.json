@@ -1,0 +1,45 @@
+{
+ "id": "T141",
+ "title": "Lattice recovery of drand48 state from exact key values (feasibility)",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": null,
+  "report": "directions/DIRECTIONS_where_to_move_2026-09-30.md",
+  "scripts": "directions/scripts/t141_lcg_state_recovery.py",
+  "results": "directions/results/t141_lcg_state_recovery.json"
+ },
+ "map_rows": [],
+ "question": "Can a 48-bit LCG state be recovered from a short run of exact key values mod 29 by lattice?",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "generator": [
+   "drand48_perl",
+   "java"
+  ]
+ },
+ "range": "planted runs of 10, 11, 12 consecutive exact key values",
+ "instrument": [
+  "other"
+ ],
+ "null": "n/a (feasibility on synthetic plants)",
+ "controls": {
+  "planted": 40,
+  "recovered": 40,
+  "note": "12 values 40/40; 11 values 36/40; 10 values 19/40"
+ },
+ "power": 1.0,
+ "power_basis": "measured curve",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "tool works with >= 12 exact key values",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Instrument calibration, not a test of LP2. Basis for T142, T144 B1 and T183."
+}

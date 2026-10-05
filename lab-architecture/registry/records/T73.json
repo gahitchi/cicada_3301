@@ -1,0 +1,57 @@
+{
+ "id": "T73",
+ "title": "IACS -> WRONG on the canonical corpus",
+ "origin": "this project",
+ "thread": "State-machine methodology",
+ "date_local": "2026-09-30 07:05",
+ "files": {
+  "prereg": "state-machine/PREREG_T70-T72.md",
+  "report": "state-machine/REPORT_state_machine_2026-09-30.md",
+  "scripts": "state-machine/scripts/t73_iacs_null.py",
+  "results": "state-machine/results/t73_iacs_null.json",
+  "memory": "silo/state-machine-t70-t73.md"
+ },
+ "map_rows": [
+  "F5",
+  "R6"
+ ],
+ "question": "How special is the IACS key giving WRONG at offset 15?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "lp_headings"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "all keys on p39 body (118 runes)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "all 29^3 keys",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "n/a"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "1.40% of keys give some >= 4-rune word; 0.36% at offset 15 if pre-stated",
+ "residues": [
+  "R6"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Offset chosen after the fact; its only independent test T72 failed."
+}

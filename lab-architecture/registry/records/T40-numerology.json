@@ -1,0 +1,42 @@
+{
+ "id": "T40-numerology",
+ "title": "Page counts vs prime, Fibonacci, 13, 17, cicada numbers, phi(page)",
+ "origin": "this project",
+ "thread": "Page dots, cicadas and number patterns",
+ "date_local": "2026-09-28 18:15",
+ "files": {
+  "prereg": "page-numerology/PREREG_T40-T44.md",
+  "report": "page-numerology/REPORT_page_numerology_2026-09-28.md",
+  "scripts": "page-numerology/scripts/numerology.py",
+  "results": "page-numerology/results/t40_t42.json",
+  "memory": "silo/page-numerology-t40-t42.md"
+ },
+ "map_rows": [
+  "J8"
+ ],
+ "question": "Are page-level counts on the 55 unsolved pages chosen to hit sacred numbers?",
+ "coverage": {},
+ "range": "10 quantities x 55 pages; properties PRIME, FIB, DIV13, DIV17, CICADA, TOT",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "jitter null (20,000); page-shuffle null for TOT",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "30% of values moved to primes: P < 0.0001"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "TOT 49 vs 36.7, P 0.016 (page shuffle); others P 0.18-0.95",
+ "residues": [
+  "R20"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "R20 later closed by residue retest (T80-T90). Number collides with Mathematical analysis T40."
+}

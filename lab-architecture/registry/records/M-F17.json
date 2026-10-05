@@ -1,0 +1,43 @@
+{
+ "id": "M-F17",
+ "title": "Border circles as a page-varying stream",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF / images",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "memory lp-images-forensics; PDD153 border_dots.json"
+ },
+ "map_rows": [
+  "F17"
+ ],
+ "question": "Do border circles change per page and carry a stream?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "16 pages 40-55",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "n/a",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "01101 / 11111 on every page (invariant)",
+ "residues": [
+  "R15"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

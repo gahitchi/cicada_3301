@@ -1,0 +1,42 @@
+{
+ "id": "T267",
+ "origin": "Coordinator handoff from the 12 Oct world check (Dukotah PAPER.md skip_by_two)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 12:25",
+ "title": "Do the lab's decoders cover the skip_by_two loop (a discard burns two key values)?",
+ "files": {
+  "scripts": "lab-architecture/tests/T267/",
+  "results": "lab-architecture/tests/T267/result*.json",
+  "bench": "bench/cipher.py coin 'pair'; bench/warmth.py meter_key(pair=True)"
+ },
+ "question": "Planted skip_by_two keys are recovered by bench/cipher.decrypt (one-key discards) and by the W1 key meter.",
+ "coverage": {
+  "coin_model": [
+   "skip_by_two_independent"
+  ]
+ },
+ "range": "8 x 240-rune plants per loop; 60 x 300-rune plants through a T200-style two-stage gate",
+ "instrument": [
+  "other"
+ ],
+ "null": "wrong-key W1 readings",
+ "controls": {
+  "planted": 76,
+  "recovered": 76,
+  "note": "new 'pair' decoder 16/16 at 99.6-100%; gate pass 60/60"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "C kernels (T200 t200.c, T202 sw4.c, T205 swd.c, T208) not patched"
+ ],
+ "result": "FACT",
+ "best": "One-key decoder on skip_by_two plants: 18-73% of runes recovered; T200-style gate passes 3% (stage 1 55%). W1 meter without the pair jump still flags them at full strength (LLR 128-175 vs wrong key ~-2); with it slightly higher (146-198).",
+ "confidence": "high",
+ "notes": "Narrowed (exact or single-discard decoders, independent coin, explicit key lists; power ~3% vs skip_by_two): pads T18v, T201, T226, T233, T34-math; math streams T25, T34b, T37-community, T92, T152, T202, T211; generator sweeps with independent coin T19-T24b, T30, T31. Not narrowed: same_generator_coin programs (a discard naturally burns key + coin draw: T120, T121, T130, T200, T205, T206, T208, T220, T221), W1-gated tests since 4 Oct, head attacks T251/T254/T260 (no discard inside heads assumed either way). With a uniform random key the two loops give identical cipher text statistics, so LP2 cannot tell them apart; no structure result.",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

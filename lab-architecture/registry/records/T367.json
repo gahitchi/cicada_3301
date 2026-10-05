@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:29",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T367",
+ "title": "Rune deletion as the cause of the lag-5 echo (LP1 plaintext stand-in)",
+ "origin": "user via coordinator 10 Nov 22:27 (continue as you please): short queue #2",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T367)",
+  "scripts": "lab-architecture/tests/T367/t367.py"
+ },
+ "question": "Does deleting one rune per word turn a plaintext lag profile into LP2s lag-5 surplus with lag-6 shortfall?",
+ "range": "LP2 img 17-72",
+ "null": "80 word-boundary shifts on each stream",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "None of 4 fixed deletion rules gives the shape: deletions move surplus down a lag (lag 6 up, lag 5 down or flat). Undeleted LP1 plaintext already has lag 5 31/23, lag 6 13/13. Assumes LP1 plaintext stands in for LP2s.",
+ "notes": ""
+}

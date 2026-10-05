@@ -1,0 +1,48 @@
+[
+ {
+  "name": "T233 sexagesimal rej232 rev",
+  "f": 0.0033,
+  "longest": 0,
+  "llr": -1.9,
+  "base_f_max": 0.0974,
+  "base_llr_mean": -1.31,
+  "base_llr_max": 0.36
+ },
+ {
+  "name": "T233 onion2 01.bin low5 rev",
+  "f": 0.1562,
+  "longest": 27,
+  "llr": 1.49,
+  "base_f_max": 0.064,
+  "base_llr_mean": -1.53,
+  "base_llr_max": -0.73
+ },
+ {
+  "name": "T235 questions reversed",
+  "f": 0.03,
+  "longest": 0,
+  "llr": -1.5,
+  "base_f_max": 0.0481,
+  "base_llr_mean": -1.56,
+  "base_llr_max": -1.09
+ },
+ {
+  "name": "T226 outguess_06 rej232 rev",
+  "f": 0.0342,
+  "longest": 0,
+  "llr": -1.46,
+  "base_f_max": 0.1064,
+  "base_llr_mean": -1.43,
+  "base_llr_max": 0.08
+ },
+ {
+  "name": "CONTROL planted 120 runes, right key",
+  "f": 0.6111,
+  "longest": 122,
+  "llr": 96.04,
+  "base_f_max": 0.0621,
+  "base_llr_mean": -1.55,
+  "base_llr_max": -1.09,
+  "note": "rigid plant, no skips"
+ }
+]

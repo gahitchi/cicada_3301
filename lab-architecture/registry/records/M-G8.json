@@ -1,0 +1,39 @@
+{
+ "id": "M-G8",
+ "title": "761 MP3 spectrogram",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF / image forensics (memory lp-images-forensics, lp-pdf-provenance)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp-images-forensics.md"
+ },
+ "map_rows": [
+  "G8"
+ ],
+ "question": "The 761.MP3 spectrogram hides a data channel.",
+ "coverage": {},
+ "range": "full, mid, side",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "band-limited ~6 kHz; steady 15,646.2 Hz tone, no modulation",
+ "residues": [
+  "R13"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

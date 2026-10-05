@@ -1,0 +1,79 @@
+{
+ "id": "T130",
+ "title": "Keyed 2010s crypto streams with the exact skip rule",
+ "origin": "this project",
+ "thread": "How would an expert design the cipher",
+ "date_local": "2026-09-30 22:10",
+ "files": {
+  "prereg": "cipher-design/PREREG_T130_crypto_streams_skip_rule.md",
+  "report": "cipher-design/REPORT_T130_crypto_streams_skip_rule_2026-09-30.md",
+  "design": "cipher-design/DESIGN_how_an_expert_would_build_LP2_2026-09-30.md",
+  "scripts": "cipher-design/scripts/cdz.py, cdz.c",
+  "results": "cipher-design/results/"
+ },
+ "map_rows": [
+  "D1",
+  "D3"
+ ],
+ "question": "A book/message string or number keyed through a standard crypto stream (hash chain, HMAC counter, RC4, AES-CTR, openssl enc) produced LP2 under the skip rule.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "crypto_stream"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "cicada_strings_hints",
+   "small_integer_seed",
+   "clock_dates",
+   "cicada_published_files"
+  ],
+  "generator": [
+   "hash_chain",
+   "rc4",
+   "aes_ctr"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "25,778 T120 keys + raw-byte keys (T130b: AN END SHA-512 digest fwd/rev, 3301 PGP fingerprint, 64/32-bit key ids, Cicada numbers as 2/4/8-byte ints) x 11 streams (MD5/SHA-1/SHA-256/SHA-512 chains, SHA-256/512 and HMAC-SHA256 counters, RC4 drop 0/768, AES-256-CTR, openssl aes-256-cbc -nosalt) x 6 maps x 3 coin models x 3 signs x 61 starts",
+ "instrument": [
+  "other",
+  "ioc"
+ ],
+ "null": "3 x 2,000 random keys on random ciphertext: best -0.345/-0.343/-0.335, IoC up to 1.339",
+ "controls": {
+  "planted": 13,
+  "recovered": 13,
+  "note": "12/12 (plain, in-word anagram, substitution, both) + T130b digest plant 1/1"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "-0.270, IoC 1.349 (bars 0.00 / 1.40); T130b best -0.434",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Re-runs research-map D1/D3 (lockstep decoders lost the key at the first suppressed collision). Not closed: KDFs with salt/iterations (PBKDF2, bcrypt, scrypt), other counter formats, keys outside list. secret_order = plaintext substitution via IoC stage only."
+}

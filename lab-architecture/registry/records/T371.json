@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:09",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "T371",
+ "title": "s9 vines vs s8 run (2014.tar pixels)",
+ "origin": "coordinator note 10 Nov 23:06 under user standing continue as you please (ledger s13)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T371)",
+  "scripts": "lab-architecture/tests/T371/vines.py"
+ },
+ "question": "Are img 71-72 vine frames identical to s8s, or does s9 carry its own operation?",
+ "range": "LP2 img 17-72",
+ "null": "all s8 pages (57-70) as the reference run",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Decoded pixels: left and right vine strips of img 57-72 identical (0 px off by >40; img 72 only 57 px from its closing tree edge). Right = left mirrored at zero offset on every page (same 3,586-px spots). s9 has no frame move of its own.",
+ "notes": ""
+}

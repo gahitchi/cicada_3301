@@ -1,0 +1,40 @@
+{
+ "id": "M-A10",
+ "title": "Plaintext autokey",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A10"
+ ],
+ "question": "A plaintext autokey would skew lag-1/lag-2 differences.",
+ "coverage": {
+  "key_class": [
+   "feedback_autokey"
+  ]
+ },
+ "range": "lag-1 and lag-2 difference flatness",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "flat",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Later T91 excluded in-word plain autokeys lags 1-5 and T101 local autokey with cribs."
+}

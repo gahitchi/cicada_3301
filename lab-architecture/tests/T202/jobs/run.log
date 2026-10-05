@@ -1,0 +1,49 @@
+control pi base-29 digits 2 45.4 (11000, 25000) 18 9 vig 1172 s
+control collatz steps 3 52.6 (1001, 20001) 17 26 vig 1675 s
+control primes 0 71.2 (2996, 29995) 2 27 vig 1678 s
+control totient phi(n) 1 79.4 (6004, 40006) 5 18 beau 1724 s
+control sigma(n) 4 153.7 (8000, 15000) 23 1 beau 1775 s
+null primes 0 27.2 (7319, 11903) 3 20 vig 1621 s
+control prime gaps 5 92.5 (9503, 12349) 1 9 vig 1631 s
+null prime gaps 0 27.1 (12529, 20791) 23 17 beau 1615 s
+null pi base-29 digits 0 27.9 (11159, 6970) 3 20 beau 636 s
+null pi base-29 digits 1 26.5 (384, 31511) 16 13 beau 476 s
+null primes 1 26.7 (8455, 28928) 13 4 vig 698 s
+null prime gaps 1 25.9 (4807, 6227) 21 27 beau 721 s
+null primes 2 26.7 (2377, 36640) 26 0 vig 720 s
+null pi base-29 digits 2 27.2 (4498, 31610) 15 6 vig 447 s
+null prime gaps 2 26.1 (1594, 44822) 15 17 vig 689 s
+null primes 3 27.7 (6006, 8006) 23 26 vig 690 s
+null pi base-29 digits 3 26.8 (7823, 39774) 15 7 vig 463 s
+null prime gaps 3 30.3 (3365, 33837) 8 27 vig 706 s
+null primes 4 27.6 (919, 33872) 26 25 beau 705 s
+null pi base-29 digits 4 27.8 (6225, 29358) 1 21 vig 457 s
+null prime gaps 4 29.5 (3593, 39153) 25 26 vig 705 s
+null primes 5 27.7 (488, 29284) 16 2 vig 729 s
+null pi base-29 digits 5 27.9 (12178, 34639) 27 2 vig 467 s
+null prime gaps 5 27.2 (6694, 42767) 2 9 beau 721 s
+null primes 6 27.5 (10199, 7799) 1 1 vig 713 s
+null pi base-29 digits 6 29.2 (6099, 34113) 19 3 vig 462 s
+null prime gaps 6 27.0 (12325, 19333) 27 27 vig 700 s
+null primes 7 26.8 (7264, 16321) 11 11 beau 738 s
+null pi base-29 digits 7 26.7 (4668, 611) 9 17 vig 463 s
+null prime gaps 7 27.3 (7797, 37581) 21 28 beau 708 s
+real primes 0 30.0 (12848, 11124) 12 4 vig 700 s
+real primes-1 (phi of primes) 0 30.0 (12848, 11124) 12 16 vig 711 s
+real prime gaps 0 27.3 (1384, 41212) 9 20 beau 667 s
+real primes mod 1033 0 29.6 (12848, 11124) 12 7 vig 716 s
+real primes mod 3301 0 30.0 (12848, 11124) 12 21 vig 708 s
+real prime index pi(n) 0 23.8 (6552, 12102) 15 5 beau 633 s
+real prime running sum 0 28.0 (7768, 29005) 19 14 beau 718 s
+real totient phi(n) 0 25.5 (9314, 34421) 12 15 beau 720 s
+real sigma(n) 0 28.5 (11699, 40010) 25 22 vig 699 s
+real collatz steps 0 24.2 (8505, 42014) 5 11 beau 633 s
+real partitions p(n) 0 28.5 (3271, 21821) 16 22 vig 692 s
+real beatty n*phi 0 21.8 (6066, 1164) 21 0 vig 670 s
+real beatty n*pi 0 19.5 (5492, 3034) 3 0 beau 669 s
+real pi base-29 digits 0 26.2 (3185, 19457) 24 11 vig 473 s
+real beatty n*e 0 23.0 (665, 759) 3 0 vig 669 s
+real e base-29 digits 0 29.5 (6976, 7315) 28 19 vig 489 s
+real phi base-29 digits 0 26.1 (9812, 19227) 16 21 vig 464 s
+real sqrt2 base-29 digits 0 26.9 (12502, 38913) 25 15 vig 454 s
+ALL DONE

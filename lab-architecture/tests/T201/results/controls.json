@@ -1,0 +1,86 @@
+[
+ {
+  "file": "interconnectedness",
+  "red": "rej232",
+  "rev": true,
+  "sign": "vig",
+  "at": 6132,
+  "score": 134.42463422096995,
+  "bar": 29.793059963403167,
+  "start": [
+   6132,
+   150000
+  ],
+  "passed": true
+ },
+ {
+  "file": "761mp3",
+  "red": "low5",
+  "rev": false,
+  "sign": "varb",
+  "at": 3191,
+  "score": 126.80975368340422,
+  "bar": 29.06845734886585,
+  "start": [
+   3191,
+   150000
+  ],
+  "passed": true
+ },
+ {
+  "file": "folly",
+  "red": "rej232",
+  "rev": true,
+  "sign": "vig",
+  "at": 7647,
+  "score": 141.34718929772285,
+  "bar": 18.77659032123092,
+  "start": [
+   7647,
+   3
+  ],
+  "passed": true
+ },
+ {
+  "file": "interconnectedness",
+  "red": "high5",
+  "rev": true,
+  "sign": "varb",
+  "at": 5832,
+  "score": 133.44089656244873,
+  "bar": 29.793059963403167,
+  "start": [
+   5827,
+   149995
+  ],
+  "passed": true
+ },
+ {
+  "file": "761mp3",
+  "red": "high5",
+  "rev": false,
+  "sign": "varb",
+  "at": 4577,
+  "score": 154.43647831186385,
+  "bar": 29.066176318800384,
+  "start": [
+   4575,
+   129217
+  ],
+  "passed": true
+ },
+ {
+  "file": "folly",
+  "red": "rej232",
+  "rev": false,
+  "sign": "varb",
+  "at": 10496,
+  "score": 157.5694852848383,
+  "bar": 18.77659032123092,
+  "start": [
+   10495,
+   802
+  ],
+  "passed": true
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "id": "T6",
+ "title": "Prime page sums in the solved text",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-24",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "F12"
+ ],
+ "question": "Page GP sums prime more often than chance.",
+ "coverage": {},
+ "range": "solved text, all units of that type",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "Solved plaintext (LP1 p0-14 + p56 AN END + p57 PARABLE), 2000 rune shuffles keeping delimiters; Bonferroni over T1-T6 (alpha 0.0083)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control (descriptive test on known plaintext)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0.176 vs 0.113, p 0.61",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Addendum Part 7 table."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:13",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T372",
+ "title": "Fair test of the s5 mirror pairing (pre-registered coding)",
+ "origin": "user via coordinator 10 Nov 23:12 (continue until 01:00 local): queue #1",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T372)",
+  "scripts": "lab-architecture/tests/T372/mirror.py"
+ },
+ "question": "With the coding fixed first, does the s5 mirror (1-9, 2-8, 3-7, 4-6) rank high among 945 pairings?",
+ "range": "LP2 img 17-72",
+ "null": "945 pairings of s1-s9 with one left out",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Strict 8 cols: 18, 5 higher, 22 equal of 945; loose 12: top (0 higher). Rests on frame moves (2-8 mirror, 3-7 copy, 4-6 unframed); without that column 90 higher. Section rune/word/page/line sums and differences not regular (647-768 of 945 more regular); s3 and s7 nearly equal in size (post hoc).",
+ "notes": ""
+}

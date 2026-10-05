@@ -1,0 +1,41 @@
+{
+ "thread": "Official Cicada files",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "ISO6"
+ ],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "ISO2",
+ "title": "Byte pattern search through DATA/560.13",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md (section 11), 560.13-scan/",
+  "scripts": "see report"
+ },
+ "question": "Byte pattern search through DATA/560.13",
+ "range": "560.13 bytes 0-118,818,810",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Head 0-64,166 = b64.txt XOR gematria.jpg (explained). Rest: entropy 8.00000, all byte values 462,094-465,845, no block boundary, no lag 1-4,096 or named lag stands out, no record length, longest palindrome 7, prime offsets plain, no embedded file, incompressible (+5,736 B under xz).",
+ "notes": "Lane covered: structure inside 560.13 past the head. Partly corrected by ISO6: bytes at 2013 phone-stage offsets were used."
+}

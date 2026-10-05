@@ -1,0 +1,49 @@
+{
+ "id": "M-F2",
+ "title": "PDD153 pointer-graph shape",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth), Part I"
+ },
+ "map_rows": [
+  "F2"
+ ],
+ "question": "Is the PDTH pointer graph (route, 7-cycle, fixed point) unusual?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "lp_headings"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "cycles, fixed points, tails vs all keys",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "all keys",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "percentiles 0.24-0.86",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T71"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

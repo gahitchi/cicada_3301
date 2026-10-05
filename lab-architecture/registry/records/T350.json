@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:23",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T350",
+ "title": "Section last pages as one chain of operations",
+ "origin": "overnight follow-up of T346-T349",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T350)",
+  "scripts": "none (assembled from T319, T346, catalogue)"
+ },
+ "question": "How are the section last pages linked by operations?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "img 72 carries the cicada of 70 (layout twin of 19) and the grey tree of 49 (layout twin of 39); s2 end 24 -> 40, 73; s7 end 56 <- 50; only s3 and s5 ends link inside their section only.",
+ "notes": ""
+}

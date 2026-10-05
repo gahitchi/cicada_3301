@@ -1,0 +1,45 @@
+{
+ "id": "T151",
+ "title": "Mirrored key over the whole book (beginning and end)",
+ "origin": "this project",
+ "thread": "Sacred numbers key",
+ "date_local": "2026-10-01 20:25",
+ "files": {
+  "prereg": "sacred-numbers/PREREG_T150-T151.md",
+  "report": "sacred-numbers/REPORT_sacred_numbers_2026-10-01.md",
+  "scripts": "sacred-numbers/scripts/",
+  "results": "sacred-numbers/results/t151/"
+ },
+ "map_rows": [],
+ "question": "The key read from the end would repeat the key read from the start (k[j]+k[M-j]=a or k[M-j]=k[j]+a), visible key-free through the drift.",
+ "coverage": {
+  "stream_start": [
+   "page0"
+  ]
+ },
+ "range": "58 forms (sum/difference x a 0-28), whole 12,956-rune stream, drift-aware anti-diagonal HMM (scripts/mr.c), min pair separation 20",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "500 i.i.d.-key ciphertexts with collision redraw (q 0.8) on held-out Holmes (200 registered + 300 confirmation, Amendment 5)",
+ "controls": {
+  "planted": 15,
+  "recovered": 4,
+  "note": "whole-stream forms 4/9 above the 200-null max 2.098 (palindrome a0 3/3, diff a7 1/3, sum a11 0/3); per-page palindrome 0/3 and one 1,500-rune mirrored stretch 0/3 (no power by design)"
+ },
+ "power": 0.44,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "CHANCE",
+ "best": "sum a=21, 2.586, centre rune ~3,162; P 2/501 = 0.004 (Bonferroni ~0.024), failed the pre-registered all-500 confirmation",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T147"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "G10+: key-free power for a single-page or 1,500-rune mirror ~0 (2.5 nats/page). Power 0.44 = whole-stream controls only. Short-word oracle disagreed (z -1.9); T147 two-ended decoder found no decode (real z 0.7 vs controls 110-120): closed as chance. Per-page/section variant is T151c (separate record)."
+}

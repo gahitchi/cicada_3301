@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "PRIMES1",
+ "title": "Primes across the whole work (map + LP2 gap leads)",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/PRIMES_map_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Primes across the whole work (map + LP2 gap leads)",
+ "range": "LP1, LP2 A/B, AN END, disc, Twitter/onions",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "11 prime operations mapped by place; LP2 half A has 3 (prime-list selection, 3301-p, red prime 3299), all on img 32; half B only prime dot counts. Leads G3, G4, G6, G3b, G8, G10 dropped; G5 base-60 131, 151 logged (also 1033-square entries); G2 held (needs plaintext). 3299 only prime of img 32 (explained: 3301-p even for odd p).",
+ "notes": "Lane covered: prime operations in LP2 printed material."
+}

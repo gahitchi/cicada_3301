@@ -1,0 +1,62 @@
+{
+ "id": "T111",
+ "title": "Key reuse at any lag, drift-aware and exact",
+ "origin": "this project",
+ "thread": "Questioning expected test results",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "assumption-audit/PREREG_T110-T112.md",
+  "report": "assumption-audit/REPORT_T110-T112_2026-09-30.md",
+  "ledger": "assumption-audit/LEDGER_assumptions_2026-09-30.md",
+  "scripts": "assumption-audit/scripts/kr.c, t111lib.py, t111.py",
+  "results": "assumption-audit/results/"
+ },
+ "map_rows": [
+  "A2",
+  "B10"
+ ],
+ "question": "The key (or a stretch of it) is reused at some lag, visible through plaintext-difference statistics under redraw drift.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "non_english"
+  ],
+  "key_class": [
+   "periodic",
+   "prng"
+  ],
+  "stream_start": [
+   "every_page",
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "locked_doublet"
+  ]
+ },
+ "range": "every lag 20..N-100; HMM drift-aware (eps1 0.028, eps2 0.01) with 3 emission tables + exact-lag max-z with 2 tables",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "500 i.i.d.-key + redraw ciphertexts on held-out Holmes with real word lengths; bar P<0.002",
+ "controls": {
+  "planted": 20,
+  "recovered": 20,
+  "note": "English periodic 761/1033/1729/3301 adv-1: 5/5 each. Also: 3301 adv-2 3/5; digits/page-restart/locked rules 5/5; anagram+substitution period 1033 1/5; single 1,500-rune reused stretch 0/5"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G7"
+ ],
+ "result": "NULL",
+ "best": "best P 0.06 (drift-aware English table); others 0.12, 0.75, 0.48, 0.35",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Power 1.0 holds for periods ~100-6,500 incl. 761/1033/1729/3301 with English-like or number-like plaintext and one seed restarted per page; open: single reused stretch (0/5) and substituted plaintext under drift (1/5)."
+}

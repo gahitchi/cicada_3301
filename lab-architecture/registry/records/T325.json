@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 11:11",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T325",
+ "title": "Lag-5 echo and half-A word-length lag 12 vs layout units",
+ "origin": "user \"run all the tests you need but that take maximum 30 minutes\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T325)",
+  "scripts": "lab-architecture/tests/T325/curio.py"
+ },
+ "question": "Do the two text curiosities line up with line/page breaks, 244 gaps, section edges or exception pages?",
+ "range": "LP2 img 17-72, both halves",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Lag-5 hit words (93): 37 split over lines, 3 over pages, 18 on section edge pages, 5 on exception pages, 0 after 244 gaps (all 6+ words: 237, 18, 237, 94, 15 of 815). Bigram-echo words on img 26, 26, 43, 44, 53, 56, 68, 72 (A 4, B 4). Lag-12: 0.099 A / 0.031 B; larger for spans crossing a page (A 0.200 vs 0.072, B 0.044 vs 0.027), carried by ordinary pages (19, 38, 25, 35...).",
+ "notes": ""
+}

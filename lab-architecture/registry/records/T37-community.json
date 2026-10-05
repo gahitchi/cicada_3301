@@ -1,0 +1,65 @@
+{
+ "id": "T37-community",
+ "title": "Every OEIS sequence mod 29 with >= 64 terms as key, skip-aware",
+ "origin": "this project",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 17:55",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/",
+  "results": "community-retry/results/",
+  "memory": "silo/community-retry-t33-t37.md"
+ },
+ "map_rows": [
+  "J4"
+ ],
+ "question": "Is LP2's key one of cadrypt's OEIS sequences mod 29, used directly or negated from some page start?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ]
+ },
+ "range": "77,087 of 340,691 cadrypt sequences (>= 64 terms); windows at LP2 start and all 55 page starts; every offset the sequence allows; 3 decode modes; 4.24M window scores",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "same scan on 1 machine-sampler null stream; bar > -3.0",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "report says same decoder and controls as T34b"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "-3.180 (A089610, page 23) vs null -3.115",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "263,604 sequences with < 64 terms untested. Number shared with Mathematical analysis T37 (per-word period-5 key), see T37-math. Controls not run separately for T37 (inherited from T34b)."
+}

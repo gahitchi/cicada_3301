@@ -1,0 +1,78 @@
+{
+ "id": "T145",
+ "title": "Reversed encryption direction for T92, T131, T112",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-10-01 15:37 UTC (17:37 local)",
+ "files": {
+  "prereg": "directions/PREREG_T145_reversed_direction.md",
+  "report": "directions/PREREG_T145_reversed_direction.md (Results section)",
+  "scripts": "directions/scripts/t145_reversed.py",
+  "results": "directions/t145/"
+ },
+ "map_rows": [
+  "H1",
+  "B2",
+  "B3"
+ ],
+ "question": "The prime/totient (T92/T112) or layered-keyword (T131) key spaces decode LP2 when encryption ran from the last rune.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "non_english"
+  ],
+  "key_class": [
+   "math_sequence",
+   "crypto_stream",
+   "prng",
+   "periodic"
+  ],
+  "key_material": [
+   "none",
+   "solved_lp_text",
+   "cicada_strings_hints"
+  ],
+  "stream_start": [
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "T92 space reversed (English beam, reversed trigram); T131 90 configs x 261 keys + primes/totients x T130 streams/py3; T112 primes mod 29 language-free, 62 starts (rune 0 + unit ends)",
+ "instrument": [
+  "english_trigram",
+  "ioc",
+  "other"
+ ],
+ "null": "forward-run null bests (IoC z 10.05; uni -0.37; rev -4.18; fwd -4.21); fixed bars",
+ "controls": {
+  "planted": 11,
+  "recovered": 11,
+  "note": "T92-rev 3/3, T131-rev 4/4, T112-rev 4/4"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "T92-rev -4.57; T131-rev -0.249, IoC 1.336; T112-rev IoC z 11.0 vs bar 12",
+ "residues": [],
+ "supersedes": [
+  "T92",
+  "T112",
+  "T131"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "With T140 B every engine has run both directions. non_english only for the T112 leg (Latin/German/digits detectors)."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:19",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "T346",
+ "title": "Grey ink in RGB on all LP2 pages",
+ "origin": "coordinator relay (Sacred geometry survey N2)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T346)",
+  "scripts": "lab-architecture/tests/T346/grey.py, greypages.py"
+ },
+ "question": "Is grey ink half A only?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Grey on img 26-31 (small), 39, 41-43, 49 (blurred tree), 72 (outline tree, tone 204); none elsewhere 17-74. R14 revised: grey in s3-s6 and s9 only.",
+ "notes": ""
+}

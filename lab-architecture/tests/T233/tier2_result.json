@@ -1,0 +1,138 @@
+{
+ "windows": [
+  0,
+  729,
+  848,
+  1541,
+  1874,
+  3612,
+  5506,
+  6527,
+  7960,
+  8051,
+  9519,
+  9640,
+  12648
+ ],
+ "cells": 104,
+ "best": [
+  {
+   "P": 0.011667476265180388,
+   "kind": "real",
+   "pad": "phone_ogg",
+   "rule": "high5",
+   "start": 3612,
+   "score": 23.822805404663086,
+   "b": 3,
+   "endbyte": 712095,
+   "sign": "vig"
+  },
+  {
+   "P": 0.013010256575344381,
+   "kind": "real",
+   "pad": "phone_ogg",
+   "rule": "low5",
+   "start": 848,
+   "score": 24.179052352905273,
+   "b": 0,
+   "endbyte": 413252,
+   "sign": "beau"
+  },
+  {
+   "P": 0.015921699568729242,
+   "kind": "real",
+   "pad": "phone_ogg",
+   "rule": "mod",
+   "start": 7960,
+   "score": 25.03107261657715,
+   "b": 2,
+   "endbyte": 292867,
+   "sign": "varb"
+  },
+  {
+   "P": 0.017537254465206265,
+   "kind": "real",
+   "pad": "phone_ogg",
+   "rule": "high5",
+   "start": 6527,
+   "score": 23.50428581237793,
+   "b": 9,
+   "endbyte": 259772,
+   "sign": "vig"
+  },
+  {
+   "P": 0.027491311939955798,
+   "kind": "real",
+   "pad": "phone_ogg",
+   "rule": "rej232",
+   "start": 848,
+   "score": 23.77250862121582,
+   "b": 27,
+   "endbyte": 375372,
+   "sign": "beau"
+  },
+  {
+   "P": 0.02921100884004102,
+   "kind": "real",
+   "pad": "answering_mp3",
+   "rule": "high5",
+   "start": 1874,
+   "score": 22.779502868652344,
+   "b": 19,
+   "endbyte": 582980,
+   "sign": "varb"
+  }
+ ],
+ "family_P": 1.0,
+ "null_overall": [
+  21.104734145678005,
+  1.352003950796056,
+  25.865447998046875
+ ],
+ "controls": [
+  {
+   "kind": "control",
+   "pad": "answering_mp3",
+   "rule": "mod",
+   "start": 1541,
+   "score": 26.049707412719727,
+   "b": 7,
+   "endbyte": 300055,
+   "sign": "vig",
+   "recovered": false
+  },
+  {
+   "kind": "control",
+   "pad": "answering_mp3",
+   "rule": "mod",
+   "start": 7960,
+   "score": 19.766550064086914,
+   "b": 1,
+   "endbyte": 54390,
+   "sign": "vig",
+   "recovered": false
+  },
+  {
+   "kind": "control",
+   "pad": "phone_ogg",
+   "rule": "low5",
+   "start": 1541,
+   "score": 19.71904182434082,
+   "b": 20,
+   "endbyte": 552084,
+   "sign": "beau",
+   "recovered": false
+  },
+  {
+   "kind": "control",
+   "pad": "phone_ogg",
+   "rule": "low5",
+   "start": 7960,
+   "score": 47.24211120605469,
+   "b": 7,
+   "endbyte": 400086,
+   "sign": "vig",
+   "recovered": true
+  }
+ ]
+}

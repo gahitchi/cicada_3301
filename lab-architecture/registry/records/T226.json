@@ -1,0 +1,72 @@
+{
+ "id": "T226",
+ "title": "Cicada's own random-looking published bytes are the pad (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 14:25",
+ "files": [
+  "lab-architecture/tests/T226/test.py",
+  "lab-architecture/tests/T226/result.json",
+  "lab-architecture/tests/T226/jobs.jsonl"
+ ],
+ "question": "Is LP2's pad one of Cicada's random-looking published byte strings (PGP signature packets, public key packets, onion RSA hex, LP hash block, OutGuess outputs 03/04/06, CicadaOS wisdom), from any byte at any LP2 rune?",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "8 pads (231 KB), 4 byte reductions, fwd/rev, a in {1,28}, every b, 3 signs, any offset, skip rule",
+ "instrument": [
+  "other"
+ ],
+ "null": "6 byte shuffles per pad and reduction (Gumbel per cell)",
+ "blind_spots": [
+  "19 other same-size OutGuess dumps (one header family; 06 stands for it)",
+  "arbitrary byte-to-rune maps"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "120-rune plants 50-63 vs cell null maxima ~25-27"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best cell OutGuess 06 rej232 rev 26.3 vs null max 25.2 (P 0.015 per cell, family P 0.94 over 64 cells)",
+ "residues": [],
+ "notes": "None of these Cicada byte strings is LP2's pad at any offset. First run was lost to a 58-min timeout; rerun with per-job checkpoint.",
+ "runtime_s": 2700,
+ "warmth": [
+  {
+   "label": "T226 outguess_06 rej232 rev",
+   "f": 0.0342,
+   "longest": 0,
+   "llr": -1.46,
+   "random_key_llr_mean": -1.43,
+   "random_key_llr_max": 0.08
+  }
+ ]
+}

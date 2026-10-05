@@ -1,0 +1,39 @@
+{
+ "thread": "Sacred geometry",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-17",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "SG1",
+ "title": "Classic sacred-geometry figures in page layout and drawings",
+ "origin": "Sacred geometry thread (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "sacred-geometry/REPORT_SG1_2026-10-17.md",
+  "scripts": "sacred-geometry/scripts"
+ },
+ "question": "Do golden rectangle/spiral, pentagram, hexagram, vesica, Platonic solids or Tree of Life layout appear?",
+ "range": "LP2 pages and drawings, both halves",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "None found. Page 2400x3600 (2:3); text block = middle half of width on both halves. Only lattice: LP2 13-dot and 10-dot ornaments are 60 deg, LP1 11-dot rectangular.",
+ "notes": "Lane covered: sacred-geometry figures in layout and drawings."
+}

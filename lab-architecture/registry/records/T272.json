@@ -1,0 +1,46 @@
+{
+ "id": "T272",
+ "origin": "Own assumption: structure first (block 6)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 12:35",
+ "title": "Is LP2's slightly too-even word-length mix the trace of a systematic reorder (columnar, decimation)?",
+ "files": {
+  "scripts": "lab-architecture/tests/T272/underdisp.py",
+  "results": "lab-architecture/tests/T272/result.json"
+ },
+ "question": "Systematic reorders sample the source evenly and push the 100-word block heterogeneity z below 0, as LP2's is (T192 -1.44, T271 -1.55).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ]
+ },
+ "range": "100-word block x length-class chi2 z; 60 English chunks each ordered, random shuffle, columnar W 10/30/100, decimation",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "random shuffle of the same chunk",
+ "controls": {
+  "planted": 60,
+  "recovered": 60,
+  "note": "ordered English z median 1.48, 0/60 as low as LP2"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "balanced or stratified deals not simulated"
+ ],
+ "result": "NULL",
+ "best": "LP2 z -2.05; random shuffles median -0.09 (13% <= -1.44); columnar 10/30/100 medians +0.68/+0.36/-0.27; decimation -0.07. Systematic reorders do not produce the evenness.",
+ "confidence": "medium",
+ "notes": "LP2's extra evenness stays a small unexplained residue (roughly P 0.03-0.1). Not a lead.",
+ "map_rows": [],
+ "residues": [
+  "LP2 100-word block mix z -2.05 (more even than random)"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

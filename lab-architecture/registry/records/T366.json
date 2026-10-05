@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:28",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T366",
+ "title": "Lag-5 echo across line breaks: tied to real breaks?",
+ "origin": "user via coordinator 10 Nov 22:27 (continue as you please): short queue #1",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T366)",
+  "scripts": "lab-architecture/tests/T366/t366.py, t366b.py"
+ },
+ "question": "Is the line-break lean of T363 tied to the real breaks, and do breaks fall at fixed places?",
+ "range": "LP2 img 17-72",
+ "null": "24 line-break shifts (+-1..12 runes), words fixed",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Real breaks catch 32 equal pairs of 460 crossing; 24 line-break shifts give 14-30 (median 24), 0 reach 32. Only lag 5 and difference 0 stand out; break place in pair, line number and page spread, both halves (A 17/216, B 15/244). Mechanism open.",
+ "notes": ""
+}

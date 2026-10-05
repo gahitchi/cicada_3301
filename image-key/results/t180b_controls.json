@@ -1,0 +1,182 @@
+[
+ {
+  "n_pass_at_start": 30503,
+  "n_pass_elsewhere": 0,
+  "kind": "plain",
+  "stream": "i26_y0676_x1942|400|row|bits|rev",
+  "prog": [
+   "b",
+   10,
+   8,
+   3
+  ],
+  "sign": 2,
+  "start": 0,
+  "best": 0.5682384967803955,
+  "bestioc": 1.9262207746505737,
+  "top": {
+   "score": 0.5682384967803955,
+   "ioc": 1.8447492122650146,
+   "start": 0,
+   "sign": 2,
+   "prog": [
+    "b",
+    6,
+    8,
+    2
+   ],
+   "stream": "i68_y1875_x1212|400|col|bits|rev"
+  },
+  "pass_": true
+ },
+ {
+  "n_pass_at_start": 28094,
+  "n_pass_elsewhere": 28674,
+  "kind": "plain",
+  "stream": "i44_y0510_x0637|400|row|bits|fwd",
+  "prog": [
+   "b",
+   21,
+   8,
+   3
+  ],
+  "sign": 2,
+  "start": 3612,
+  "best": 0.5098046660423279,
+  "bestioc": 1.8381397724151611,
+  "top": {
+   "score": 0.5098046660423279,
+   "ioc": 1.6986175775527954,
+   "start": 3612,
+   "sign": 2,
+   "prog": [
+    "b",
+    10,
+    8,
+    3
+   ],
+   "stream": "i44_y0510_x0637|300|col|bits|rev"
+  },
+  "pass_": true
+ },
+ {
+  "n_pass_at_start": 20431,
+  "n_pass_elsewhere": 0,
+  "kind": "ana",
+  "stream": "i49_y2415_x0975|400|col|bits|fwd",
+  "prog": [
+   "wle",
+   10,
+   7,
+   2
+  ],
+  "sign": 1,
+  "start": 0,
+  "best": 0.41156691312789917,
+  "bestioc": 1.7690969705581665,
+  "top": {
+   "score": 0.41156691312789917,
+   "ioc": 1.730301022529602,
+   "start": 0,
+   "sign": 0,
+   "prog": [
+    "b",
+    21,
+    8,
+    2
+   ],
+   "stream": "i74_y2219_x0815|400|col|bits|rev"
+  },
+  "pass_": true
+ },
+ {
+  "n_pass_at_start": 20231,
+  "n_pass_elsewhere": 0,
+  "kind": "sub",
+  "stream": "i63_y0794_x1843|400|row|bits|rev",
+  "prog": [
+   "wle",
+   10,
+   7,
+   0
+  ],
+  "sign": 0,
+  "start": 0,
+  "best": -0.4792065918445587,
+  "bestioc": 1.7897881269454956,
+  "top": {
+   "score": -0.7150741219520569,
+   "ioc": 1.5835227966308594,
+   "start": 0,
+   "sign": 1,
+   "prog": [
+    "wbe",
+    10,
+    7,
+    0
+   ],
+   "stream": "i24_y0690_x0267|400|row|count|rev"
+  },
+  "pass_": true
+ },
+ {
+  "n_pass_at_start": 21199,
+  "n_pass_elsewhere": 0,
+  "kind": "plain",
+  "stream": "i58_y0794_x0022|400|row|bits|fwd",
+  "prog": [
+   "wbe",
+   10,
+   7,
+   0
+  ],
+  "sign": 1,
+  "start": 2129,
+  "best": 0.4893645644187927,
+  "bestioc": 1.8150055408477783,
+  "top": {
+   "score": 0.4893645644187927,
+   "ioc": 1.6882719993591309,
+   "start": 2129,
+   "sign": 0,
+   "prog": [
+    "b",
+    22,
+    8,
+    2
+   ],
+   "stream": "i27_y1429_x0328|300|col|bits|fwd"
+  },
+  "pass_": true
+ },
+ {
+  "n_pass_at_start": 21132,
+  "n_pass_elsewhere": 0,
+  "kind": "sub+ana",
+  "stream": "i41_y1276_x0222|400|row|bits|rev",
+  "prog": [
+   "b",
+   22,
+   8,
+   0
+  ],
+  "sign": 1,
+  "start": 4029,
+  "best": -0.31851914525032043,
+  "bestioc": 1.955317735671997,
+  "top": {
+   "score": -0.3803499937057495,
+   "ioc": 1.5964548587799072,
+   "start": 4029,
+   "sign": 0,
+   "prog": [
+    "b",
+    22,
+    8,
+    2
+   ],
+   "stream": "i67_y0621_x0670|300|col|bits|rev"
+  },
+  "pass_": true
+ }
+]

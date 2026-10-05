@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 13:30",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T291",
+ "title": "What sets section junctions 2/3 and 8/9 apart",
+ "origin": "coordinator relay after user \"go ahead\" 15 Oct",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T291 section)",
+  "scripts": "inline, atomic/runes.csv"
+ },
+ "question": "Which plain LP2 feature separates the two junctions that break the red-start/red-end pattern?",
+ "range": "8 section junctions, 56 pages img 17-72",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Pages whose first rune is red = the 9 section openings exactly; pages whose last rune is red = img 24 and 70 only = the two broken junctions (one per half); there the preceding black text ends in a black mark",
+ "notes": "Sentence on img 70 is 14 words in T283, 12 in atomic word ids (two disputed word dots)."
+}

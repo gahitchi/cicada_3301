@@ -1,0 +1,41 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 13:20",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T290",
+ "title": "Red ink layer of LP2 mapped in RGB",
+ "origin": "coordinator relay 15 Oct (user: which directions could we take?)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md",
+  "scripts": "lab-architecture/tests/T290/"
+ },
+ "question": "What does the red ink layer of LP2 hold, where does it sit, does it have an order of its own?",
+ "range": "img 17-72, all red runes, drop caps, ornaments, digits, pictures",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [
+  "grid subtype B13 unconfirmed by eye"
+ ],
+ "best": "Red marks starts (titles, drop caps, list numerals 1-5, spiral start 3299 of img 32 block); red grids mark paragraph/title ends (14/16 paragraph ends; the 2 without close number blocks); one black grid img 24 L8; 10-dot grids only beside number material",
+ "notes": "Corrects T289 addendum: list numerals 1-5 are red too. T304: the 4-grid bottom-row variant is a transcription artefact; one 13-dot shape."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:25",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T328",
+ "title": "Lag 5/6 in-word pattern by word length, start position and half",
+ "origin": "user overnight brief (via coordinator): lag-5 pair echo",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T328)",
+  "scripts": "lab-architecture/tests/T327/bylen.py"
+ },
+ "question": "Where in words and halves does the lag-5 surplus / lag-6 shortfall sit?",
+ "range": "LP2 img 17-72",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Lag 5 A 60 vs 38.3 sim, B 44 vs 34.3; lag 6 A 14 vs 23.9, B 18 vs 20.9. Half A surplus at word start (pos 0: 24 vs 14.6, pos 1: 17 vs 10.9); half B smaller, deeper (pos 2-4), lengths 8 and 10. Halves differ; half A also holds lag-12.",
+ "notes": ""
+}

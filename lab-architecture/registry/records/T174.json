@@ -1,0 +1,46 @@
+{
+ "id": "T174",
+ "title": "Order-free bag-of-lengths scan of 10 source texts",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 21:00",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t174.json"
+ },
+ "map_rows": [],
+ "question": "A clause of LP2 would be a passage from one of 10 source texts with its words shuffled inside the clause.",
+ "coverage": {
+  "plaintext": [
+   "english_local_reorder"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "113 LP2 clauses of 8+ words vs same-size windows sharing all but <= 1 word length, Thomas, Discordia, Liber AL, Emerald Tablet, Blake, Mabinogion, Emerson, Kybalion, Corpus Hermeticum, Book of Lies",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "100 draws of shuffled held-out English clauses (Sherlock, Pride) of the same sizes",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "14, 18, 25-word shuffled passages found with full overlap"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "NULL",
+ "best": "z -2.2 to +1.5, smallest P 0.08 (Emerson), gate 0.001",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "G10+: assumes a borrowed passage keeps its words within one clause; cross-clause reordering escapes it. Order-free redo of T143."
+}

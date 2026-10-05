@@ -1,0 +1,45 @@
+{
+ "id": "T10",
+ "title": "Key restarts at a boundary, any key values",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "B1"
+ ],
+ "question": "Any key restarting at every word/clause/line/section/segment/page would raise same-column coincidence toward the plaintext rate.",
+ "coverage": {
+  "stream_start": [
+   "every_page",
+   "section_starts"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "6 units (word 2911, clause 211, line 590, section 59, segment 56, page 55) x start/end anchor x raw/F-removed = 24 cells; per-position bijection keys",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "circular-shift null (200 shifts); pass z > 4.0",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "word z 81.9, clause z 9.1 (solved runeglish, random key restarting per unit); no controls reported for line/section/segment/page"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "max z 2.56 (line, start, raw) = wrap artifact A14",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Power holds for word and clause units; long units (section/page) have few columns and no stated control. No drift model: a restart with redraw drift would blur columns. Addendum Part 11 O."
+}

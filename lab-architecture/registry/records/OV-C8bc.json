@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "OV-C8bc",
+ "title": "Symmetric operations keep the page centre",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Symmetric operations keep the page centre",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Turned/mirrored pairs on text centre within 3 px (crosses 17, vines 58/63) holds; \"copies sit left\" downgraded (s5 insects only, text shifted by frame ink on lines 3 and 8 of 41-43).",
+ "notes": "filed by lab thread from the report"
+}

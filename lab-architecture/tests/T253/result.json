@@ -1,0 +1,5769 @@
+{
+ "summary": {
+  "27x27_vig": {
+   "real": 5.682961661424088,
+   "reading": "boustro_rows",
+   "null_mean": 9.656945542945609,
+   "null_max": 23.67753837331702,
+   "P": 0.77
+  },
+  "27x27_beau": {
+   "real": 11.525788105524953,
+   "reading": "cols",
+   "null_mean": 9.656945542945609,
+   "null_max": 23.67753837331702,
+   "P": 0.3
+  },
+  "27x27_controls": [
+   {
+    "llr": 695.3322316632882,
+    "reading": "cols",
+    "recovered": true
+   },
+   {
+    "llr": 634.5245986302132,
+    "reading": "cols",
+    "recovered": true
+   },
+   {
+    "llr": 660.6008155264351,
+    "reading": "cols",
+    "recovered": true
+   }
+  ],
+  "9x81_vig": {
+   "real": 26.006998472507348,
+   "reading": "cols",
+   "null_mean": 26.85226610973415,
+   "null_max": 51.48473945905744,
+   "P": 0.56
+  },
+  "9x81_beau": {
+   "real": 8.371333566868543,
+   "reading": "rows_rev",
+   "null_mean": 26.85226610973415,
+   "null_max": 51.48473945905744,
+   "P": 1.0
+  },
+  "9x81_controls": [
+   {
+    "llr": 33.909039139046854,
+    "reading": "cols",
+    "recovered": false
+   },
+   {
+    "llr": 41.37470196304912,
+    "reading": "boustro_rows",
+    "recovered": false
+   },
+   {
+    "llr": 32.27994901362945,
+    "reading": "rows_rev",
+    "recovered": false
+   }
+  ],
+  "81x9_vig": {
+   "real": 34.489228308230395,
+   "reading": "boustro_cols",
+   "null_mean": 25.905008625002893,
+   "null_max": 49.39960361393696,
+   "P": 0.13
+  },
+  "81x9_beau": {
+   "real": 45.27565769558896,
+   "reading": "cols",
+   "null_mean": 25.905008625002893,
+   "null_max": 49.39960361393696,
+   "P": 0.02
+  },
+  "81x9_controls": [
+   {
+    "llr": 21.399817012034873,
+    "reading": "boustro_rows_rev",
+    "recovered": false
+   },
+   {
+    "llr": 71.78389241555396,
+    "reading": "boustro_cols",
+    "recovered": true
+   },
+   {
+    "llr": 65.21612286535992,
+    "reading": "cols",
+    "recovered": true
+   }
+  ]
+ },
+ "rows": [
+  {
+   "kind": "real",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 0,
+   "llr": 5.682961661424088,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 5.534686124543896,
+    "cols": 3.0637364008780423,
+    "boustro_rows": 5.682961661424088,
+    "boustro_cols": 1.942207165909167,
+    "rows_rev": 5.200370588357146,
+    "cols_rev": -1.030174834510035,
+    "boustro_rows_rev": -0.4181811415505763,
+    "boustro_cols_rev": 2.391968888522115
+   }
+  },
+  {
+   "kind": "real",
+   "shape": "27x27",
+   "sign": "beau",
+   "seed": 0,
+   "llr": 11.525788105524953,
+   "reading": "cols",
+   "all": {
+    "rows": -3.594368733997726,
+    "cols": 11.525788105524953,
+    "boustro_rows": -3.6606688382044013,
+    "boustro_cols": 3.4817694278494855,
+    "rows_rev": -3.380820660277095,
+    "cols_rev": 3.502269075341246,
+    "boustro_rows_rev": -3.577932315216003,
+    "boustro_cols_rev": 5.822751191918542
+   }
+  },
+  {
+   "kind": "real",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 0,
+   "llr": 26.006998472507348,
+   "reading": "cols",
+   "all": {
+    "rows": 11.02149826180721,
+    "cols": 26.006998472507348,
+    "boustro_rows": 16.21347609565464,
+    "boustro_cols": 23.67609357942547,
+    "rows_rev": 18.744879314230275,
+    "cols_rev": 14.9212436416924,
+    "boustro_rows_rev": 19.95743488362541,
+    "boustro_cols_rev": 20.081186870440888
+   }
+  },
+  {
+   "kind": "real",
+   "shape": "9x81",
+   "sign": "beau",
+   "seed": 0,
+   "llr": 8.371333566868543,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 1.532115238055212,
+    "cols": 4.137420311656115,
+    "boustro_rows": 5.8155793704322605,
+    "boustro_cols": -2.0580456884677005,
+    "rows_rev": 8.371333566868543,
+    "cols_rev": 6.368107809185858,
+    "boustro_rows_rev": 0.9335872427186587,
+    "boustro_cols_rev": 8.089261696366975
+   }
+  },
+  {
+   "kind": "real",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 0,
+   "llr": 34.489228308230395,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 14.210818607012243,
+    "cols": 20.141098226401027,
+    "boustro_rows": 17.06788476033944,
+    "boustro_cols": 34.489228308230395,
+    "rows_rev": 15.697132321909066,
+    "cols_rev": 29.53238966605886,
+    "boustro_rows_rev": 27.719455084366018,
+    "boustro_cols_rev": 20.652975726950444
+   }
+  },
+  {
+   "kind": "real",
+   "shape": "81x9",
+   "sign": "beau",
+   "seed": 0,
+   "llr": 45.27565769558896,
+   "reading": "cols",
+   "all": {
+    "rows": 21.21054582497254,
+    "cols": 45.27565769558896,
+    "boustro_rows": 29.850934426508502,
+    "boustro_cols": 41.63868881571261,
+    "rows_rev": 21.2344083211583,
+    "cols_rev": 32.10427259887638,
+    "boustro_rows_rev": 15.320877893031138,
+    "boustro_cols_rev": 29.590152263608616
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25300,
+   "llr": 695.3322316632882,
+   "reading": "cols",
+   "all": {
+    "rows": 66.40853880631767,
+    "cols": 695.3322316632882,
+    "boustro_rows": 94.7617705052503,
+    "boustro_cols": 432.69354211232053,
+    "rows_rev": 78.69378779609588,
+    "cols_rev": 134.3414590461898,
+    "boustro_rows_rev": 74.71120769249819,
+    "boustro_cols_rev": 350.3762519488846
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25301,
+   "llr": 634.5245986302132,
+   "reading": "cols",
+   "all": {
+    "rows": 44.29600232619987,
+    "cols": 634.5245986302132,
+    "boustro_rows": 78.56150112202113,
+    "boustro_cols": 360.24995698424755,
+    "rows_rev": 78.4417516015692,
+    "cols_rev": 118.40824817012026,
+    "boustro_rows_rev": 58.51897570066467,
+    "boustro_cols_rev": 357.5803975795652
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25302,
+   "llr": 660.6008155264351,
+   "reading": "cols",
+   "all": {
+    "rows": 53.2737104248622,
+    "cols": 660.6008155264351,
+    "boustro_rows": 61.21370352082522,
+    "boustro_cols": 385.68709234397465,
+    "rows_rev": 45.705255826974735,
+    "cols_rev": 142.9847764009196,
+    "boustro_rows_rev": 59.12273771926266,
+    "boustro_cols_rev": 379.8066811154936
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25300,
+   "llr": 33.909039139046854,
+   "reading": "cols",
+   "all": {
+    "rows": 29.447078629087628,
+    "cols": 33.909039139046854,
+    "boustro_rows": 33.898514630658156,
+    "boustro_cols": 24.289046235592195,
+    "rows_rev": 20.65745303020367,
+    "cols_rev": 19.21916111791097,
+    "boustro_rows_rev": 13.421256032264864,
+    "boustro_cols_rev": 12.189914849660909
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25301,
+   "llr": 41.37470196304912,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 31.663777555264915,
+    "cols": 19.97248194318263,
+    "boustro_rows": 41.37470196304912,
+    "boustro_cols": 7.827742570951614,
+    "rows_rev": 33.324786324653815,
+    "cols_rev": 29.87318526782383,
+    "boustro_rows_rev": 24.505980924167034,
+    "boustro_cols_rev": 26.865438663603072
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25302,
+   "llr": 32.27994901362945,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 24.332111008219727,
+    "cols": 24.28250249410803,
+    "boustro_rows": 28.36408443649816,
+    "boustro_cols": 13.283038983801362,
+    "rows_rev": 32.27994901362945,
+    "cols_rev": 10.98071420271117,
+    "boustro_rows_rev": 24.487145033278466,
+    "boustro_cols_rev": 14.527943716590471
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25300,
+   "llr": 21.399817012034873,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 15.777348282008461,
+    "cols": 19.2707789707938,
+    "boustro_rows": 19.247507845444034,
+    "boustro_cols": 15.759795676236081,
+    "rows_rev": 17.03547958717354,
+    "cols_rev": 7.967718988933484,
+    "boustro_rows_rev": 21.399817012034873,
+    "boustro_cols_rev": 11.854197948915498
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25301,
+   "llr": 71.78389241555396,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 28.273698212259205,
+    "cols": 71.61362955470122,
+    "boustro_rows": 28.549615659920164,
+    "boustro_cols": 71.78389241555396,
+    "rows_rev": 16.48106115389328,
+    "cols_rev": 52.94057443968768,
+    "boustro_rows_rev": 22.91404659946693,
+    "boustro_cols_rev": 58.85983082992516
+   }
+  },
+  {
+   "kind": "control",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25302,
+   "llr": 65.21612286535992,
+   "reading": "cols",
+   "all": {
+    "rows": 13.61709120153455,
+    "cols": 65.21612286535992,
+    "boustro_rows": 16.16532895786213,
+    "boustro_cols": 47.063729019683706,
+    "rows_rev": 17.01312927712206,
+    "cols_rev": 35.02526150998801,
+    "boustro_rows_rev": 12.349049421393374,
+    "boustro_cols_rev": 56.28647327692124
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25400,
+   "llr": 11.480111160579327,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 10.870940066152343,
+    "cols": 2.9072717707363154,
+    "boustro_rows": 10.616047903743038,
+    "boustro_cols": 2.0865558085165503,
+    "rows_rev": 7.267458378842093,
+    "cols_rev": 11.480111160579327,
+    "boustro_rows_rev": -1.8939862066240494,
+    "boustro_cols_rev": 0.09135667413738702
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25401,
+   "llr": 2.485782419633324,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -0.5540848759046639,
+    "cols": 1.8018686567183977,
+    "boustro_rows": 1.7943011655115697,
+    "boustro_cols": 2.485782419633324,
+    "rows_rev": -0.5613530141608862,
+    "cols_rev": -0.3456689307349734,
+    "boustro_rows_rev": -0.9319573890793436,
+    "boustro_cols_rev": -1.8403015526496347
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25402,
+   "llr": 12.015362041214757,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 10.837224554021759,
+    "cols": 2.66706509118967,
+    "boustro_rows": -0.32383024943828786,
+    "boustro_cols": 5.03195534910401,
+    "rows_rev": 10.704188532639819,
+    "cols_rev": -0.0035868436252712854,
+    "boustro_rows_rev": 12.015362041214757,
+    "boustro_cols_rev": 2.409527157847606
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25403,
+   "llr": 0.6772795928013693,
+   "reading": "rows",
+   "all": {
+    "rows": 0.6772795928013693,
+    "cols": 0.007633570716279792,
+    "boustro_rows": -0.27867216666936656,
+    "boustro_cols": -2.9775027414025317,
+    "rows_rev": -1.6935764591780753,
+    "cols_rev": -1.6806154990281357,
+    "boustro_rows_rev": -1.0359691257626764,
+    "boustro_cols_rev": -1.1317426423788675
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25404,
+   "llr": 6.19686835010998,
+   "reading": "cols",
+   "all": {
+    "rows": -1.9469007247898844,
+    "cols": 6.19686835010998,
+    "boustro_rows": -2.7448524942951735,
+    "boustro_cols": 2.9251598919258868,
+    "rows_rev": -2.8764491787724182,
+    "cols_rev": -0.02942329821507883,
+    "boustro_rows_rev": -2.574759001800885,
+    "boustro_cols_rev": 1.430764261960121
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25405,
+   "llr": 9.460309691793555,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 6.351695066441607,
+    "cols": 3.8132636880395694,
+    "boustro_rows": 8.851959567688937,
+    "boustro_cols": 0.4479581621781108,
+    "rows_rev": 9.460309691793555,
+    "cols_rev": -3.7258077092151325,
+    "boustro_rows_rev": 2.237397403248906,
+    "boustro_cols_rev": 6.58194178990334
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25406,
+   "llr": 7.582680769529816,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 1.3150800508833527,
+    "cols": -2.972995581124451,
+    "boustro_rows": 7.582680769529816,
+    "boustro_cols": 4.688583584859316,
+    "rows_rev": 5.923228151455078,
+    "cols_rev": 5.190275758772259,
+    "boustro_rows_rev": 2.0891598004773186,
+    "boustro_cols_rev": -3.190207315295993
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25407,
+   "llr": 6.089836725283931,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -3.708163393954237,
+    "cols": 3.993812485856324,
+    "boustro_rows": -2.1577621310193535,
+    "boustro_cols": 5.243838689315908,
+    "rows_rev": -0.9030413654768381,
+    "cols_rev": 1.7189529078450505,
+    "boustro_rows_rev": -1.0153179587105114,
+    "boustro_cols_rev": 6.089836725283931
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25408,
+   "llr": 5.156782010437837,
+   "reading": "rows",
+   "all": {
+    "rows": 5.156782010437837,
+    "cols": 3.1041153086807753,
+    "boustro_rows": 4.780335898066369,
+    "boustro_cols": 1.2624331399706534,
+    "rows_rev": 0.7111409626663772,
+    "cols_rev": -2.643638184120846,
+    "boustro_rows_rev": 3.8022643727094874,
+    "boustro_cols_rev": 0.21610571085147967
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25409,
+   "llr": 7.574427736999951,
+   "reading": "cols",
+   "all": {
+    "rows": 1.29354896386576,
+    "cols": 7.574427736999951,
+    "boustro_rows": 7.227360135407707,
+    "boustro_cols": -1.933663717714353,
+    "rows_rev": 4.612595455364499,
+    "cols_rev": -2.534887567437181,
+    "boustro_rows_rev": -1.7091345801136413,
+    "boustro_cols_rev": 4.321159704601996
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25410,
+   "llr": 10.179512838692972,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 5.388891829801651,
+    "cols": 2.362296088194398,
+    "boustro_rows": 10.179512838692972,
+    "boustro_cols": 3.4673599078359985,
+    "rows_rev": 4.467913174339628,
+    "cols_rev": -1.2580721231583993,
+    "boustro_rows_rev": 2.836927893005395,
+    "boustro_cols_rev": 3.0753710462449817
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25411,
+   "llr": 7.787303346083263,
+   "reading": "rows",
+   "all": {
+    "rows": 7.787303346083263,
+    "cols": -3.929006919611311,
+    "boustro_rows": 7.241407311094463,
+    "boustro_cols": -4.889955300896418,
+    "rows_rev": 2.4393603770377013,
+    "cols_rev": -5.3616224066586256,
+    "boustro_rows_rev": 3.7873305521861766,
+    "boustro_cols_rev": -3.244644261175381
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25412,
+   "llr": 15.803013855167137,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -1.8646621954326292,
+    "cols": 1.1150532156034387,
+    "boustro_rows": -2.6034027024084025,
+    "boustro_cols": 4.130687425020369,
+    "rows_rev": -1.5342117769087054,
+    "cols_rev": 12.123699509922062,
+    "boustro_rows_rev": -3.303587131189488,
+    "boustro_cols_rev": 15.803013855167137
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25413,
+   "llr": 18.097019892954904,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 2.788142110148783,
+    "cols": 7.232759740319125,
+    "boustro_rows": 1.3704564202953406,
+    "boustro_cols": 17.53067983104529,
+    "rows_rev": 16.381202059226325,
+    "cols_rev": 18.097019892954904,
+    "boustro_rows_rev": 16.385394956615073,
+    "boustro_cols_rev": -0.36550649558694204
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25414,
+   "llr": 3.4981909489310965,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 2.7188011163775627,
+    "cols": -3.4582274290937676,
+    "boustro_rows": 3.4981909489310965,
+    "boustro_cols": -1.9073504011312252,
+    "rows_rev": 0.7198945235309111,
+    "cols_rev": -0.2356322238233588,
+    "boustro_rows_rev": -0.580973549945611,
+    "boustro_cols_rev": -0.29628910923975127
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25415,
+   "llr": 14.06761807349585,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 3.201507171762387,
+    "cols": -2.177883108102378,
+    "boustro_rows": 14.06761807349585,
+    "boustro_cols": -2.443033788124012,
+    "rows_rev": 10.840104457395228,
+    "cols_rev": 7.604512077405616,
+    "boustro_rows_rev": -4.1660774952392785,
+    "boustro_cols_rev": 9.735462209499929
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25416,
+   "llr": 11.349691937888565,
+   "reading": "rows",
+   "all": {
+    "rows": 11.349691937888565,
+    "cols": 3.551949670428712,
+    "boustro_rows": 8.952603527483006,
+    "boustro_cols": 2.111821991456509,
+    "rows_rev": 2.2508840111549944,
+    "cols_rev": -1.4809665069592484,
+    "boustro_rows_rev": 4.346681917105343,
+    "boustro_cols_rev": -0.4878491258091344
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25417,
+   "llr": 5.836395977936263,
+   "reading": "rows",
+   "all": {
+    "rows": 5.836395977936263,
+    "cols": 0.6547740986575263,
+    "boustro_rows": 1.7838014201461192,
+    "boustro_cols": 3.211153063434267,
+    "rows_rev": 2.1590502250655845,
+    "cols_rev": 0.2610622086949661,
+    "boustro_rows_rev": 4.453653559748545,
+    "boustro_cols_rev": 1.6645960854807527
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25418,
+   "llr": 8.072078617800344,
+   "reading": "cols",
+   "all": {
+    "rows": -2.2023007858851997,
+    "cols": 8.072078617800344,
+    "boustro_rows": -0.9385023217801063,
+    "boustro_cols": 6.342925549247411,
+    "rows_rev": -1.802824360426257,
+    "cols_rev": -0.6202787314009583,
+    "boustro_rows_rev": -4.352233572159548,
+    "boustro_cols_rev": 3.5313404650723896
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25419,
+   "llr": 11.174503331977576,
+   "reading": "rows",
+   "all": {
+    "rows": 11.174503331977576,
+    "cols": 2.9167519489278675,
+    "boustro_rows": -0.03047118477525146,
+    "boustro_cols": -0.6456672694898771,
+    "rows_rev": 3.4466455179131117,
+    "cols_rev": 2.3998552092125465,
+    "boustro_rows_rev": 4.967331397761427,
+    "boustro_cols_rev": 3.635627251698679
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25420,
+   "llr": 12.743039853560731,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 6.360702685079104,
+    "cols": 0.9698822544291943,
+    "boustro_rows": 3.2529103394494996,
+    "boustro_cols": 1.297670305315478,
+    "rows_rev": 7.657428743167657,
+    "cols_rev": 2.1226656779113,
+    "boustro_rows_rev": 12.743039853560731,
+    "boustro_cols_rev": 2.9491871720038034
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25421,
+   "llr": 9.060829743213162,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": -1.2196511788115458,
+    "cols": -1.1905965143960202,
+    "boustro_rows": 1.0408930725957362,
+    "boustro_cols": 0.6092069148317023,
+    "rows_rev": 2.5607074428621672,
+    "cols_rev": 4.108387473036601,
+    "boustro_rows_rev": 9.060829743213162,
+    "boustro_cols_rev": 4.612490636553048
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25422,
+   "llr": 6.458304571975077,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -2.00065402413793,
+    "cols": 5.667736428501939,
+    "boustro_rows": 2.6490081303977604,
+    "boustro_cols": 6.458304571975077,
+    "rows_rev": 1.243711135036392,
+    "cols_rev": -1.09057091358045,
+    "boustro_rows_rev": -3.668077350913336,
+    "boustro_cols_rev": -0.02376563356301631
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25423,
+   "llr": 4.662411376517866,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 4.091001486168807,
+    "cols": -0.845184607302599,
+    "boustro_rows": 0.7398638418017072,
+    "boustro_cols": 3.826915496752008,
+    "rows_rev": 1.5474304657204812,
+    "cols_rev": -1.307296230323118,
+    "boustro_rows_rev": 4.662411376517866,
+    "boustro_cols_rev": -1.2428455194417438
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25424,
+   "llr": 6.162302067796645,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 2.5254918219484352,
+    "cols": -1.1821205039027518,
+    "boustro_rows": 6.162302067796645,
+    "boustro_cols": 3.8598659177187074,
+    "rows_rev": 3.3988835258887775,
+    "cols_rev": 2.0744899443557188,
+    "boustro_rows_rev": -0.9267711835600494,
+    "boustro_cols_rev": 3.466347476509327
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25425,
+   "llr": 10.141411776517543,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 7.373806238646921,
+    "cols": 5.280077798478942,
+    "boustro_rows": 10.141411776517543,
+    "boustro_cols": 5.94472096855452,
+    "rows_rev": 4.028721485560709,
+    "cols_rev": 4.4575075470852425,
+    "boustro_rows_rev": 7.220179384620678,
+    "boustro_cols_rev": 6.1915064156210065
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25426,
+   "llr": 16.93967769177425,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 14.385034154443474,
+    "cols": 1.7676220941807514,
+    "boustro_rows": 11.330388940240027,
+    "boustro_cols": 5.138522103022751,
+    "rows_rev": 8.115103329874728,
+    "cols_rev": 3.4198739290204685,
+    "boustro_rows_rev": 16.93967769177425,
+    "boustro_cols_rev": 4.16145096725586
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25427,
+   "llr": 3.99874029196053,
+   "reading": "rows_rev",
+   "all": {
+    "rows": -5.284820586139176,
+    "cols": 3.8815603654211372,
+    "boustro_rows": 1.8179631843581774,
+    "boustro_cols": -1.410798921688638,
+    "rows_rev": 3.99874029196053,
+    "cols_rev": 0.39096532575240417,
+    "boustro_rows_rev": -2.3885383134206677,
+    "boustro_cols_rev": -1.500376666250304
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25428,
+   "llr": 13.716528701021161,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 3.995258885407111,
+    "cols": 3.0427993113248704,
+    "boustro_rows": 6.392190548383496,
+    "boustro_cols": 13.716528701021161,
+    "rows_rev": 10.440078347739927,
+    "cols_rev": 2.643609572913192,
+    "boustro_rows_rev": 7.117158895389366,
+    "boustro_cols_rev": 3.216036530031488
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25429,
+   "llr": 20.850632594566832,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 15.728838421652654,
+    "cols": 0.22547616600286347,
+    "boustro_rows": 14.932624958787983,
+    "boustro_cols": 8.866141105067527,
+    "rows_rev": 20.850632594566832,
+    "cols_rev": 4.880232068914665,
+    "boustro_rows_rev": 18.330529083920737,
+    "boustro_cols_rev": 1.320716186005484
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25430,
+   "llr": 16.11434860636882,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 8.533525637779803,
+    "cols": -1.7973209492874958,
+    "boustro_rows": 5.568694002235588,
+    "boustro_cols": -1.9688735578351952,
+    "rows_rev": 12.141376725742248,
+    "cols_rev": -2.71469879655524,
+    "boustro_rows_rev": 16.11434860636882,
+    "boustro_cols_rev": 1.5832367329148838
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25431,
+   "llr": 3.3194135674084464,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -0.5141943797862041,
+    "cols": -2.2748088178286707,
+    "boustro_rows": -0.2331813509363201,
+    "boustro_cols": -0.3626340808568784,
+    "rows_rev": -3.3499936836851703,
+    "cols_rev": 1.7612311503967248,
+    "boustro_rows_rev": -0.7459560403676733,
+    "boustro_cols_rev": 3.3194135674084464
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25432,
+   "llr": 7.692444588279159,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 6.352396167779716,
+    "cols": -2.7500696484962646,
+    "boustro_rows": 2.057473691873838,
+    "boustro_cols": 1.4130774103900876,
+    "rows_rev": 1.5639698893974128,
+    "cols_rev": 1.8882018611352578,
+    "boustro_rows_rev": 7.692444588279159,
+    "boustro_cols_rev": -0.3376237875636434
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25433,
+   "llr": 6.845605381633959,
+   "reading": "cols_rev",
+   "all": {
+    "rows": -2.7276799186065546,
+    "cols": -0.8871812615266208,
+    "boustro_rows": -4.346805916215999,
+    "boustro_cols": 3.477696895729423,
+    "rows_rev": -2.5286103782773353,
+    "cols_rev": 6.845605381633959,
+    "boustro_rows_rev": 3.480593435931951,
+    "boustro_cols_rev": 0.696665820662929
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25434,
+   "llr": 10.48222696459743,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 9.816970101871448,
+    "cols": -3.669627294784732,
+    "boustro_rows": 10.456792183432754,
+    "boustro_cols": -1.7981697501709277,
+    "rows_rev": 7.284303678419747,
+    "cols_rev": 1.743203506509417,
+    "boustro_rows_rev": 10.48222696459743,
+    "boustro_cols_rev": -0.4826026943155739
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25435,
+   "llr": 17.332519142822548,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -2.504572749043291,
+    "cols": 13.691025151267695,
+    "boustro_rows": 1.1870950827410525,
+    "boustro_cols": 17.332519142822548,
+    "rows_rev": 9.642960932242659,
+    "cols_rev": 5.574044002863502,
+    "boustro_rows_rev": 5.365105324846354,
+    "boustro_cols_rev": 5.174920907159958
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25436,
+   "llr": 4.457103661248766,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 0.13836270802585204,
+    "cols": -3.5294633549742684,
+    "boustro_rows": 3.0303283973339603,
+    "boustro_cols": -1.1551243827534563,
+    "rows_rev": 4.457103661248766,
+    "cols_rev": -3.1011136887509565,
+    "boustro_rows_rev": 2.6217134650410117,
+    "boustro_cols_rev": -3.7783464249810095
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25437,
+   "llr": 21.29206570793258,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 1.2143544441555605,
+    "cols": 11.829973633126428,
+    "boustro_rows": 4.023003056069683,
+    "boustro_cols": 13.463900151513371,
+    "rows_rev": 11.174163549445439,
+    "cols_rev": 21.29206570793258,
+    "boustro_rows_rev": 6.537641366977823,
+    "boustro_cols_rev": 12.125863844153173
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25438,
+   "llr": 11.042573696614909,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 0.42005039085324825,
+    "cols": 2.793310179499713,
+    "boustro_rows": 5.047166605772418,
+    "boustro_cols": 2.49005304284492,
+    "rows_rev": 11.042573696614909,
+    "cols_rev": 1.3382500497418732,
+    "boustro_rows_rev": 10.738809126024535,
+    "boustro_cols_rev": 1.9694693021783678
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25439,
+   "llr": 17.06362615895432,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -0.22267390751630955,
+    "cols": 6.449792635322865,
+    "boustro_rows": 3.571434930244777,
+    "boustro_cols": 17.06362615895432,
+    "rows_rev": -0.35057899050070773,
+    "cols_rev": 8.208340973924805,
+    "boustro_rows_rev": 5.081564977167545,
+    "boustro_cols_rev": 5.0084057677604505
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25440,
+   "llr": 20.930417561598915,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 7.521196198093094,
+    "cols": 10.373516161545922,
+    "boustro_rows": -2.8758126671250466,
+    "boustro_cols": 8.14097545666209,
+    "rows_rev": -1.842016383065129,
+    "cols_rev": 20.930417561598915,
+    "boustro_rows_rev": 5.383864399842878,
+    "boustro_cols_rev": 10.307392637689645
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25441,
+   "llr": 10.951353058434506,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 2.5146770276110146,
+    "cols": 8.376309098367074,
+    "boustro_rows": 0.8134140463357653,
+    "boustro_cols": 10.951353058434506,
+    "rows_rev": -3.530799369854776,
+    "cols_rev": 10.301611179152587,
+    "boustro_rows_rev": -0.6145290212893997,
+    "boustro_cols_rev": 10.489548665555958
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25442,
+   "llr": 11.136795250332852,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 5.54778731794886,
+    "cols": -3.154030617524768,
+    "boustro_rows": 8.338195401345729,
+    "boustro_cols": 1.1174974712166659,
+    "rows_rev": 5.207924618508059,
+    "cols_rev": -5.147419325549436,
+    "boustro_rows_rev": 11.136795250332852,
+    "boustro_cols_rev": -1.697187071035387
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25443,
+   "llr": 9.224590485406225,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -5.576604400306223,
+    "cols": 4.986906135987283,
+    "boustro_rows": -4.370671555196168,
+    "boustro_cols": 9.224590485406225,
+    "rows_rev": 4.161962034753742,
+    "cols_rev": 2.823554856125156,
+    "boustro_rows_rev": -1.557317818453157,
+    "boustro_cols_rev": 3.458029440729206
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25444,
+   "llr": 10.552598115848014,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 6.028374764805449,
+    "cols": 3.1084187074948204,
+    "boustro_rows": 5.603235311811659,
+    "boustro_cols": 3.697755573260565,
+    "rows_rev": 9.173993597291428,
+    "cols_rev": 10.552598115848014,
+    "boustro_rows_rev": -1.0089748744030658,
+    "boustro_cols_rev": 1.7086569707071249
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25445,
+   "llr": 4.897658457982743,
+   "reading": "cols",
+   "all": {
+    "rows": -0.14950891410126133,
+    "cols": 4.897658457982743,
+    "boustro_rows": -2.950225211257475,
+    "boustro_cols": 3.160797424519842,
+    "rows_rev": -0.2129277597523469,
+    "cols_rev": -0.698722736871332,
+    "boustro_rows_rev": -1.8100290957713696,
+    "boustro_cols_rev": -2.5362624241724916
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25446,
+   "llr": 10.541011162507857,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 2.553122783147046,
+    "cols": 2.352921463252187,
+    "boustro_rows": 0.6379362374618722,
+    "boustro_cols": 5.969202961321571,
+    "rows_rev": 5.40015701326729,
+    "cols_rev": 10.541011162507857,
+    "boustro_rows_rev": 8.497804260905923,
+    "boustro_cols_rev": 0.8722969076288791
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25447,
+   "llr": 8.625906651382593,
+   "reading": "rows",
+   "all": {
+    "rows": 8.625906651382593,
+    "cols": 6.341712683554306,
+    "boustro_rows": 5.623468381351813,
+    "boustro_cols": 3.7231214952958,
+    "rows_rev": 7.048437940154599,
+    "cols_rev": 0.2785486442135152,
+    "boustro_rows_rev": 3.110094508293514,
+    "boustro_cols_rev": -1.5668615513923214
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25448,
+   "llr": 2.0362819901397415,
+   "reading": "cols",
+   "all": {
+    "rows": -2.4218422900776204,
+    "cols": 2.0362819901397415,
+    "boustro_rows": -3.489146626754973,
+    "boustro_cols": -1.1286447605384637,
+    "rows_rev": -0.11939818157952686,
+    "cols_rev": 1.3168631080702653,
+    "boustro_rows_rev": -2.919009198727963,
+    "boustro_cols_rev": 0.9408691284111228
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25449,
+   "llr": 7.683187753989387,
+   "reading": "cols_rev",
+   "all": {
+    "rows": -3.5833226434037897,
+    "cols": -1.7967255661092167,
+    "boustro_rows": 2.540738708120898,
+    "boustro_cols": -1.6671784035274868,
+    "rows_rev": -1.7615008896832478,
+    "cols_rev": 7.683187753989387,
+    "boustro_rows_rev": -1.0749363767426985,
+    "boustro_cols_rev": 5.718472668672803
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25450,
+   "llr": 17.008284191155326,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 3.4628999764531727,
+    "cols": 7.614713874208064,
+    "boustro_rows": 10.216361683617379,
+    "boustro_cols": 4.243366457511911,
+    "rows_rev": 14.286550963094214,
+    "cols_rev": 6.500646692092687,
+    "boustro_rows_rev": 17.008284191155326,
+    "boustro_cols_rev": 8.044702210242122
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25451,
+   "llr": 12.48462764536771,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 4.834750713786889,
+    "cols": 3.501394714260641,
+    "boustro_rows": 0.15115307888163443,
+    "boustro_cols": 12.48462764536771,
+    "rows_rev": -2.2499693688318985,
+    "cols_rev": 9.339500900453459,
+    "boustro_rows_rev": 1.5144485626797177,
+    "boustro_cols_rev": 9.806129318848434
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25452,
+   "llr": 3.7009160082034214,
+   "reading": "cols",
+   "all": {
+    "rows": -3.391141064342264,
+    "cols": 3.7009160082034214,
+    "boustro_rows": -0.5725778552114207,
+    "boustro_cols": -0.924278934632639,
+    "rows_rev": -3.919874521417114,
+    "cols_rev": -2.5960979959304495,
+    "boustro_rows_rev": -3.3079272042787125,
+    "boustro_cols_rev": -1.517691737043151
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25453,
+   "llr": 5.929585196347944,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 3.4948681915716406,
+    "cols": 1.7119414993421742,
+    "boustro_rows": 4.4534145383581745,
+    "boustro_cols": 3.01614847647852,
+    "rows_rev": 0.0144096875460491,
+    "cols_rev": 2.42118708877706,
+    "boustro_rows_rev": 3.500651425338674,
+    "boustro_cols_rev": 5.929585196347944
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25454,
+   "llr": 5.317166654545872,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": -3.8869659824290466,
+    "cols": 4.773190537726805,
+    "boustro_rows": -4.257840224219763,
+    "boustro_cols": -3.141609262212569,
+    "rows_rev": 3.3217921936288803,
+    "cols_rev": -4.820900471606365,
+    "boustro_rows_rev": 5.317166654545872,
+    "boustro_cols_rev": -0.35224338141370026
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25455,
+   "llr": 7.111981483425552,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 3.45912283594771,
+    "cols": 1.443940116988415,
+    "boustro_rows": 3.617864053699577,
+    "boustro_cols": 0.5439868743751504,
+    "rows_rev": 2.3425024874732117,
+    "cols_rev": 6.088100203276554,
+    "boustro_rows_rev": 1.6601673408190436,
+    "boustro_cols_rev": 7.111981483425552
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25456,
+   "llr": 13.02253635533225,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 3.7705222434283314,
+    "cols": 1.4615217143159498,
+    "boustro_rows": 5.836268526726599,
+    "boustro_cols": 1.3533105732144577,
+    "rows_rev": 13.02253635533225,
+    "cols_rev": 8.730675344635983,
+    "boustro_rows_rev": 9.361469520543778,
+    "boustro_cols_rev": 1.306052316021578
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25457,
+   "llr": 5.427515377137752,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -2.350912434108068,
+    "cols": 5.036528219804495,
+    "boustro_rows": -2.4072464999312615,
+    "boustro_cols": 1.083011811965207,
+    "rows_rev": -0.9769577385291086,
+    "cols_rev": 3.614572682553444,
+    "boustro_rows_rev": -1.9030675996282298,
+    "boustro_cols_rev": 5.427515377137752
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25458,
+   "llr": 20.123866337341497,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 12.082791942011227,
+    "cols": 8.349307687110013,
+    "boustro_rows": 3.1411996645074396,
+    "boustro_cols": 4.2600649131791215,
+    "rows_rev": 3.9488999319059985,
+    "cols_rev": 0.6474960800301233,
+    "boustro_rows_rev": 20.123866337341497,
+    "boustro_cols_rev": -0.24006472697510617
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25459,
+   "llr": 14.555959423405966,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 6.1993935491368575,
+    "cols": 4.8984218682016945,
+    "boustro_rows": 2.0908065179628466,
+    "boustro_cols": 14.555959423405966,
+    "rows_rev": -2.721214735666763,
+    "cols_rev": 4.1678043539477585,
+    "boustro_rows_rev": -2.9298521259606787,
+    "boustro_cols_rev": 3.2091877502207353
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25460,
+   "llr": 0.1376814458485569,
+   "reading": "cols_rev",
+   "all": {
+    "rows": -5.315497092998157,
+    "cols": -3.552778071927605,
+    "boustro_rows": -5.261641670859262,
+    "boustro_cols": -0.49505039629457315,
+    "rows_rev": -4.87799411005426,
+    "cols_rev": 0.1376814458485569,
+    "boustro_rows_rev": -5.159364286199889,
+    "boustro_cols_rev": -2.657129120341324
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25461,
+   "llr": 11.394498591398133,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 2.6388313446514076,
+    "cols": 7.153036352029176,
+    "boustro_rows": 11.394498591398133,
+    "boustro_cols": -0.8787825163703928,
+    "rows_rev": 9.011088885228219,
+    "cols_rev": 2.6396905035403506,
+    "boustro_rows_rev": 4.803225064928938,
+    "boustro_cols_rev": 8.562873934594336
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25462,
+   "llr": 15.283622220723828,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 1.3484027005692951,
+    "cols": 12.5855199447019,
+    "boustro_rows": 2.4295748794079373,
+    "boustro_cols": 1.2617258833420237,
+    "rows_rev": 4.726764958142667,
+    "cols_rev": 8.735774936371854,
+    "boustro_rows_rev": 6.435876227516474,
+    "boustro_cols_rev": 15.283622220723828
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25463,
+   "llr": 8.594856675700612,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -2.236956877409284,
+    "cols": 5.600970773982226,
+    "boustro_rows": -0.26636466907848444,
+    "boustro_cols": 8.594856675700612,
+    "rows_rev": 5.220169034536866,
+    "cols_rev": 1.2813625019148276,
+    "boustro_rows_rev": -0.27186809446175175,
+    "boustro_cols_rev": 0.7981901872458366
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25464,
+   "llr": 12.246353656620158,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 2.7362310038283795,
+    "cols": 6.3600118909530465,
+    "boustro_rows": -0.9724112217891161,
+    "boustro_cols": 12.246353656620158,
+    "rows_rev": 3.133940845871166,
+    "cols_rev": 9.263669972620846,
+    "boustro_rows_rev": 3.9907240224147245,
+    "boustro_cols_rev": 4.029076017317493
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25465,
+   "llr": 10.494813530019655,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 2.3815606558855507,
+    "cols": 7.527224124231452,
+    "boustro_rows": -4.913632404975488,
+    "boustro_cols": 10.229779375143607,
+    "rows_rev": 1.986207683653447,
+    "cols_rev": 1.9060792480454438,
+    "boustro_rows_rev": 10.494813530019655,
+    "boustro_cols_rev": 5.89382618365471
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25466,
+   "llr": 16.20801744254959,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 1.2868403015991134,
+    "cols": -0.8305277334206949,
+    "boustro_rows": 5.926455824664572,
+    "boustro_cols": 2.6979306619541603,
+    "rows_rev": 15.252140435916772,
+    "cols_rev": 3.5876062248203198,
+    "boustro_rows_rev": 16.20801744254959,
+    "boustro_cols_rev": 2.0723542367522896
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25467,
+   "llr": 4.1035729870654905,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -3.7024611634396933,
+    "cols": 2.055150408395548,
+    "boustro_rows": 0.630314366840139,
+    "boustro_cols": 4.1035729870654905,
+    "rows_rev": 0.03490230551096829,
+    "cols_rev": 1.4683817520235607,
+    "boustro_rows_rev": -2.396832373754478,
+    "boustro_cols_rev": 2.2182194719739527
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25468,
+   "llr": 17.16275338357309,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 9.564013132556283,
+    "cols": 2.418813671544285,
+    "boustro_rows": 3.3674198235626136,
+    "boustro_cols": -0.34693730692561076,
+    "rows_rev": 8.367386192209779,
+    "cols_rev": 5.0986071486177025,
+    "boustro_rows_rev": 17.16275338357309,
+    "boustro_cols_rev": 4.802825099016445
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25469,
+   "llr": 19.855841650134153,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 3.2013878087677767,
+    "cols": 16.989014829031476,
+    "boustro_rows": -0.3176837690148204,
+    "boustro_cols": 19.855841650134153,
+    "rows_rev": -1.8958504867855481,
+    "cols_rev": 7.4516477939337165,
+    "boustro_rows_rev": 1.7892534240841087,
+    "boustro_cols_rev": 6.780496351998863
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25470,
+   "llr": 14.335289309612108,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -2.810465135927643,
+    "cols": 6.455511915743955,
+    "boustro_rows": -3.3554260487258034,
+    "boustro_cols": 14.335289309612108,
+    "rows_rev": -2.3743653867391004,
+    "cols_rev": 3.8270285183389205,
+    "boustro_rows_rev": -4.302496771786082,
+    "boustro_cols_rev": 3.5628065752230214
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25471,
+   "llr": 3.886070783264131,
+   "reading": "cols_rev",
+   "all": {
+    "rows": -1.8170109177467566,
+    "cols": -3.9456834743436957,
+    "boustro_rows": 0.049343527047767566,
+    "boustro_cols": 2.9030294452613816,
+    "rows_rev": 2.3158683655192362,
+    "cols_rev": 3.886070783264131,
+    "boustro_rows_rev": 0.18025379188338775,
+    "boustro_cols_rev": -5.4096691717522845
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25472,
+   "llr": 8.213421061586814,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 2.433006737438518,
+    "cols": 4.592979149313123,
+    "boustro_rows": 0.21290429094278807,
+    "boustro_cols": 3.233478717010712,
+    "rows_rev": -2.676867021619728,
+    "cols_rev": 8.213421061586814,
+    "boustro_rows_rev": 5.536851678921266,
+    "boustro_cols_rev": 2.0562287474745062
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25473,
+   "llr": 13.145446528268167,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 6.947989032750684,
+    "cols": 3.1865699340205538,
+    "boustro_rows": 3.2448883472511625,
+    "boustro_cols": 0.4480417032514197,
+    "rows_rev": 6.977678886083595,
+    "cols_rev": 5.064778080889482,
+    "boustro_rows_rev": 13.145446528268167,
+    "boustro_cols_rev": 3.899419560172646
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25474,
+   "llr": 12.803685662940097,
+   "reading": "cols",
+   "all": {
+    "rows": 4.02895163392941,
+    "cols": 12.803685662940097,
+    "boustro_rows": 2.275528375339036,
+    "boustro_cols": 2.877973533044951,
+    "rows_rev": 0.9422318717847702,
+    "cols_rev": 1.4124636627498148,
+    "boustro_rows_rev": 3.627164897006878,
+    "boustro_cols_rev": 6.582579618658201
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25475,
+   "llr": 6.478389510334182,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 3.0093543387624777,
+    "cols": 2.696988058361967,
+    "boustro_rows": 4.492501037032525,
+    "boustro_cols": 2.347138538901163,
+    "rows_rev": -1.6054151753546648,
+    "cols_rev": 6.478389510334182,
+    "boustro_rows_rev": -1.2659871858850238,
+    "boustro_cols_rev": 2.158244264901896
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25476,
+   "llr": 10.052460078058175,
+   "reading": "rows",
+   "all": {
+    "rows": 10.052460078058175,
+    "cols": -1.7124670644907383,
+    "boustro_rows": 2.989498934275616,
+    "boustro_cols": -2.408187512002314,
+    "rows_rev": 3.834042815085013,
+    "cols_rev": 1.5737044616930689,
+    "boustro_rows_rev": 2.946554122568159,
+    "boustro_cols_rev": -1.2988590407185256
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25477,
+   "llr": 2.083201074127828,
+   "reading": "cols",
+   "all": {
+    "rows": 1.290041976730663,
+    "cols": 2.083201074127828,
+    "boustro_rows": 1.1953593407406515,
+    "boustro_cols": -2.717121149551076,
+    "rows_rev": 1.0288589585506998,
+    "cols_rev": 1.3850503806065717,
+    "boustro_rows_rev": -0.728961199421974,
+    "boustro_cols_rev": -2.4299844653633045
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25478,
+   "llr": 10.94338978913538,
+   "reading": "rows_rev",
+   "all": {
+    "rows": -0.044443029977173865,
+    "cols": 7.233455143035371,
+    "boustro_rows": 4.325139910536109,
+    "boustro_cols": 5.069839514312662,
+    "rows_rev": 10.94338978913538,
+    "cols_rev": 8.133779489118751,
+    "boustro_rows_rev": 5.203300607553501,
+    "boustro_cols_rev": 3.7358123775534295
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25479,
+   "llr": 0.8117454379807896,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -0.2919278021986429,
+    "cols": -2.1856031001088922,
+    "boustro_rows": -3.7358794178076096,
+    "boustro_cols": 0.8117454379807896,
+    "rows_rev": -3.766081008695437,
+    "cols_rev": -0.7209569799015298,
+    "boustro_rows_rev": -2.2655742768693017,
+    "boustro_cols_rev": -0.7016233591375567
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25480,
+   "llr": 23.67753837331702,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -0.792867860707247,
+    "cols": 12.804344339810086,
+    "boustro_rows": -0.8990484890373409,
+    "boustro_cols": 0.662602712158332,
+    "rows_rev": -3.284619902741724,
+    "cols_rev": 7.1191871961618745,
+    "boustro_rows_rev": -0.9069849098036684,
+    "boustro_cols_rev": 23.67753837331702
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25481,
+   "llr": 5.032747618347912,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -0.4314212353669973,
+    "cols": 1.4939318744936827,
+    "boustro_rows": -0.7748486533464529,
+    "boustro_cols": 5.032747618347912,
+    "rows_rev": -1.273232025374,
+    "cols_rev": 0.1858701146616113,
+    "boustro_rows_rev": 0.5158990728955359,
+    "boustro_cols_rev": 1.5487983245870964
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25482,
+   "llr": 6.095477590038172,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -1.0615280549363888,
+    "cols": 2.8142405704493285,
+    "boustro_rows": 2.566884443569961,
+    "boustro_cols": 3.3720273159515273,
+    "rows_rev": 3.974090090750906,
+    "cols_rev": 5.833213116378374,
+    "boustro_rows_rev": 3.5809483996854397,
+    "boustro_cols_rev": 6.095477590038172
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25483,
+   "llr": 4.149686561553153,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 1.978577584064169,
+    "cols": 1.006003269332723,
+    "boustro_rows": 4.149686561553153,
+    "boustro_cols": -0.34609028206659787,
+    "rows_rev": -0.4620542716120326,
+    "cols_rev": -2.1894647702779366,
+    "boustro_rows_rev": 1.921966381776656,
+    "boustro_cols_rev": -1.4871650473196496
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25484,
+   "llr": 8.394045658862524,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 4.899358550617762,
+    "cols": 1.031382491803015,
+    "boustro_rows": 4.466561109356007,
+    "boustro_cols": 6.623862776556962,
+    "rows_rev": 8.394045658862524,
+    "cols_rev": 1.6086130528478861,
+    "boustro_rows_rev": 5.1461415484764075,
+    "boustro_cols_rev": -2.2593261186293603
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25485,
+   "llr": 9.768508127153382,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 5.7644045226052185,
+    "cols": -2.7098402428123336,
+    "boustro_rows": 6.721752642968568,
+    "boustro_cols": -1.4801864504911464,
+    "rows_rev": 9.768508127153382,
+    "cols_rev": 0.6686915077993945,
+    "boustro_rows_rev": 8.218581957639344,
+    "boustro_cols_rev": 1.354920467465945
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25486,
+   "llr": 1.6511040175428207,
+   "reading": "rows",
+   "all": {
+    "rows": 1.6511040175428207,
+    "cols": -2.9629136820517488,
+    "boustro_rows": 0.48970499285724145,
+    "boustro_cols": -3.826534507375527,
+    "rows_rev": 0.8581461085341289,
+    "cols_rev": 1.2263132720049725,
+    "boustro_rows_rev": 0.17672993281985327,
+    "boustro_cols_rev": 1.2691380867258886
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25487,
+   "llr": 6.17875671900083,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 5.431314862389627,
+    "cols": -1.5150943076455405,
+    "boustro_rows": 6.17875671900083,
+    "boustro_cols": -1.1366338537613956,
+    "rows_rev": -1.8561143601632466,
+    "cols_rev": -2.397980816447216,
+    "boustro_rows_rev": -1.5927905658181771,
+    "boustro_cols_rev": 0.29594274249529917
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25488,
+   "llr": 6.899813325134346,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 0.0702252655569282,
+    "cols": 4.163229882001815,
+    "boustro_rows": -0.25814150790756685,
+    "boustro_cols": 6.899813325134346,
+    "rows_rev": 0.4147760615819607,
+    "cols_rev": -0.7580001469686977,
+    "boustro_rows_rev": -0.4808256600063032,
+    "boustro_cols_rev": -2.6513080848394566
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25489,
+   "llr": 10.688480851785243,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 3.846484759010764,
+    "cols": 1.2851395431489436,
+    "boustro_rows": 3.0764152562846903,
+    "boustro_cols": 10.688480851785243,
+    "rows_rev": 3.1028117921796365,
+    "cols_rev": 6.738447882336004,
+    "boustro_rows_rev": 9.277368436032248,
+    "boustro_cols_rev": -3.5125204017413125
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25490,
+   "llr": 13.99697340990815,
+   "reading": "cols_rev",
+   "all": {
+    "rows": -3.719448155427017,
+    "cols": -1.6227636400772099,
+    "boustro_rows": -5.1184748955624855,
+    "boustro_cols": 4.46981232330063,
+    "rows_rev": -3.8967920817472077,
+    "cols_rev": 13.99697340990815,
+    "boustro_rows_rev": -0.2681998729312909,
+    "boustro_cols_rev": 5.328646890966866
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25491,
+   "llr": 12.676101415024277,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -1.579824126452877,
+    "cols": 9.074098871568822,
+    "boustro_rows": -4.351118711456365,
+    "boustro_cols": 12.676101415024277,
+    "rows_rev": -2.4179405720710747,
+    "cols_rev": 7.869410420256372,
+    "boustro_rows_rev": 0.6184092098897054,
+    "boustro_cols_rev": 1.4232400557643814
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25492,
+   "llr": 8.827631996221953,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 6.86152355667582,
+    "cols": 1.2524549445802222,
+    "boustro_rows": 1.458683101186125,
+    "boustro_cols": -1.0019891156343874,
+    "rows_rev": 1.393167937511862,
+    "cols_rev": 8.73058710350142,
+    "boustro_rows_rev": 4.679037878622694,
+    "boustro_cols_rev": 8.827631996221953
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25493,
+   "llr": 4.310438091486503,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 3.5117287173848126,
+    "cols": -0.3564198797157587,
+    "boustro_rows": 4.310438091486503,
+    "boustro_cols": 0.024723534264467162,
+    "rows_rev": 1.043570054040174,
+    "cols_rev": 2.7068236241807426,
+    "boustro_rows_rev": 3.512668271662733,
+    "boustro_cols_rev": -2.2433892227709293
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25494,
+   "llr": 7.345437781318196,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 3.2263110687795233,
+    "cols": 7.077932655313816,
+    "boustro_rows": 4.528789627996957,
+    "boustro_cols": 3.4853668074961206,
+    "rows_rev": 5.396238208124032,
+    "cols_rev": 5.007094173578025,
+    "boustro_rows_rev": 7.345437781318196,
+    "boustro_cols_rev": 4.761793559778653
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25495,
+   "llr": 5.808974522080462,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": -1.0746779293303916,
+    "cols": 0.3268643549972694,
+    "boustro_rows": 5.808974522080462,
+    "boustro_cols": 0.9565415712436334,
+    "rows_rev": 2.657090728187086,
+    "cols_rev": 4.3665243140371786,
+    "boustro_rows_rev": 5.686660892854434,
+    "boustro_cols_rev": 1.848115940394564
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25496,
+   "llr": 3.5788935835134907,
+   "reading": "rows",
+   "all": {
+    "rows": 3.5788935835134907,
+    "cols": -1.5701132868316563,
+    "boustro_rows": 1.7271445088731525,
+    "boustro_cols": -0.06868552739160805,
+    "rows_rev": 0.9148729779190035,
+    "cols_rev": 2.487826556282016,
+    "boustro_rows_rev": 2.2852072677137585,
+    "boustro_cols_rev": 0.8779915235340923
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25497,
+   "llr": 8.461995879691585,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 3.756948936093977,
+    "cols": -0.9504900828374048,
+    "boustro_rows": -0.1469783732045471,
+    "boustro_cols": 1.384153698516002,
+    "rows_rev": 6.994660400864177,
+    "cols_rev": 1.9902699765789293,
+    "boustro_rows_rev": 8.461995879691585,
+    "boustro_cols_rev": -2.5244066500895315
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25498,
+   "llr": 7.494436214069083,
+   "reading": "rows",
+   "all": {
+    "rows": 7.494436214069083,
+    "cols": -0.12328354586998103,
+    "boustro_rows": 6.308499671302343,
+    "boustro_cols": 0.6020118356905186,
+    "rows_rev": 0.7883810830580842,
+    "cols_rev": 0.45690429683872935,
+    "boustro_rows_rev": 1.428110707623091,
+    "boustro_cols_rev": 1.1185730768911526
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "27x27",
+   "sign": "vig",
+   "seed": 25499,
+   "llr": 16.19958711560821,
+   "reading": "cols",
+   "all": {
+    "rows": 11.791955234576562,
+    "cols": 16.19958711560821,
+    "boustro_rows": 11.754433650592091,
+    "boustro_cols": 1.084516731622898,
+    "rows_rev": 8.197935452156344,
+    "cols_rev": 5.9754698353485765,
+    "boustro_rows_rev": 2.8851538154081027,
+    "boustro_cols_rev": 15.595487663029417
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25400,
+   "llr": 15.041962653230712,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 7.493974662213077,
+    "cols": 0.620469490144842,
+    "boustro_rows": 11.302708911615355,
+    "boustro_cols": 1.4693325541124977,
+    "rows_rev": 15.041962653230712,
+    "cols_rev": -2.4280727688042134,
+    "boustro_rows_rev": 10.049890204820258,
+    "boustro_cols_rev": -1.276195818877568
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25401,
+   "llr": 39.35901227691875,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 16.96361981521386,
+    "cols": 14.27274912506573,
+    "boustro_rows": 25.482312588063905,
+    "boustro_cols": 11.718593307858555,
+    "rows_rev": 39.35901227691875,
+    "cols_rev": 3.328883807652801,
+    "boustro_rows_rev": 23.221174060018257,
+    "boustro_cols_rev": 12.759151152029972
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25402,
+   "llr": 30.57243885058415,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 10.164550133303692,
+    "cols": 9.028748375129908,
+    "boustro_rows": 6.36541825473887,
+    "boustro_cols": 30.57243885058415,
+    "rows_rev": 4.75938352117646,
+    "cols_rev": 19.164635744832594,
+    "boustro_rows_rev": 5.943637975003639,
+    "boustro_cols_rev": 6.528424556699974
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25403,
+   "llr": 34.82002676330194,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 9.462418985717704,
+    "cols": 27.957905528298852,
+    "boustro_rows": 9.99246515600862,
+    "boustro_cols": 34.82002676330194,
+    "rows_rev": 12.592830168021464,
+    "cols_rev": 20.42812427472336,
+    "boustro_rows_rev": 13.674054475089633,
+    "boustro_cols_rev": 20.55182307683026
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25404,
+   "llr": 28.307833088113966,
+   "reading": "rows",
+   "all": {
+    "rows": 28.307833088113966,
+    "cols": 2.8081820775619235,
+    "boustro_rows": 25.30244261616781,
+    "boustro_cols": 13.432738318652355,
+    "rows_rev": 17.99741743941786,
+    "cols_rev": 13.682025951210107,
+    "boustro_rows_rev": 15.167163723152498,
+    "boustro_cols_rev": 12.760717866084178
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25405,
+   "llr": 19.03568054416155,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 16.47623790594207,
+    "cols": 17.968562255416145,
+    "boustro_rows": 11.545991440300895,
+    "boustro_cols": 15.409408755705954,
+    "rows_rev": 10.50788206937159,
+    "cols_rev": 19.03568054416155,
+    "boustro_rows_rev": 18.882465252168004,
+    "boustro_cols_rev": 14.759446517997276
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25406,
+   "llr": 37.02877923741244,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 34.934707701074785,
+    "cols": 10.53287462163189,
+    "boustro_rows": 29.469814072154804,
+    "boustro_cols": 17.263306781751908,
+    "rows_rev": 33.059170966816055,
+    "cols_rev": 13.581635200128403,
+    "boustro_rows_rev": 37.02877923741244,
+    "boustro_cols_rev": 16.550918513103625
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25407,
+   "llr": 23.242561316197225,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 11.71508336525494,
+    "cols": 17.908918837526016,
+    "boustro_rows": 2.7265995330108126,
+    "boustro_cols": 7.2380883993405405,
+    "rows_rev": 6.5983699474795685,
+    "cols_rev": 22.523993924332444,
+    "boustro_rows_rev": 15.426978950187276,
+    "boustro_cols_rev": 23.242561316197225
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25408,
+   "llr": 35.817772008193515,
+   "reading": "rows",
+   "all": {
+    "rows": 35.817772008193515,
+    "cols": 10.761116766396299,
+    "boustro_rows": 35.647946465406676,
+    "boustro_cols": 18.92517156058102,
+    "rows_rev": 25.678644983779577,
+    "cols_rev": 9.550842690881836,
+    "boustro_rows_rev": 28.190497400419645,
+    "boustro_cols_rev": 11.86133617105861
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25409,
+   "llr": 28.927217061549527,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 26.036830268351423,
+    "cols": 14.228723970207739,
+    "boustro_rows": 28.927217061549527,
+    "boustro_cols": 13.172811377845846,
+    "rows_rev": 13.614609918117367,
+    "cols_rev": 7.8305995655127845,
+    "boustro_rows_rev": 13.736068685339887,
+    "boustro_cols_rev": 6.05460540152626
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25410,
+   "llr": 15.893818648603428,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 12.39275910927563,
+    "cols": 15.337585161514653,
+    "boustro_rows": 1.206703455227398,
+    "boustro_cols": 6.213566373313824,
+    "rows_rev": 3.882155438657719,
+    "cols_rev": 15.893818648603428,
+    "boustro_rows_rev": 9.678375799500373,
+    "boustro_cols_rev": 11.026771011773235
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25411,
+   "llr": 28.529516152003907,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 3.6979144306810667,
+    "cols": 26.836382035241968,
+    "boustro_rows": 18.423774036870782,
+    "boustro_cols": 23.957776023938095,
+    "rows_rev": 18.456367763624712,
+    "cols_rev": 16.16941662267891,
+    "boustro_rows_rev": 7.686945391521476,
+    "boustro_cols_rev": 28.529516152003907
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25412,
+   "llr": 20.11565596762557,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 9.380396533596922,
+    "cols": 15.101365153444931,
+    "boustro_rows": 6.15340466535099,
+    "boustro_cols": 3.383473045582832,
+    "rows_rev": 7.475447937318677,
+    "cols_rev": 9.467602545791578,
+    "boustro_rows_rev": 14.599621285532976,
+    "boustro_cols_rev": 20.11565596762557
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25413,
+   "llr": 21.174380947268673,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 16.534062778872794,
+    "cols": 6.466434845434378,
+    "boustro_rows": 21.174380947268673,
+    "boustro_cols": 4.247705054417111,
+    "rows_rev": 20.55505770615946,
+    "cols_rev": 4.36793186562727,
+    "boustro_rows_rev": 19.34906240857208,
+    "boustro_cols_rev": 1.057004435426279
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25414,
+   "llr": 16.61695357458302,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 9.525085905569085,
+    "cols": 16.112751171297532,
+    "boustro_rows": 10.244601926550786,
+    "boustro_cols": 11.328790955209115,
+    "rows_rev": 16.61695357458302,
+    "cols_rev": 13.35356678231392,
+    "boustro_rows_rev": 11.602094842514816,
+    "boustro_cols_rev": 10.8249604180005
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25415,
+   "llr": 26.821504637867747,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 19.911710135414523,
+    "cols": 14.883408635761498,
+    "boustro_rows": 26.821504637867747,
+    "boustro_cols": 21.344209166897144,
+    "rows_rev": 20.854749972578702,
+    "cols_rev": 21.92471242187321,
+    "boustro_rows_rev": 12.064858213899697,
+    "boustro_cols_rev": 25.814615508201314
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25416,
+   "llr": 23.93129209549579,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 11.477742326690986,
+    "cols": -1.2540143104101844,
+    "boustro_rows": 23.88272402666098,
+    "boustro_cols": 5.8280746982336495,
+    "rows_rev": 23.93129209549579,
+    "cols_rev": 9.688822043489836,
+    "boustro_rows_rev": 12.47723973313532,
+    "boustro_cols_rev": 2.904823471810232
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25417,
+   "llr": 34.50679054628836,
+   "reading": "rows",
+   "all": {
+    "rows": 34.50679054628836,
+    "cols": 14.265313150458041,
+    "boustro_rows": 27.021859997479623,
+    "boustro_cols": 10.885478715316822,
+    "rows_rev": 21.501370717491227,
+    "cols_rev": 15.28198093088622,
+    "boustro_rows_rev": 27.40199757567416,
+    "boustro_cols_rev": 14.12682566315516
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25418,
+   "llr": 21.20545807519693,
+   "reading": "rows",
+   "all": {
+    "rows": 21.20545807519693,
+    "cols": 5.332440508961099,
+    "boustro_rows": 15.10450759800915,
+    "boustro_cols": 1.9959934650000832,
+    "rows_rev": 9.49124329676215,
+    "cols_rev": 2.3130346093871594,
+    "boustro_rows_rev": 10.803221888228109,
+    "boustro_cols_rev": 8.154170743599025
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25419,
+   "llr": 43.95560576194157,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 23.05679016893737,
+    "cols": 16.02295904031689,
+    "boustro_rows": 23.450090659590842,
+    "boustro_cols": 32.907633239283314,
+    "rows_rev": 14.547140576720722,
+    "cols_rev": 43.95560576194157,
+    "boustro_rows_rev": 19.4217901351617,
+    "boustro_cols_rev": 22.78157547095634
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25420,
+   "llr": 21.322771082807776,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 16.895739481243254,
+    "cols": 12.929034991183471,
+    "boustro_rows": 21.322771082807776,
+    "boustro_cols": 4.298809263332259,
+    "rows_rev": 19.70003826849188,
+    "cols_rev": 3.502130341224529,
+    "boustro_rows_rev": 17.848082678900482,
+    "boustro_cols_rev": 7.8080031836461785
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25421,
+   "llr": 29.660250772180007,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 3.2267651521647167,
+    "cols": 20.082965602541663,
+    "boustro_rows": 20.547287734891597,
+    "boustro_cols": 14.623404112442131,
+    "rows_rev": 29.660250772180007,
+    "cols_rev": 4.481916698346595,
+    "boustro_rows_rev": 12.503710899848102,
+    "boustro_cols_rev": 11.505437947530481
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25422,
+   "llr": 18.864618085982784,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 14.17693520545572,
+    "cols": 8.95034005900925,
+    "boustro_rows": 18.864618085982784,
+    "boustro_cols": 11.078064702031497,
+    "rows_rev": 8.578085989904139,
+    "cols_rev": 16.45157596683248,
+    "boustro_rows_rev": 2.4270501801865976,
+    "boustro_cols_rev": 9.86854202712766
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25423,
+   "llr": 22.70950424675175,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 12.87169412359026,
+    "cols": 6.940753260675137,
+    "boustro_rows": 16.76851430360648,
+    "boustro_cols": 16.762207661621687,
+    "rows_rev": 19.877168215914935,
+    "cols_rev": 17.133418388271366,
+    "boustro_rows_rev": 22.70950424675175,
+    "boustro_cols_rev": 14.240204052440731
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25424,
+   "llr": 23.80104891541032,
+   "reading": "cols",
+   "all": {
+    "rows": 10.226117630546469,
+    "cols": 23.80104891541032,
+    "boustro_rows": 9.633349033873401,
+    "boustro_cols": 11.711620829594722,
+    "rows_rev": 8.731964034886914,
+    "cols_rev": 8.785520643692053,
+    "boustro_rows_rev": 8.256781913984014,
+    "boustro_cols_rev": 15.707801100702909
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25425,
+   "llr": 26.784847889765842,
+   "reading": "rows",
+   "all": {
+    "rows": 26.784847889765842,
+    "cols": 13.190270861887711,
+    "boustro_rows": 21.767071872458473,
+    "boustro_cols": 8.064187679871338,
+    "rows_rev": 20.385490606835447,
+    "cols_rev": 22.520868210574463,
+    "boustro_rows_rev": 19.598381286785752,
+    "boustro_cols_rev": 10.932940868000514
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25426,
+   "llr": 22.77726080702132,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 18.888557174993366,
+    "cols": 15.633303228766636,
+    "boustro_rows": 13.850627497195092,
+    "boustro_cols": 18.451328752114478,
+    "rows_rev": 3.2061818703646168,
+    "cols_rev": 22.77726080702132,
+    "boustro_rows_rev": 8.403872597707505,
+    "boustro_cols_rev": 20.783404855239496
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25427,
+   "llr": 29.449976270511797,
+   "reading": "rows",
+   "all": {
+    "rows": 29.449976270511797,
+    "cols": 6.0525098754678766,
+    "boustro_rows": 23.79712035683451,
+    "boustro_cols": 4.301983450196531,
+    "rows_rev": 11.794000561137636,
+    "cols_rev": 10.891565210192766,
+    "boustro_rows_rev": 17.07024416418335,
+    "boustro_cols_rev": -0.25220606679067714
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25428,
+   "llr": 14.834582852149651,
+   "reading": "cols",
+   "all": {
+    "rows": 4.314551175830275,
+    "cols": 14.834582852149651,
+    "boustro_rows": 9.413503192730786,
+    "boustro_cols": 8.974718990619294,
+    "rows_rev": 5.354524393095744,
+    "cols_rev": 12.855052579132007,
+    "boustro_rows_rev": 1.9948191268313167,
+    "boustro_cols_rev": 4.106408096037285
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25429,
+   "llr": 31.789177376032967,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 19.799594679077018,
+    "cols": 10.452832842544467,
+    "boustro_rows": 17.54522449306114,
+    "boustro_cols": 10.739817024217245,
+    "rows_rev": 23.08597934351701,
+    "cols_rev": 29.980308551046164,
+    "boustro_rows_rev": 25.075042712851427,
+    "boustro_cols_rev": 31.789177376032967
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25430,
+   "llr": 23.20328004211069,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 10.830612561001999,
+    "cols": 6.101664835960037,
+    "boustro_rows": 18.17192166334962,
+    "boustro_cols": 14.965990739967765,
+    "rows_rev": 14.55226554640194,
+    "cols_rev": 23.20328004211069,
+    "boustro_rows_rev": 6.003471968390841,
+    "boustro_cols_rev": 10.772893204956745
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25431,
+   "llr": 31.482223526743383,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 30.21276720142805,
+    "cols": 9.296863928296716,
+    "boustro_rows": 28.574744382906374,
+    "boustro_cols": 2.2342257241193693,
+    "rows_rev": 23.889043582562408,
+    "cols_rev": 13.522180810281952,
+    "boustro_rows_rev": 31.482223526743383,
+    "boustro_cols_rev": 11.757104222951057
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25432,
+   "llr": 32.328225266517165,
+   "reading": "rows",
+   "all": {
+    "rows": 32.328225266517165,
+    "cols": 18.30912240603493,
+    "boustro_rows": 20.87620026877221,
+    "boustro_cols": 26.974706154506748,
+    "rows_rev": 16.94140735087558,
+    "cols_rev": 26.39624974336857,
+    "boustro_rows_rev": 28.623334118140974,
+    "boustro_cols_rev": 8.343723129464706
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25433,
+   "llr": 35.87765662281436,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 7.5141178333451535,
+    "cols": 26.936268183193533,
+    "boustro_rows": 12.050177158968381,
+    "boustro_cols": 35.87765662281436,
+    "rows_rev": 23.080116279276353,
+    "cols_rev": 21.15731013043205,
+    "boustro_rows_rev": 19.27605826507579,
+    "boustro_cols_rev": 23.45715940488799
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25434,
+   "llr": 25.01138817565152,
+   "reading": "rows",
+   "all": {
+    "rows": 25.01138817565152,
+    "cols": 5.6834430025141955,
+    "boustro_rows": 23.328836814854185,
+    "boustro_cols": 9.121557072477117,
+    "rows_rev": 10.457936798207811,
+    "cols_rev": 6.086181539048994,
+    "boustro_rows_rev": 16.771560156056694,
+    "boustro_cols_rev": 2.0818784958159995
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25435,
+   "llr": 30.02703980707429,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 26.141416763322013,
+    "cols": 16.785073918224953,
+    "boustro_rows": 25.54852014162907,
+    "boustro_cols": 20.309512431475014,
+    "rows_rev": 30.02703980707429,
+    "cols_rev": 7.236258864300908,
+    "boustro_rows_rev": 29.286247375934636,
+    "boustro_cols_rev": 10.542982108084743
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25436,
+   "llr": 29.755166767404262,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 24.269026869903428,
+    "cols": 15.413211147528727,
+    "boustro_rows": 22.319523263040537,
+    "boustro_cols": 13.383693088912878,
+    "rows_rev": 20.80850227139672,
+    "cols_rev": 10.060090390289133,
+    "boustro_rows_rev": 29.755166767404262,
+    "boustro_cols_rev": 22.837409333214964
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25437,
+   "llr": 24.621015508272194,
+   "reading": "rows",
+   "all": {
+    "rows": 24.621015508272194,
+    "cols": 16.149909665186897,
+    "boustro_rows": 17.673256838093494,
+    "boustro_cols": 18.3114221522369,
+    "rows_rev": 11.852710849067535,
+    "cols_rev": 10.898781109017818,
+    "boustro_rows_rev": 15.53130945717021,
+    "boustro_cols_rev": 10.698311196367285
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25438,
+   "llr": 15.421744461846174,
+   "reading": "cols",
+   "all": {
+    "rows": 9.307810255445474,
+    "cols": 15.421744461846174,
+    "boustro_rows": 7.891826650975872,
+    "boustro_cols": 13.486211394497332,
+    "rows_rev": 8.28233379854737,
+    "cols_rev": 8.647420265208893,
+    "boustro_rows_rev": 7.467420358014351,
+    "boustro_cols_rev": 5.663272257928384
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25439,
+   "llr": 32.97430262447551,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 19.648649073729302,
+    "cols": 2.7260502002595786,
+    "boustro_rows": 32.97430262447551,
+    "boustro_cols": 6.045564129327886,
+    "rows_rev": 11.47755249085094,
+    "cols_rev": 15.424712869258201,
+    "boustro_rows_rev": 4.864618662730663,
+    "boustro_cols_rev": 6.158220866277134
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25440,
+   "llr": 20.408183891237968,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 10.759253978373636,
+    "cols": 16.960114677186084,
+    "boustro_rows": 8.339372497791373,
+    "boustro_cols": 10.39371724442617,
+    "rows_rev": 9.742931590416447,
+    "cols_rev": 20.370600366995404,
+    "boustro_rows_rev": 11.193980186282715,
+    "boustro_cols_rev": 20.408183891237968
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25441,
+   "llr": 26.75242773177797,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 21.26796041791613,
+    "cols": 17.62025384427352,
+    "boustro_rows": 17.47744085250997,
+    "boustro_cols": 4.237808985913944,
+    "rows_rev": 14.891283361209844,
+    "cols_rev": 4.576653553628148,
+    "boustro_rows_rev": 26.75242773177797,
+    "boustro_cols_rev": 9.958626040522176
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25442,
+   "llr": 17.013032487922374,
+   "reading": "rows",
+   "all": {
+    "rows": 17.013032487922374,
+    "cols": -0.9552217049813407,
+    "boustro_rows": 13.059526096796617,
+    "boustro_cols": 4.804805072905765,
+    "rows_rev": 15.228392625187098,
+    "cols_rev": 1.8397656538663796,
+    "boustro_rows_rev": 14.46720814955961,
+    "boustro_cols_rev": 2.5729330859176116
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25443,
+   "llr": 31.873196590506268,
+   "reading": "rows",
+   "all": {
+    "rows": 31.873196590506268,
+    "cols": 15.117773408183439,
+    "boustro_rows": 16.535574951677063,
+    "boustro_cols": 27.75986722171001,
+    "rows_rev": 13.656201845665237,
+    "cols_rev": 20.985966231899056,
+    "boustro_rows_rev": 27.254751438313633,
+    "boustro_cols_rev": 13.76019725958804
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25444,
+   "llr": 19.63833295403083,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 15.392126901403117,
+    "cols": 5.216170662995864,
+    "boustro_rows": 19.63833295403083,
+    "boustro_cols": 6.9764846893604044,
+    "rows_rev": 13.831802462292217,
+    "cols_rev": 9.953771942225103,
+    "boustro_rows_rev": 11.10143010750653,
+    "boustro_cols_rev": 8.054312670250056
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25445,
+   "llr": 35.62674202243397,
+   "reading": "rows",
+   "all": {
+    "rows": 35.62674202243397,
+    "cols": 8.336388879413335,
+    "boustro_rows": 28.550403479075158,
+    "boustro_cols": 4.533988032090747,
+    "rows_rev": 20.64423675044327,
+    "cols_rev": 4.516678901658452,
+    "boustro_rows_rev": 23.640663317971303,
+    "boustro_cols_rev": 10.988177051925504
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25446,
+   "llr": 36.05761335386296,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 30.161202333557412,
+    "cols": 8.416931773876513,
+    "boustro_rows": 36.05761335386296,
+    "boustro_cols": 11.197843729955821,
+    "rows_rev": 28.020230793940755,
+    "cols_rev": 13.722009094772147,
+    "boustro_rows_rev": 17.353586768897912,
+    "boustro_cols_rev": 9.603688402432454
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25447,
+   "llr": 31.740928338767844,
+   "reading": "rows",
+   "all": {
+    "rows": 31.740928338767844,
+    "cols": 2.4033362181594384,
+    "boustro_rows": 22.424822867589228,
+    "boustro_cols": 0.9402264708696748,
+    "rows_rev": 12.971893192972857,
+    "cols_rev": 8.104798795388433,
+    "boustro_rows_rev": 20.703573193080956,
+    "boustro_cols_rev": 10.67038089809921
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25448,
+   "llr": 26.759078078793664,
+   "reading": "rows",
+   "all": {
+    "rows": 26.759078078793664,
+    "cols": 12.542692280482697,
+    "boustro_rows": 19.333438338704127,
+    "boustro_cols": 17.929743078776482,
+    "rows_rev": 9.412973523950768,
+    "cols_rev": 10.99014273496141,
+    "boustro_rows_rev": 16.508534900819996,
+    "boustro_cols_rev": -0.3796351298378795
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25449,
+   "llr": 26.449652866847373,
+   "reading": "rows",
+   "all": {
+    "rows": 26.449652866847373,
+    "cols": 9.916322541454974,
+    "boustro_rows": 15.936277293815692,
+    "boustro_cols": 6.022866133140269,
+    "rows_rev": 10.652827457611238,
+    "cols_rev": 17.98905191210406,
+    "boustro_rows_rev": 19.251491390427873,
+    "boustro_cols_rev": 9.47945291185988
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25450,
+   "llr": 37.17824580988918,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 25.452152453454346,
+    "cols": 0.7811695102936937,
+    "boustro_rows": 24.90719151264784,
+    "boustro_cols": 6.4898155840301115,
+    "rows_rev": 29.363222553914966,
+    "cols_rev": 10.721528695933102,
+    "boustro_rows_rev": 37.17824580988918,
+    "boustro_cols_rev": 2.6407560941361226
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25451,
+   "llr": 20.936795822696695,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 17.796214874978432,
+    "cols": 11.501593480360498,
+    "boustro_rows": 16.414630633888464,
+    "boustro_cols": 5.539902859543417,
+    "rows_rev": 18.671248789830315,
+    "cols_rev": 3.0066553618598846,
+    "boustro_rows_rev": 20.936795822696695,
+    "boustro_cols_rev": 4.136070469984588
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25452,
+   "llr": 35.41651839244378,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 18.156710086734165,
+    "cols": 17.383900773141704,
+    "boustro_rows": 18.975587142727363,
+    "boustro_cols": 12.482045525248395,
+    "rows_rev": 31.304816284538447,
+    "cols_rev": 10.350819313412103,
+    "boustro_rows_rev": 35.41651839244378,
+    "boustro_cols_rev": 20.20423121449585
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25453,
+   "llr": 30.213041414504005,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 19.673592423063383,
+    "cols": 25.12330395044637,
+    "boustro_rows": 23.36936516275273,
+    "boustro_cols": 30.213041414504005,
+    "rows_rev": 18.814552274502603,
+    "cols_rev": 19.896271583900216,
+    "boustro_rows_rev": 13.036568792629623,
+    "boustro_cols_rev": 17.81542007780581
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25454,
+   "llr": 25.440450181067263,
+   "reading": "rows",
+   "all": {
+    "rows": 25.440450181067263,
+    "cols": 18.943791110048096,
+    "boustro_rows": 23.589567693599747,
+    "boustro_cols": 18.33740731400485,
+    "rows_rev": 20.820399592201284,
+    "cols_rev": 11.205150299324032,
+    "boustro_rows_rev": 22.45077317996538,
+    "boustro_cols_rev": 11.52445702241539
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25455,
+   "llr": 30.063842016668787,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 15.049343105423304,
+    "cols": 3.4312370481820835,
+    "boustro_rows": 30.063842016668787,
+    "boustro_cols": 0.04428477508508877,
+    "rows_rev": 22.7639097071351,
+    "cols_rev": 6.115023446274336,
+    "boustro_rows_rev": 12.572635289163372,
+    "boustro_cols_rev": 13.378165830285525
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25456,
+   "llr": 22.919970794644087,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 7.851761759558485,
+    "cols": 8.236652353723457,
+    "boustro_rows": 10.727134771807869,
+    "boustro_cols": -1.3507797854426826,
+    "rows_rev": 19.762915743327994,
+    "cols_rev": 4.297539300463086,
+    "boustro_rows_rev": 22.919970794644087,
+    "boustro_cols_rev": 11.919924763132713
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25457,
+   "llr": 39.19791470508153,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 18.41725220067019,
+    "cols": 12.15552900469811,
+    "boustro_rows": 25.516627069077458,
+    "boustro_cols": 7.4689533560135715,
+    "rows_rev": 39.19791470508153,
+    "cols_rev": 1.125649997788969,
+    "boustro_rows_rev": 34.41676256370556,
+    "boustro_cols_rev": -0.7679784098227174
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25458,
+   "llr": 27.351637997310718,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 11.871366396927442,
+    "cols": 0.5714474398705534,
+    "boustro_rows": 27.351637997310718,
+    "boustro_cols": 6.965924583008928,
+    "rows_rev": 20.82488890745799,
+    "cols_rev": 14.797588071323844,
+    "boustro_rows_rev": 5.4638182095832235,
+    "boustro_cols_rev": 15.299258151952017
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25459,
+   "llr": 26.360295603825307,
+   "reading": "cols",
+   "all": {
+    "rows": 4.698475897795106,
+    "cols": 26.360295603825307,
+    "boustro_rows": 4.963831474400649,
+    "boustro_cols": 21.011142779867896,
+    "rows_rev": 4.654977759430494,
+    "cols_rev": 5.624376467138518,
+    "boustro_rows_rev": 3.2802717979175213,
+    "boustro_cols_rev": 15.55323920182991
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25460,
+   "llr": 35.963527787941985,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 31.590998920800303,
+    "cols": 2.377989077187067,
+    "boustro_rows": 35.963527787941985,
+    "boustro_cols": 4.943484207942674,
+    "rows_rev": 24.40682425515388,
+    "cols_rev": 11.946093939552611,
+    "boustro_rows_rev": 21.202069130138625,
+    "boustro_cols_rev": 5.485984870418633
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25461,
+   "llr": 22.902258280661044,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 9.311363319948214,
+    "cols": 19.66806094005915,
+    "boustro_rows": 14.898134088864026,
+    "boustro_cols": 12.68803211697832,
+    "rows_rev": 21.56988749527636,
+    "cols_rev": 3.5302256374611716,
+    "boustro_rows_rev": 22.902258280661044,
+    "boustro_cols_rev": 2.543192453004849
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25462,
+   "llr": 13.532751281650235,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 5.314266937551565,
+    "cols": 13.321942131676224,
+    "boustro_rows": 6.963040799380451,
+    "boustro_cols": 13.532751281650235,
+    "rows_rev": 3.0098183571826667,
+    "cols_rev": 8.37325645295141,
+    "boustro_rows_rev": 1.2187264416438666,
+    "boustro_cols_rev": 4.832590434475151
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25463,
+   "llr": 30.35454770396518,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 13.061637890838483,
+    "cols": 12.847004269467561,
+    "boustro_rows": 30.35454770396518,
+    "boustro_cols": 17.521928025645593,
+    "rows_rev": 25.950281237449417,
+    "cols_rev": 27.48900940976455,
+    "boustro_rows_rev": 11.336603093338908,
+    "boustro_cols_rev": 28.905922376650324
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25464,
+   "llr": 30.13938449889656,
+   "reading": "rows",
+   "all": {
+    "rows": 30.13938449889656,
+    "cols": 15.076103646026695,
+    "boustro_rows": 30.11720862485481,
+    "boustro_cols": 12.025506112316634,
+    "rows_rev": 21.891613089147995,
+    "cols_rev": 8.298760378369934,
+    "boustro_rows_rev": 22.99774933581284,
+    "boustro_cols_rev": 7.747399386154939
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25465,
+   "llr": 23.406536317949303,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 2.500191571176856,
+    "cols": 9.203148359838451,
+    "boustro_rows": -2.704736454069007,
+    "boustro_cols": 16.980701137782944,
+    "rows_rev": -2.3523928222034556,
+    "cols_rev": 23.406536317949303,
+    "boustro_rows_rev": -0.6892466698318458,
+    "boustro_cols_rev": 9.994990370315008
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25466,
+   "llr": 26.950055919948227,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 16.806611113906,
+    "cols": 3.3421918391845793,
+    "boustro_rows": 10.133586779005782,
+    "boustro_cols": 2.887607688672688,
+    "rows_rev": 24.312074321030195,
+    "cols_rev": 3.9130850159922375,
+    "boustro_rows_rev": 26.950055919948227,
+    "boustro_cols_rev": 5.128888230002303
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25467,
+   "llr": 17.830318880091,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 13.724661140479384,
+    "cols": 6.001261932211037,
+    "boustro_rows": 6.857332063039394,
+    "boustro_cols": 8.039190674464407,
+    "rows_rev": 14.976470717008851,
+    "cols_rev": 9.708319155239678,
+    "boustro_rows_rev": 17.830318880091,
+    "boustro_cols_rev": 5.17317166606972
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25468,
+   "llr": 35.36185092018695,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 27.856692010308507,
+    "cols": 20.502891608242408,
+    "boustro_rows": 26.34380728603901,
+    "boustro_cols": 23.155338579980253,
+    "rows_rev": 33.937409709257736,
+    "cols_rev": 26.58790392300216,
+    "boustro_rows_rev": 35.36185092018695,
+    "boustro_cols_rev": 17.365398867505064
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25469,
+   "llr": 26.77196048255746,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 10.522626363741438,
+    "cols": 14.85937738135135,
+    "boustro_rows": 8.180444167999212,
+    "boustro_cols": 12.35324119439565,
+    "rows_rev": 9.876699885719063,
+    "cols_rev": 26.77196048255746,
+    "boustro_rows_rev": 10.327513303888736,
+    "boustro_cols_rev": 4.982617697296973
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25470,
+   "llr": 29.73545527899796,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 29.31813654748248,
+    "cols": 13.892805997411415,
+    "boustro_rows": 14.454690499775097,
+    "boustro_cols": 15.201794930706455,
+    "rows_rev": 23.683030247232182,
+    "cols_rev": 22.786149630577256,
+    "boustro_rows_rev": 29.73545527899796,
+    "boustro_cols_rev": 17.94763968178995
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25471,
+   "llr": 34.64609590370446,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 30.61215032875043,
+    "cols": 18.787353500041718,
+    "boustro_rows": 34.64609590370446,
+    "boustro_cols": 9.526026543214357,
+    "rows_rev": 26.474055362290073,
+    "cols_rev": 12.77380753735315,
+    "boustro_rows_rev": 18.880793232945052,
+    "boustro_cols_rev": 11.920732142784345
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25472,
+   "llr": 34.42284584488425,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 34.20789942322381,
+    "cols": 5.2868239223826095,
+    "boustro_rows": 34.42284584488425,
+    "boustro_cols": 16.82575249642332,
+    "rows_rev": 11.556420221856115,
+    "cols_rev": 16.909586083664635,
+    "boustro_rows_rev": 18.433843767732924,
+    "boustro_cols_rev": 7.810546198502834
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25473,
+   "llr": 33.663088823873295,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 13.915042330854249,
+    "cols": 18.375764862661526,
+    "boustro_rows": 21.173837611835552,
+    "boustro_cols": 4.1338693596021585,
+    "rows_rev": 20.255219010643486,
+    "cols_rev": 8.595431463400018,
+    "boustro_rows_rev": 13.692887194080413,
+    "boustro_cols_rev": 33.663088823873295
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25474,
+   "llr": 26.713673594946613,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 15.685679233862174,
+    "cols": 7.771844844510724,
+    "boustro_rows": 21.86440530006257,
+    "boustro_cols": 7.098049522681777,
+    "rows_rev": 24.45348666388054,
+    "cols_rev": 13.718628756095768,
+    "boustro_rows_rev": 18.56005011612433,
+    "boustro_cols_rev": 26.713673594946613
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25475,
+   "llr": 30.070465884754412,
+   "reading": "rows",
+   "all": {
+    "rows": 30.070465884754412,
+    "cols": 21.446307094167423,
+    "boustro_rows": 26.14361371524501,
+    "boustro_cols": 10.185188428843048,
+    "rows_rev": 27.89851107175764,
+    "cols_rev": 11.768320302354368,
+    "boustro_rows_rev": 29.432933951372434,
+    "boustro_cols_rev": 18.673444852867306
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25476,
+   "llr": 20.112366311627284,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 1.5409941772745697,
+    "cols": 9.813605718740291,
+    "boustro_rows": 6.002953303881895,
+    "boustro_cols": 20.112366311627284,
+    "rows_rev": 12.576340007166436,
+    "cols_rev": 12.66668061563314,
+    "boustro_rows_rev": 6.538661694193252,
+    "boustro_cols_rev": 6.946103894143107
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25477,
+   "llr": 9.033456805630067,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 8.238899313717866,
+    "cols": 2.5898141244756516,
+    "boustro_rows": 1.9364229575871832,
+    "boustro_cols": 8.370828084698132,
+    "rows_rev": -0.4084810090539577,
+    "cols_rev": 8.067238357737551,
+    "boustro_rows_rev": 7.093919650660155,
+    "boustro_cols_rev": 9.033456805630067
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25478,
+   "llr": 51.48473945905744,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 36.14117478644448,
+    "cols": 7.180835463310359,
+    "boustro_rows": 28.780038858386433,
+    "boustro_cols": 10.901839530779853,
+    "rows_rev": 40.767358793022595,
+    "cols_rev": 11.352819670667486,
+    "boustro_rows_rev": 51.48473945905744,
+    "boustro_cols_rev": 20.388384693331773
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25479,
+   "llr": 14.627611618948777,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 11.198438184499082,
+    "cols": 8.57880467635323,
+    "boustro_rows": 13.799278843006505,
+    "boustro_cols": 11.375893791951512,
+    "rows_rev": 13.83164053767905,
+    "cols_rev": 9.12771716184443,
+    "boustro_rows_rev": 12.891033157789025,
+    "boustro_cols_rev": 14.627611618948777
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25480,
+   "llr": 29.639732602290223,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 19.406741311710448,
+    "cols": 11.391937231981501,
+    "boustro_rows": 26.872766308045357,
+    "boustro_cols": 24.268368520242802,
+    "rows_rev": 29.639732602290223,
+    "cols_rev": 23.097125171990683,
+    "boustro_rows_rev": 22.526884567664638,
+    "boustro_cols_rev": 0.7539965374558051
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25481,
+   "llr": 22.3648969558094,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 12.136276532238753,
+    "cols": 13.99075977680559,
+    "boustro_rows": 12.480399959234546,
+    "boustro_cols": 22.3648969558094,
+    "rows_rev": 17.116844990056507,
+    "cols_rev": 11.94516699353926,
+    "boustro_rows_rev": 20.73009153156727,
+    "boustro_cols_rev": 17.94949068046617
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25482,
+   "llr": 28.986873465755707,
+   "reading": "cols",
+   "all": {
+    "rows": 21.26116781379642,
+    "cols": 28.986873465755707,
+    "boustro_rows": 21.2551591419774,
+    "boustro_cols": 22.468602877871945,
+    "rows_rev": 18.86704225201902,
+    "cols_rev": 4.962595963078002,
+    "boustro_rows_rev": 18.76273502926142,
+    "boustro_cols_rev": 12.321203221826181
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25483,
+   "llr": 9.87079276653958,
+   "reading": "rows",
+   "all": {
+    "rows": 9.87079276653958,
+    "cols": 5.697072445461799,
+    "boustro_rows": 7.635231193560685,
+    "boustro_cols": 5.588742361164805,
+    "rows_rev": 8.725373812805174,
+    "cols_rev": 5.95250308946197,
+    "boustro_rows_rev": 8.083993678040315,
+    "boustro_cols_rev": 5.000409663772189
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25484,
+   "llr": 35.279537759899995,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 33.45942351856456,
+    "cols": -1.9540680743198209,
+    "boustro_rows": 25.11889544746691,
+    "boustro_cols": 2.0102937316682983,
+    "rows_rev": 23.233007770168115,
+    "cols_rev": 8.222219468122148,
+    "boustro_rows_rev": 35.279537759899995,
+    "boustro_cols_rev": 10.045255069456744
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25485,
+   "llr": 17.673982619389335,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 16.45024948897344,
+    "cols": 9.005684157986707,
+    "boustro_rows": 17.242893405310042,
+    "boustro_cols": 11.095257495110673,
+    "rows_rev": 12.713279424662232,
+    "cols_rev": 4.789882724940526,
+    "boustro_rows_rev": 17.673982619389335,
+    "boustro_cols_rev": 12.016674781600159
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25486,
+   "llr": 28.803828460129353,
+   "reading": "rows",
+   "all": {
+    "rows": 28.803828460129353,
+    "cols": -1.245152555009554,
+    "boustro_rows": 16.01232512882416,
+    "boustro_cols": -2.247000597180886,
+    "rows_rev": 16.207415995785595,
+    "cols_rev": 3.2759737041274093,
+    "boustro_rows_rev": 24.71119515881901,
+    "boustro_cols_rev": -1.3558291519202612
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25487,
+   "llr": 19.99792126427792,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 18.754436294409516,
+    "cols": 0.8952674153656517,
+    "boustro_rows": 19.99792126427792,
+    "boustro_cols": -1.1193629449462605,
+    "rows_rev": 18.776336475165408,
+    "cols_rev": -0.8973819428383649,
+    "boustro_rows_rev": 14.38376037466196,
+    "boustro_cols_rev": 13.13260105051404
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25488,
+   "llr": 24.54134922440744,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 14.229093575510433,
+    "cols": 15.228960354322226,
+    "boustro_rows": 12.503150619573262,
+    "boustro_cols": 15.482449826032735,
+    "rows_rev": 12.58970080857489,
+    "cols_rev": 24.54134922440744,
+    "boustro_rows_rev": 13.402880419458143,
+    "boustro_cols_rev": 16.253607639888287
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25489,
+   "llr": 25.227041768558138,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 17.224161798122623,
+    "cols": 4.515942294664001,
+    "boustro_rows": 13.262350681574844,
+    "boustro_cols": 20.79098578773028,
+    "rows_rev": 22.183923212191985,
+    "cols_rev": 25.227041768558138,
+    "boustro_rows_rev": 24.99440534798896,
+    "boustro_cols_rev": 24.206228964813818
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25490,
+   "llr": 40.27412111241529,
+   "reading": "cols",
+   "all": {
+    "rows": 27.886853922017053,
+    "cols": 40.27412111241529,
+    "boustro_rows": 25.285491227401508,
+    "boustro_cols": 15.293011923888571,
+    "rows_rev": 38.55152851567891,
+    "cols_rev": 18.249440267870796,
+    "boustro_rows_rev": 36.724688239653005,
+    "boustro_cols_rev": 35.20341013478446
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25491,
+   "llr": 30.259102834881105,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 7.425986846367778,
+    "cols": 17.028102030053105,
+    "boustro_rows": 25.120230152778277,
+    "boustro_cols": 11.989508404775734,
+    "rows_rev": 30.259102834881105,
+    "cols_rev": 10.837445687923264,
+    "boustro_rows_rev": 13.827141380091234,
+    "boustro_cols_rev": 6.645154567592726
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25492,
+   "llr": 33.323249459686394,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 21.420855343905714,
+    "cols": 24.4440272861425,
+    "boustro_rows": 24.39096657895425,
+    "boustro_cols": 18.253277124590113,
+    "rows_rev": 18.628837391926936,
+    "cols_rev": 24.231217114182527,
+    "boustro_rows_rev": 16.85966300308064,
+    "boustro_cols_rev": 33.323249459686394
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25493,
+   "llr": 18.220349099126906,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 11.953183293750953,
+    "cols": 13.802869737966375,
+    "boustro_rows": 12.746970357809914,
+    "boustro_cols": 4.511557660187009,
+    "rows_rev": 10.753404135915844,
+    "cols_rev": 13.015411362959185,
+    "boustro_rows_rev": 10.220105471309125,
+    "boustro_cols_rev": 18.220349099126906
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25494,
+   "llr": 24.812445326221678,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 15.184431644202505,
+    "cols": 18.82068356579066,
+    "boustro_rows": 5.840838979680939,
+    "boustro_cols": 24.633378456017454,
+    "rows_rev": 3.085210880593422,
+    "cols_rev": 24.812445326221678,
+    "boustro_rows_rev": 10.608691412975986,
+    "boustro_cols_rev": 18.914728883052703
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25495,
+   "llr": 28.616301155132533,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 10.681032202010101,
+    "cols": 19.556680699627123,
+    "boustro_rows": 16.914462978710617,
+    "boustro_cols": 8.077949690016794,
+    "rows_rev": 28.616301155132533,
+    "cols_rev": 11.651395314531783,
+    "boustro_rows_rev": 16.99401214125237,
+    "boustro_cols_rev": 12.022031176451492
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25496,
+   "llr": 23.000155272169195,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 16.782607956827178,
+    "cols": 2.8551875289131203,
+    "boustro_rows": 22.891927076710544,
+    "boustro_cols": 6.949710133552799,
+    "rows_rev": 23.000155272169195,
+    "cols_rev": 8.869225453608124,
+    "boustro_rows_rev": 19.96177625337623,
+    "boustro_cols_rev": 4.215790838938574
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25497,
+   "llr": 24.18899678593698,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 4.654504117123906,
+    "cols": 11.833922048513159,
+    "boustro_rows": 10.107436465375486,
+    "boustro_cols": 19.32837236087289,
+    "rows_rev": 24.18899678593698,
+    "cols_rev": 7.507554509504189,
+    "boustro_rows_rev": 16.888110786444486,
+    "boustro_cols_rev": 5.818105448046481
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25498,
+   "llr": 13.549187257721314,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 10.942831841691259,
+    "cols": 9.581432769804906,
+    "boustro_rows": 6.354488067937837,
+    "boustro_cols": 7.958578961492094,
+    "rows_rev": 8.867160731087552,
+    "cols_rev": 6.250323280136399,
+    "boustro_rows_rev": 13.549187257721314,
+    "boustro_cols_rev": 6.86938910733852
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "9x81",
+   "sign": "vig",
+   "seed": 25499,
+   "llr": 23.87551182041898,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 12.674454994084499,
+    "cols": 17.68017134273532,
+    "boustro_rows": 22.591509618109285,
+    "boustro_cols": 22.350582472501173,
+    "rows_rev": 10.557439761716978,
+    "cols_rev": 23.87551182041898,
+    "boustro_rows_rev": 9.414744387354403,
+    "boustro_cols_rev": 17.64655684639274
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25400,
+   "llr": 26.39154861361203,
+   "reading": "rows",
+   "all": {
+    "rows": 26.39154861361203,
+    "cols": 15.891831093582823,
+    "boustro_rows": 24.816639727033817,
+    "boustro_cols": 17.498842574012997,
+    "rows_rev": 18.670746851760214,
+    "cols_rev": 25.717825430411267,
+    "boustro_rows_rev": 20.76593942901991,
+    "boustro_cols_rev": 24.08657894690441
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25401,
+   "llr": 13.733008745497045,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 9.310848028288547,
+    "cols": 3.495751419250155,
+    "boustro_rows": 8.052944588785522,
+    "boustro_cols": 3.328466316590948,
+    "rows_rev": 11.37987832521003,
+    "cols_rev": 7.8330226672346726,
+    "boustro_rows_rev": 13.733008745497045,
+    "boustro_cols_rev": 3.719236812213694
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25402,
+   "llr": 40.72147351820013,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 16.673770358272577,
+    "cols": 35.12083176036458,
+    "boustro_rows": 28.191498702155513,
+    "boustro_cols": 20.151001842836195,
+    "rows_rev": 40.72147351820013,
+    "cols_rev": 19.45384513030058,
+    "boustro_rows_rev": 36.051198796126755,
+    "boustro_cols_rev": 34.58218589436137
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25403,
+   "llr": 18.047114708002482,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 14.246294760353976,
+    "cols": 5.031193478939713,
+    "boustro_rows": 16.00018714880298,
+    "boustro_cols": 10.206824637045429,
+    "rows_rev": 18.047114708002482,
+    "cols_rev": 14.083500226085562,
+    "boustro_rows_rev": 7.295946915625791,
+    "boustro_cols_rev": 4.980756250415652
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25404,
+   "llr": 28.07324121575448,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 19.64400949304263,
+    "cols": 26.725076014156457,
+    "boustro_rows": 12.348493030937789,
+    "boustro_cols": 28.07324121575448,
+    "rows_rev": 9.66525762237552,
+    "cols_rev": 12.473598748239056,
+    "boustro_rows_rev": 16.310570356108656,
+    "boustro_cols_rev": 12.872666304025188
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25405,
+   "llr": 49.39960361393696,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 21.50270760237572,
+    "cols": 25.397242779938097,
+    "boustro_rows": 29.650445096072872,
+    "boustro_cols": 34.62290709679792,
+    "rows_rev": 32.640015693900295,
+    "cols_rev": 49.39960361393696,
+    "boustro_rows_rev": 22.821206231112683,
+    "boustro_cols_rev": 34.83784417807601
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25406,
+   "llr": 24.39072277703781,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 22.8228146361198,
+    "cols": 23.965224575199954,
+    "boustro_rows": 20.20501080957183,
+    "boustro_cols": 12.077402573754625,
+    "rows_rev": 18.189599288481077,
+    "cols_rev": 8.918976592673516,
+    "boustro_rows_rev": 24.39072277703781,
+    "boustro_cols_rev": 20.955295283819396
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25407,
+   "llr": 27.71909255846731,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -2.338470955587127,
+    "cols": 21.183411358158992,
+    "boustro_rows": 8.086469568950633,
+    "boustro_cols": 14.382432985139076,
+    "rows_rev": 3.0898956869637004,
+    "cols_rev": 15.502947648100871,
+    "boustro_rows_rev": 6.348086320555467,
+    "boustro_cols_rev": 27.71909255846731
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25408,
+   "llr": 26.467912517011428,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 13.314625311208601,
+    "cols": 20.613400880169138,
+    "boustro_rows": 26.467912517011428,
+    "boustro_cols": 25.56780690606047,
+    "rows_rev": 24.646783698341096,
+    "cols_rev": 23.447511662657234,
+    "boustro_rows_rev": 18.35944687737856,
+    "boustro_cols_rev": 20.99353742897756
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25409,
+   "llr": 22.298605659166242,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 15.676610272854305,
+    "cols": 20.02586161082536,
+    "boustro_rows": 16.675636786369978,
+    "boustro_cols": 18.168969914365334,
+    "rows_rev": 12.25301263871961,
+    "cols_rev": 18.284854756584537,
+    "boustro_rows_rev": 22.298605659166242,
+    "boustro_cols_rev": 21.63660455112722
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25410,
+   "llr": 26.045380267861674,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 25.481643392796286,
+    "cols": 23.76670550585277,
+    "boustro_rows": 24.96005446543404,
+    "boustro_cols": 12.635771814615055,
+    "rows_rev": 26.045380267861674,
+    "cols_rev": 12.243721330781227,
+    "boustro_rows_rev": 20.3629049486608,
+    "boustro_cols_rev": 19.625847083395456
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25411,
+   "llr": 26.60011339508992,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 13.632308294934774,
+    "cols": 9.327693925064068,
+    "boustro_rows": 12.533198895256646,
+    "boustro_cols": 7.278228044278421,
+    "rows_rev": 3.1051648251836923,
+    "cols_rev": 22.35068198703175,
+    "boustro_rows_rev": 12.32856684214812,
+    "boustro_cols_rev": 26.60011339508992
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25412,
+   "llr": 22.53750222020426,
+   "reading": "cols",
+   "all": {
+    "rows": 12.240016456537433,
+    "cols": 22.53750222020426,
+    "boustro_rows": 12.463305567800035,
+    "boustro_cols": 17.159277144540283,
+    "rows_rev": 12.287514593142078,
+    "cols_rev": 14.708395939831462,
+    "boustro_rows_rev": 14.681904529298663,
+    "boustro_cols_rev": 19.756781680100175
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25413,
+   "llr": 32.380027676238115,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 3.5241967158094667,
+    "cols": 23.211631952533935,
+    "boustro_rows": 7.104872729109502,
+    "boustro_cols": 32.380027676238115,
+    "rows_rev": 1.7002643550486027,
+    "cols_rev": 7.571073171875923,
+    "boustro_rows_rev": -0.023265041284048493,
+    "boustro_cols_rev": 5.866839730994343
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25414,
+   "llr": 46.341558926062135,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 21.69680322511931,
+    "cols": 24.48933194711799,
+    "boustro_rows": 46.341558926062135,
+    "boustro_cols": 18.70730187807021,
+    "rows_rev": 30.162669178144824,
+    "cols_rev": 13.198035181728756,
+    "boustro_rows_rev": 13.677885718602738,
+    "boustro_cols_rev": 25.895790058335933
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25415,
+   "llr": 32.724293165151266,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 25.11058476710923,
+    "cols": 27.692464115578787,
+    "boustro_rows": 10.550013244543152,
+    "boustro_cols": 32.724293165151266,
+    "rows_rev": 17.339131488771727,
+    "cols_rev": 21.267896223993375,
+    "boustro_rows_rev": 21.493873559666554,
+    "boustro_cols_rev": 19.33435411393748
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25416,
+   "llr": 20.77566260155436,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 10.00241108527689,
+    "cols": 4.669329320820452,
+    "boustro_rows": 8.478169971848729,
+    "boustro_cols": 11.001848280951435,
+    "rows_rev": 12.453034415542334,
+    "cols_rev": 20.77566260155436,
+    "boustro_rows_rev": 13.949429196485653,
+    "boustro_cols_rev": 18.697590688866057
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25417,
+   "llr": 25.511696944938194,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 0.04507583162194351,
+    "cols": 11.089315918668945,
+    "boustro_rows": 2.148097995727767,
+    "boustro_cols": 18.467579073927936,
+    "rows_rev": 8.26379521210174,
+    "cols_rev": 25.511696944938194,
+    "boustro_rows_rev": 5.286670464185136,
+    "boustro_cols_rev": 12.394301916376662
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25418,
+   "llr": 32.34169408283378,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 6.59328988732932,
+    "cols": 10.087829497206258,
+    "boustro_rows": 8.256619389225762,
+    "boustro_cols": 18.107535954308332,
+    "rows_rev": 13.894424084605816,
+    "cols_rev": 32.34169408283378,
+    "boustro_rows_rev": 10.144835447954392,
+    "boustro_cols_rev": 28.86523535401011
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25419,
+   "llr": 22.57944304500461,
+   "reading": "cols",
+   "all": {
+    "rows": 18.531651520999276,
+    "cols": 22.57944304500461,
+    "boustro_rows": 13.008077104921085,
+    "boustro_cols": 18.370407402444016,
+    "rows_rev": 16.155061260888942,
+    "cols_rev": 17.370563292280167,
+    "boustro_rows_rev": 13.648346199116531,
+    "boustro_cols_rev": 20.16436163491835
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25420,
+   "llr": 27.10332229309779,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 8.679518483265383,
+    "cols": 21.871728179296042,
+    "boustro_rows": 6.303677647530094,
+    "boustro_cols": 21.28466793568805,
+    "rows_rev": 10.951164027854247,
+    "cols_rev": 23.597280973201578,
+    "boustro_rows_rev": 4.2994982924938085,
+    "boustro_cols_rev": 27.10332229309779
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25421,
+   "llr": 21.4703499069592,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 12.767927789587247,
+    "cols": 14.386862972564359,
+    "boustro_rows": 10.526687311179103,
+    "boustro_cols": 7.615133216391314,
+    "rows_rev": 18.67003684378551,
+    "cols_rev": 10.88737640556883,
+    "boustro_rows_rev": 21.4703499069592,
+    "boustro_cols_rev": 10.929194270329845
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25422,
+   "llr": 17.866618762161124,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 8.533483987403997,
+    "cols": 13.956839390783898,
+    "boustro_rows": 8.800709091131466,
+    "boustro_cols": 7.229280229392316,
+    "rows_rev": 11.064403483870592,
+    "cols_rev": 12.747617407151665,
+    "boustro_rows_rev": 4.821859910809508,
+    "boustro_cols_rev": 17.866618762161124
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25423,
+   "llr": 20.7390868491907,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 8.253861772275286,
+    "cols": 16.312118970138272,
+    "boustro_rows": 6.279051218090444,
+    "boustro_cols": 11.323581005907272,
+    "rows_rev": 20.7390868491907,
+    "cols_rev": 15.215837804247712,
+    "boustro_rows_rev": 12.907501326728834,
+    "boustro_cols_rev": 19.364898385046672
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25424,
+   "llr": 22.93344019848655,
+   "reading": "rows",
+   "all": {
+    "rows": 22.93344019848655,
+    "cols": 18.89209638036982,
+    "boustro_rows": 16.210651198614414,
+    "boustro_cols": 16.683781949888726,
+    "rows_rev": 21.089037082530012,
+    "cols_rev": 14.033159646508466,
+    "boustro_rows_rev": 13.248892511950089,
+    "boustro_cols_rev": 16.54576606788123
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25425,
+   "llr": 12.695638863530803,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 8.146090180302963,
+    "cols": 6.294472861981831,
+    "boustro_rows": 12.695638863530803,
+    "boustro_cols": 8.641482732268287,
+    "rows_rev": 5.259185161988171,
+    "cols_rev": 1.210620694269437,
+    "boustro_rows_rev": 9.089526354165628,
+    "boustro_cols_rev": -2.2388756041455053
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25426,
+   "llr": 25.02724829054341,
+   "reading": "cols",
+   "all": {
+    "rows": 10.752751156982868,
+    "cols": 25.02724829054341,
+    "boustro_rows": 5.820619894548599,
+    "boustro_cols": 16.919383385191395,
+    "rows_rev": 6.710062889916571,
+    "cols_rev": 8.76505833121746,
+    "boustro_rows_rev": 13.230821174822722,
+    "boustro_cols_rev": 17.193459737376543
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25427,
+   "llr": 33.582476090262844,
+   "reading": "cols",
+   "all": {
+    "rows": 2.2572057965512613,
+    "cols": 33.582476090262844,
+    "boustro_rows": 2.2920709577415437,
+    "boustro_cols": 30.1919711454384,
+    "rows_rev": 5.09578184668635,
+    "cols_rev": 13.586128551898128,
+    "boustro_rows_rev": 4.37459573946353,
+    "boustro_cols_rev": 22.006143208974663
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25428,
+   "llr": 20.4191790182349,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 3.1871058883771184,
+    "cols": 14.563666206277048,
+    "boustro_rows": 12.029675335469165,
+    "boustro_cols": 11.048624499273501,
+    "rows_rev": 9.797810576059419,
+    "cols_rev": 14.941332999698716,
+    "boustro_rows_rev": 8.02027775355009,
+    "boustro_cols_rev": 20.4191790182349
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25429,
+   "llr": 27.661477239023952,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 2.1188430283373236,
+    "cols": 16.89859529889054,
+    "boustro_rows": 4.98728352116359,
+    "boustro_cols": 16.996857393849496,
+    "rows_rev": 7.078089450446441,
+    "cols_rev": 18.41987970881928,
+    "boustro_rows_rev": -0.703947541123398,
+    "boustro_cols_rev": 27.661477239023952
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25430,
+   "llr": 24.751011905952055,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 7.590405438802918,
+    "cols": 20.821040330348296,
+    "boustro_rows": 24.751011905952055,
+    "boustro_cols": 17.901646448166503,
+    "rows_rev": 21.085143803011306,
+    "cols_rev": 8.535060509446794,
+    "boustro_rows_rev": 12.111001978285003,
+    "boustro_cols_rev": 11.531685160498
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25431,
+   "llr": 29.822660549064494,
+   "reading": "cols",
+   "all": {
+    "rows": 8.916428091197758,
+    "cols": 29.822660549064494,
+    "boustro_rows": 3.459347889599485,
+    "boustro_cols": 19.70444531465273,
+    "rows_rev": 1.6696405871052775,
+    "cols_rev": 11.411244623902348,
+    "boustro_rows_rev": 3.907439919187709,
+    "boustro_cols_rev": 20.026757567065488
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25432,
+   "llr": 20.710641429707266,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 12.735046674536534,
+    "cols": 20.053241278520545,
+    "boustro_rows": 9.570992988597482,
+    "boustro_cols": 20.710641429707266,
+    "rows_rev": 6.699707038507768,
+    "cols_rev": 11.83083544094643,
+    "boustro_rows_rev": 10.454689979564137,
+    "boustro_cols_rev": 15.216635752381535
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25433,
+   "llr": 21.455922585124426,
+   "reading": "cols",
+   "all": {
+    "rows": 0.5488020708230579,
+    "cols": 21.455922585124426,
+    "boustro_rows": 6.865043443153354,
+    "boustro_cols": 19.50386682934959,
+    "rows_rev": 11.286983051676998,
+    "cols_rev": 19.059730142558237,
+    "boustro_rows_rev": 3.4137241499233824,
+    "boustro_cols_rev": 20.316872119737127
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25434,
+   "llr": 32.98567869227645,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 12.243468332177144,
+    "cols": 25.96113003710434,
+    "boustro_rows": 9.265049871649353,
+    "boustro_cols": 14.873217902716078,
+    "rows_rev": 3.9711458474657775,
+    "cols_rev": 22.879053421091612,
+    "boustro_rows_rev": -0.8898706783793386,
+    "boustro_cols_rev": 32.98567869227645
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25435,
+   "llr": 43.02511930393621,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 12.717402642475463,
+    "cols": 22.656763119708103,
+    "boustro_rows": 16.229959274816338,
+    "boustro_cols": 10.622125746132951,
+    "rows_rev": 3.129240716426011,
+    "cols_rev": 29.945580185451036,
+    "boustro_rows_rev": 0.4918814442035,
+    "boustro_cols_rev": 43.02511930393621
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25436,
+   "llr": 42.60854405233795,
+   "reading": "cols",
+   "all": {
+    "rows": 6.379138277853599,
+    "cols": 42.60854405233795,
+    "boustro_rows": 12.125109897099719,
+    "boustro_cols": 34.3810111428661,
+    "rows_rev": 5.660384395524034,
+    "cols_rev": 10.156755350128151,
+    "boustro_rows_rev": 10.958418461646033,
+    "boustro_cols_rev": 12.167493367055613
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25437,
+   "llr": 20.619993911122492,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 11.511331452972627,
+    "cols": 15.360126047393805,
+    "boustro_rows": 7.701419610385074,
+    "boustro_cols": 19.678846409046855,
+    "rows_rev": 4.870022701326434,
+    "cols_rev": 20.619993911122492,
+    "boustro_rows_rev": 2.662482413537873,
+    "boustro_cols_rev": 14.991071052778807
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25438,
+   "llr": 36.36219625970443,
+   "reading": "rows",
+   "all": {
+    "rows": 36.36219625970443,
+    "cols": 13.408592016412967,
+    "boustro_rows": 22.613077082641666,
+    "boustro_cols": 14.074140485411135,
+    "rows_rev": 28.503831167104636,
+    "cols_rev": 9.288844171275741,
+    "boustro_rows_rev": 21.559245538719097,
+    "boustro_cols_rev": 7.045052916350414
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25439,
+   "llr": 23.678750678746837,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 18.60622837600431,
+    "cols": 10.701446099434179,
+    "boustro_rows": 20.58988952404934,
+    "boustro_cols": 16.323924585258283,
+    "rows_rev": 23.678750678746837,
+    "cols_rev": 14.6070433502382,
+    "boustro_rows_rev": 18.964993710550516,
+    "boustro_cols_rev": 11.03549084363658
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25440,
+   "llr": 14.527659289444273,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 7.72841074651069,
+    "cols": 10.204345089618073,
+    "boustro_rows": 5.659052717116083,
+    "boustro_cols": 11.31247141513768,
+    "rows_rev": 12.699689997453788,
+    "cols_rev": 14.527659289444273,
+    "boustro_rows_rev": 6.953604853601064,
+    "boustro_cols_rev": 12.523362787534552
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25441,
+   "llr": 20.990518017103568,
+   "reading": "cols",
+   "all": {
+    "rows": 5.231033307005873,
+    "cols": 20.990518017103568,
+    "boustro_rows": 6.365337544808881,
+    "boustro_cols": 11.52114128065341,
+    "rows_rev": 8.916135912921163,
+    "cols_rev": 8.567916628928288,
+    "boustro_rows_rev": 13.600794013143968,
+    "boustro_cols_rev": 19.444277991749914
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25442,
+   "llr": 25.499127689212855,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 11.507470984129213,
+    "cols": 10.09402782582356,
+    "boustro_rows": 5.69027109669787,
+    "boustro_cols": 21.459953750968907,
+    "rows_rev": 2.4175433075529327,
+    "cols_rev": 25.499127689212855,
+    "boustro_rows_rev": 7.757338315669131,
+    "boustro_cols_rev": 17.840474568715308
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25443,
+   "llr": 28.166409131245473,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 9.51575521444147,
+    "cols": 9.357261057795313,
+    "boustro_rows": 8.72446135635164,
+    "boustro_cols": 13.432607981612364,
+    "rows_rev": 5.270645283038903,
+    "cols_rev": 28.166409131245473,
+    "boustro_rows_rev": 7.502735256510732,
+    "boustro_cols_rev": 26.456678735085916
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25444,
+   "llr": 21.487261399240197,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 13.669813263973083,
+    "cols": 16.474890777408746,
+    "boustro_rows": 14.588945721725395,
+    "boustro_cols": 21.487261399240197,
+    "rows_rev": 5.2042947644258675,
+    "cols_rev": 14.373648534055064,
+    "boustro_rows_rev": 3.0623721026504427,
+    "boustro_cols_rev": 15.047286409313529
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25445,
+   "llr": 18.915599507615298,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 9.947264503088263,
+    "cols": 10.561035992707275,
+    "boustro_rows": 6.3939230290752676,
+    "boustro_cols": 12.429341460287105,
+    "rows_rev": 12.390301621478102,
+    "cols_rev": 18.915599507615298,
+    "boustro_rows_rev": 16.613555846737654,
+    "boustro_cols_rev": 12.720855256013692
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25446,
+   "llr": 14.608917006843058,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 2.834470150406105,
+    "cols": 7.413200086348752,
+    "boustro_rows": 4.127231465658042,
+    "boustro_cols": 6.547057206752015,
+    "rows_rev": 9.486721270508042,
+    "cols_rev": 12.97848996725952,
+    "boustro_rows_rev": 0.25497639565082864,
+    "boustro_cols_rev": 14.608917006843058
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25447,
+   "llr": 22.545097374867055,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 12.325487069676456,
+    "cols": 14.972441230459935,
+    "boustro_rows": 19.5128511653611,
+    "boustro_cols": 11.940451655715606,
+    "rows_rev": 22.545097374867055,
+    "cols_rev": 5.787808907861745,
+    "boustro_rows_rev": 2.2901639508277185,
+    "boustro_cols_rev": 12.853664227131958
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25448,
+   "llr": 26.368056450559834,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 6.6621673610065955,
+    "cols": 23.499737393231044,
+    "boustro_rows": 3.3808739079909174,
+    "boustro_cols": 19.235833262083815,
+    "rows_rev": 22.562457786111736,
+    "cols_rev": 20.089067869608243,
+    "boustro_rows_rev": 26.368056450559834,
+    "boustro_cols_rev": 17.903037528771165
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25449,
+   "llr": 27.44777561915089,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 2.6764650997670287,
+    "cols": 20.987667806574336,
+    "boustro_rows": 0.3601386280879524,
+    "boustro_cols": 16.138934310331024,
+    "rows_rev": 2.042128460609547,
+    "cols_rev": 21.39721911409015,
+    "boustro_rows_rev": 2.8982985312914025,
+    "boustro_cols_rev": 27.44777561915089
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25450,
+   "llr": 17.5755234295425,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 7.90549301978308,
+    "cols": 9.215750496607143,
+    "boustro_rows": 5.595650535145069,
+    "boustro_cols": 3.832861863825201,
+    "rows_rev": 8.647432403716266,
+    "cols_rev": 10.691794177088468,
+    "boustro_rows_rev": 17.5755234295425,
+    "boustro_cols_rev": 15.067418238364098
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25451,
+   "llr": 30.7153391172551,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 13.065488510545947,
+    "cols": 18.471399762717738,
+    "boustro_rows": 1.8396581999804766,
+    "boustro_cols": 13.07243134200553,
+    "rows_rev": 14.065509036303865,
+    "cols_rev": 22.126790098217953,
+    "boustro_rows_rev": 17.623554387482727,
+    "boustro_cols_rev": 30.7153391172551
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25452,
+   "llr": 23.17543579463063,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": -1.2651718975512267,
+    "cols": 14.174009229267995,
+    "boustro_rows": 3.166651284541331,
+    "boustro_cols": 9.888412754447472,
+    "rows_rev": 5.435871277430579,
+    "cols_rev": 16.497904599764297,
+    "boustro_rows_rev": 0.1638882309980545,
+    "boustro_cols_rev": 23.17543579463063
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25453,
+   "llr": 42.55227105952281,
+   "reading": "cols",
+   "all": {
+    "rows": 9.88877612706483,
+    "cols": 42.55227105952281,
+    "boustro_rows": 9.016737485102112,
+    "boustro_cols": 26.648897703708826,
+    "rows_rev": 6.6811132856473705,
+    "cols_rev": 13.612855214672436,
+    "boustro_rows_rev": 14.516393177848386,
+    "boustro_cols_rev": 31.788487945568704
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25454,
+   "llr": 26.206845365565187,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 2.5457928710529814,
+    "cols": 18.822689592152983,
+    "boustro_rows": 7.862784094578728,
+    "boustro_cols": 22.599576227613852,
+    "rows_rev": 3.97674815083019,
+    "cols_rev": 26.206845365565187,
+    "boustro_rows_rev": 4.399162742046428,
+    "boustro_cols_rev": 22.522958172241033
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25455,
+   "llr": 23.121424360550918,
+   "reading": "cols",
+   "all": {
+    "rows": 10.07233297462244,
+    "cols": 23.121424360550918,
+    "boustro_rows": 12.966592110713009,
+    "boustro_cols": 14.953473447656052,
+    "rows_rev": 8.678504526815686,
+    "cols_rev": 11.5433952579574,
+    "boustro_rows_rev": 5.416673667504256,
+    "boustro_cols_rev": 17.5228256028513
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25456,
+   "llr": 27.224642772370316,
+   "reading": "rows",
+   "all": {
+    "rows": 27.224642772370316,
+    "cols": 12.094316014661217,
+    "boustro_rows": 19.16908389250966,
+    "boustro_cols": 16.025745417990038,
+    "rows_rev": 18.751459788261855,
+    "cols_rev": 4.369253646508696,
+    "boustro_rows_rev": 17.787050720868592,
+    "boustro_cols_rev": 11.114648444802242
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25457,
+   "llr": 17.508770832589562,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 14.213875206467492,
+    "cols": 11.554444233881895,
+    "boustro_rows": 13.52096960661811,
+    "boustro_cols": 11.478724512373446,
+    "rows_rev": 8.030316583606236,
+    "cols_rev": 17.508770832589562,
+    "boustro_rows_rev": 8.621730758146441,
+    "boustro_cols_rev": 15.69530737988407
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25458,
+   "llr": 39.54489088293985,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 20.396710274974794,
+    "cols": 38.66244892392797,
+    "boustro_rows": 25.01063632727346,
+    "boustro_cols": 33.23458818113886,
+    "rows_rev": 22.047300503073984,
+    "cols_rev": 30.276799379523254,
+    "boustro_rows_rev": 13.86638501399193,
+    "boustro_cols_rev": 39.54489088293985
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25459,
+   "llr": 27.562306923056894,
+   "reading": "rows",
+   "all": {
+    "rows": 27.562306923056894,
+    "cols": 4.6018414436634885,
+    "boustro_rows": 21.949976787977448,
+    "boustro_cols": 6.677461812195816,
+    "rows_rev": 22.51728836538632,
+    "cols_rev": 4.352539049915322,
+    "boustro_rows_rev": 26.740896366078687,
+    "boustro_cols_rev": 3.3378821843830337
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25460,
+   "llr": 25.12854912088278,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 10.060037876681236,
+    "cols": 14.993056959270234,
+    "boustro_rows": 25.12854912088278,
+    "boustro_cols": 12.287325567513562,
+    "rows_rev": 21.26930765848647,
+    "cols_rev": 11.002310307166681,
+    "boustro_rows_rev": 14.044240013610306,
+    "boustro_cols_rev": 20.913894381237697
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25461,
+   "llr": 43.141777886766704,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 28.579368535426056,
+    "cols": 34.33676514498802,
+    "boustro_rows": 27.195784767397072,
+    "boustro_cols": 39.002824157316354,
+    "rows_rev": 28.066787947637295,
+    "cols_rev": 40.55444177557365,
+    "boustro_rows_rev": 19.530672304437758,
+    "boustro_cols_rev": 43.141777886766704
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25462,
+   "llr": 23.946118711641702,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 17.156900911053526,
+    "cols": 20.99058582826956,
+    "boustro_rows": 16.729419862658688,
+    "boustro_cols": 19.75658942616701,
+    "rows_rev": 14.744940631376267,
+    "cols_rev": 23.946118711641702,
+    "boustro_rows_rev": 11.485784309779774,
+    "boustro_cols_rev": 22.15418660940395
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25463,
+   "llr": 37.138340242754566,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 4.7283841374523945,
+    "cols": 31.912907414699475,
+    "boustro_rows": 1.699580268621503,
+    "boustro_cols": 22.768865229492803,
+    "rows_rev": 9.807382348648389,
+    "cols_rev": 27.31983093858298,
+    "boustro_rows_rev": 12.428802623711363,
+    "boustro_cols_rev": 37.138340242754566
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25464,
+   "llr": 19.822625776742825,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 16.768275465736224,
+    "cols": 13.483277477969295,
+    "boustro_rows": 13.95989217103579,
+    "boustro_cols": 19.822625776742825,
+    "rows_rev": 19.61051394456581,
+    "cols_rev": 9.354717519610404,
+    "boustro_rows_rev": 5.2969302636738576,
+    "boustro_cols_rev": 7.2909356403129095
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25465,
+   "llr": 33.656490671085066,
+   "reading": "cols",
+   "all": {
+    "rows": 21.57933279275221,
+    "cols": 33.656490671085066,
+    "boustro_rows": 16.795236777644277,
+    "boustro_cols": 26.908635199005857,
+    "rows_rev": 6.509370839159146,
+    "cols_rev": 19.903065687814887,
+    "boustro_rows_rev": 12.397711892956977,
+    "boustro_cols_rev": 26.430077640338823
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25466,
+   "llr": 23.857549509753426,
+   "reading": "boustro_rows_rev",
+   "all": {
+    "rows": 12.405721787689345,
+    "cols": 23.206392200664595,
+    "boustro_rows": 12.280261921985584,
+    "boustro_cols": 21.65453414947251,
+    "rows_rev": 21.608135361360382,
+    "cols_rev": 15.792000702658243,
+    "boustro_rows_rev": 23.857549509753426,
+    "boustro_cols_rev": 18.775657233331913
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25467,
+   "llr": 41.10071963883456,
+   "reading": "cols",
+   "all": {
+    "rows": 13.30322174431376,
+    "cols": 41.10071963883456,
+    "boustro_rows": 18.12463613056252,
+    "boustro_cols": 16.48635470059071,
+    "rows_rev": 19.43390816243027,
+    "cols_rev": 9.22896059814775,
+    "boustro_rows_rev": 24.601520707032705,
+    "boustro_cols_rev": 33.39965333999953
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25468,
+   "llr": 18.581353577051686,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 9.492991185121355,
+    "cols": 15.430622894037697,
+    "boustro_rows": 5.439426765318785,
+    "boustro_cols": 18.581353577051686,
+    "rows_rev": 9.335393976938121,
+    "cols_rev": 8.715708334003466,
+    "boustro_rows_rev": -0.8410239937675215,
+    "boustro_cols_rev": 4.863528688696533
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25469,
+   "llr": 17.210164229936254,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 12.042972582071343,
+    "cols": 14.240083675223104,
+    "boustro_rows": 15.711790323092828,
+    "boustro_cols": 14.626970482760953,
+    "rows_rev": 10.611434419832221,
+    "cols_rev": 13.653886245374906,
+    "boustro_rows_rev": 11.522593841804792,
+    "boustro_cols_rev": 17.210164229936254
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25470,
+   "llr": 19.96140425427393,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 5.106372601253042,
+    "cols": 4.357283348486817,
+    "boustro_rows": 6.2016228031220635,
+    "boustro_cols": 17.173492836281184,
+    "rows_rev": 3.636261291977462,
+    "cols_rev": 19.96140425427393,
+    "boustro_rows_rev": 7.581105739725899,
+    "boustro_cols_rev": 14.322854513832226
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25471,
+   "llr": 23.276291319828033,
+   "reading": "cols",
+   "all": {
+    "rows": 14.888822182213062,
+    "cols": 23.276291319828033,
+    "boustro_rows": 8.1187949170303,
+    "boustro_cols": 17.872345460518773,
+    "rows_rev": 6.253185443490565,
+    "cols_rev": 3.11517169626768,
+    "boustro_rows_rev": 2.020751497459514,
+    "boustro_cols_rev": 7.0387666726196585
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25472,
+   "llr": 12.661107750871906,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 9.182927134213969,
+    "cols": 6.283356275660026,
+    "boustro_rows": 8.908456669702446,
+    "boustro_cols": 12.661107750871906,
+    "rows_rev": 9.06052615387307,
+    "cols_rev": 12.572599857811383,
+    "boustro_rows_rev": 10.0588643784522,
+    "boustro_cols_rev": 6.135091765405377
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25473,
+   "llr": 26.625217095473545,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 9.175969093894764,
+    "cols": 24.73822731903374,
+    "boustro_rows": 24.941466242571096,
+    "boustro_cols": 26.625217095473545,
+    "rows_rev": 22.51427448828099,
+    "cols_rev": 18.23342854904422,
+    "boustro_rows_rev": 19.584854041749622,
+    "boustro_cols_rev": 15.035713675627903
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25474,
+   "llr": 17.053223297330533,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": 5.84157714707726,
+    "cols": 12.290976482669976,
+    "boustro_rows": 7.194556962125716,
+    "boustro_cols": 17.053223297330533,
+    "rows_rev": 10.07681496658779,
+    "cols_rev": 13.331304280158292,
+    "boustro_rows_rev": 12.57918032694306,
+    "boustro_cols_rev": 6.3508482948845995
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25475,
+   "llr": 31.334102049951525,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 2.369459989221923,
+    "cols": 14.979802394705075,
+    "boustro_rows": 10.953237954735869,
+    "boustro_cols": 11.241275707931436,
+    "rows_rev": 1.8146285625689416,
+    "cols_rev": 19.989089276505183,
+    "boustro_rows_rev": 5.253829953388504,
+    "boustro_cols_rev": 31.334102049951525
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25476,
+   "llr": 26.749614189633576,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 12.070052648339697,
+    "cols": 5.438139262952973,
+    "boustro_rows": 18.76517053491034,
+    "boustro_cols": 11.410374549869175,
+    "rows_rev": 26.749614189633576,
+    "cols_rev": 23.551971404014694,
+    "boustro_rows_rev": 17.62351103388073,
+    "boustro_cols_rev": 19.002567526582425
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25477,
+   "llr": 29.92912416341096,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 11.046724623156933,
+    "cols": 19.670820992691915,
+    "boustro_rows": 28.72189636693747,
+    "boustro_cols": 28.793149928850198,
+    "rows_rev": 10.67225275120336,
+    "cols_rev": 29.92912416341096,
+    "boustro_rows_rev": 8.750653055474231,
+    "boustro_cols_rev": 19.533584189071917
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25478,
+   "llr": 23.249239682743337,
+   "reading": "cols",
+   "all": {
+    "rows": 9.418127343269589,
+    "cols": 23.249239682743337,
+    "boustro_rows": 12.316747113468864,
+    "boustro_cols": 19.305165496082736,
+    "rows_rev": 19.34191765280366,
+    "cols_rev": 10.9220473771652,
+    "boustro_rows_rev": 13.031371430401123,
+    "boustro_cols_rev": 20.553950325524966
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25479,
+   "llr": 26.57881344053976,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 4.706676962000074,
+    "cols": 22.14139017483376,
+    "boustro_rows": -1.4745914747322786,
+    "boustro_cols": 19.32418621990928,
+    "rows_rev": 3.3961438566211655,
+    "cols_rev": 11.558283684459184,
+    "boustro_rows_rev": 11.85027432469542,
+    "boustro_cols_rev": 26.57881344053976
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25480,
+   "llr": 17.64703116689998,
+   "reading": "cols",
+   "all": {
+    "rows": 14.893677474641663,
+    "cols": 17.64703116689998,
+    "boustro_rows": 10.893007709420544,
+    "boustro_cols": 13.008430622076503,
+    "rows_rev": 6.866504455180348,
+    "cols_rev": 2.2883782976268776,
+    "boustro_rows_rev": 11.18068274696634,
+    "boustro_cols_rev": 8.960680054875866
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25481,
+   "llr": 27.040340131964967,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 6.986135926507814,
+    "cols": 23.91226751375416,
+    "boustro_rows": 24.75605760266626,
+    "boustro_cols": 17.639543912203862,
+    "rows_rev": 6.79216798725156,
+    "cols_rev": 26.64286714450327,
+    "boustro_rows_rev": 3.6123560794308105,
+    "boustro_cols_rev": 27.040340131964967
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25482,
+   "llr": 17.687451441627218,
+   "reading": "cols",
+   "all": {
+    "rows": 3.784850785706112,
+    "cols": 17.687451441627218,
+    "boustro_rows": 10.091520233598203,
+    "boustro_cols": 15.841264776863227,
+    "rows_rev": 15.15932409069228,
+    "cols_rev": 14.085911233891693,
+    "boustro_rows_rev": 9.949441827067403,
+    "boustro_cols_rev": 11.1819261364044
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25483,
+   "llr": 13.097460563369168,
+   "reading": "cols",
+   "all": {
+    "rows": -0.2850113348440573,
+    "cols": 13.097460563369168,
+    "boustro_rows": 3.681242603266128,
+    "boustro_cols": 7.375298128796658,
+    "rows_rev": 10.336847732832666,
+    "cols_rev": 9.233628091687933,
+    "boustro_rows_rev": 4.6381068021996725,
+    "boustro_cols_rev": 12.376068054858479
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25484,
+   "llr": 30.752840258554443,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 9.183946487701633,
+    "cols": 22.38264292361646,
+    "boustro_rows": 19.037332563241307,
+    "boustro_cols": 28.45820849763186,
+    "rows_rev": 9.00982170749694,
+    "cols_rev": 30.752840258554443,
+    "boustro_rows_rev": 4.327906246856855,
+    "boustro_cols_rev": 20.90666123303299
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25485,
+   "llr": 24.697535967567546,
+   "reading": "boustro_cols",
+   "all": {
+    "rows": -1.078716918291775,
+    "cols": 10.15350983683902,
+    "boustro_rows": 2.2562140272566467,
+    "boustro_cols": 24.697535967567546,
+    "rows_rev": 1.5023579589433211,
+    "cols_rev": 23.053628513470358,
+    "boustro_rows_rev": 3.7698346589932044,
+    "boustro_cols_rev": 14.314743130207262
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25486,
+   "llr": 41.73700238280071,
+   "reading": "cols",
+   "all": {
+    "rows": 3.0625676921436025,
+    "cols": 41.73700238280071,
+    "boustro_rows": 4.263164101576876,
+    "boustro_cols": 40.81236080512417,
+    "rows_rev": 8.347172131239859,
+    "cols_rev": 14.532718272116199,
+    "boustro_rows_rev": 10.858929491235358,
+    "boustro_cols_rev": 20.464418383120574
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25487,
+   "llr": 26.39669002993969,
+   "reading": "cols",
+   "all": {
+    "rows": 8.512916506733745,
+    "cols": 26.39669002993969,
+    "boustro_rows": 10.761868797095758,
+    "boustro_cols": 26.191151181730675,
+    "rows_rev": 11.559310439833098,
+    "cols_rev": 24.53084134159917,
+    "boustro_rows_rev": 1.121999349779344,
+    "boustro_cols_rev": 20.406158324532043
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25488,
+   "llr": 6.644933327685067,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 2.799370260199794,
+    "cols": 3.0384956893876733,
+    "boustro_rows": 1.6289907874606797,
+    "boustro_cols": 0.7934959364911265,
+    "rows_rev": 6.644933327685067,
+    "cols_rev": 5.5187361072703425,
+    "boustro_rows_rev": 3.3399062045173196,
+    "boustro_cols_rev": 6.202805015056583
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25489,
+   "llr": 20.591836249187963,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 15.172300780102887,
+    "cols": 16.40888041280914,
+    "boustro_rows": 4.903715916767396,
+    "boustro_cols": 17.54052881909911,
+    "rows_rev": 3.7717886547129638,
+    "cols_rev": 20.591836249187963,
+    "boustro_rows_rev": 9.225415753663583,
+    "boustro_cols_rev": 17.133606519048044
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25490,
+   "llr": 32.11137429573046,
+   "reading": "cols",
+   "all": {
+    "rows": 9.347327923738703,
+    "cols": 32.11137429573046,
+    "boustro_rows": 3.7452025237835187,
+    "boustro_cols": 19.74401981299252,
+    "rows_rev": 2.238082227214818,
+    "cols_rev": 28.142668799127023,
+    "boustro_rows_rev": 0.7938222062439309,
+    "boustro_cols_rev": 30.98437387882086
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25491,
+   "llr": 29.20832416722351,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 20.584950449508597,
+    "cols": 11.708131461380162,
+    "boustro_rows": 27.95138846450982,
+    "boustro_cols": 28.66783484545931,
+    "rows_rev": 29.20832416722351,
+    "cols_rev": 28.22555454162648,
+    "boustro_rows_rev": 26.17769178501294,
+    "boustro_cols_rev": 13.617385654827103
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25492,
+   "llr": 34.54260659875035,
+   "reading": "rows_rev",
+   "all": {
+    "rows": 28.28107073278352,
+    "cols": 11.69685546760229,
+    "boustro_rows": 20.276338874200064,
+    "boustro_cols": 9.41881844529371,
+    "rows_rev": 34.54260659875035,
+    "cols_rev": 11.397685612526857,
+    "boustro_rows_rev": 19.775337540109376,
+    "boustro_cols_rev": 11.544014235687428
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25493,
+   "llr": 20.326880815086042,
+   "reading": "cols",
+   "all": {
+    "rows": 8.01886392568531,
+    "cols": 20.326880815086042,
+    "boustro_rows": 4.032930357800069,
+    "boustro_cols": 17.351454649776315,
+    "rows_rev": 7.119285714744819,
+    "cols_rev": 5.048072383459839,
+    "boustro_rows_rev": 5.434952820970921,
+    "boustro_cols_rev": 3.3992136880506223
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25494,
+   "llr": 18.581827801928284,
+   "reading": "boustro_cols_rev",
+   "all": {
+    "rows": 5.352269645661636,
+    "cols": 16.94658879458484,
+    "boustro_rows": -0.31980385110728093,
+    "boustro_cols": 14.789224571018167,
+    "rows_rev": 5.750756302350055,
+    "cols_rev": 12.286943223101844,
+    "boustro_rows_rev": 1.7839244793499347,
+    "boustro_cols_rev": 18.581827801928284
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25495,
+   "llr": 25.00931626560805,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 12.48675045275786,
+    "cols": 8.33886217162626,
+    "boustro_rows": 25.00931626560805,
+    "boustro_cols": 22.76150223090326,
+    "rows_rev": 9.303643889115847,
+    "cols_rev": 18.32670052681715,
+    "boustro_rows_rev": 6.662598881852318,
+    "boustro_cols_rev": 6.119515330458853
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25496,
+   "llr": 18.711259661832173,
+   "reading": "boustro_rows",
+   "all": {
+    "rows": 16.10818757286188,
+    "cols": 16.8918152598917,
+    "boustro_rows": 18.711259661832173,
+    "boustro_cols": 12.891260866908397,
+    "rows_rev": 11.153162238954792,
+    "cols_rev": 2.659302763292544,
+    "boustro_rows_rev": 6.846147640254003,
+    "boustro_cols_rev": 2.037064659942189
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25497,
+   "llr": 24.866964443895085,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 4.385393242331702,
+    "cols": 19.31416337214796,
+    "boustro_rows": 16.01878514311784,
+    "boustro_cols": 23.70324294804368,
+    "rows_rev": 14.106592748876665,
+    "cols_rev": 24.866964443895085,
+    "boustro_rows_rev": 0.14801925302981545,
+    "boustro_cols_rev": 22.893859854917082
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25498,
+   "llr": 26.927852089523185,
+   "reading": "cols",
+   "all": {
+    "rows": 4.7236071474999335,
+    "cols": 26.927852089523185,
+    "boustro_rows": -0.46975350005868677,
+    "boustro_cols": 24.047703936777907,
+    "rows_rev": 6.447835793978356,
+    "cols_rev": 12.927779163782816,
+    "boustro_rows_rev": 11.988764915413867,
+    "boustro_cols_rev": 16.920946210458624
+   }
+  },
+  {
+   "kind": "null",
+   "shape": "81x9",
+   "sign": "vig",
+   "seed": 25499,
+   "llr": 26.57658307721431,
+   "reading": "cols_rev",
+   "all": {
+    "rows": 0.5101246282338252,
+    "cols": 16.77891367354505,
+    "boustro_rows": 8.653078739378543,
+    "boustro_cols": 19.96820747668835,
+    "rows_rev": 6.354512865500055,
+    "cols_rev": 26.57658307721431,
+    "boustro_rows_rev": 3.2306747692114186,
+    "boustro_cols_rev": 16.588500226015185
+   }
+  }
+ ]
+}

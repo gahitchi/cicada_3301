@@ -1,0 +1,43 @@
+{
+ "id": "T50",
+ "title": "Prime-clause checksum strength in the solved text",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 18:27",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t50.py",
+  "results": "map-road-direction/results/t50.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J11",
+  "E1"
+ ],
+ "question": "Are solved aphoristic clause sums prime beyond a word-shuffle null, and does it survive respelling?",
+ "coverage": {},
+ "range": "T50a aphoristic clauses (55) vs word shuffle 5,000x; T50b levels; T50c letter-level respelling",
+ "instrument": [
+  "prime_clause_oracle"
+ ],
+ "null": "words shuffled across clauses within page (N2); rune shuffle (N1)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "measurement; oracle calibration in results/oracle_calibration.json"
+ },
+ "power": null,
+ "power_basis": "measured curve",
+ "blind_spots": [
+  "G9"
+ ],
+ "result": "FACT",
+ "best": "37/55 vs 8.1 (z~11); koans/divinity chance; respelled 11/55 P 0.20",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Oracle power: whole book 99% at rate >= 0.30; single page 4-31%."
+}

@@ -1,0 +1,43 @@
+{
+ "id": "T42-numerology",
+ "title": "Ciphertext clause and word gematria sums prime",
+ "origin": "this project",
+ "thread": "Page dots, cicadas and number patterns",
+ "date_local": "2026-09-28 18:15",
+ "files": {
+  "prereg": "page-numerology/PREREG_T40-T44.md",
+  "report": "page-numerology/REPORT_page_numerology_2026-09-28.md",
+  "scripts": "page-numerology/scripts/numerology.py",
+  "results": "page-numerology/results/t40_t42.json",
+  "memory": "silo/page-numerology-t40-t42.md"
+ },
+ "map_rows": [
+  "J8",
+  "F16"
+ ],
+ "question": "Does the LP2 ciphertext keep prime clause/word sums (E1 on ciphertext)?",
+ "coverage": {},
+ "range": "2 cells (clause, word) on 55 unsolved pages",
+ "instrument": [
+  "prime_clause_oracle"
+ ],
+ "null": "rune values permuted within page, 5,000 draws",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "same code on LP1 solved plaintext: 40 vs 13.5, P 0.0002"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G9"
+ ],
+ "result": "NULL",
+ "best": "clauses 33 vs 27.6 +- 4.8 (P 0.15); words 619 vs 615 +- 19 (P 0.42)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Number collides with Mathematical analysis T42 (quotes)."
+}

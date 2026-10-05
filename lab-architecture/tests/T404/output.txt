@@ -1,0 +1,14 @@
+s7-s9 words 1113
+whole s7-s9 (seg null): V24 0.1141 null med 0.2077, shuffles <= real 9/2000
+cut at word 551 img 60 (H1 img 50-59, H2 img 60-72)
+H1: V24 0.1140 null med 0.1823, shuffles <= real 186/2000
+H2: V24 0.2049 null med 0.2173, shuffles <= real 855/2000
+s7 (seg13-14): V24 0.1158 null med 0.1895, shuffles <= real 248/2000
+s8-s9 (seg15): V24 0.1130 null med 0.2099, shuffles <= real 18/2000
+null inside page: V24 0.1141 null med 0.1826, shuffles <= real 22/2000
+null inside line: V24 0.1141 null med 0.1332, shuffles <= real 192/2000
+LP1 plaintext: V24 0.1572 null med 0.1488, shuffles <= real 1142/2000
+LP2 s1-s6: V24 0.2409 null med 0.2059, shuffles <= real 1675/2000
+planted f=0.25: detected (<=15/300) 5/20
+planted f=0.5: detected (<=15/300) 18/20
+planted f=0 (plain shuffle): 0/20

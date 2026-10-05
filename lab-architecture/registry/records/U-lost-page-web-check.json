@@ -1,0 +1,43 @@
+{
+ "id": "U-lost-page-web-check",
+ "title": "Web check for claims of a lost or missing LP page",
+ "origin": "this project",
+ "thread": "Claims of a lost page",
+ "date_local": "2026-10-02 11:15",
+ "files": {
+  "prereg": null,
+  "report": "web-sweep/lost-page/REPORT_lost_page_claims_2026-10-02.md",
+  "scripts": null
+ },
+ "map_rows": [],
+ "question": "Some public source would report a missing or withheld page of the book that could hold the key.",
+ "coverage": {
+  "key_material": [
+   "an_end_page",
+   "unpublished"
+  ]
+ },
+ "range": "12 web searches, Wikipedia, 3301archive, boxentriq, connortumbleson, nahgcorp, steemit, medium, reddit via arctic-shift (r/cicada, r/cicada3301), HN Algolia, held fandom wiki export, boards.net, cicadasolvers WP dump, held research repos. Blocked: fandom live, YouTube, monokro.me, DEF CON 31 slides, Discord, archive.org",
+ "instrument": [
+  "web_or_archive_search"
+ ],
+ "null": "none",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": ""
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "NULL",
+ "best": "no claim of a missing book page; all lost-page claims concern the AN END page; '59th missing page' = numerology; rtkd '57 pages' = miscount",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "MEMORY.md gives 10:58 local, report ~11:15. Untried: Tor2web proxy Wayback captures (archive.org blocked, user-only). G10+: blocked hosts (r/CicadaSolvers, r/LiberPrimus searches timed out). User also rejects a missing physical page."
+}

@@ -1,0 +1,38 @@
+{
+ "id": "T274",
+ "origin": "Own assumption: structure first (block 6)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 12:40",
+ "title": "Where are words split across lines: at syllables (typesetter saw the plaintext) or anywhere?",
+ "files": {
+  "data": "atomic/runes.csv (computed inline)"
+ },
+ "question": "Line-end word splits avoid leaving one rune alone (syllable hyphenation), unlike a uniform split point.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "420 split words in LP2, 84 in the solved pages",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "split point uniform over the word's inner gaps",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "solved pages used as reference"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "one rune left alone: LP2 51.7% vs 50.5% uniform; solved pages 58.3% vs 57.4%. Splits fall anywhere, in both halves alike.",
+ "confidence": "high",
+ "notes": "Same typesetting habit in both halves: lines filled to the edge; split points carry no plaintext information.",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

@@ -1,0 +1,58 @@
+{
+ "id": "T252",
+ "title": "Cyclic pad (P=729) via shared pass heads with unknown starts, word-scored Gibbs: power check",
+ "origin": "Own assumption (T239 open item) with the T251 word scorer",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 08:50",
+ "files": [
+  "lab-architecture/tests/T252/prereg.md",
+  "lab-architecture/tests/T252/cyclic_heads.py",
+  "lab-architecture/tests/T252/smoke.py",
+  "lab-architecture/tests/T252/ident.py"
+ ],
+ "question": "Can a cyclically reused pad of length P be detected from the heads of its passes?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "P=729, 5 and 10 passes, plants only",
+ "instrument": [
+  "other"
+ ],
+ "null": "flat-key synthetic streams (2)",
+ "blind_spots": [
+  "not identifiable: noise fits score like the true key"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 3,
+  "recovered": 0,
+  "note": "truth -205/-499 vs noise fits -212/-483; key agreement 12-17%"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "not run on LP2",
+ "warmth": null,
+ "residues": [],
+ "notes": "Periods > 97 remain open; would need full-pass alignment (not just heads) or a crib.",
+ "runtime_s": 1500
+}

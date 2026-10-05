@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:27",
+ "confidence": "medium",
+ "result": "EXPLAINED",
+ "id": "T351",
+ "title": "Hotspot overlay of special pages",
+ "origin": "coordinator relay: hotspot overlay",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T351)",
+  "scripts": "lab-architecture/tests/T351/hotspots.py"
+ },
+ "question": "Do tonight's special-page sets share pages more than LP2's own page-label shuffles?",
+ "range": "LP2 img 17-72",
+ "null": "5,000 page-label shuffles, free and role-kept",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "img 43 in 4 sets, img 72 in 3, both last pages; last pages hold 17 of 36 memberships on 9 pages. Role-kept shuffles: every overlap reached by 474-4,174 of 5,000; free: 196-2,509. Forced: grey&edge pairs, grey&composite, exceptions&grey.",
+ "notes": ""
+}

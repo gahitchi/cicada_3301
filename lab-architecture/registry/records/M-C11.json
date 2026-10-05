@@ -1,0 +1,49 @@
+{
+ "id": "M-C11",
+ "title": "Onion-server numbers as seeds (H-01)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (T31 batch, per memory)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "C11"
+ ],
+ "question": "Numbers from the 2014 onion server seed a PRNG that keys LP2.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "cicada_strings_hints"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ]
+ },
+ "range": "1033, 3301, ports 5240-5243, leaked IP, uptime x 18 generators x offsets <= 20,000",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-4.37",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Run as part of T31 per memory note. Generator list (18) not itemised."
+}

@@ -1,0 +1,31 @@
+{
+ "fam": "py3",
+ "seed": "str:AMANDECIDED",
+ "prog": [
+  2,
+  0,
+  3
+ ],
+ "variant": 5,
+ "off": 0,
+ "start": 8435,
+ "top": [
+  {
+   "score": 0.6801033020019531,
+   "uni": 0.5181071758270264,
+   "orc": 48.598846435546875,
+   "off": 0,
+   "start": 8435,
+   "variant": 5,
+   "prog": [
+    2,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:AMANDECIDED"
+  }
+ ],
+ "passed": true
+}

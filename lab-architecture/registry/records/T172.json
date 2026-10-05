@@ -1,0 +1,41 @@
+{
+ "id": "T172",
+ "title": "Fixed-lag word transposition",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 19:50",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t172_*.json"
+ },
+ "map_rows": [],
+ "question": "English word-length neighbours would reappear at a fixed printed lag (columnar/rail/block reversal of words).",
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ]
+ },
+ "range": "global lags 1-1,450 (Amendment T172-1, was 1-400) and in-page lags 1-40, both directions",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2,000 (global) / 1,000 (in-page) shuffles",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "width-7 columnar z 13.1 at lag 415 (P 0.003); per-page columnar 6-10 rows P 0.007"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "global max z 3.34 (lag 925) P 0.65; in-page max z 3.08 (lag 17) P 0.07",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Covers unkeyed columnar of any width up to half the text and per-page columnar up to 40 rows only, not keyed column orders. Lag 17 forward logged sub-threshold (recurs in T175)."
+}

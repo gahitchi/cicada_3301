@@ -1,0 +1,43 @@
+{
+ "id": "M-F9",
+ "title": "Five-dot clause fold, LEFT pair, bookend 1021",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth)"
+ },
+ "map_rows": [
+  "F9"
+ ],
+ "question": "Do the five-dot fold readings beat chance?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": null,
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "handler family calibration",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "at chance",
+ "residues": [
+  "R15"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

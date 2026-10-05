@@ -1,0 +1,8 @@
+{
+ "n_sentences": 151,
+ "heading_sentences_dropped": 17,
+ "lp2_lag1": -0.030650962252173425,
+ "lp2_lag1to3": 0.03261126017560853,
+ "P_lag1": 0.61955,
+ "P_lag1to3": 0.1966
+}

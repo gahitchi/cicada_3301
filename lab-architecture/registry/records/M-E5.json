@@ -1,0 +1,42 @@
+{
+ "id": "M-E5",
+ "title": "Telnet hello XOR pads at offset 3301",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (addendum Part 11 Q)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "E5"
+ ],
+ "question": "The telnet hello XOR a pad at offset 3301 gives text.",
+ "coverage": {
+  "key_material": [
+   "cicada_published_files",
+   "cicada_strings_hints"
+  ]
+ },
+ "range": "each pad at offset 3301",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "printable 0.36-0.41 (random)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

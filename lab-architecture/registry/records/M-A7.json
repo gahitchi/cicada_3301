@@ -1,0 +1,43 @@
+{
+ "id": "M-A7",
+ "title": "Human-made pad (D-01 generator fingerprint)",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (addendum Part 4 F); replicates Dukotah Round 17",
+ "date_local": "2026-09-24",
+ "files": {
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A7"
+ ],
+ "question": "A hand-made pad would show human-randomness signatures vs a machine sampler with soft filter.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ]
+ },
+ "range": "7 statistics (monogram chi2, windowed chi2 at 19 scales, drift over 10 blocks, conditional next rune, lag 2-5 avoidance, +-1 steps, page chi2) vs 400-1000 simulated filtered streams",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "400-1000 uniform streams with ~79% soft no-repeat filter, same page partition",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "all |z| < 1.8; corrected min-P 0.27; per-page chi2 z -1.78 (P 0.032)",
+ "residues": [
+  "R4"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "R4 per-page under-dispersion later CLOSED (chance) in residue retest 2026-09-30."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "T238",
+ "title": "One key stream shared by every unit (page, drop-cap section, clause, printed line) with a per-unit shift, under the skip rule: drift-HMM EM decryption attack",
+ "origin": "Own assumption from the machine-made key on every page and the unit structure (pages, drop caps, clauses); coordinator brief 20:40",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 02:45",
+ "files": [
+  "lab-architecture/tests/T238/prereg.md",
+  "lab-architecture/tests/T238/test.py",
+  "lab-architecture/tests/T238/hmmfit.py",
+  "lab-architecture/tests/T238/result_U1U2.json",
+  "lab-architecture/tests/T238/result_U3U4.json",
+  "lab-architecture/tests/T238/jobs_U3_clauses_U4_lines.jsonl"
+ ],
+ "question": "Was every page / section / clause / line enciphered with the same generator output restarted at the unit start, plus an arbitrary constant per unit?",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "every_page",
+   "section_starts",
+   "every_line"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "U1 55 pages, U2 13 drop-cap sections, U3 168 clauses, U4 594 lines; per-unit shift 0-28; drift HMM (+1 redraw w.p. 0.028); signs vig, beau",
+ "instrument": [
+  "other"
+ ],
+ "null": "100 synthetic ciphertexts per unit type on the same unit lengths (independent key per unit, skip rule); bar P<0.01, Bonferroni 8",
+ "blind_spots": [
+  "U2 drop-cap sections: no power (13 units; fit writes plaintext-like text at low depth, controls equal nulls)",
+  "units restarting at different key offsets (not at key index 0)",
+  "per-unit shift that is not additive (e.g. multiplied)"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 12,
+  "recovered": 9,
+  "note": "pages LLR 1,456-7,112 vs null max 60; clauses 4,500-6,808 vs 135; lines 9,963-10,523 vs 138; drop caps 708-797 vs 889 (0/3)"
+ },
+ "power": 1.0,
+ "power_basis": "controls (U1, U3, U4)",
+ "result": "NULL",
+ "best": "pages beau LLR 49.9 P 0.08; clauses beau 87.7 P 0.45; lines beau 57.3 P 0.50; all inside null range",
+ "warmth": {
+  "U1_vig": {
+   "f": 0.059,
+   "llr": 6.8
+  },
+  "U3_vig": {
+   "f": 0.099,
+   "llr": 74.8
+  },
+  "U4_vig": {
+   "f": 0.086,
+   "llr": 43.5
+  },
+  "control_U1": {
+   "llr": 2219
+  }
+ },
+ "residues": [],
+ "notes": "Amendments: Gibbs head init (page plants failed with random starts); statistic restricted to key depth >= 4 after the drop-cap overfit. Container restart killed the first U3/U4 run; rerun with per-job checkpoint. Extends T10/B1 (key-free, no shift, no drift) and T223/T224 (open shifted variant) to a decryption attack. New kernel: hmmfit.fit + head_gibbs.",
+ "runtime_s": 10800
+}

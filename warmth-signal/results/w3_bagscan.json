@@ -1,0 +1,92 @@
+[
+ {
+  "unit": "all LP2",
+  "words": 2896,
+  "best_dist": 92,
+  "best_text": "mobydick",
+  "best_word": 181363,
+  "null_min": 56,
+  "P": 0.23333333333333334,
+  "null_median": 138.0
+ },
+ {
+  "unit": "segment 7",
+  "words": 158,
+  "best_dist": 10,
+  "best_text": "sherlock",
+  "best_word": 14357,
+  "null_min": 4,
+  "P": 0.7666666666666667,
+  "null_median": 8.0
+ },
+ {
+  "unit": "segment 8",
+  "words": 255,
+  "best_dist": 16,
+  "best_text": "The-Scarlet-Letter_33",
+  "best_word": 84364,
+  "null_min": 8,
+  "P": 0.7333333333333333,
+  "null_median": 15.0
+ },
+ {
+  "unit": "segment 9",
+  "words": 383,
+  "best_dist": 16,
+  "best_text": "Dracula_345",
+  "best_word": 83051,
+  "null_min": 10,
+  "P": 0.36666666666666664,
+  "null_median": 20.0
+ },
+ {
+  "unit": "segment 11",
+  "words": 435,
+  "best_dist": 24,
+  "best_text": "Leaves-of-Grass_1322",
+  "best_word": 101605,
+  "null_min": 14,
+  "P": 0.7333333333333333,
+  "null_median": 20.0
+ },
+ {
+  "unit": "segment 12",
+  "words": 224,
+  "best_dist": 10,
+  "best_text": "The-Prince_1232",
+  "best_word": 4738,
+  "null_min": 6,
+  "P": 0.3,
+  "null_median": 12.0
+ },
+ {
+  "unit": "segment 13",
+  "words": 349,
+  "best_dist": 14,
+  "best_text": "emerson",
+  "best_word": 27709,
+  "null_min": 12,
+  "P": 0.26666666666666666,
+  "null_median": 18.0
+ },
+ {
+  "unit": "segment 14",
+  "words": 355,
+  "best_dist": 10,
+  "best_text": "Leaves-of-Grass_1322",
+  "best_word": 18331,
+  "null_min": 10,
+  "P": 0.03333333333333333,
+  "null_median": 18.0
+ },
+ {
+  "unit": "segment 15",
+  "words": 735,
+  "best_dist": 30,
+  "best_text": "Thus-Spake-Zarathustra--A-Book-for-All-and-None_1998",
+  "best_word": 60999,
+  "null_min": 22,
+  "P": 0.36666666666666664,
+  "null_median": 32.0
+ }
+]

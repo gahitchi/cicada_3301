@@ -1,0 +1,43 @@
+{
+ "id": "T192",
+ "title": "Style drift: is there a real text behind LP2's words?",
+ "origin": "this project",
+ "thread": "Rethinking where to search",
+ "date_local": "2026-10-03 11:52",
+ "files": {
+  "prereg": "rethink-2026-10-03/PREREG_T192_is_there_a_text.md",
+  "report": "rethink-2026-10-03/RETHINK_where_to_search_2026-10-03.md",
+  "scripts": "rethink-2026-10-03/scripts/"
+ },
+ "map_rows": [],
+ "question": "LP2's word lengths would drift across 100-word stretches like every real text, which survives any local (clause/page) shuffle.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_local_reorder"
+  ]
+ },
+ "range": "chi100: 100-word blocks x 10 length classes (Amendment 1); secondary chi200, chi50; 2,896 LP2 words",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2,000 global word permutations",
+ "controls": {
+  "planted": 46,
+  "recovered": 25,
+  "note": "natural English 25/46 at P < 0.01; clause-shuffled 29/46; global shuffle 0/46 false positives"
+ },
+ "power": 0.54,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "FACT",
+ "best": "LP2 z -1.44, P 0.93, below all 46 English chunks (z 0.21-15.7); LP1 1.99",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Strong evidence, not proof (power 0.54 < registered 0.8; likelihood ratio ~2x toward global shuffle/decoy/no text). Primary statistic changed in Amendment 1 after English calibration, before LP2 was read. Thread also called 'Where to search now'. G10+: cannot separate global shuffle, decoy breaks and no plaintext."
+}

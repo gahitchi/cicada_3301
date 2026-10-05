@@ -1,0 +1,47 @@
+{
+ "id": "M-D4",
+ "title": "Onion / hint strings through stretchers (H-01, F-02)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (T31 batch, per memory)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "D4"
+ ],
+ "question": "A 2014 onion host name/address or 2016 hint sentence, stretched, keys LP2.",
+ "coverage": {
+  "key_class": [
+   "crypto_stream",
+   "prng"
+  ],
+  "key_material": [
+   "cicada_strings_hints"
+  ]
+ },
+ "range": "165 strings (host names, onion addresses, 2016 hint sentences) x 25 stretchers",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-4.37",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "The 25 stretchers are not itemised in shared sources."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "T146",
+ "title": "Do the logged leads converge on shared places?",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-10-01 18:07",
+ "files": {
+  "prereg": "directions/PREREG_T146_lead_convergence.md",
+  "report": "directions/PREREG_T146_lead_convergence.md (Results section)",
+  "scripts": "directions/scripts/t146_lead_convergence.py",
+  "results": "directions/t146/"
+ },
+ "map_rows": [],
+ "question": "The project's sub-threshold leads (R8 pairs, quote openings, mirror centre 3162, IACS/three-dot figures, Kybalion run, IT'S, in-word lag-5 events) share positions, a centre or spacings.",
+ "coverage": {},
+ "range": "7 located leads; statistics S1 shared places, S2 common centre, mirror-sum pairs, equal spacings, lag-5 near anchors",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "random-placement null, 20,000 draws (seed 146)",
+ "controls": {
+  "planted": 3,
+  "recovered": 1,
+  "note": "co-location P 0.008 pass; common centre fail (P 0.70); 2 equal spacings borderline (0.013)"
+ },
+ "power": 0.33,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "family P 0.62 (0.62 without mirror lead)",
+ "residues": [
+  "R8"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Blind to a common centre among 3 leads; weak for matching spacings."
+}

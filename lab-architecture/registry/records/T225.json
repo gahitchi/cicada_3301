@@ -1,0 +1,63 @@
+{
+ "id": "T225",
+ "title": "LP2 keyed by its own printed runes from elsewhere in LP2 (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:31",
+ "files": [
+  "lab-architecture/tests/T225/test.py",
+  "lab-architecture/tests/T225/result.json"
+ ],
+ "question": "Is one part of LP2 the running key of another part (k = a*c + b, any offset, forward or reversed, skip rule)?",
+ "coverage": {
+  "key_class": [
+   "running_text",
+   "feedback_autokey"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "each half of LP2 against the other half as key, forward and reversed, a 1..28, every b, 3 signs, any offset",
+ "instrument": [
+  "other"
+ ],
+ "null": "24 synthetic ciphertext halves (Gumbel best-of-4)",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "150-rune plants 68-84 vs null max 28.3"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best 25.4 vs null mean 24.8, P 0.75",
+ "residues": [],
+ "notes": "A stretch keyed by LP2 ciphertext from the other half is excluded; keys from the same half at a long lag are not covered.",
+ "runtime_s": 600
+}

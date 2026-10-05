@@ -1,0 +1,65 @@
+{
+ "id": "T222",
+ "title": "Same key pattern restarted at every word with a per-word offset (own assumption from the in-word lag-5 residue)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:16",
+ "files": [
+  "lab-architecture/tests/T222/test.py",
+  "lab-architecture/tests/T222/result.json",
+  "lab-architecture/tests/T222/dispersion.py",
+  "lab-architecture/tests/T222/dispersion.json"
+ ],
+ "question": "Is every word keyed by one fixed pattern restarted at its first rune plus any per-word offset (which would explain in-word lag-5 repeats if the pattern has period 5)? Side check: is LP2 more uniform than a random key gives?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "hand_made",
+   "word_level"
+  ],
+  "key_material": [
+   "none",
+   "unpublished"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ]
+ },
+ "range": "all 2,896 LP2 words, position pairs (j, j') up to 9 with gap >= 2; any fixed pattern up to length 10 and any per-word offset (hash, word number, anything)",
+ "instrument": [
+  "other"
+ ],
+ "null": "30 simulations (English, random key, skip rule) for the pair statistic; 200 for the dispersion statistic",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 5,
+  "recovered": 5,
+  "note": "word-restart plants z +13.4 on average"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "pair statistic z -3.1 (opposite direction; planted z +13.4); dispersion D z -0.86, P 0.21 (no extra uniformity, deck keys indistinguishable)",
+ "residues": [
+  "pair statistic 3.1 sd BELOW the random-key null (unexplained, not in the hypothesis direction)"
+ ],
+ "notes": "Excludes every word-restarting key pattern with per-word offsets; the in-word lag-5 excess is not explained by a word-level key.",
+ "runtime_s": 900
+}

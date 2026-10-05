@@ -1,0 +1,56 @@
+{
+ "best": -0.2802869975566864,
+ "n_candidates": 932306704,
+ "n_hits": 23,
+ "top": [
+  {
+   "score": -0.2802869975566864,
+   "uni": -0.26795199513435364,
+   "orc": -3.7004990577697754,
+   "off": 0,
+   "start": 8706,
+   "variant": 5,
+   "prog": [
+    2,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:webthere"
+  },
+  {
+   "score": -0.2972359359264374,
+   "uni": -0.2781866788864136,
+   "orc": -5.714782238006592,
+   "off": 0,
+   "start": 528,
+   "variant": 7,
+   "prog": [
+    2,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:Pilgrimage That We Shape Ourselues And Our"
+  },
+  {
+   "score": -0.31678837537765503,
+   "uni": -0.2495538890361786,
+   "orc": -20.170347213745117,
+   "off": 0,
+   "start": 1860,
+   "variant": 0,
+   "prog": [
+    2,
+    0,
+    3
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:Arriue Outside"
+  }
+ ],
+ "seconds": 1194
+}

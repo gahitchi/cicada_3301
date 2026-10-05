@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:36",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "T336",
+ "title": "Words cut at line ends",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T336)",
+  "scripts": "lab-architecture/tests/T336/splits.py"
+ },
+ "question": "Do line ends follow any word-break rule?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "420/2,896 words cut (A 209, B 211), 32 over page turns; cut after 1 rune 111, 2: 105, 3: 61 ... any position; lines filled to width.",
+ "notes": ""
+}

@@ -1,0 +1,66 @@
+{
+ "id": "T55",
+ "title": "Solved words' GP numbers and p3/p14/p30 squares as direct keys",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 19:03",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t55.py",
+  "results": "map-road-direction/results/t55_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J10"
+ ],
+ "question": "Are the solved words' numbers (primes, totients, sums) or the number squares LP2's key?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "running_text",
+   "periodic"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "R2, R3, R5, W1, W2, C1 in book order and reversed, every offset; p3/p14 squares by rows/cols, p30 grid, digit streams, repeating",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams + shuffled keys",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "R2, W2, W1 at page start and mid-text: -2.12..-2.80"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.317 vs nulls -3.283/-3.297/-3.283",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

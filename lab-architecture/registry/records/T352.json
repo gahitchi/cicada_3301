@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:30",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T352",
+ "title": "Why s4 and s6 have no frames",
+ "origin": "coordinator relay: open questions from Everything connected",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T352)",
+  "scripts": "inline (lines.csv, originals)"
+ },
+ "question": "What do s4/s6 share; does LP1 show a frameless template?",
+ "range": "LP2 img 17-72",
+ "null": "observation",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "LP1 frameless text pages = img 5 (1033 square) and 14-16 (lying man, 3301 square); LP2 s4 = frameless + 4x4 block + lying man mirrored (N3); square blocks frameless 3/3, lists/data framed 3/3 (AN END hex aside); s6 copies s4 layout without numbers. Reading, one instance per book.",
+ "notes": ""
+}

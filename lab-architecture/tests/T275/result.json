@@ -1,0 +1,45 @@
+{
+ "T275": {
+  "word_counts": [
+   158,
+   255,
+   383,
+   437,
+   224,
+   326,
+   378,
+   669,
+   66
+  ],
+  "in_D": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "hits": 0,
+  "null_mean": 1.1417,
+  "P": 1.0
+ },
+ "T276": {
+  "red_pages_after_sentence_end": 8,
+  "of": 8,
+  "per_page": {
+   "18": true,
+   "23": true,
+   "30": true,
+   "38": true,
+   "42": true,
+   "48": true,
+   "55": true,
+   "69": true
+  },
+  "base_rate_other_pages": 0.043478260869565216,
+  "binomial_P": 1.2769600540865909e-11
+ }
+}

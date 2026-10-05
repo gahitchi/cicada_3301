@@ -1,0 +1,1 @@
+{"score": 77.69093322753906, "b": 22, "end": [7652, 60364], "sign": "varb", "kind": "control", "name": "pow3301", "rule": "2d_rej87", "k": 5, "secs": 413, "start": 60000, "n": 150, "at": 7500, "sign_plant": "varb", "b_plant": 7, "keep": [3, 4], "end_plant": [7649, 60358]}

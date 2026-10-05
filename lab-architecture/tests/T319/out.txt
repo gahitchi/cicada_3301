@@ -1,0 +1,58 @@
+s1 P first img 17 (A) framed: lines 12 y 730-2802; drop caps [(601, 730)]; closing ornament ('b a b', 'red', 687)
+s1 P last img 19 (A) framed: lines 9 y 730-2236; drop caps []; closing ornament ('b a b', 'red', 2194)
+     pic x 885-1558 y 2647-2870 centre (1221,2758) size 673x223
+s2 M first img 20 (A) framed: lines 11 y 730-2912; drop caps [(601, 730), (601, 2159)]; closing ornament ('b a b', 'red', 2116)
+s2 M last img 24 (A) framed: lines 10 y 730-2516; drop caps []; closing ornament ('b a b', 'red', 2473)
+     pic x 762-1563 y 2832-3202 centre (1162,3017) size 801x370
+s3 M first img 25 (A) framed: lines 12 y 730-2802; drop caps [(601, 730)]; closing ornament None
+s3 M last img 31 (A) framed: lines 7 y 730-1860; drop caps []; closing ornament ('b a b', 'red', 1817)
+     pic x 1043-1815 y 2114-2569 centre (1429,2341) size 772x455
+s4 M first img 32 (A) unframed: lines 8 y 730-2922; drop caps [(601, 1792)]; closing ornament ('b a b', 'red', 1750)
+     pic x 875-1425 y 1510-1698 centre (1150,1604) size 550x188
+s4 M last img 39 (A) unframed: lines 6 y 730-1743; drop caps []; closing ornament ('b a b', 'red', 1700)
+     pic x 627-1756 y 2229-2631 centre (1191,2430) size 1129x402
+     pic x 0-2399 y 3147-3598 centre (1199,3372) size 2399x451
+s5 P first img 40 (A) unframed: lines 10 y 1218-2912; drop caps [(601, 1218)]; closing ornament ('b a b', 'red', 1175)
+     pic x 762-1563 y 473-843 centre (1162,658) size 801x370
+s5 P last img 43 (A) framed: lines 12 y 730-2802; drop caps []; closing ornament ('b a b', 'red', 2759)
+s6 P first img 44 (A) unframed: lines 11 y 974-2856; drop caps [(601, 974)]; closing ornament ('b a b', 'red', 931)
+     pic x 643-1786 y 516-857 centre (1214,686) size 1143x341
+s6 P last img 49 (B) unframed: lines 6 y 730-1672; drop caps []; closing ornament ('b a b', 'red', 1629)
+     pic x 981-1341 y 2421-3114 centre (1161,2767) size 360x693
+s7 M first img 50 (B) framed: lines 11 y 730-2912; drop caps [(601, 730), (601, 1971)]; closing ornament ('b a b', 'red', 1928)
+     pic x 732-1697 y 1709-1779 centre (1214,1744) size 965x70
+     pic x 1262-1392 y 3050-3194 centre (1327,3122) size 130x144
+     pic x 1101-1243 y 3071-3250 centre (1172,3160) size 142x179
+     pic x 1030-1160 y 3264-3439 centre (1095,3351) size 130x175
+     pic x 1177-1307 y 3275-3399 centre (1242,3337) size 130x124
+s7 M last img 56 (B) framed: lines 12 y 730-2856; drop caps [(601, 1915)]; closing ornament ('b a b', 'red', 2814)
+     pic x 1281-1735 y 1676-1710 centre (1508,1693) size 454x34
+s8 M first img 57 (B) framed: lines 11 y 730-2720; drop caps [(601, 730)]; closing ornament None
+s8 M last img 70 (B) framed: lines 9 y 730-2308; drop caps []; closing ornament ('b a b', 'red', 2265)
+     pic x 638-1758 y 2712-3103 centre (1198,2907) size 1120x391
+s9 P first img 71 (B) framed: lines 11 y 974-2857; drop caps [(601, 974)]; closing ornament ('b a b', 'red', 931)
+s9 P last img 72 (B) framed: lines 4 y 730-1295; drop caps []; closing ornament ('b a b', 'red', 1252)
+s10 M first img 73 (end) unframed: lines 5 y 730-2134; drop caps [(601, 730)]; closing ornament ('b a b', 'red', 2092)
+     pic x 839-1639 y 2413-2783 centre (1239,2598) size 800x370
+s10 M last img 73 (end) unframed: lines 5 y 730-2134; drop caps [(601, 730)]; closing ornament ('b a b', 'red', 2092)
+     pic x 839-1639 y 2413-2783 centre (1239,2598) size 800x370
+s11 P first img 74 (end) unframed: lines 5 y 974-1782; drop caps [(601, 974)]; closing ornament ('b a a a b', 'red', 1740)
+     pic x 1033-1386 y 2175-3037 centre (1209,2606) size 353x862
+     pic x 1441-1636 y 2213-2328 centre (1538,2270) size 195x115
+s11 P last img 74 (end) unframed: lines 5 y 974-1782; drop caps [(601, 974)]; closing ornament ('b a a a b', 'red', 1740)
+     pic x 1033-1386 y 2175-3037 centre (1209,2606) size 353x862
+     pic x 1441-1636 y 2213-2328 centre (1538,2270) size 195x115
+
+== pairwise matches (same line count and first y within 20 px; pictures compared)
+s1P first img17 ~ s3M first img25: lines 12, y0 730/730; picture ops none
+s1P first img17 ~ s5P last img43: lines 12, y0 730/730; picture ops none
+s1P first img17 ~ s7M last img56: lines 12, y0 730/730; picture ops none
+s1P last img19 ~ s8M last img70: lines 9, y0 730/730; picture ops none
+s2M first img20 ~ s7M first img50: lines 11, y0 730/730; picture ops none
+s2M first img20 ~ s8M first img57: lines 11, y0 730/730; picture ops none
+s3M first img25 ~ s5P last img43: lines 12, y0 730/730; picture ops none
+s3M first img25 ~ s7M last img56: lines 12, y0 730/730; picture ops none
+s4M last img39 ~ s6P last img49: lines 6, y0 730/730; picture ops none
+s5P last img43 ~ s7M last img56: lines 12, y0 730/730; picture ops none
+s6P first img44 ~ s9P first img71: lines 11, y0 974/974; picture ops none
+s7M first img50 ~ s8M first img57: lines 11, y0 730/730; picture ops none

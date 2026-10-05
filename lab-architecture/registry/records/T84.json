@@ -1,0 +1,41 @@
+{
+ "id": "T84",
+ "title": "3301 windows in the solved text: prime-target neighbourhood null",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t83_t84.py",
+  "results": "residue-retest/results/t83_t84.json"
+ },
+ "map_rows": [
+  "F13"
+ ],
+ "question": "R5: within-page windows summing to 3301 are deliberately over-represented in the solved text.",
+ "coverage": {},
+ "range": "rank of count(3301)=57 among 120 other prime targets 2801-3801 in the same solved text; 1033 vs primes 833-1233 as reference",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "target-neighbourhood rank null (prime targets)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "3 other targets reach 57, P 0.025 (all targets P 0.012); 1033 P 0.40",
+ "residues": [
+  "R5"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Solved text only; no independent data without an LP2 key. Coverage not applicable (property of solved text)."
+}

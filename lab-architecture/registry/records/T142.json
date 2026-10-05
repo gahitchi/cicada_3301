@@ -1,0 +1,64 @@
+{
+ "id": "T142",
+ "title": "Page-3 heading crib AN INSTRUCTION -> LCG state recovery",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-09-30 23:35",
+ "files": {
+  "prereg": "directions/PREREG_T142_heading_crib_state_recovery.md",
+  "report": "directions/DIRECTIONS_where_to_move_2026-09-30.md",
+  "scripts": "directions/scripts/",
+  "results": "directions/results/"
+ },
+ "map_rows": [
+  "C6",
+  "C13"
+ ],
+ "question": "If the p3 red heading is AN INSTRUCTION, a Perl/drand48/Java LCG key stream at any seed and start produced it.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space",
+   "unpublished"
+  ],
+  "generator": [
+   "drand48_perl",
+   "java"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "crib ANINSTRUCTION (13 letter-level runes) at index 729; 3 signs x 3-4 consumption models x 0-2 redraws in crib (1,911 hypotheses); any 48-bit state",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "state must reproduce all 13 key values and decode > 0.00 over 300 runes",
+ "controls": {
+  "planted": 14,
+  "recovered": 14,
+  "note": "random 48-bit states, every consumption model, with/without forced redraw"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "0 states reproduce the crib",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Conditional on the crib guess. Not covered: MT languages (Python/PHP/Ruby), Java nextInt(29), glibc random()."
+}

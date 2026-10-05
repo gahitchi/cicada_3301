@@ -1,0 +1,23 @@
+# The 19 questions Cicada's 2013 fourth onion (p7amjopgric7dfdi.onion/cgi-bin/question) asked, transcribed
+# from solver screenshots (imgur JPEGs in cicada-official/archives/2013.tar, neuroretransmit/2013/007-fourth-onion/questions/).
+# Cicada's own wording. Multiple-choice options shown on the true/false items:
+# True | False | Indeterminate | Meaningless | Self-Referential | Game Rule | Strange Loop | None of the Above
+1ZND6M7	Two people are standing by a lake. One says, "that's a lovely reflection in the water." The other says "I see no reflection, but it's a fascinating assortment of fish, plants, and rocks within the water." Which one is lying?
+4XAalwX	What you are is more important than what you do.
+8MThJBS	If A is not true, then it must be:
+9lUH3e5	This sentence is false.
+DVy7AQu	Name similarities between reality and the concept of the "News Feed" on facebook?
+F5eP2Ju	Disregarding color blindness, any arbitrary color looks the same to all people.
+GzIwotK	The mathematical operation known as addition is modeled after what?
+HvxZwi1	We get hundreds of millions of sensations coming into our minds at any moment. Our brain can't process them all so it categorizes these signals according to our belief systems. This is why we find evidence to support our beliefs and rarely notice evidence to the contrary.
+JduaCax	You cannot step into the same river twice.
+PWAalbD	People who only study material after a test do better than those who do not study at all.
+UBF6D1h	There is no truth.
+UMdFAJH	Explain, in your own words, what mathematical principle is relied upon for the security of Shamir's Secret Sharing Scheme.
+fFkoMPl	Observation changes the thing being observed.
+pAuyLPv	I am the voice* inside my head. *(You undoubtedly just thought "I don't have a voice in my head." That is the voice the question is referring to.)
+rrGRCxE	1 = 0.9 (with a repeat bar over the 9, i.e. 1 = 0.999...)
+x04ouOT	What does the word "it" refer to in the following sentence:  It is dark outside?
+yhDfKUb	All things are true.
+yu7uEET	Grass is only green due to a relationship between the grass, light, and your mind.
+zSJim03	In the programming language of your choice, write a function that returns a function that returns the value 3301.

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 14:11",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T358",
+ "title": "Lag-5 anatomy: full in-word difference table",
+ "origin": "user approval via coordinator 10 Nov: three checks, #2",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T358)",
+  "scripts": "lab-architecture/tests/T358/anatomy.py"
+ },
+ "question": "Which in-word differences (mod 29) stand out at distances 1-9, and what frame does the lag-5 surplus align to?",
+ "range": "LP2 img 17-72",
+ "null": "80 boundary shifts; shift-vs-shift outlier-count null",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Outlier cells vs 80 shifts: 5 (null median 5, max 11): k5 d0 104 vs 78, k5 d19 47 vs 66 low, k2 d3, k8 d4, k9 d12; A 7 (null 5), B 2 (null 4). No row-wide step; surplus spread over word-start index, sentence mod 5, absolute mod 5.",
+ "notes": ""
+}

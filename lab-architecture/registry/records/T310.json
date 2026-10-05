@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 18:35",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T310",
+ "title": "Plain-section insects in reading order",
+ "origin": "user \"do all the cheap ones you find.\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T310, T311)",
+  "scripts": "inline"
+ },
+ "question": "Plain-section insects in reading order",
+ "range": "img 1-16, 73-74, LP2",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Side view whole cicada (s1) -> top-view three-tailed figures in grey frames (s5) -> lone wing (s6) -> top-view winged cicada (s9) -> dotted three-tailed figure (s11). Each half: cicada then three-tailed figure.",
+ "notes": ""
+}

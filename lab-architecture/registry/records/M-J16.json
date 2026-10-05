@@ -1,0 +1,42 @@
+{
+ "id": "M-J16",
+ "title": "PGP signature timestamps as numbers",
+ "origin": "this project",
+ "thread": "Unanalysed external files",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "report": "external/ANOMALIES.md A3",
+  "data": "external/primary/signed-messages/SIGNATURE-TIMELINE.json"
+ },
+ "map_rows": [
+  "J16"
+ ],
+ "question": "Do Cicada's 56 signature timestamps encode primes or 3301/1033?",
+ "coverage": {
+  "key_material": [
+   "cicada_published_files"
+  ]
+ },
+ "range": "56 distinct signatures 2012-2017",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "expected prime count",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "1 prime vs 2.7 expected; no 3301/1033",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Exploratory. LP2 release time 1396428591 lies inside T20v seed window."
+}

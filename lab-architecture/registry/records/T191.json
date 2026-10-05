@@ -1,0 +1,44 @@
+{
+ "id": "T191",
+ "title": "Meaningful word reorders: keyed columnar, rail fence, double columnar",
+ "origin": "this project",
+ "thread": "Where to move now",
+ "date_local": "2026-10-02 23:25",
+ "files": {
+  "prereg": "next-move-2026-10-02/PREREG_T191_keyed_word_columnar.md",
+  "report": "next-move-2026-10-02/REPORT_T191_meaningful_word_reorders_2026-10-02.md",
+  "scripts": "next-move-2026-10-02/scripts/t191.py, t191b.py"
+ },
+ "map_rows": [],
+ "question": "Words would have been reordered before encryption by a classic transposition keyed by a word printed in the book.",
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "cicada_strings_hints"
+  ]
+ },
+ "range": "T191: 321 column orders (259 solved-LP words + 20 LP1 keys/Cicada terms, Latin and rune order), fwd and inverse, text/page/clause (1,926 candidates). T191b: rail fence 2-60 (text), 2-30 (page), 2-12 (clause); double columnar, 400 ordered pairs of 20 named keys (2,598 candidates)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "50 page-shuffled copies (maxima 3.33 +- 0.37 / 3.44 +- 0.34)",
+ "controls": {
+  "planted": 5,
+  "recovered": 5,
+  "note": "z 15.5 each"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 3.34; P 0.49 (T191) / 0.59 (T191b)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Date conflict: map and topic memory say 2026-10-02 23:25 local; MEMORY.md says user prompt 00:59 and result 01:03 on 3 Oct. Includes T191b."
+}

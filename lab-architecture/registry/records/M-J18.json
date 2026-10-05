@@ -1,0 +1,41 @@
+{
+ "id": "M-J18",
+ "title": "pp49-51 base-60 payload",
+ "origin": "Dukotah",
+ "thread": "Dukotah Campaigns VII-XII",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "external/research-repos/dukotah/ELIMINATION-LEDGER.md, LEDGER.json"
+ },
+ "map_rows": [
+  "J18"
+ ],
+ "question": "Is the pp49-51 base-60 payload a key, prime/RSA, text, container, hash preimage or image?",
+ "coverage": {
+  "key_material": [
+   "lp_payload_pp49_51"
+  ]
+ },
+ "range": "as key (337,944 configs), prime/RSA, text, container, hash preimage, XOR, image/QR, other bases",
+ "instrument": [
+  "other"
+ ],
+ "null": "per Dukotah",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "all null",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Not reproduced here; see also T140 (payload as key)."
+}

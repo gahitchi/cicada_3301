@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:12",
+ "confidence": "medium",
+ "result": "RETRACTED",
+ "id": "T337",
+ "title": "Where the word-length lag-12 pattern switches off",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T337)",
+  "scripts": "lab-architecture/tests/T337/switch.py"
+ },
+ "question": "Where along the stream does lag-12 stop?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Change point word 1,887 (img 51); s7 starts word 1,783 (img 50); windows positive img 17-47, ~0 or negative from img 50. Matches drawing groups s1-s6 / s7-s9 better than img 44 split.",
+ "notes": "Group statement withdrawn by T341: smoothed view passed over s5 dip; stop near a section start is the normal case."
+}

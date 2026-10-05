@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:31",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T331",
+ "title": "Where the s3/s4 word-start lag-5 pairs sit; first=last rune words",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T331)",
+  "scripts": "lab-architecture/tests/T330/s34.py"
+ },
+ "question": "Do the s3/s4 word-start lag-5 pairs sit at line or clause starts, and do words repeat?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "15 word-start pairs in img 25-38: none at a line start or clause start. No 5+-rune cipher word repeats in LP2. Words with equal first and last rune: 92/2,365 (3+ runes), 6-rune 9/256, spread over all sections (s4 17/345 highest, s1 2/125 lowest).",
+ "notes": ""
+}

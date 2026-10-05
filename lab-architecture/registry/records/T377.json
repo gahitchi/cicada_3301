@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:19",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T377",
+ "title": "Scramble evidence split by group s1-s6 vs s7-s9",
+ "origin": "coordinator note 10 Nov 23:18 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T377)",
+  "scripts": "lab-architecture/tests/T377/split.py, lp1.py"
+ },
+ "question": "Is the evidence for destroyed word order equally strong in s1-s6 and s7-s9?",
+ "range": "LP2 img 17-72",
+ "null": "2,000 within-group shuffles; LP1 plaintext reference",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "LP1 prose sentence spread 1.385 (53/2000 shuffles); s1-s6 0.892 (755), s7-s9 0.692 (1757): no sentence structure in either group. s7-s9 lag1 -0.049 is a lone weak number, compatible with a scramble. Groups differ only in step 12.",
+ "notes": ""
+}

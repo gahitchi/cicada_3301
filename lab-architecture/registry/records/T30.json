@@ -1,0 +1,56 @@
+{
+ "id": "T30",
+ "title": "TeX/pgf generator seeds",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "C9"
+ ],
+ "question": "LP2 key comes from pgf's LCG with its default time*year seed or a typed seed.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "clock_dates",
+   "small_integer_seed"
+  ],
+  "generator": [
+   "tex_pgf"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "default seeds time*year 2010-2016, every offset to 20k; typed seeds to 2^20",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.974",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

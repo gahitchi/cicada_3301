@@ -1,0 +1,43 @@
+{
+ "id": "M-B6",
+ "title": "Progressive (cumulative) text key",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9"
+ },
+ "map_rows": [
+  "B6"
+ ],
+ "question": "Is the key a cumulative sum of a text?",
+ "coverage": {
+  "key_class": [
+   "progressive_text"
+  ]
+ },
+ "range": "first-difference IoC",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "predicted 1.0045",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "estimate",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "1.0012 vs 1.0045 (~5 sigma)",
+ "residues": [
+  "R11"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Double cumulative only disfavoured (~2.3 sigma, R11); residue retest found IoC has no power for it."
+}

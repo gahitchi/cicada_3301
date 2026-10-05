@@ -1,0 +1,44 @@
+{
+ "id": "T161",
+ "title": "Key = f(row) + g(column)",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:30",
+ "files": {
+  "prereg": "geometry/PREREG_T160-T164_geometric_key.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/",
+  "results": "geometry/results/"
+ },
+ "map_rows": [],
+ "question": "The key would be a sum of a row function and a column function on the page, any f and g.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "all line pairs and same-page pairs; columns from start and from end; adjacent-column pairs dropped (Amendment 1)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "200 permutations",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "C2 z 53; pure random key null after Amendment 1 (had given a false z 3.5 from the skip rule)"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 1.69, P 0.18",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Single planted control type."
+}

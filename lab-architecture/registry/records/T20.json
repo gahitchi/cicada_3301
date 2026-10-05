@@ -1,0 +1,60 @@
+{
+ "id": "T20",
+ "title": "Unix-second seeds, glibc, older detector",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t20_glibc.txt"
+ },
+ "map_rows": [
+  "C5"
+ ],
+ "question": "LP2 key is glibc rand()%29 seeded with a Unix time in the production window.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "clock_dates"
+  ],
+  "generator": [
+   "glibc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "t = 1356998400 (2013-01-01) .. 1401580800 (2014-06-01) UTC; py2 run stopped",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "-4.014",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T20v"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "No control stated for this run."
+}

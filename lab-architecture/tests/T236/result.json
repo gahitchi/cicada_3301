@@ -1,0 +1,29 @@
+{
+ "real": {
+  "motifs": 7,
+  "n2z3z": 2,
+  "share": true,
+  "n_share_pairs": 1,
+  "pairs": [
+   [
+    "2,3",
+    [
+     10,
+     9
+    ],
+    [
+     20,
+     28
+    ]
+   ]
+  ]
+ },
+ "controls_found": 20,
+ "n_maps": 1000,
+ "motifs_mean": 9.601,
+ "motifs_P_ge_real": 0.709,
+ "share_rate": 0.288,
+ "n2z3z_ge1": 0.104,
+ "n2z3z_ge2": 0.019,
+ "verdict": "CLOSED"
+}

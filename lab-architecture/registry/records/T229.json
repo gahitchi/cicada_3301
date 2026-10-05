@@ -1,0 +1,60 @@
+{
+ "id": "T229",
+ "title": "Diagnosis of the T222 flatness: plain dispersion of ciphertext differences (key-free)",
+ "origin": "Claude (lab thread), own assumption from the R8 residue; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:48",
+ "files": [
+  "lab-architecture/tests/T229/test.py",
+  "lab-architecture/tests/T229/result.json"
+ ],
+ "question": "Is LP2's ciphertext under-dispersed in pair differences (in-word positions, stream lags 2-40, unigrams)?",
+ "coverage": {
+  "key_class": [
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "chi-square vs uniform per histogram, 200 random-key simulations",
+ "instrument": [
+  "other"
+ ],
+ "null": "200 random-key encryptions of held-out English with the skip rule",
+ "blind_spots": [
+  "key reuse with drift from skip-rule desync longer than the window",
+  "pairs closer than 50 runes"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "diagnostic"
+ },
+ "power": 0.5,
+ "power_basis": "diagnostic",
+ "result": "NULL",
+ "best": "in-word z -0.87, lags z -0.15, unigrams z -0.09; single lag 11 over-dispersed z 3.45 (max of 39, Bonferroni P ~0.02)",
+ "residues": [
+  "lag 11 difference histogram over-dispersed z 3.45 (lag-11 repeat deficit)"
+ ],
+ "notes": "LP2 is not too even: the T222 low value is an anti-English alignment of ordinary fluctuations, a 1-in-200 tail of a post hoc direction. Lag 11 is the same feature as the earlier lag-11 repeat deficit; logged as residue.",
+ "runtime_s": 600
+}

@@ -1,0 +1,67 @@
+{
+ "id": "T220",
+ "title": "The book chains itself: each page/section keyed by a hash of what comes right before it (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:14",
+ "files": [
+  "lab-architecture/tests/T220/prereg.md",
+  "lab-architecture/tests/T220/test.py",
+  "lab-architecture/tests/T220/run.json",
+  "lab-architecture/tests/T220/controls.json"
+ ],
+ "question": "Is each LP2 page or drop-cap section keyed by a hash of the previous page image file, the previous page/section ciphertext text, or everything printed before it?",
+ "coverage": {
+  "key_class": [
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_drawings_stage_phrases",
+   "solved_lp_text",
+   "cicada_published_files"
+  ],
+  "generator": [
+   "hash_chain"
+  ],
+  "stream_start": [
+   "every_page",
+   "section_starts"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "67 units x sources (prev image file; prev page/section text in 5 forms; all before in 3 forms) x 4 hashes x chain/counter x 8 rules (hex/byte) x 3 signs = 115,776 alignments",
+ "instrument": [
+  "other"
+ ],
+ "null": "fixed bar 30 on 80 runes (random-stream max 18.7 of 3,000)",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "plants 32-47, right source/hash/mode each"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best 20.5 (page 24, all-before Latin, md5 counter) vs bar 30; 0 alignments >= 25",
+ "residues": [],
+ "notes": "Random-level maximum over 115,776 alignments. 2026-10-04: the 'prev_image_file' sources hashed store-altered JPEGs (5,771 B C2PA segment added); re-run on byte-exact pages in T234 (NULL).",
+ "runtime_s": 60
+}

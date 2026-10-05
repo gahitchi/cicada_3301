@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "date_local": "2026-10-05 14:20",
+ "id": "T258",
+ "origin": "Own assumption: structure first",
+ "title": "LP2's 4 apostrophes all sit one rune before a word end: word breaks are real word boundaries, not decoys",
+ "files": {
+  "scripts": "lab-architecture/tests/T258/apostrophes.py",
+  "results": "lab-architecture/tests/T258/result.json"
+ },
+ "question": "If LP2's word breaks were decoys laid over the stream, apostrophes would sit at random interior gaps (one rune before the end in 28% of gaps).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "4 LP2 apostrophes (pages 19, 36, 50, 56) from atomic/derived/quotes.json; English rate from the T255 prose corpora",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "decoy breaks: share of interior gaps that are one rune before a word end (0.28)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "post hoc; English: 88% of apostrophes have one letter after ('s 't 'd 'm)"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "post hoc",
+  "a designer who kept breaks around apostrophes on purpose",
+  "n = 4"
+ ],
+ "result": "FACT",
+ "best": "4/4 one rune after the apostrophe (LP1 page 12 too); P under decoy breaks 0.006; likelihood ratio real words : decoy breaks ~98",
+ "confidence": "medium",
+ "notes": "Bears on G10+ (T170/T192): leans to real words reordered before encryption over decoy breaks. Words also carry 's/'t-type endings like English."
+}

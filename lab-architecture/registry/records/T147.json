@@ -1,0 +1,50 @@
+{
+ "id": "T147",
+ "title": "Two-ended decoder for the T151 mirrored key",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-10-01 19:40",
+ "files": {
+  "prereg": "directions/PREREG_T147_mirror_decoder.md",
+  "report": "directions/PREREG_T147_mirror_decoder.md (Results section)",
+  "scripts": "directions/scripts/t147.py, t147lm.py, t147_extra.py",
+  "results": "directions/t147/"
+ },
+ "map_rows": [],
+ "question": "The key is mirrored around rune 3,162 (k_j + k_M-j = 21, T151) and the mirror decodes to English.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ],
+  "key_class": [
+   "hand_made"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "p_i + p_i' = c_i + c_i' - 21 along the T151 track around 3,162; beam 20k with discard gaps; word mode (length-conditioned unigram on printed breaks) and letter 5-gram mode",
+ "instrument": [
+  "other"
+ ],
+ "null": "17 nulls (wrong constant, wrong centre, no mirror)",
+ "controls": {
+  "planted": 8,
+  "recovered": 8,
+  "note": "4 per mode; word z 110-120 (89-95% letters), letter z 14-29"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "word mode -597.0 vs nulls -607 sd 14 (z 0.7); letter mode z -0.1",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Mirrored key has no key_class value; 'hand_made' used as nearest (G10+: vocabulary gap). Closes the T151 mirror lead as chance."
+}

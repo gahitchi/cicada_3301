@@ -1,0 +1,59 @@
+{
+ "id": "T28",
+ "title": "Every phrase of the solved text as passphrase",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "D3"
+ ],
+ "question": "A phrase of the solved text seeds py2/py3 random or keys a hash chain/RC4 stream that keys LP2.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "solved_lp_text"
+  ],
+  "generator": [
+   "py_mt",
+   "hash_chain",
+   "rc4"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "4,924 phrases x 11 forms = 53,404 strings x py2/py3 seeding, MD5/SHA chains, RC4 = 1.34M keys x 15 starts",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "e.g. 'shed our own circumferences find the divinity within' via py2 at -2.6"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.97",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Same-generator coin not covered (T120 audit); T120/T130 re-ran book phrases with exact coin models."
+}

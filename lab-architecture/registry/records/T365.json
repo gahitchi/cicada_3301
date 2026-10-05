@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:02",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T365",
+ "title": "541 and 19 as LP2 positions (pre-registered list)",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T365)",
+  "scripts": "lab-architecture/tests/T360/t365.py"
+ },
+ "question": "Do positions 19 and 541 (rune, word, line, clause) land on a marked unit?",
+ "range": "LP2 img 17-72",
+ "null": "LP2 own count of marked units per unit type",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "All 7 positions unmarked (red, page edge, section first, leak); base rates rune 627/12,956, word 331/2,896, line 206/594. List fixed in t365_prereg.md before lookup.",
+ "notes": ""
+}

@@ -1,0 +1,36 @@
+{
+ "id": "M-E6",
+ "title": "3301.iso boot scripts",
+ "origin": "user prior research",
+ "thread": "user's prior chat research",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "E6"
+ ],
+ "question": "/tmp/aberr and 98-tc.rules in 3301.iso hide something.",
+ "coverage": {},
+ "range": "read and compared with stock Tiny Core",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "EXPLAINED",
+ "best": "stock Tiny Core files",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

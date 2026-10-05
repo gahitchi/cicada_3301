@@ -1,0 +1,44 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-13 16:57",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ]
+ },
+ "origin": "Block 8, user's idea 13 Oct (relayed): shuffled words each connected to a far-away word in LP2",
+ "id": "T280",
+ "title": "Linked shuffle: does each word's successor sit at a rule-set far place?",
+ "files": {
+  "prereg": "lab-architecture/tests/T280/prereg.md",
+  "scripts": "lab-architecture/tests/T280/",
+  "results": "lab-architecture/tests/T280/result.json"
+ },
+ "question": "Printed order = placement where word i's plaintext successor sits at i + d, d from the word's rune length or from a position-gap sequence.",
+ "range": "426 rules: k*len, len+k (k 1-60), prime(len)*k, fib(len)*k (k 1-10), len^2, len^3, tri(len), 2^len, len!; rune-space k*len (k 1-60); chains with gaps t, tri(t), t^2, prime_t, prime gaps, fib(t), 2^t, running rune sum, every start; both directions, mod 2896",
+ "null": "300 book-wide shuffles of LP2's own word lengths, same procedure; max z over rules",
+ "controls": {
+  "planted": 22,
+  "recovered": 18,
+  "note": "English chunks laid out by a rule, collisions to next free slot; missed fib(len) 0/2 and running rune sum 0/2"
+ },
+ "power": 0.82,
+ "power_basis": "controls",
+ "blind_spots": [
+  "fib(len) offsets and running-sum chains (low power)",
+  "rules from the word's letters or value (e.g. GP sum): invisible until decrypted",
+  "golden-angle, primitive-root, totient orderings (nature-math thread)"
+ ],
+ "result": "NULL",
+ "best": "LP2 max z 3.11 (len*54 backward) vs null max median 2.97, 99th pct 4.36; P 0.37. Mean z over rules 0.20.",
+ "confidence": "medium",
+ "notes": "v1 (position-gap decoder used intended slots, controls missed) kept in tests/T280/v1/; v2 reproduces the exact collision placement."
+}

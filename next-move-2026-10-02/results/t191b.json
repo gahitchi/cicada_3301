@@ -1,0 +1,19 @@
+{
+ "controls": [
+  [
+   15.537960173072538,
+   "page:rail7:fwd fwd"
+  ],
+  [
+   15.537960173072538,
+   "text:dbl_DIVINITY_CIRCUMFERENCE:fwd fwd"
+  ]
+ ],
+ "n": 2598,
+ "real_max": 3.3437253533307327,
+ "real_best": "page:dbl_CONSUMPTION_DIVINE:inv fwd",
+ "null_max_mean": 3.4424235679615567,
+ "null_max_sd": 0.3407129871224549,
+ "null_max_max": 4.562558200625039,
+ "P": 0.5882352941176471
+}

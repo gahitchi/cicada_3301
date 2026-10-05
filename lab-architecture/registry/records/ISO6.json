@@ -1,0 +1,39 @@
+{
+ "thread": "Official Cicada files and data",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "ISO6",
+ "title": "Correction: 560.13/560.17 used by the 2013 phone stage (13.6)",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Correction: 560.13/560.17 used by the 2013 phone stage (13.6)",
+ "range": "official Cicada files",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Offsets 12,821, 13,831, 37,861, 1,111,111 in 560.13 and 617, 33,461, 77,977 in 560.17 XOR to onion addresses (known since 2013); ISO2 \"rest structureless\" counts unchanged but \"unused\" withdrawn.",
+ "notes": "filed by lab thread from the report"
+}

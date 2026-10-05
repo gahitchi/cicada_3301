@@ -1,0 +1,43 @@
+{
+ "id": "T43",
+ "title": "Ornament catalogue and gaps",
+ "origin": "this project",
+ "thread": "Page dots, cicadas and number patterns",
+ "date_local": "2026-09-28 18:15",
+ "files": {
+  "prereg": "page-numerology/PREREG_T40-T44.md",
+  "report": "page-numerology/REPORT_page_numerology_2026-09-28.md",
+  "scripts": "page-numerology/scripts/numerology.py",
+  "results": "page-numerology/results/t40_t42.json",
+  "memory": "silo/page-numerology-t40-t42.md"
+ },
+ "map_rows": [
+  "J8"
+ ],
+ "question": "Do ornament types or gaps between LP2 ornaments follow prime/Fibonacci numbers?",
+ "coverage": {},
+ "range": "4 glyph types; gaps between LP2 ornaments (exploratory, not gated)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "uniform placement among clause/paragraph ends (planned)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "catalogue: LP1 11-dot, LP2 13-dot (4-5-4), list 10-dot, 23-dot once; gap result not reported",
+ "residues": [
+  "R16",
+  "R23"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Descriptive only; the REPORT gives the catalogue but no gap statistic."
+}

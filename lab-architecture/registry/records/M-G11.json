@@ -1,0 +1,38 @@
+{
+ "id": "M-G11",
+ "title": "Transcription errors",
+ "origin": "this project",
+ "thread": "Atomic analysis of Liber Primus",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/atomic-inventory.md",
+  "folder": "atomic/"
+ },
+ "map_rows": [
+  "G11"
+ ],
+ "question": "LP2 transcription contains rune errors.",
+ "coverage": {},
+ "range": "forced alignment, 19,381/19,464 chars",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "all LP2 runes correct; 3 punctuation errors (p26 l10, p52 l3, p10 l6)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

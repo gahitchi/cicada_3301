@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "OV-C2a",
+ "title": "10-dot ornament identical in both books",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "10-dot ornament identical in both books",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "13 copies (LP1 img 10-12: 9; LP2 53, 55, 66, 73) match within 0.21-0.51 px; LP2 changed only main ornament c a c -> b a b; 10-dot marks lists/data only in both books.",
+ "notes": "filed by lab thread from the report"
+}

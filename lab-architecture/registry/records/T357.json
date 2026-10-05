@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 14:09",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T357",
+ "title": "Doublet leak condition sweep",
+ "origin": "user approval via coordinator 10 Nov: three checks, #1",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T357)",
+  "scripts": "lab-architecture/tests/T357/leaks.py"
+ },
+ "question": "Does any countable condition separate the 86 leaked doublets from other slots; does one-in-five relate to step 5?",
+ "range": "LP2 img 17-72",
+ "null": "LP2 own shuffles of leak positions over all neighbour slots (family-wise)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Best of 195 residue tests (page mod 30) score 3.84, 63/200 shuffles reach; mod 5 flat in all frames; values max 7 (1,239/2,000 reach); primes 7 vs 10.2; gaps mean 150.8, coin-like; halves 45/41 vs 44.9.",
+ "notes": ""
+}

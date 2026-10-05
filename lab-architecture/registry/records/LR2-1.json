@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "LR2-1",
+ "title": "Leads round 2: reversal",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/LEADS_round2_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Leads round 2: reversal",
+ "range": "LP1 magic squares img 5, 16; LP2 drawings and printed numbers; AN END",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "LP1 magic squares (img 5 = 1033, img 16 = 3301) are point-symmetric and match the disc pauses (known since 2014). LP2 reversal only in drawings (five dots 180 deg, ornament words); no LP2 or AN END printed number reversed.",
+ "notes": "Lane covered: reversal of printed numbers."
+}

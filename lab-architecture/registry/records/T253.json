@@ -1,0 +1,67 @@
+{
+ "id": "T253",
+ "title": "Section 1 as a 27x27 (9x81, 81x9) square: grid key R[row]+K[col] plus a transposed plaintext reading (8 orders)",
+ "origin": "Own assumption from section 1 = 729 = 27^2; fixes T237's printed-order-only statistic",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 09:25",
+ "files": [
+  "lab-architecture/tests/T253/prereg.md",
+  "lab-architecture/tests/T253/test.py",
+  "lab-architecture/tests/T253/result.json"
+ ],
+ "question": "Is section 1 a 27x27 square with a row+column key whose plaintext was written in a different order (columns, boustrophedon, reversed)?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "hand_made"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "runes 1-729; 3 grid shapes x 8 readings x 2 signs",
+ "instrument": [
+  "other"
+ ],
+ "null": "100 synthetic per shape, same fit and same max over 8 readings; bar P<0.01, Bonferroni 6",
+ "blind_spots": [
+  "9x81 and 81x9 underpowered (controls 0/3 and 2/3)",
+  "route transpositions other than the 8 listed (spirals, diagonals)"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 9,
+  "recovered": 5,
+  "note": "27x27 3/3 (LLR 635-695 vs null max 24), 81x9 2/3, 9x81 0/3"
+ },
+ "power": 1.0,
+ "power_basis": "controls (27x27)",
+ "result": "NULL",
+ "best": "27x27 vig 5.7 (P 0.77), beau 11.5 (P 0.30); sub-threshold 81x9 beau 45.3 read by columns (P 0.02 uncorrected, 0.12 corrected) decodes to gibberish",
+ "warmth": {
+  "27x27_vig": {
+   "llr": 5.7
+  },
+  "control_27x27": {
+   "llr": 661
+  }
+ },
+ "residues": [
+  "81x9 beau column reading P 0.02 uncorrected (gibberish)"
+ ],
+ "notes": "Closes the 27x27 grid key for any of 8 row/column readings.",
+ "runtime_s": 900
+}

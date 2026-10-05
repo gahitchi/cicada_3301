@@ -1,0 +1,37 @@
+{
+ "id": "M-I1",
+ "title": "New authentic Cicada material since 2017",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/external-material.md"
+ },
+ "map_rows": [
+  "I1"
+ ],
+ "question": "New authentic material (pages, signed messages) exists publicly.",
+ "coverage": {},
+ "range": "web, PGP 7A35090F, GitHub forks, Dukotah LEDGER to 2026-08-31",
+ "instrument": [
+  "web_or_archive_search"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "none found",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "fandom wiki and web.archive.org blocked from sessions. Later web sweep 2026-09-30 (web-sweep/DIGEST) also found nothing new."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 23:59",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T361",
+ "title": "Equal to the rune two back, book-wide and at the 86 leaks",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T361)",
+  "scripts": "lab-architecture/tests/T360/t361.py"
+ },
+ "question": "Does the doublet-skip rule leave a trace at lag 2?",
+ "range": "LP2 img 17-72",
+ "null": "LP2 lags 3-10; 2,000 random 86-position sets",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Lag 2 = 441 equal pairs, inside lags 3-10 (438-479), both halves; at leaks 3 lag-2 matches vs median 6 of 2,000 random 86-sets (317 at or below); no triples.",
+ "notes": ""
+}

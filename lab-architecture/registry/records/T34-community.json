@@ -1,0 +1,54 @@
+{
+ "id": "T34-community",
+ "title": "Key-free drift-following sequence-key test (local equal-residue pairs)",
+ "origin": "this project",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 17:47",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/",
+  "results": "community-retry/results/",
+  "memory": "silo/community-retry-t33-t37.md"
+ },
+ "map_rows": [
+  "J3"
+ ],
+ "question": "Would pairs whose sequence residues S(i+o) mod m match show raised ciphertext coincidence, revealing k=f(S mod m) for any f under drift?",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "~40 sequences x m 2..60, 87, 153, 3301 x offsets 0..1000; lags L 2..32; continuous and per-page index (as pre-registered)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "lag-wise coincidence expectation; 5 machine-sampler null streams",
+ "controls": {
+  "planted": 4,
+  "recovered": 0,
+  "note": "prime, phi, Fibonacci mod 29 and sigma mod 37 with drift: true z 17.7/17.9/9.7/18.3 vs null same-cell max 17.6/17.2/9.4/17.8 (t34_controls.json)"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G8"
+ ],
+ "result": "RETRACTED",
+ "best": "not scored; withdrawn because controls equal noise",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T34b"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Number shared with the Mathematical analysis thread's T34 (Marsaglia CD), see T34-math. Amendment in PREREG: no key-free drift-following test for arbitrary f can work (path noise z 17.6 vs true path 16.9). Replaced by T34b."
+}

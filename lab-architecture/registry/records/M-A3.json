@@ -1,0 +1,38 @@
+{
+ "id": "M-A3",
+ "title": "Doublet filter characterised",
+ "origin": "Dukotah",
+ "thread": "Dukotah Campaign XV P4, R1/5/6/18 + this project",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A3"
+ ],
+ "question": "The doublet suppression itself would point to a mechanism (lag, boundaries, positions, values).",
+ "coverage": {},
+ "range": "lag profile, boundaries, survivor positions, values, word position, vertical neighbours",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "lag 1 only; within words 0.18, across dividers 0.24; vertical 1.01x",
+ "residues": [
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Why only ~81% removed (R1) was unexplained in v2; later T91-T95/T150 support a coin per collision (redraw/advance)."
+}

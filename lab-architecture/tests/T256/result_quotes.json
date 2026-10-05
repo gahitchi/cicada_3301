@@ -1,0 +1,79 @@
+{
+ "lp2_quotes": 14,
+ "beside_clause_mark": 8,
+ "expected": 0.81,
+ "p_break_is_clause": 0.058,
+ "binomial_P": 2.8049749285891927e-07,
+ "positions": [
+  [
+   21,
+   9,
+   true
+  ],
+  [
+   22,
+   0,
+   false
+  ],
+  [
+   37,
+   3,
+   false
+  ],
+  [
+   37,
+   4,
+   true
+  ],
+  [
+   55,
+   3,
+   true
+  ],
+  [
+   55,
+   4,
+   false
+  ],
+  [
+   55,
+   8,
+   false
+  ],
+  [
+   55,
+   10,
+   true
+  ],
+  [
+   57,
+   2,
+   true
+  ],
+  [
+   57,
+   5,
+   true
+  ],
+  [
+   57,
+   5,
+   true
+  ],
+  [
+   58,
+   0,
+   false
+  ],
+  [
+   68,
+   2,
+   true
+  ],
+  [
+   68,
+   5,
+   false
+  ]
+ ]
+}

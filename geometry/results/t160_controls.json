@@ -1,0 +1,92 @@
+{
+ "C1 page template K(line,c)": {
+  "T160": {
+   "best": "T160 spot line,c",
+   "max_z": 82.64843068659415,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 2.602686305283955,
+   "n": 100
+  },
+  "T161": {
+   "best": "T161 f(row)+g(col) all line pairs, cols from start",
+   "max_z": 3.5231410533929566,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 2.4027303604682473,
+   "n": 100
+  },
+  "T162": {
+   "best": "T162 tile c%23 page-line%12",
+   "max_z": 82.41126906501351,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 3.581159553667525,
+   "n": 100
+  },
+  "T164": {
+   "best": "T164 diag line-c shared",
+   "max_z": 24.347123935643307,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 2.7360893574837695,
+   "n": 100
+  }
+ },
+ "C2 f(row)+g(col)": {
+  "T160": {
+   "best": "T160 facing pages L-R mirror",
+   "max_z": 3.4252391936510924,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 2.1905929058839826,
+   "n": 100
+  },
+  "T161": {
+   "best": "T161 f(row)+g(col) all line pairs, cols from start",
+   "max_z": 53.06995504482237,
+   "p_family": 0.009900990099009901,
+   "null_maxz_95": 2.2637403285377315,
+   "n": 100
+  },
+  "T162": {
+   "best": "T162 tile c%15 global-line%11",
+   "max_z": 3.2057641083814805,
+   "p_family": 0.18811881188118812,
+   "null_maxz_95": 3.4744259618183726,
+   "n": 100
+  },
+  "T164": {
+   "best": "T164 sectors 29",
+   "max_z": 1.7845160712257082,
+   "p_family": 0.5742574257425742,
+   "null_maxz_95": 2.9262550117097255,
+   "n": 100
+  }
+ },
+ "C0 random key (must stay null)": {
+  "T160": {
+   "best": "T160 spot line,c",
+   "max_z": 1.8674507851418076,
+   "p_family": 0.16831683168316833,
+   "null_maxz_95": 2.4479992107255484,
+   "n": 100
+  },
+  "T161": {
+   "best": "T161 f(row)+g(col) all line pairs, cols from start",
+   "max_z": 1.026079279099567,
+   "p_family": 0.4158415841584158,
+   "null_maxz_95": 2.158132417358042,
+   "n": 100
+  },
+  "T162": {
+   "best": "T162 tile c%20 page-line%2",
+   "max_z": 3.6878806535822526,
+   "p_family": 0.04950495049504951,
+   "null_maxz_95": 3.6317207511478293,
+   "n": 100
+  },
+  "T164": {
+   "best": "T164 diag line-c per page",
+   "max_z": 1.62332848926776,
+   "p_family": 0.6237623762376238,
+   "null_maxz_95": 3.134501721730708,
+   "n": 100
+  }
+ }
+}

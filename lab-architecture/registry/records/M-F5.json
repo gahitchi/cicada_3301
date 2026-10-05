@@ -1,0 +1,52 @@
+{
+ "id": "M-F5",
+ "title": "IACS -> WRONG on p39",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth), Part B"
+ },
+ "map_rows": [
+  "F5"
+ ],
+ "question": "Is IACS giving WRONG significant?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "lp_headings"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "top-20k dictionary, all keys, 13 headings",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "all keys",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "p 0.013 one key, ~0.16 corrected",
+ "residues": [
+  "R6"
+ ],
+ "supersedes": [],
+ "superseded_by": [
+  "T73",
+  "T72"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

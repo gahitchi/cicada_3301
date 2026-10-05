@@ -1,0 +1,61 @@
+{
+ "id": "T190",
+ "title": "Math and book streams behind a secret rune alphabet",
+ "origin": "this project",
+ "thread": "Where to move now",
+ "date_local": "2026-10-02 22:58",
+ "files": {
+  "prereg": "next-move-2026-10-02/PREREG_T190_keyed_alphabet_sacred_streams.md",
+  "report": "next-move-2026-10-02/REPORT_T190_and_where_to_move_2026-10-02.md",
+  "scripts": "next-move-2026-10-02/scripts/"
+ },
+ "map_rows": [],
+ "question": "One of 20 number/book streams, under any fixed secret rune alphabet, would make runes sharing a key value read as one monoalphabetic English substitution.",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "running_text"
+  ],
+  "key_material": [
+   "lp_numbers_artwork",
+   "solved_lp_text",
+   "none"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ],
+  "coin_model": [
+   "locked_doublet",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts",
+   "arbitrary_offset"
+  ]
+ },
+ "range": "20 streams (primes, p-1, phi, sigma, tau, p_pn, gaps, prime sums, composites, pi(n), pi/e/phi/sqrt2 base 10, pi/e base 29, solved book plain/cipher fwd/rev); mode A locked continuous 40k offsets; mode B locked per section 4k; mode C redraw beam at rune 0 and section starts, offsets 0-15",
+ "instrument": [
+  "grouped_ioc"
+ ],
+ "null": "uniform-stream null, then per-stream shuffles (10 per stream) after Amendment 1",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "weakest kappa 1.75; redraw single-section z 16"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "best kappa 1.0146 vs null max 1.0161 (plants 1.75); section 1.271 vs 1.299",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Amendment 1 written after the first real run (stated openly): uniform null gave fake z 10-23 on skewed streams. Redraw mode only offsets 0-15 at rune 0 and section starts."
+}

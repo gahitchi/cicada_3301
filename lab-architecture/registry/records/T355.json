@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-29 17:12",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T355",
+ "title": "LP1 control for the boundary-shift test, per method",
+ "origin": "coordinator relay 29 Oct (user: now what): LP1 control for T354",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T355)",
+  "scripts": "lab-architecture/tests/T355/lp1shift.py"
+ },
+ "question": "Does any LP1 method leave a word-bound lag-5/6 effect in its ciphertext?",
+ "range": "LP1 img 1-16, img 73-74",
+ "null": "80 shifts of all word boundaries (d=-40..40) on the fixed stream",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Ciphertext lag 5 real vs shifted median: atbash 8 vs 6 (21/80), vigenere 5 vs 5 (51/80), plain 10 vs 9 (32/80), totient 0/4. Vigenere plaintext 13 vs 7 (4/80) erased to 5 vs 5 by the key; atbash keeps plaintext counts exactly. Small samples (105-178 slots).",
+ "notes": ""
+}

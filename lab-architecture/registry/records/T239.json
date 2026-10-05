@@ -1,0 +1,59 @@
+{
+ "id": "T239",
+ "title": "Cyclic reused pad of length P (729, 1024) under the skip rule: HMM-EM decryption attack (power check only)",
+ "origin": "Own assumption from section 1 = 729 runes and the machine-made key",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 23:20",
+ "files": [
+  "lab-architecture/tests/T239/prereg.md",
+  "lab-architecture/tests/T239/cyc.py",
+  "lab-architecture/tests/T239/smoke.py",
+  "lab-architecture/tests/T239/smoke2.py",
+  "lab-architecture/tests/T239/smoke3.py"
+ ],
+ "question": "Is LP2 enciphered with a pad of length P > 97 reused cyclically?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "P = 729 and 1024 tried on plants only",
+ "instrument": [
+  "other"
+ ],
+ "null": "synthetic flat-key ciphertexts (3 per variant)",
+ "blind_spots": [
+  "no instrument yet recovers a cyclic pad with drift; all periods > 97 stay open"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 5,
+  "recovered": 0,
+  "note": "plant LLR 133-218 vs null 58-104; staged and cross-validated variants also fail"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "not run on LP2",
+ "warmth": null,
+ "residues": [],
+ "notes": "No power: periods above 97 remain untested. Gap for a future crib-free attack.",
+ "runtime_s": 600
+}

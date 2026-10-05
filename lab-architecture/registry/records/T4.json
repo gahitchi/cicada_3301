@@ -1,0 +1,39 @@
+{
+ "id": "T4",
+ "title": "3301 windows within a page of the solved text",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-24",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "F13"
+ ],
+ "question": "Contiguous within-page windows of the solved text summing to 3301 are over-represented (authored).",
+ "coverage": {},
+ "range": "all contiguous windows within each solved page",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "Solved plaintext (LP1 p0-14 + p56 AN END + p57 PARABLE), 2000 rune shuffles keeping delimiters; Bonferroni over T1-T6 (alpha 0.0083)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "57 vs 38.8 +- 6.4, p 0.011 (misses corrected alpha 0.0083)",
+ "residues": [
+  "R5"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Residue R5; residue-retest 2026-09-30 (T80-T90): rank among 120 prime targets P 0.025 -> CLOSED (chance). residue-retest/REPORT_residue_retest_2026-09-30.md"
+}

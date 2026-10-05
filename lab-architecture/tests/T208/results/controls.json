@@ -1,0 +1,164 @@
+[
+ {
+  "seed": "1492",
+  "alg": "sha512",
+  "mode": "ctr",
+  "rule": "3h_rej4089",
+  "sign": "vig",
+  "start": 0,
+  "keep": [
+   7,
+   12,
+   14
+  ],
+  "found": [
+   42.921302795410156,
+   [
+    "1492",
+    "sha512",
+    "ctr",
+    "3h",
+    "vig",
+    0,
+    79,
+    248
+   ]
+  ],
+  "passed": true
+ },
+ {
+  "seed": "338",
+  "alg": "sha512",
+  "mode": "ctr",
+  "rule": "2h_rej232",
+  "sign": "varb",
+  "start": 729,
+  "keep": [
+   2,
+   8,
+   14
+  ],
+  "found": [
+   39.11064910888672,
+   [
+    "338",
+    "sha512",
+    "ctr",
+    "2h_rej232",
+    "varb",
+    729,
+    78,
+    180
+   ]
+  ],
+  "passed": true
+ },
+ {
+  "seed": "2460",
+  "alg": "sha256",
+  "mode": "ctr",
+  "rule": "3h",
+  "sign": "varb",
+  "start": 12648,
+  "keep": [
+   3,
+   11,
+   15
+  ],
+  "found": [
+   35.21241760253906,
+   [
+    "2460",
+    "sha256",
+    "ctr",
+    "3h",
+    "varb",
+    12648,
+    78,
+    246
+   ]
+  ],
+  "passed": true
+ },
+ {
+  "seed": "bepreparedto",
+  "alg": "md5",
+  "mode": "chain",
+  "rule": "3h_rej4089",
+  "sign": "vig",
+  "start": 7960,
+  "keep": [
+   14,
+   4,
+   5
+  ],
+  "found": [
+   42.64377212524414,
+   [
+    "bepreparedto",
+    "md5",
+    "chain",
+    "3h",
+    "vig",
+    7960,
+    79,
+    252
+   ]
+  ],
+  "passed": true
+ },
+ {
+  "seed": "YOURTRUTH",
+  "alg": "sha512",
+  "mode": "chain",
+  "rule": "3h_rej4089",
+  "sign": "beau",
+  "start": 8051,
+  "keep": [
+   8,
+   14,
+   15
+  ],
+  "found": [
+   43.13502502441406,
+   [
+    "YOURTRUTH",
+    "sha512",
+    "chain",
+    "3h_rej4089",
+    "beau",
+    8051,
+    79,
+    259
+   ]
+  ],
+  "passed": true
+ },
+ {
+  "seed": "326",
+  "alg": "sha512",
+  "mode": "ctr",
+  "rule": "3h",
+  "sign": "vig",
+  "start": 7960,
+  "keep": [
+   2,
+   1,
+   14
+  ],
+  "found": [
+   36.43896484375,
+   [
+    "326",
+    "sha512",
+    "ctr",
+    "3h",
+    "vig",
+    7960,
+    79,
+    257
+   ]
+  ],
+  "passed": true
+ }
+]

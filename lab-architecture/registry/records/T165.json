@@ -1,0 +1,68 @@
+{
+ "id": "T165",
+ "title": "Generators reseeded at every printed line",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:55",
+ "files": {
+  "prereg": "geometry/PREREG_T165_line_reseeded_generators.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/"
+ },
+ "map_rows": [],
+ "question": "The key would come from a standard PRNG reseeded per printed line with a simple seed rule (would explain R29).",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "small_integer_seed",
+   "lp_numbers_artwork"
+  ],
+  "generator": [
+   "py_mt",
+   "php7_mt",
+   "php5_mt",
+   "ruby_mt",
+   "java",
+   "drand48_perl",
+   "glibc",
+   "msvc"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "10 generators x 35 per-line seed rules (line index, book line, page*100/1000+line, line start index, base+line for 13,17,29,761,1033,1729,3301,1000,10000,2012-2016, g*29, g*3301) x key maps x 2 coin layouts x 3 modes = 3,780 hypotheses",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "5 ciphertexts shuffled within lines through the same search",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "IoCx29 1.42-1.43 / 1.62-1.64"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "IoCx29 1.0024 (all) / 1.0072 (first 8 places) vs nulls 1.0023-1.0030 / 1.0063-1.0081",
+ "residues": [
+  "R29"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "stream_start: per-line restart has no factor value (every_page is the nearest; suggest 'every_line'). Greedy decode ignores redraws (drift to line end only). Generator 'py2' counted under py_mt."
+}

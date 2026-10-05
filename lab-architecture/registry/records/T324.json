@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 11:10",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T324",
+ "title": "The six T323 layout exceptions in detail",
+ "origin": "user \"run all the tests you need but that take maximum 30 minutes\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T324)",
+  "scripts": "lab-architecture/tests/T324/exc.py"
+ },
+ "question": "What stands at each exception, by which operation, and do exceptions pair?",
+ "range": "img 17, 31, 40, 43, 56, 71; their sections; LP1 template",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "img 17 crosses = 180 deg rotation about page centre (overlap 0.987), removing that exception; 17 opening = 71 opening shifted up 244. All six exceptions in odd sections s1, s3, s5, s7, s9. 40/71: frame run vs section start off by a page; 43/56: full last pages without closing picture; 56: s8 opens on s7 last page. Text counts within section ranges.",
+ "notes": ""
+}

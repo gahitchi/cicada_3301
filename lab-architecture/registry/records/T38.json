@@ -1,0 +1,46 @@
+{
+ "id": "T38",
+ "title": "LP2 quotes as quotations (word-shape vs 3.86M words)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 07:14",
+ "files": {
+  "report": "t37-t40/T38_T40_results.md",
+  "scripts": "t37-t40/quotes.py",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "§7 rank 3"
+ ],
+ "question": "Is one of the 7 quoted LP2 passages a quotation from a known text?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "7 quote spans; 19 Gutenberg + 18 philosophy/scripture texts, 3.86M words; every digraph spelling allowed",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "40 shuffled-skeleton nulls",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control reported"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "NULL",
+ "best": "p57a 10/13 P 0.049; others P 0.22-1.0",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T42-math"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Exploratory, not pre-registered. Superseded in corpus size by T41-math quote retry and T42-math. Not covered: Liber AL, Zarathustra etc."
+}

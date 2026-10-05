@@ -1,0 +1,41 @@
+{
+ "id": "M-F3",
+ "title": "Page self-addresses, seams, Moebius endpoints",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoint v6 sections 6, 9; v7 addendum Parts C/E/J"
+ },
+ "map_rows": [
+  "F3"
+ ],
+ "question": "Do pages address themselves or their seams beyond chance?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "page-order shuffle, windows 2-16",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "page-order shuffles",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "71 vs 79.6 +- 10.3 (P 0.81); gate 110 vs 118 +- 11",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

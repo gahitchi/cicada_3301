@@ -1,0 +1,45 @@
+{
+ "id": "T171",
+ "title": "Per-word algebraic keys (progressive, affine, quadratic, substitution)",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 19:50",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t171.json"
+ },
+ "map_rows": [],
+ "question": "The key would restart per word with an algebraic form (a+b*j, m*p+a, quadratic) or a per-word substitution.",
+ "coverage": {
+  "key_class": [
+   "word_level",
+   "progressive_text"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ]
+ },
+ "range": "in-word statistics S1 second differences, S2 ratio of differences, S3 third differences, S4 in-word equal pairs lags 2-12 except 5",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "3,000 skip-rule null streams",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "each control fired its own statistic at P 0.001; i.i.d. control passed all four"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "P 0.19 / 0.58 / 0.14 / 0.30",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Closes T91's marginal per-word progressive survivor. In-word lag 5: 104 vs 72.3 expected (known residue, excluded from S4). key_class progressive_text used for 'per-word progressive'; stream_start arbitrary_offset = restart at every word."
+}

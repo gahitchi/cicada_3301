@@ -1,0 +1,342 @@
+[
+ {
+  "seed": 2084620233,
+  "fam": "py3",
+  "prog": [
+   0,
+   0,
+   3
+  ],
+  "at": 1541,
+  "mode": 1,
+  "crib": "THIS I WORK AS",
+  "kind": 0,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.6247786283493042
+ },
+ {
+  "seed": 1488761564,
+  "fam": "py3",
+  "prog": [
+   2,
+   0,
+   1
+  ],
+  "at": 1874,
+  "mode": 0,
+  "crib": "STAR FOOTNOTE",
+  "kind": 0,
+  "n_hits_window": 3,
+  "found": 1,
+  "passed": true,
+  "score": 0.5801137685775757
+ },
+ {
+  "seed": 3886615224,
+  "fam": "ruby",
+  "prog": [
+   6,
+   0,
+   3
+  ],
+  "at": 0,
+  "mode": 2,
+  "crib": "ALTHOUGH FAITH",
+  "kind": 0,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.5906065106391907
+ },
+ {
+  "seed": 2926416103,
+  "fam": "py3",
+  "prog": [
+   1,
+   0,
+   3
+  ],
+  "at": 729,
+  "mode": 1,
+  "crib": "OR CRUCIFIXION",
+  "kind": 0,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.5926823616027832
+ },
+ {
+  "seed": 24041050,
+  "fam": "rubyg",
+  "prog": [
+   1,
+   0,
+   1
+  ],
+  "at": 1874,
+  "mode": 0,
+  "crib": "UPON LIGHTING",
+  "kind": 1,
+  "n_hits_window": 3,
+  "found": 1,
+  "passed": true,
+  "score": 0.5596272945404053
+ },
+ {
+  "seed": 1764822709,
+  "fam": "rubyg",
+  "prog": [
+   1,
+   0,
+   2
+  ],
+  "at": 1541,
+  "mode": 1,
+  "crib": "SAID I WENT HE",
+  "kind": 1,
+  "n_hits_window": 3,
+  "found": 1,
+  "passed": true,
+  "score": 0.5522921681404114
+ },
+ {
+  "seed": 3476258397,
+  "fam": "php7",
+  "prog": [
+   4,
+   1,
+   0
+  ],
+  "at": 6527,
+  "mode": 0,
+  "crib": "THE ILLUSTRATIVE",
+  "kind": 1,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.6312110424041748
+ },
+ {
+  "seed": 3130278795,
+  "fam": "php7",
+  "prog": [
+   3,
+   1,
+   3
+  ],
+  "at": 12597,
+  "mode": 2,
+  "crib": "OWAIN THEN DUST",
+  "kind": 1,
+  "n_hits_window": 0,
+  "found": 0,
+  "passed": false,
+  "score": null
+ },
+ {
+  "seed": 282829349,
+  "fam": "php5",
+  "prog": [
+   5,
+   1,
+   3
+  ],
+  "at": 1874,
+  "mode": 2,
+  "crib": "HEAD DARKNESS",
+  "kind": 2,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.7093278765678406
+ },
+ {
+  "seed": 1374822789,
+  "fam": "php5",
+  "prog": [
+   5,
+   1,
+   3
+  ],
+  "at": 5506,
+  "mode": 0,
+  "crib": "TO NICELY AND SLEEP",
+  "kind": 2,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.6283816695213318
+ },
+ {
+  "seed": 3955302614,
+  "fam": "php5",
+  "prog": [
+   5,
+   1,
+   0
+  ],
+  "at": 5506,
+  "mode": 2,
+  "crib": "IN ALWAYS BUT PRIDE",
+  "kind": 2,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.6544978618621826
+ },
+ {
+  "seed": 3216671833,
+  "fam": "php5",
+  "prog": [
+   5,
+   1,
+   1
+  ],
+  "at": 1860,
+  "mode": 1,
+  "crib": "AS SAID KAI TO EAT",
+  "kind": 2,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.617043673992157
+ },
+ {
+  "seed": 1258588771,
+  "fam": "glibc",
+  "prog": [
+   11,
+   4,
+   1
+  ],
+  "at": 1874,
+  "mode": 1,
+  "crib": "UNTO GREETING",
+  "kind": 3,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.5550936460494995
+ },
+ {
+  "seed": 3203301864,
+  "fam": "glibc",
+  "prog": [
+   10,
+   4,
+   1
+  ],
+  "at": 1874,
+  "mode": 0,
+  "crib": "MIND QUESTION",
+  "kind": 3,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.5713518857955933
+ },
+ {
+  "seed": 2557863939,
+  "fam": "glibc",
+  "prog": [
+   10,
+   4,
+   0
+  ],
+  "at": 5506,
+  "mode": 2,
+  "crib": "OF NOBODY HAD HEARD",
+  "kind": 3,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.5816420316696167
+ },
+ {
+  "seed": 1433573250,
+  "fam": "glibc",
+  "prog": [
+   11,
+   4,
+   0
+  ],
+  "at": 729,
+  "mode": 0,
+  "crib": "OF REFLECTIONS",
+  "kind": 3,
+  "n_hits_window": 1,
+  "found": 1,
+  "passed": true,
+  "score": 0.5744348168373108
+ },
+ {
+  "seed": 2863360594,
+  "fam": "msvc",
+  "prog": [
+   12,
+   5,
+   0
+  ],
+  "at": 5506,
+  "mode": 2,
+  "crib": "AT LOOKED THE OTHER",
+  "kind": 4,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.5647026896476746
+ },
+ {
+  "seed": 2065086010,
+  "fam": "msvc",
+  "prog": [
+   13,
+   5,
+   0
+  ],
+  "at": 729,
+  "mode": 0,
+  "crib": "OF PREPARATION",
+  "kind": 4,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.6455863118171692
+ },
+ {
+  "seed": 998445445,
+  "fam": "msvc",
+  "prog": [
+   12,
+   5,
+   1
+  ],
+  "at": 1860,
+  "mode": 2,
+  "crib": "IT HAVE ONE DO AND",
+  "kind": 4,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.6109239459037781
+ },
+ {
+  "seed": 3707760676,
+  "fam": "msvc",
+  "prog": [
+   12,
+   5,
+   0
+  ],
+  "at": 1860,
+  "mode": 2,
+  "crib": "BE VAIN GOD IN NOT",
+  "kind": 4,
+  "n_hits_window": 2,
+  "found": 1,
+  "passed": true,
+  "score": 0.7356722950935364
+ }
+]

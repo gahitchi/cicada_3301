@@ -1,0 +1,36 @@
+{
+ "id": "M-A6",
+ "title": "Survivors are transcription errors",
+ "origin": "this project",
+ "thread": "Atomic analysis of Liber Primus",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A6"
+ ],
+ "question": "Surviving doublets would be transcription misreadings.",
+ "coverage": {},
+ "range": "spot check on LP2 p1 image 18; atomic alignment of all 13,136 LP2 runes",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "real; no LP2 rune misreading",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "See also G11."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:31",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T330",
+ "title": "Odd vs even sections in the text",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T330)",
+  "scripts": "lab-architecture/tests/T330/oddeven.py"
+ },
+ "question": "Do the odd sections (all six layout exceptions) differ from the even ones in word or rune patterns?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Odd s1/3/5/7/9 vs even s2/4/6/8: runes/word 4.52 vs 4.44; words/clause 18.0 vs 16.7; 2-rune 190/1,209 vs 258/1,687 words; doublets 27/4,258 vs 36/5,802; in-word lag-5 49/914 vs 55/1,191. No text split matches the odd/even layout split.",
+ "notes": ""
+}

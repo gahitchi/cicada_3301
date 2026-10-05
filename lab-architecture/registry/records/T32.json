@@ -1,0 +1,71 @@
+{
+ "id": "T32",
+ "title": "Book-wide crib attack (87 cribs)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md",
+  "data": "cribs/cribs_lp2.json"
+ },
+ "map_rows": [
+  "B11",
+  "B12",
+  "C12"
+ ],
+ "question": "At the 87 known-plaintext crib positions (A/I words, contractions) a no-drift number pad or a small-seed generator matches the implied key.",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "prng"
+  ],
+  "key_material": [
+   "none",
+   "small_integer_seed"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php5_mt",
+   "glibc",
+   "drand48_perl",
+   "java",
+   "msvc",
+   "dotnet",
+   "bash_random",
+   "ansi_c",
+   "delphi",
+   "tex_pgf",
+   "minstd_postscript"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "87 cribs (83 one-rune A/I, 4 contractions) vs constants, primes, totients at every offset; 18 generators x seeds 0..4,095 at every offset; key bias at the 83 A/I positions",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "shuffles 20-23 hits; bars 26 (pads) / 29 (generators)",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "control 87/87"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "23/87 (pads), 25 (generators); A/I key bias P 0.85",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Power null: control was no-drift; book-wide cribs cannot follow redraw drift (G3), so effective power under the known redraw is ~0. The 18-generator list is inferred (T21 set + T24/T31 additions). Per-page version is T33-math."
+}

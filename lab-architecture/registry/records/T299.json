@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 16:55",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T299",
+ "title": "Five seconds-long lead checks L1-L5 from the layer map (Everything connected thread)",
+ "origin": "Everything connected thread, relayed by coordinator",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/LEADS_from_above_2026-10-15.md (Results of the five checks)",
+  "scripts": "connected/scripts/five_checks.py"
+ },
+ "question": "L1 black ornaments mark closing blocks; L2 mirror fold around s5; L3 plain sections in LP1; L4 long first sentence after red title; L5 red numbers as count starts",
+ "range": "LP1 + LP2 layout data",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "L1 holds: all four LP1 black ornaments sit at a closing block, so img 24 red line read as s2 closing saying (reading B favoured). L2 dropped. L3 dropped as stated (LP1 has no plain sections; quotes as speech in s2/s4/s8 open). L4 open: long first sentence after red title in 5/6 sections on half A, 1/2 judgeable on half B. L5 dropped.",
+ "notes": "Filed by lab thread; L1-L5 are sub-results of T299."
+}

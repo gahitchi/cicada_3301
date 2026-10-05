@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 18:35",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T311",
+ "title": "Dot figures exact positions and flips",
+ "origin": "user \"do all the cheap ones you find.\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T310, T311)",
+  "scripts": "inline"
+ },
+ "question": "Dot figures exact positions and flips",
+ "range": "img 1-16, 73-74, LP2",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "img 40 = img 24 flipped top-bottom (y'=3675-y exact); img 73 = img 24 flipped left-right about page centre, up 419 px; img 56 three-dot row = img 50 scaled 0.47, same orientation, both directly before a red drop-cap heading in s7; img 1 two dots on centre line.",
+ "notes": ""
+}

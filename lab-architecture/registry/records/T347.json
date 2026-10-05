@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:21",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "T347",
+ "title": "Grey sits on section last pages",
+ "origin": "overnight follow-up of T346",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T347)",
+  "scripts": "lab-architecture/tests/T346/greypages.py"
+ },
+ "question": "Where in sections does grey ink sit?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Grey on last pages of s3 (31), s4 (39), s5 (43, plus 41-42), s6 (49), s9 (72); none on s1, s2, s7, s8 ends (19, 24, 56, 70) or any opening page.",
+ "notes": ""
+}

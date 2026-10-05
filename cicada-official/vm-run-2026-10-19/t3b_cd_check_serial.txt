@@ -1,0 +1,423 @@
+/mnt/cd:
+total 8
+dr-xr-xr-x    1 root     root          2048 Jan  2  2013 [1;34m.[0m
+drwxrwxr-x    5 root     staff          100 Oct 19 09:42 [1;34m..[0m
+dr-xr-xr-x    1 root     root          2048 Jan  4  2013 [1;34maudio[0m
+dr-xr-xr-x    1 root     root          2048 Dec 24  2012 [1;34mboot[0m
+dr-xr-xr-x    1 root     root          2048 Jan  4  2013 [1;34mdata[0m
+
+/mnt/cd/audio:
+total 3921
+dr-xr-xr-x    1 root     root          2048 Jan  4  2013 [1;34m.[0m
+dr-xr-xr-x    1 root     root          2048 Jan  2  2013 [1;34m..[0m
+-r-xr-xr-x    1 root     root       4010732 Jan  4  2013 [1;32m761.mp3[0m
+
+/mnt/cd/boot:
+total 7806
+dr-xr-xr-x    1 root     root          2048 Dec 24  2012 [1;34m.[0m
+dr-xr-xr-x    1 root     root          2048 Jan  2  2013 [1;34m..[0m
+-r-xr-xr-x    1 root     root       5494774 Jan  4  2013 [1;32m3301.img[0m
+dr-xr-xr-x    1 root     root          2048 Dec 29  2012 [1;34misolinux[0m
+-r-xr-xr-x    1 root     root       2491968 Dec 24  2012 [1;32mvmlinuz[0m
+
+/mnt/cd/boot/isolinux:
+total 35
+dr-xr-xr-x    1 root     root          2048 Dec 29  2012 [1;34m.[0m
+dr-xr-xr-x    1 root     root          2048 Dec 24  2012 [1;34m..[0m
+-r-xr-xr-x    1 root     root          2048 Jan  4  2013 [1;32mboot.cat[0m
+-r-xr-xr-x    1 root     root         14336 Jan  4  2013 [1;32misolinux.bin[0m
+-r-xr-xr-x    1 root     root           214 Dec 24  2012 [1;32misolinux.cfg[0m
+-r-xr-xr-x    1 root     root            12 Dec 24  2012 [1;32misolinux.txt[0m
+-r-xr-xr-x    1 root     root         14120 Jan  2  2013 [1;32msplash.rle[0m
+
+/mnt/cd/data:
+total 121094
+dr-xr-xr-x    1 root     root          2048 Jan  4  2013 [1;34m.[0m
+dr-xr-xr-x    1 root     root          2048 Jan  2  2013 [1;34m..[0m
+-r-xr-xr-x    1 root     root     118818811 Jan  4  2013 [1;32m560.13[0m
+-r-xr-xr-x    1 root     root       1183811 Jan  3  2013 [1;32m560.17[0m
+-r-xr-xr-x    1 root     root       3992970 Jan  4  2013 [1;32m_560.00[0m
+cpufreq_powersave 12288 0 - Live 0xd0875000
+cpufreq_stats 12288 0 - Live 0xd087f000
+cpufreq_conservative 12288 0 - Live 0xd087b000
+mperf 12288 0 - Live 0xd0836000
+cpufreq_userspace 12288 0 - Live 0xd0866000
+squashfs 24576 0 - Live 0xd086e000
+ppdev 12288 0 - Live 0xd084c000
+scsi_wait_scan 12288 0 - Live 0xd083c000
+parport_pc 24576 0 - Live 0xd0852000
+floppy 45056 0 - Live 0xd085a000
+parport 24576 2 ppdev,parport_pc, Live 0xd0840000
+pcspkr 12288 0 - Live 0xd0801000
+zcache 12288 0 - Live 0xd0832000 (PC)
+zram 12288 1 - Live 0xd080c000 (C)
+loop 16384 0 - Live 0xd0805000
+Initializing cgroup subsys cpuset
+Initializing cgroup subsys cpu
+Linux version 3.0.21-tinycore (root@box) (gcc version 4.6.1 (GCC) ) #3021 SMP Sat Feb 18 11:54:11 EET 2012
+BIOS-provided physical RAM map:
+ BIOS-e820: 0000000000000000 - 000000000009fc00 (usable)
+ BIOS-e820: 000000000009fc00 - 00000000000a0000 (reserved)
+ BIOS-e820: 00000000000f0000 - 0000000000100000 (reserved)
+ BIOS-e820: 0000000000100000 - 000000000ffe0000 (usable)
+ BIOS-e820: 000000000ffe0000 - 0000000010000000 (reserved)
+ BIOS-e820: 00000000fffc0000 - 0000000100000000 (reserved)
+Notice: NX (Execute Disable) protection missing in CPU!
+DMI not present or invalid.
+e820 update range: 0000000000000000 - 0000000000010000 (usable) ==> (reserved)
+e820 remove range: 00000000000a0000 - 0000000000100000 (usable)
+last_pfn = 0xffe0 max_arch_pfn = 0x100000
+found SMP MP-table at [c00f5480] f5480
+initial memory mapped : 0 - 00c00000
+Base memory trampoline at [c009b000] 9b000 size 16384
+init_memory_mapping: 0000000000000000-000000000ffe0000
+ 0000000000 - 0000400000 page 4k
+ 0000400000 - 000fc00000 page 2M
+ 000fc00000 - 000ffe0000 page 4k
+kernel direct mapping tables up to ffe0000 @ bfb000-c00000
+RAMDISK: 0fa81000 - 0ffbf000
+ACPI: RSDP 000f5290 00014 (v00 BOCHS )
+ACPI: RSDT 0ffe1c4c 00034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: FACP 0ffe1b00 00074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: DSDT 0ffe0040 01AC0 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: FACS 0ffe0000 00040
+ACPI: APIC 0ffe1b74 00078 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: HPET 0ffe1bec 00038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: WAET 0ffe1c24 00028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+ACPI: Local APIC address 0xfee00000
+0MB HIGHMEM available.
+255MB LOWMEM available.
+  mapped low ram: 0 - 0ffe0000
+  low ram: 0 - 0ffe0000
+Zone PFN ranges:
+  DMA      0x00000010 -> 0x00001000
+  Normal   0x00001000 -> 0x0000ffe0
+  HighMem  empty
+Movable zone start PFN for each node
+early_node_map[2] active PFN ranges
+    0: 0x00000010 -> 0x0000009f
+    0: 0x00000100 -> 0x0000ffe0
+On node 0 totalpages: 65391
+free_area_init_node: node 0, pgdat c053fbc0, node_mem_map cf881200
+  DMA zone: 32 pages used for memmap
+  DMA zone: 0 pages reserved
+  DMA zone: 3951 pages, LIFO batch:0
+  Normal zone: 480 pages used for memmap
+  Normal zone: 60928 pages, LIFO batch:15
+Using APIC driver default
+ACPI: PM-Timer IO Port: 0x608
+ACPI: Local APIC address 0xfee00000
+ACPI: LAPIC (acpi_id[0x00] lapic_id[0x00] enabled)
+ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+ACPI: IOAPIC (id[0x00] address[0xfec00000] gsi_base[0])
+IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+ACPI: IRQ0 used by override.
+ACPI: IRQ2 used by override.
+ACPI: IRQ5 used by override.
+ACPI: IRQ9 used by override.
+ACPI: IRQ10 used by override.
+ACPI: IRQ11 used by override.
+Using ACPI (MADT) for SMP configuration information
+ACPI: HPET id: 0x8086a201 base: 0xfed00000
+SMP: Allowing 1 CPUs, 0 hotplug CPUs
+nr_irqs_gsi: 40
+PM: Registered nosave memory: 000000000009f000 - 00000000000a0000
+PM: Registered nosave memory: 00000000000a0000 - 00000000000f0000
+PM: Registered nosave memory: 00000000000f0000 - 0000000000100000
+Allocating PCI resources starting at 10000000 (gap: 10000000:effc0000)
+Booting paravirtualized kernel on bare hardware
+setup_percpu: NR_CPUS:8 nr_cpumask_bits:8 nr_cpu_ids:1 nr_node_ids:1
+PERCPU: Embedded 11 pages/cpu @cf400000 s24128 r0 d20928 u4194304
+pcpu-alloc: s24128 r0 d20928 u4194304 alloc=1*4194304
+pcpu-alloc: [0] 0 
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 64879
+Kernel command line: initrd=/boot/3301.img loglevel=3 BOOT_IMAGE=/boot/vmlinuz 
+PID hash table entries: 1024 (order: 0, 4096 bytes)
+Dentry cache hash table entries: 32768 (order: 5, 131072 bytes)
+Inode-cache hash table entries: 16384 (order: 4, 65536 bytes)
+Initializing CPU#0
+allocated 1047808 bytes of page_cgroup
+please try 'cgroup_disable=memory' option if you don't want memory cgroups
+Initializing HighMem for node 0 (00000000:00000000)
+Memory: 247660k/262016k available (3168k kernel code, 13904k reserved, 1202k data, 436k init, 0k highmem)
+virtual kernel memory layout:
+    fixmap  : 0xfff15000 - 0xfffff000   ( 936 kB)
+    pkmap   : 0xff800000 - 0xffc00000   (4096 kB)
+    vmalloc : 0xd07e0000 - 0xff7fe000   ( 752 MB)
+    lowmem  : 0xc0000000 - 0xcffe0000   ( 255 MB)
+      .init : 0xc0545000 - 0xc05b2000   ( 436 kB)
+      .data : 0xc041833b - 0xc0544e40   (1202 kB)
+      .text : 0xc0100000 - 0xc041833b   (3168 kB)
+Checking if this processor honours the WP bit even in supervisor mode...Ok.
+Hierarchical RCU implementation.
+NR_IRQS:512
+CPU 0 irqstacks, hard=cf00a000 soft=cf00c000
+Console: colour VGA+ 80x25
+console [tty0] enabled
+hpet clockevent registered
+Fast TSC calibration using PIT
+Detected 2099.616 MHz processor.
+Calibrating delay loop (skipped), value calculated using timer frequency.. 4200.20 BogoMIPS (lpj=6998720)
+pid_max: default: 32768 minimum: 301
+Mount-cache hash table entries: 512
+Initializing cgroup subsys cpuacct
+Initializing cgroup subsys memory
+Initializing cgroup subsys devices
+Initializing cgroup subsys freezer
+Initializing cgroup subsys blkio
+Initializing cgroup subsys perf_event
+SMP alternatives: switching to UP code
+Freeing SMP alternatives: 12k freed
+ACPI: Core revision 20110413
+Enabling APIC mode:  Flat.  Using 1 I/O APICs
+..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+CPU0: Intel QEMU Virtual CPU version 2.5+ stepping 03
+Performance Events: Broken PMU hardware detected, using software events only.
+Brought up 1 CPUs
+Total of 1 processors activated (4200.20 BogoMIPS).
+NET: Registered protocol family 16
+ACPI: bus type pci registered
+PCI: PCI BIOS revision 2.10 entry at 0xfd1d9, last bus=0
+PCI: Using configuration type 1 for base access
+bio: create slab <bio-0> at 0
+ACPI: EC: Look up EC in DSDT
+ACPI: Interpreter enabled
+ACPI: (supports S0 S3 S4 S5)
+ACPI: Using IOAPIC for interrupt routing
+ACPI: No dock devices found.
+HEST: Table not found.
+PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+pci_root PNP0A03:00: host bridge window [io  0x0000-0x0cf7]
+pci_root PNP0A03:00: host bridge window [io  0x0d00-0xffff]
+pci_root PNP0A03:00: host bridge window [mem 0x000a0000-0x000bffff]
+pci_root PNP0A03:00: host bridge window [mem 0x10000000-0xfebfffff]
+pci_root PNP0A03:00: host bridge window [0x100000000-0x17fffffff] (ignored, not CPU addressable)
+pci 0000:00:00.0: [8086:1237] type 0 class 0x000600
+pci 0000:00:01.0: [8086:7000] type 0 class 0x000601
+pci 0000:00:01.1: [8086:7010] type 0 class 0x000101
+pci 0000:00:01.1: reg 20: [io  0xc000-0xc00f]
+pci 0000:00:01.3: [8086:7113] type 0 class 0x000680
+pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+pci 0000:00:02.0: [1234:1111] type 0 class 0x000300
+pci 0000:00:02.0: reg 10: [mem 0xfd000000-0xfdffffff pref]
+pci 0000:00:02.0: reg 18: [mem 0xfebf0000-0xfebf0fff]
+pci 0000:00:02.0: reg 30: [mem 0xfebe0000-0xfebeffff pref]
+pci_bus 0000:00: on NUMA node 0
+ACPI: PCI Interrupt Routing Table [\_SB_.PCI0._PRT]
+ pci0000:00: Unable to request _OSC control (_OSC support mask: 0x18)
+ACPI: PCI Interrupt Link [LNKA] (IRQs 5 *10 11)
+ACPI: PCI Interrupt Link [LNKB] (IRQs 5 *10 11)
+ACPI: PCI Interrupt Link [LNKC] (IRQs 5 10 *11)
+ACPI: PCI Interrupt Link [LNKD] (IRQs 5 10 *11)
+ACPI: PCI Interrupt Link [LNKS] (IRQs *9)
+vgaarb: device added: PCI:0000:00:02.0,decodes=io+mem,owns=io+mem,locks=none
+vgaarb: loaded
+vgaarb: bridge control possible 0000:00:02.0
+SCSI subsystem initialized
+libata version 3.00 loaded.
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+PCI: Using ACPI for IRQ routing
+PCI: pci_cache_line_size set to 32 bytes
+reserve RAM buffer: 000000000009fc00 - 000000000009ffff 
+reserve RAM buffer: 000000000ffe0000 - 000000000fffffff 
+HPET: 3 timers in total, 0 timers will be used for per-cpu timer
+hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+Switching to clocksource hpet
+Switched to NOHz mode on CPU #0
+pnp: PnP ACPI init
+ACPI: bus type pnp registered
+pnp 00:00: [bus 00-ff]
+pnp 00:00: [io  0x0cf8-0x0cff]
+pnp 00:00: [io  0x0000-0x0cf7 window]
+pnp 00:00: [io  0x0d00-0xffff window]
+pnp 00:00: [mem 0x000a0000-0x000bffff window]
+pnp 00:00: [mem 0x10000000-0xfebfffff window]
+pnp 00:00: [mem 0x00000000-0x7fffffff window]
+pnp 00:00: Plug and Play ACPI device, IDs PNP0a03 (active)
+pnp 00:01: [io  0xaf00-0xaf0b]
+pnp 00:01: Plug and Play ACPI device, IDs PNP0a06 (active)
+pnp 00:02: [io  0xafe0-0xafe3]
+pnp 00:02: Plug and Play ACPI device, IDs PNP0a06 (active)
+pnp 00:03: [io  0xae00-0xae17]
+pnp 00:03: Plug and Play ACPI device, IDs PNP0a06 (active)
+pnp 00:04: [io  0x0060]
+pnp 00:04: [io  0x0064]
+pnp 00:04: [irq 1]
+pnp 00:04: Plug and Play ACPI device, IDs PNP0303 (active)
+pnp 00:05: [irq 12]
+pnp 00:05: Plug and Play ACPI device, IDs PNP0f13 (active)
+pnp 00:06: [io  0x03f2-0x03f5]
+pnp 00:06: [io  0x03f7]
+pnp 00:06: [irq 6]
+pnp 00:06: [dma 2]
+pnp 00:06: Plug and Play ACPI device, IDs PNP0700 (active)
+pnp 00:07: [io  0x0378-0x037f]
+pnp 00:07: [irq 7]
+pnp 00:07: Plug and Play ACPI device, IDs PNP0400 (active)
+pnp 00:08: [io  0x03f8-0x03ff]
+pnp 00:08: [irq 4]
+pnp 00:08: Plug and Play ACPI device, IDs PNP0501 (active)
+pnp 00:09: [io  0x0070-0x0077]
+pnp 00:09: [irq 8]
+pnp 00:09: Plug and Play ACPI device, IDs PNP0b00 (active)
+pnp 00:0a: [mem 0xfed00000-0xfed003ff]
+pnp 00:0a: Plug and Play ACPI device, IDs PNP0103 (active)
+pnp: PnP ACPI: found 11 devices
+ACPI: ACPI bus type pnp unregistered
+PnPBIOS: Disabled by ACPI PNP
+PCI: max bus depth: 0 pci_try_num: 1
+pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7]
+pci_bus 0000:00: resource 5 [io  0x0d00-0xffff]
+pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff]
+pci_bus 0000:00: resource 7 [mem 0x10000000-0xfebfffff]
+NET: Registered protocol family 2
+IP route cache hash table entries: 2048 (order: 1, 8192 bytes)
+TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+TCP bind hash table entries: 8192 (order: 4, 65536 bytes)
+TCP: Hash tables configured (established 8192 bind 8192)
+TCP reno registered
+UDP hash table entries: 128 (order: 0, 4096 bytes)
+UDP-Lite hash table entries: 128 (order: 0, 4096 bytes)
+NET: Registered protocol family 1
+RPC: Registered named UNIX socket transport module.
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+RPC: Registered tcp NFSv4.1 backchannel transport module.
+pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+pci 0000:00:01.0: PIIX3: Enabling Passive Release
+pci 0000:00:01.0: Activating ISA DMA hang workarounds
+pci 0000:00:02.0: Boot video device
+PCI: CLS 0 bytes, default 32
+apm: BIOS version 1.2 Flags 0x03 (Driver version 1.16ac)
+apm: overridden by ACPI.
+Trying to unpack rootfs image as initramfs...
+Intel AES-NI instructions are not detected.
+fuse init (API version 7.16)
+msgmni has been set to 483
+NET: Registered protocol family 38
+Block layer SCSI generic (bsg) driver version 0.4 loaded (major 253)
+io scheduler noop registered
+io scheduler deadline registered (default)
+input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+ACPI: Power Button [PWRF]
+ACPI: acpi_idle registered with cpuidle
+ERST: Table is not found!
+GHES: HEST is not enabled!
+Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+serial8250: ttyS0 at I/O 0x3f8 (irq = 4) is a 16550A
+isapnp: Scanning for PnP cards...
+00:08: ttyS0 at I/O 0x3f8 (irq = 4) is a 16550A
+Non-volatile memory driver v1.3
+Hangcheck: starting hangcheck timer 0.9.1 (tick is 180 seconds, margin is 60 seconds).
+Hangcheck: Using getrawmonotonic().
+brd: module loaded
+VMware PVSCSI driver - version 1.0.1.0-k
+ata_piix 0000:00:01.1: version 2.13
+ata_piix 0000:00:01.1: setting latency timer to 64
+scsi0 : ata_piix
+scsi1 : ata_piix
+ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc000 irq 14
+ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc008 irq 15
+Fixed MDIO Bus: probed
+PPP generic driver version 2.4.2
+PPP Deflate Compression module registered
+NET: Registered protocol family 24
+tun: Universal TUN/TAP device driver, 1.6
+tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+console [netcon0] enabled
+netconsole: network logging started
+ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+uhci_hcd: USB Universal Host Controller Interface driver
+usbcore: registered new interface driver uas
+Initializing USB Mass Storage driver...
+usbcore: registered new interface driver usb-storage
+USB Mass Storage support registered.
+usbcore: registered new interface driver ums-alauda
+usbcore: registered new interface driver ums-cypress
+usbcore: registered new interface driver ums-datafab
+usbcore: registered new interface driver ums_eneub6250
+usbcore: registered new interface driver ums-freecom
+usbcore: registered new interface driver ums-isd200
+usbcore: registered new interface driver ums-jumpshot
+usbcore: registered new interface driver ums-karma
+usbcore: registered new interface driver ums-onetouch
+usbcore: registered new interface driver ums-sddr09
+usbcore: registered new interface driver ums-sddr55
+usbcore: registered new interface driver ums-usbat
+i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+serio: i8042 KBD port at 0x60,0x64 irq 1
+serio: i8042 AUX port at 0x60,0x64 irq 12
+mousedev: PS/2 mouse device common for all mice
+input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+usbcore: registered new interface driver appletouch
+usbcore: registered new interface driver bcm5974
+rtc_cmos 00:09: RTC can wake from S4
+rtc_cmos 00:09: rtc core: registered rtc_cmos as rtc0
+rtc0: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+Software Watchdog Timer: 0.07 initialized. soft_noboot=0 soft_margin=60 sec soft_panic=0 (nowayout= 0)
+cpuidle: using governor ladder
+cpuidle: using governor menu
+padlock_aes: VIA PadLock not detected.
+padlock_sha: VIA PadLock Hash Engine not detected.
+Driver for HIFN 795x crypto accelerator chip has been successfully registered.
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+ip_tables: (C) 2000-2006 Netfilter Core Team
+TCP cubic registered
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+Registering the dns_resolver key type
+Using IPI No-Shortcut mode
+rtc_cmos 00:09: setting system clock to 2026-10-19 09:42:34 UTC (1792402954)
+ata2.01: NODEV after polling detection
+ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+ata2.00: configured for MWDMA2
+isapnp: No Plug & Play device found
+scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+sr0: scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+cdrom: Uniform CD-ROM driver Revision: 3.20
+sr 1:0:0:0: Attached scsi CD-ROM sr0
+sr 1:0:0:0: Attached scsi generic sg0 type 5
+Freeing initrd memory: 5368k freed
+Freeing unused kernel memory: 436k freed
+Refined TSC clocksource calibration: 2100.000 MHz.
+Switching to clocksource tsc
+input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input2
+loop: module loaded
+zram: module is from the staging directory, the quality is unknown, you have been warned.
+zram: num_devices not specified. Using default: 1
+zram: Creating 1 devices ...
+zram: disk size not provided. You can use disksize_kb module param to specify size.
+Using default: (25% of RAM).
+zcache: module is from the staging directory, the quality is unknown, you have been warned.
+zcache: module license 'unspecified' taints kernel.
+Disabling lock debugging due to kernel taint
+input: PC Speaker as /devices/platform/pcspkr/input/input3
+Floppy drive(s): fd0 is 2.88M AMI BIOS
+FDC 0 is a S82078B
+parport_pc 00:07: reported by Plug and Play ACPI
+parport0: PC-style at 0x378, irq 7 [PCSPP,TRISTATE]
+Adding 63364k swap on /dev/zram0.  Priority:-1 extents:1 across:63364k SS
+ppdev: user-space parallel port driver
+squashfs: version 4.0 (2009/01/31) Phillip Lougher
+@@MNT
+0
+@@IDLE
+9e8fa7bbbf76d8212552cfd6bf4c7a2d  /mnt/cd/data/560.13
+69416398e9d3038f2aa5dab93c1debb8  /mnt/cd/data/560.17
+914936255ba0a5e5be17f30b381a7a5f  /mnt/cd/data/_560.00
+946a3ba94aac53ef30415eaa489bcecb  /mnt/cd/audio/761.mp3
+7b0a838c1fb3944987a8575ec31fc9ee  /mnt/cd/boot/3301.img
+ff666714e537dca1cc1b8bfea044497f  /mnt/cd/boot/vmlinuz
+@@MD5

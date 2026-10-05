@@ -1,0 +1,83 @@
+{
+ "id": "T131",
+ "title": "Layered cipher: book keyword inner Vigenere or outer mixed alphabet",
+ "origin": "this project",
+ "thread": "How would an expert design the cipher",
+ "date_local": "2026-09-30 22:55",
+ "files": {
+  "prereg": "cipher-design/PREREG_T131_layered_book_keys.md",
+  "report": "cipher-design/REPORT_T131_layered_book_keys_2026-09-30.md",
+  "scripts": "cipher-design/scripts/t131.py",
+  "results": "cipher-design/results/t131/"
+ },
+ "map_rows": [
+  "D1",
+  "D3",
+  "B2"
+ ],
+ "question": "A stream cipher plus a book-keyword layer (Vigenere before the collision check, or keyword-mixed alphabet after it) produced LP2.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "crypto_stream",
+   "prng",
+   "math_sequence",
+   "periodic"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "cicada_strings_hints",
+   "none"
+  ],
+  "generator": [
+   "hash_chain",
+   "rc4",
+   "aes_ctr",
+   "py_mt"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "90 layer configs (15 keywords inner x 2 signs x 2 phase modes; outer keyword-mixed x 2 directions) x 261 book stream keys (+ prime/totient) x 11 T130 streams / CPython 3 random / primes / totients x maps x coin models x 61 starts x 3 signs",
+ "instrument": [
+  "other",
+  "ioc"
+ ],
+ "null": "T130 random-key nulls (-0.34 per 2,000 keys)",
+ "controls": {
+  "planted": 12,
+  "recovered": 12,
+  "note": "6 inner + 6 outer; plain, anagram, substitution, both"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "inner -0.317 (CICADA), outer -0.269 (CIRCUMFERENCE inverse), IoC <= 1.337 vs bars 0.00 / 1.40",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T145"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "secret_order here = keyword-mixed alphabets only, not arbitrary orders. Full 25,778-key list x layers not run (~3 days). Fact: any layer after the check must be a fixed rune substitution."
+}

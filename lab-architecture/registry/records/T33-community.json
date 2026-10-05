@@ -1,0 +1,52 @@
+{
+ "id": "T33-community",
+ "title": "Twisted periodicity / GF(29) LFSR",
+ "origin": "this project",
+ "thread": "Community solving attempts retried",
+ "date_local": "2026-09-28",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/t33.py, t33chain.py",
+  "results": "community-retry/results/t33_*"
+ },
+ "map_rows": [
+  "J2"
+ ],
+ "question": "k[i+T] = a*k[i] + b (or mirrored k[S-i], or on chain increments) for some T, a: any GF(29) LFSR of order <= 3 or a multiplied/Beaufort key reuse.",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "periodic"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "T 1-6000, a 1-28 (forward); S 200-25,700 x a (mirror); chain form u=(dc-1) mod 28, a 1-27",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "Bonferroni bar p < 0.01/N_cells; 3 machine-sampler null streams",
+ "controls": {
+  "planted": 4,
+  "recovered": 2,
+  "note": "no-drift order-3 LFSR (p 7e-45 at T=4355=5*871) and no-drift x7 reuse at T=1000 recovered; the two drift controls' true cells not recovered (their min p is the lag-1 doublet cell)"
+ },
+ "power": 0.5,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G7"
+ ],
+ "result": "NULL",
+ "best": "forward min p 4.9e-6 (bar 6e-8); mirror 3.0e-7 (bar 1.4e-8); chain 3.6e-6 (bar 6e-8)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Power 1.0 if the redraw does not consume the linear stream (separate RNG / +1 bump), 0 under key-skip drift. Number collides with the 'Mathematical analysis' T33 (see T33-math)."
+}

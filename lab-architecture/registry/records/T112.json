@@ -1,0 +1,77 @@
+{
+ "id": "T112",
+ "title": "Prime/totient key space with order-free detectors",
+ "origin": "this project",
+ "thread": "Questioning expected test results",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "assumption-audit/PREREG_T110-T112.md",
+  "report": "assumption-audit/REPORT_T110-T112_2026-09-30.md",
+  "ledger": "assumption-audit/LEDGER_assumptions_2026-09-30.md",
+  "scripts": "assumption-audit/scripts/gab.c, t112.py",
+  "results": "assumption-audit/results/"
+ },
+ "map_rows": [
+  "B2",
+  "B3",
+  "J3"
+ ],
+ "question": "A prime/totient stream decodes LP2 into a plaintext that English trigrams would miss (anagram, transposition, reversal, substitution, other language, digits).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_local_reorder",
+   "non_english"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none",
+   "solved_lp_text"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings",
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "61 starts; primes offsets 0-19,999; (p mod 1033) mod 29 and (p mod 3301) mod 29 offsets 0-4,999; word-key sums offsets 0-499",
+ "instrument": [
+  "ioc",
+  "english_trigram",
+  "other"
+ ],
+ "null": "quarter-size null search (best IoC z 10.1); fixed bars IoC z 12, unigram 0.10, reversed/forward trigram -3.0",
+ "controls": {
+  "planted": 8,
+  "recovered": 8,
+  "note": "English, anagram, 7-col transposition, reversed, substitution, Latin, German, digits"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "IoC z 10.4 (IoC 1.26) vs bar 12; unigram -0.44; reversed trigram -4.48; forward -4.49",
+ "residues": [],
+ "supersedes": [
+  "T92"
+ ],
+ "superseded_by": [
+  "T145"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "secret_order covered only as a fixed letter substitution of the plaintext (IoC is substitution-proof), not a reordered key alphabet. Closes G1 for this family. 76-rune tail at 12,880 only covered by T92. T112b re-score of T92 lists: nothing."
+}

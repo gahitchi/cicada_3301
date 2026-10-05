@@ -1,0 +1,1567 @@
+{
+ "books": 89374,
+ "controls": [
+  {
+   "t": [
+    "control_mobydick2",
+    2569,
+    26
+   ],
+   "best": 0,
+   "where": [
+    "Moby-Dick--Or-The-Whale_2701",
+    0,
+    "Ss",
+    6469
+   ]
+  },
+  {
+   "t": [
+    "control_mobydick2",
+    886,
+    26
+   ],
+   "best": 0,
+   "where": [
+    "Moby-Dick--Or-The-Whale_2701",
+    0,
+    "Ss",
+    2075
+   ]
+  },
+  {
+   "t": [
+    "control_pride",
+    2045,
+    23
+   ],
+   "best": 0,
+   "where": [
+    "A-Catechism-of-Familiar-Things---13-With-a-Short-Explanation-of-Some-of-the-Principal-Natural__16728",
+    0,
+    "Cs",
+    1164
+   ]
+  },
+  {
+   "t": [
+    "control_pride",
+    1888,
+    27
+   ],
+   "best": 0,
+   "where": [
+    "A-Pluralistic-Universe--13-Hibbert-Lectures-at-Manchester-College-on-the-Present-Situation-in__11984",
+    0,
+    "Ss",
+    865
+   ]
+  },
+  {
+   "t": [
+    "control_sherlock",
+    1261,
+    15
+   ],
+   "best": 0,
+   "where": [
+    "-Firebrand-Trevison_26951",
+    0,
+    "Ss",
+    4746
+   ]
+  },
+  {
+   "t": [
+    "control_sherlock",
+    1463,
+    26
+   ],
+   "best": 0,
+   "where": [
+    "A-Select-Collection-of-Old-English-PlaysVolume-14-of-15_33398",
+    0,
+    "Ss",
+    12008
+   ]
+  }
+ ],
+ "lp2_score": 53.1,
+ "decoy_scores": [
+  50.80000000000001,
+  51.45000000000001,
+  51.599999999999994,
+  54.04999999999999,
+  54.250000000000014,
+  54.5,
+  55.249999999999986,
+  55.25,
+  55.5,
+  56.349999999999994,
+  56.85,
+  57.85000000000001,
+  57.9,
+  58.24999999999998,
+  58.49999999999999,
+  59.84999999999998,
+  60.59999999999999,
+  61.349999999999994,
+  61.4,
+  64.79999999999998
+ ],
+ "P_overall": 0.19047619047619047,
+ "sentences_beating_all_decoys": [],
+ "rows": [
+  {
+   "sentence": 20,
+   "words": 24,
+   "best": 0,
+   "zero_books": 67,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 3.5,
+   "p_zero": 0.048,
+   "p_best": 0.81,
+   "where": [
+    "Dorothy-s-Triumph_28221",
+    0,
+    "Ss",
+    3158
+   ]
+  },
+  {
+   "sentence": 27,
+   "words": 21,
+   "best": 0,
+   "zero_books": 117,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 5.5,
+   "p_zero": 0.048,
+   "p_best": 0.762,
+   "where": [
+    "A-Brief-History-of-the-United-States_6434",
+    0,
+    "Ss",
+    5865
+   ]
+  },
+  {
+   "sentence": 44,
+   "words": 30,
+   "best": 0,
+   "zero_books": 19,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.048,
+   "p_best": 0.476,
+   "where": [
+    "Cookery-and-Dining-in-Imperial-Rome_29728",
+    0,
+    "Cs",
+    6549
+   ]
+  },
+  {
+   "sentence": 62,
+   "words": 31,
+   "best": 0,
+   "zero_books": 16,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.048,
+   "p_best": 0.286,
+   "where": [
+    "-Pip-A-Romance-of-Youth_34136",
+    0,
+    "Ss",
+    4783
+   ]
+  },
+  {
+   "sentence": 98,
+   "words": 20,
+   "best": 0,
+   "zero_books": 327,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 14.0,
+   "p_zero": 0.048,
+   "p_best": 0.81,
+   "where": [
+    "A-Love-Story_8883",
+    0,
+    "Ss",
+    3101
+   ]
+  },
+  {
+   "sentence": 32,
+   "words": 17,
+   "best": 0,
+   "zero_books": 328,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 21.5,
+   "p_zero": 0.095,
+   "p_best": 0.952,
+   "where": [
+    "A-Book-of-Giants-Tales-of-very-Tall-Men-of-Myth-Legend-History-and-Science_48763",
+    0,
+    "Cj",
+    919
+   ]
+  },
+  {
+   "sentence": 60,
+   "words": 13,
+   "best": 0,
+   "zero_books": 1115,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 123.0,
+   "p_zero": 0.095,
+   "p_best": 0.952,
+   "where": [
+    "-As-Gold-in-the-Furnace-A-College-Story_37926",
+    0,
+    "Ss",
+    1261
+   ]
+  },
+  {
+   "sentence": 79,
+   "words": 26,
+   "best": 0,
+   "zero_books": 43,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.5,
+   "p_zero": 0.095,
+   "p_best": 0.571,
+   "where": [
+    "A-History-of-the-British-Army-Vol-2-of-2_56609",
+    0,
+    "Ss",
+    5275
+   ]
+  },
+  {
+   "sentence": 129,
+   "words": 16,
+   "best": 0,
+   "zero_books": 545,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 65.5,
+   "p_zero": 0.095,
+   "p_best": 1.0,
+   "where": [
+    "A-History-of-the-Inquisition-of-Spain-vol-3_46509",
+    0,
+    "Cs",
+    3860
+   ]
+  },
+  {
+   "sentence": 159,
+   "words": 33,
+   "best": 0,
+   "zero_books": 7,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.095,
+   "p_best": 0.476,
+   "where": [
+    "Little-Grandmother_25507",
+    0,
+    "Ss",
+    1710
+   ]
+  },
+  {
+   "sentence": 7,
+   "words": 26,
+   "best": 0,
+   "zero_books": 22,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.5,
+   "p_zero": 0.143,
+   "p_best": 0.667,
+   "where": [
+    "Cranford_57539",
+    0,
+    "Ss",
+    2800
+   ]
+  },
+  {
+   "sentence": 50,
+   "words": 14,
+   "best": 0,
+   "zero_books": 599,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 114.5,
+   "p_zero": 0.143,
+   "p_best": 1.0,
+   "where": [
+    "-Green-Balls-The-Adventures-of-a-Night-Bomber_37392",
+    0,
+    "Ss",
+    2814
+   ]
+  },
+  {
+   "sentence": 66,
+   "words": 18,
+   "best": 0,
+   "zero_books": 245,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 32.5,
+   "p_zero": 0.143,
+   "p_best": 0.952,
+   "where": [
+    "A-Smaller-Dictionary-of-Greek-and-Roman-Antiquities_65909",
+    0,
+    "Ss",
+    8510
+   ]
+  },
+  {
+   "sentence": 133,
+   "words": 30,
+   "best": 0,
+   "zero_books": 12,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.0,
+   "p_zero": 0.143,
+   "p_best": 0.571,
+   "where": [
+    "The-Gaming-Table--Its-Votaries-and-Victims.-Volume-I--of-II-_466",
+    0,
+    "Ss",
+    246
+   ]
+  },
+  {
+   "sentence": 143,
+   "words": 23,
+   "best": 0,
+   "zero_books": 48,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 7.0,
+   "p_zero": 0.143,
+   "p_best": 0.857,
+   "where": [
+    "An-Account-of-the-English-Colony-in-New-South-Wales-Volume-2--13-An-Account-Of-The-English-Co__12668",
+    0,
+    "Cs",
+    4637
+   ]
+  },
+  {
+   "sentence": 144,
+   "words": 20,
+   "best": 0,
+   "zero_books": 128,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 31.0,
+   "p_zero": 0.143,
+   "p_best": 0.952,
+   "where": [
+    "A-Heart-Song-of-To-day-Disturbed-by-Fire-from-the-Unruly-Member-A-Novel_7184",
+    0,
+    "Cj",
+    1998
+   ]
+  },
+  {
+   "sentence": 64,
+   "words": 26,
+   "best": 0,
+   "zero_books": 6,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.5,
+   "p_zero": 0.19,
+   "p_best": 0.667,
+   "where": [
+    "Complete-Project-Gutenberg-Oliver-Wendell-Holmes-Sr.-Works_3252",
+    0,
+    "Ss",
+    34548
+   ]
+  },
+  {
+   "sentence": 107,
+   "words": 31,
+   "best": 0,
+   "zero_books": 5,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.19,
+   "p_best": 0.429,
+   "where": [
+    "The-Cruise-of-the-ThetisA-Tale-of-the-Cuban-Insurrection_21075",
+    0,
+    "Cs",
+    4282
+   ]
+  },
+  {
+   "sentence": 109,
+   "words": 31,
+   "best": 0,
+   "zero_books": 5,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.19,
+   "p_best": 0.381,
+   "where": [
+    "Looking-Back_59934",
+    0,
+    "Sj",
+    435
+   ]
+  },
+  {
+   "sentence": 156,
+   "words": 14,
+   "best": 0,
+   "zero_books": 538,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 40.5,
+   "p_zero": 0.19,
+   "p_best": 0.905,
+   "where": [
+    "A-History-of-Architecture-in-all-Countries-Volumes-1-and-2-3rd-ed-From-the-Earliest-Times-to-__55870",
+    0,
+    "Cs",
+    12153
+   ]
+  },
+  {
+   "sentence": 33,
+   "words": 17,
+   "best": 0,
+   "zero_books": 160,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 43.5,
+   "p_zero": 0.238,
+   "p_best": 0.905,
+   "where": [
+    "Ann-Veronica--A-Modern-Love-Story_524",
+    0,
+    "Ss",
+    4777
+   ]
+  },
+  {
+   "sentence": 118,
+   "words": 19,
+   "best": 0,
+   "zero_books": 47,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 16.5,
+   "p_zero": 0.238,
+   "p_best": 0.905,
+   "where": [
+    "Allison-Bain--Or-By-a-Way-She-Knew-Not_24963",
+    0,
+    "Ss",
+    6935
+   ]
+  },
+  {
+   "sentence": 128,
+   "words": 17,
+   "best": 0,
+   "zero_books": 280,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 25.5,
+   "p_zero": 0.238,
+   "p_best": 1.0,
+   "where": [
+    "A-Study-of-Fairy-Tales_13666",
+    0,
+    "Cs",
+    1960
+   ]
+  },
+  {
+   "sentence": 157,
+   "words": 13,
+   "best": 0,
+   "zero_books": 1094,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 430.0,
+   "p_zero": 0.238,
+   "p_best": 0.952,
+   "where": [
+    "A-Changed-Man-and-Other-Tales_3058",
+    0,
+    "Cs",
+    5981
+   ]
+  },
+  {
+   "sentence": 4,
+   "words": 15,
+   "best": 0,
+   "zero_books": 357,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 54.5,
+   "p_zero": 0.286,
+   "p_best": 1.0,
+   "where": [
+    "A-Christian-Directory--Part-1-of-4---13-Christian-Ethics_41633",
+    0,
+    "Cs",
+    16413
+   ]
+  },
+  {
+   "sentence": 132,
+   "words": 26,
+   "best": 0,
+   "zero_books": 5,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.0,
+   "p_zero": 0.286,
+   "p_best": 0.571,
+   "where": [
+    "The-Young-Mechanic-Containing-directions-for-the-use-of-all-kinds-of-tools-and-for-the-constr__60765",
+    0,
+    "Ss",
+    426
+   ]
+  },
+  {
+   "sentence": 136,
+   "words": 28,
+   "best": 0,
+   "zero_books": 7,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 2.0,
+   "p_zero": 0.286,
+   "p_best": 0.714,
+   "where": [
+    "The-old-paths-or-the-Talmud-tested-by-Scripture-Being-a-comparison-of-the-principles-and-doct__68214",
+    0,
+    "Ss",
+    1324
+   ]
+  },
+  {
+   "sentence": 78,
+   "words": 34,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.333,
+   "p_best": 0.333,
+   "where": [
+    "Zuni-Folk-Tales_54682",
+    0,
+    "Ss",
+    2351
+   ]
+  },
+  {
+   "sentence": 110,
+   "words": 13,
+   "best": 0,
+   "zero_books": 446,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 111.0,
+   "p_zero": 0.333,
+   "p_best": 1.0,
+   "where": [
+    "A-Harmony-of-the-Gospels-for-Students-of-the-Life-of-ChristBased-on-the-Broadus-Harmony-in-th__36264",
+    0,
+    "Ss",
+    5191
+   ]
+  },
+  {
+   "sentence": 131,
+   "words": 17,
+   "best": 0,
+   "zero_books": 91,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 31.0,
+   "p_zero": 0.333,
+   "p_best": 0.857,
+   "where": [
+    "Cadet-Life-at-West-Point_64925",
+    0,
+    "Ss",
+    1044
+   ]
+  },
+  {
+   "sentence": 146,
+   "words": 31,
+   "best": 0,
+   "zero_books": 3,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.333,
+   "p_best": 0.381,
+   "where": [
+    "Kew-Gardens-With-24-full-page-Illustrations-in-Colour_55899",
+    0,
+    "Ss",
+    633
+   ]
+  },
+  {
+   "sentence": 151,
+   "words": 21,
+   "best": 0,
+   "zero_books": 30,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 13.0,
+   "p_zero": 0.333,
+   "p_best": 0.857,
+   "where": [
+    "Boys-and-Girls-Bookshelf--Vol-2-of-17-Folk-Lore-Fables-And-Fairy-Tales_29386",
+    0,
+    "Sj",
+    3705
+   ]
+  },
+  {
+   "sentence": 57,
+   "words": 21,
+   "best": 0,
+   "zero_books": 33,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 15.0,
+   "p_zero": 0.381,
+   "p_best": 0.905,
+   "where": [
+    "A-Lecture-on-the-Preservation-of-Health_18376",
+    0,
+    "Cs",
+    56
+   ]
+  },
+  {
+   "sentence": 100,
+   "words": 13,
+   "best": 0,
+   "zero_books": 154,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 58.5,
+   "p_zero": 0.381,
+   "p_best": 1.0,
+   "where": [
+    "A-Pessimist-in-Theory-and-Practice_26847",
+    0,
+    "Cs",
+    1306
+   ]
+  },
+  {
+   "sentence": 112,
+   "words": 14,
+   "best": 0,
+   "zero_books": 217,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 107.5,
+   "p_zero": 0.381,
+   "p_best": 1.0,
+   "where": [
+    "A-Librarian-s-Open-Shelf--Essays-on-Various-Subjects_13430",
+    0,
+    "Cs",
+    4174
+   ]
+  },
+  {
+   "sentence": 117,
+   "words": 25,
+   "best": 0,
+   "zero_books": 11,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 2.0,
+   "p_zero": 0.381,
+   "p_best": 0.667,
+   "where": [
+    "The-Principal-Navigations-Voyages-Traffiques-and-Discoveries-of-the-English-Nation-Volume-03_7476",
+    0,
+    "Ss",
+    2368
+   ]
+  },
+  {
+   "sentence": 145,
+   "words": 18,
+   "best": 0,
+   "zero_books": 66,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 29.5,
+   "p_zero": 0.381,
+   "p_best": 0.905,
+   "where": [
+    "A-Thousand-Degrees-Below-Zero_50585",
+    0,
+    "Ss",
+    1415
+   ]
+  },
+  {
+   "sentence": 35,
+   "words": 19,
+   "best": 0,
+   "zero_books": 57,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 40.5,
+   "p_zero": 0.476,
+   "p_best": 0.857,
+   "where": [
+    "A-Canadian-Heroine-Volume-1A-Novel_18002",
+    0,
+    "Ss",
+    925
+   ]
+  },
+  {
+   "sentence": 116,
+   "words": 20,
+   "best": 0,
+   "zero_books": 30,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 24.5,
+   "p_zero": 0.476,
+   "p_best": 0.857,
+   "where": [
+    "A-Soldier-s-Trial--An-Episode-of-the-Canteen-Crusade_32311",
+    0,
+    "Ss",
+    1473
+   ]
+  },
+  {
+   "sentence": 124,
+   "words": 28,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 0.476,
+   "p_best": 0.476,
+   "where": [
+    "Followers-of-the-Trail_22311",
+    0,
+    "Ss",
+    1588
+   ]
+  },
+  {
+   "sentence": 61,
+   "words": 12,
+   "best": 0,
+   "zero_books": 213,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 240.5,
+   "p_zero": 0.524,
+   "p_best": 1.0,
+   "where": [
+    "A-History-of-Pendennis-Volume-1His-fortunes-and-misfortunes-his-friends-and-his-greatest-enem__34922",
+    0,
+    "Ss",
+    8605
+   ]
+  },
+  {
+   "sentence": 163,
+   "words": 26,
+   "best": 0,
+   "zero_books": 3,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 2.0,
+   "p_zero": 0.524,
+   "p_best": 0.667,
+   "where": [
+    "The-Works-of-Samuel-Johnson-Volume-10--13-Parlimentary-Debates-I_10351",
+    0,
+    "Cs",
+    2103
+   ]
+  },
+  {
+   "sentence": 80,
+   "words": 16,
+   "best": 0,
+   "zero_books": 58,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 84.5,
+   "p_zero": 0.571,
+   "p_best": 1.0,
+   "where": [
+    "A-Millionaire-of-Rough-and-Ready_2280",
+    0,
+    "Ss",
+    1485
+   ]
+  },
+  {
+   "sentence": 119,
+   "words": 23,
+   "best": 0,
+   "zero_books": 4,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 10.5,
+   "p_zero": 0.619,
+   "p_best": 0.81,
+   "where": [
+    "The-Story-of-the-Congo-Free-State-b-Racial-Political-and-Economic-Aspects-of-the-Belgian-Syst__70280",
+    0,
+    "Ss",
+    6120
+   ]
+  },
+  {
+   "sentence": 134,
+   "words": 13,
+   "best": 0,
+   "zero_books": 186,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 383.5,
+   "p_zero": 0.619,
+   "p_best": 0.952,
+   "where": [
+    "A-Boy-of-the-DominionA-Tale-of-Canadian-Immigration_38206",
+    0,
+    "Ss",
+    3179
+   ]
+  },
+  {
+   "sentence": 164,
+   "words": 16,
+   "best": 0,
+   "zero_books": 63,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 102.0,
+   "p_zero": 0.619,
+   "p_best": 0.857,
+   "where": [
+    "A-History-of-China_11367",
+    0,
+    "Cs",
+    315
+   ]
+  },
+  {
+   "sentence": 165,
+   "words": 12,
+   "best": 0,
+   "zero_books": 118,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 192.5,
+   "p_zero": 0.619,
+   "p_best": 0.952,
+   "where": [
+    "A-Bibliography-of-Bibliography-Or-a-Handy-Book-About-Books-Which-Relate-to-Books_50919",
+    0,
+    "Ss",
+    10349
+   ]
+  },
+  {
+   "sentence": 63,
+   "words": 26,
+   "best": 0,
+   "zero_books": 6,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 12.0,
+   "p_zero": 0.667,
+   "p_best": 0.762,
+   "where": [
+    "The-Boys-of-98_30684",
+    0,
+    "Ss",
+    3828
+   ]
+  },
+  {
+   "sentence": 101,
+   "words": 12,
+   "best": 0,
+   "zero_books": 144,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 382.5,
+   "p_zero": 0.667,
+   "p_best": 1.0,
+   "where": [
+    "813_34758",
+    0,
+    "Cs",
+    201
+   ]
+  },
+  {
+   "sentence": 121,
+   "words": 28,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 3.0,
+   "p_zero": 0.667,
+   "p_best": 0.667,
+   "where": [
+    "Argentine-Ornithology-Volume-II--of-2-A-descriptive-catalogue-of-the-birds-of-the-Argentine-R__38957",
+    0,
+    "Cs",
+    6604
+   ]
+  },
+  {
+   "sentence": 17,
+   "words": 27,
+   "best": 0,
+   "zero_books": 3,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 6.0,
+   "p_zero": 0.714,
+   "p_best": 0.714,
+   "where": [
+    "The-Catholic-World-Volume-18-October-1873-to-March-1874-A-Monthly-Magazine-of-General-Literat__51032",
+    0,
+    "Ss",
+    14743
+   ]
+  },
+  {
+   "sentence": 31,
+   "words": 24,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 4.5,
+   "p_zero": 0.762,
+   "p_best": 0.762,
+   "where": [
+    "The-New-England-Magazine-Volume-1-No.-2-February-1886.The-Bay-State-Monthly-Volume-4-No.-2-Fe__22758",
+    0,
+    "Sj",
+    1625
+   ]
+  },
+  {
+   "sentence": 2,
+   "words": 25,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 2.0,
+   "p_zero": 0.81,
+   "p_best": 0.81,
+   "where": [
+    "Raffles--Further-Adventures-of-the-Amateur-Cracksman_707",
+    0,
+    "Sj",
+    3000
+   ]
+  },
+  {
+   "sentence": 37,
+   "words": 23,
+   "best": 0,
+   "zero_books": 1,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 9.0,
+   "p_zero": 0.81,
+   "p_best": 0.81,
+   "where": [
+    "Mental-Philosophy--Including-the-Intellect-Sensibilities-and-Will_45041",
+    0,
+    "Ss",
+    7522
+   ]
+  },
+  {
+   "sentence": 152,
+   "words": 22,
+   "best": 0,
+   "zero_books": 2,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 8.0,
+   "p_zero": 0.81,
+   "p_best": 0.905,
+   "where": [
+    "Graham-s-Magazine-Vol.-XXXII-No.-2.-February-1848_29218",
+    0,
+    "Cs",
+    1591
+   ]
+  },
+  {
+   "sentence": 41,
+   "words": 12,
+   "best": 0,
+   "zero_books": 36,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 273.5,
+   "p_zero": 0.857,
+   "p_best": 0.905,
+   "where": [
+    "A-Body-of-Divinity-Vol-3-of-4_64185",
+    0,
+    "Cs",
+    11075
+   ]
+  },
+  {
+   "sentence": 102,
+   "words": 13,
+   "best": 0,
+   "zero_books": 23,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 414.0,
+   "p_zero": 0.905,
+   "p_best": 0.952,
+   "where": [
+    "Aims-and-Aids-for-Girls-and-Young-WomenDuties-To-Young-Men-Marriage-Womanhood-And-Happiness._20819",
+    0,
+    "Ss",
+    1365
+   ]
+  },
+  {
+   "sentence": 1,
+   "words": 33,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.857,
+   "where": [
+    "A-Political-Romance_20257",
+    2,
+    "Cj",
+    160
+   ]
+  },
+  {
+   "sentence": 8,
+   "words": 36,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Shakespeare-s-treatment-of-love-and-marriage-and-other-essays_69468",
+    4,
+    "Ss",
+    790
+   ]
+  },
+  {
+   "sentence": 10,
+   "words": 19,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 13.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Empire-Builders_16630",
+    2,
+    "Sj",
+    5407
+   ]
+  },
+  {
+   "sentence": 12,
+   "words": 40,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.81,
+   "where": [
+    "Steel-A-Manual-for-Steel-Users_71782",
+    2,
+    "Ss",
+    2081
+   ]
+  },
+  {
+   "sentence": 16,
+   "words": 39,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.762,
+   "where": [
+    "An-Essay-on-the-Development-of-Christian-Doctrine_35110",
+    2,
+    "Ss",
+    3943
+   ]
+  },
+  {
+   "sentence": 18,
+   "words": 25,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Georgian-Pageant_51964",
+    2,
+    "Cs",
+    960
+   ]
+  },
+  {
+   "sentence": 22,
+   "words": 34,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.81,
+   "where": [
+    "A-History-of-England-Principally-in-the-Seventeenth-Century-Volume-I--of-6-_28546",
+    2,
+    "Ss",
+    4565
+   ]
+  },
+  {
+   "sentence": 28,
+   "words": 14,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 204.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-New-Medley-of-Memories_36700",
+    2,
+    "Ss",
+    3379
+   ]
+  },
+  {
+   "sentence": 30,
+   "words": 40,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.81,
+   "where": [
+    "For-the-good-of-the-team_70829",
+    2,
+    "Ss",
+    153
+   ]
+  },
+  {
+   "sentence": 40,
+   "words": 20,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 2.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Ecclesiastical-History-of-England-from-the-Opening-of-the-Long-Parliament-to-the-Death-of-Oli__64226",
+    2,
+    "Ss",
+    1350
+   ]
+  },
+  {
+   "sentence": 48,
+   "words": 58,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 4.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.667,
+   "where": [
+    "The-Young-Ranchers--Or-Fighting-the-Sioux_28331",
+    4,
+    "Ss",
+    2466
+   ]
+  },
+  {
+   "sentence": 54,
+   "words": 52,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 4.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.429,
+   "where": [
+    "Tom-Brown-s-School-Days_32224",
+    2,
+    "Cs",
+    3642
+   ]
+  },
+  {
+   "sentence": 56,
+   "words": 24,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 4.5,
+   "p_zero": 1.0,
+   "p_best": 0.952,
+   "where": [
+    "A-Dictionary-of-Arts-Manufactures-and-Minescontaining-a-clear-exposition-of-their-principles-__44562",
+    2,
+    "Ss",
+    19235
+   ]
+  },
+  {
+   "sentence": 65,
+   "words": 23,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 5.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Book-About-Myself_62995",
+    2,
+    "Ss",
+    1592
+   ]
+  },
+  {
+   "sentence": 67,
+   "words": 129,
+   "best": 99,
+   "zero_books": 0,
+   "decoy_best_median": 99.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": null
+  },
+  {
+   "sentence": 68,
+   "words": 14,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 131.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Berry-and-Co._17469",
+    2,
+    "Ss",
+    623
+   ]
+  },
+  {
+   "sentence": 73,
+   "words": 69,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 6.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.286,
+   "where": [
+    "The-Japan-expedition-Japan-and-around-the-world-An-account-of-three-visits-to-the-Japanese-em__60403",
+    4,
+    "Ss",
+    2901
+   ]
+  },
+  {
+   "sentence": 76,
+   "words": 28,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.952,
+   "where": [
+    "A-Literary-History-of-Ireland-from-Earliest-Times-to-the-Present-Day_53793",
+    2,
+    "Ss",
+    5678
+   ]
+  },
+  {
+   "sentence": 77,
+   "words": 29,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "The-Botanical-Lore-of-the-California-Indians-with-Side-Lights-on-Historical-Incidents-in-Cali__55009",
+    2,
+    "Ss",
+    65
+   ]
+  },
+  {
+   "sentence": 82,
+   "words": 31,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.905,
+   "where": [
+    "Curiosities-of-Street-Literature_49128",
+    2,
+    "Ss",
+    1326
+   ]
+  },
+  {
+   "sentence": 84,
+   "words": 33,
+   "best": 6,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Principles-of-Teaching_17307",
+    6,
+    "Ss",
+    1268
+   ]
+  },
+  {
+   "sentence": 85,
+   "words": 24,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 7.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-history-of-art-in-ancient-Egypt-Vol.-I--of-2-_40144",
+    2,
+    "Ss",
+    2431
+   ]
+  },
+  {
+   "sentence": 87,
+   "words": 23,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 11.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Struggle-for-Rome-v.-1_32271",
+    2,
+    "Ss",
+    5218
+   ]
+  },
+  {
+   "sentence": 91,
+   "words": 70,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 6.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.476,
+   "where": [
+    "Expositor-s-Bible--The-Book-of-Ecclesiastes_39913",
+    4,
+    "Ss",
+    2328
+   ]
+  },
+  {
+   "sentence": 103,
+   "words": 15,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 51.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "-Brother-Bosch-an-Airman-s-Escape-from-Germany_27229",
+    2,
+    "Ss",
+    1084
+   ]
+  },
+  {
+   "sentence": 105,
+   "words": 21,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 15.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Popular-History-of-France-from-the-Earliest-Times-Volume-3_11953",
+    2,
+    "Ss",
+    4903
+   ]
+  },
+  {
+   "sentence": 114,
+   "words": 64,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 4.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.667,
+   "where": [
+    "The-Sheepfold-and-the-Common-Vol.-II--of-2-Within-and-Without_44769",
+    4,
+    "Ss",
+    4753
+   ]
+  },
+  {
+   "sentence": 115,
+   "words": 30,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 1.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Book-of-Epigrams_33190",
+    2,
+    "Ss",
+    63
+   ]
+  },
+  {
+   "sentence": 141,
+   "words": 31,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.952,
+   "where": [
+    "A-History-of-the-British-Army-Vol-1-First-Partto-The-Close-of-The-Seven-Years-War_55968",
+    2,
+    "Ss",
+    240
+   ]
+  },
+  {
+   "sentence": 142,
+   "words": 28,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 1.0,
+   "decoy_zero_median": 0.5,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-History-of-Domestic-Manners-and-Sentiments-in-England-During-the-Middle-Ages_59351",
+    2,
+    "Ss",
+    2122
+   ]
+  },
+  {
+   "sentence": 148,
+   "words": 47,
+   "best": 4,
+   "zero_books": 0,
+   "decoy_best_median": 4.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.905,
+   "where": [
+    "A-London-Life-and-Other-Tales_25500",
+    4,
+    "Sj",
+    337
+   ]
+  },
+  {
+   "sentence": 160,
+   "words": 40,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 2.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 0.667,
+   "where": [
+    "Bat-Wing_6382",
+    2,
+    "Ss",
+    3528
+   ]
+  },
+  {
+   "sentence": 161,
+   "words": 15,
+   "best": 2,
+   "zero_books": 0,
+   "decoy_best_median": 0.0,
+   "decoy_zero_median": 105.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "A-Bachelor-s-Comedy_49861",
+    2,
+    "Ss",
+    1045
+   ]
+  },
+  {
+   "sentence": 167,
+   "words": 64,
+   "best": 6,
+   "zero_books": 0,
+   "decoy_best_median": 4.0,
+   "decoy_zero_median": 0.0,
+   "p_zero": 1.0,
+   "p_best": 1.0,
+   "where": [
+    "Barry-Lyndon_4558",
+    6,
+    "Ss",
+    2896
+   ]
+  }
+ ]
+}

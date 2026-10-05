@@ -1,0 +1,63 @@
+{
+ "id": "T18v",
+ "title": "Every published Cicada file as a pad, every offset",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-27",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t18v_*.txt"
+ },
+ "map_rows": [
+  "E1"
+ ],
+ "question": "Some published Cicada file read at some offset, forward or reversed, is the LP2 pad.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files",
+   "lp_payload_pp49_51",
+   "cicada_strings_hints"
+  ],
+  "stream_start": [
+   "page0",
+   "arbitrary_offset",
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ]
+ },
+ "range": "121 files (Cicada OS DATA/AUDIO/BOOT, folly, Interconnectedness, tweets, GP JPEG, PNG, onion strings, pp49-51, onion 5v2/6, 75 LP images) x every offset x fwd/rev x 4 byte reductions x 3 modes; targets p0/20/40; ~1.64e9 offsets. Reduced plans: 560.13 and LP2 images (%29/rej232, page 0)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "shuffled-pad null -4.03",
+ "controls": {
+  "planted": 5,
+  "recovered": 5,
+  "note": "fwd, reversed, rej232, low5, skip_by_two at -2.27"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G6"
+ ],
+ "result": "NULL",
+ "best": "-3.933 (LP image 09, %29, reversed)",
+ "residues": [],
+ "supersedes": [
+  "T18",
+  "T18b"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Engine: C Viterbi vit.c stage 1 + decode3 stage 2. G6: weakest control -3.03 at stage 1 vs noise max -3.08. Dukotah R17 P0 also swept CicadaOS pads (best -6.77). | 2026-10-03 lab review: stage 1 (vit.c) is key-free about collisions: +1 and +2 drift steps allowed anywhere (penalties -2.5/-3.0), so a coin taken from the next pad unit (escape = +1, discard = +2) stays on a modelled path; coverage extended to same_generator_coin. Power there is somewhat below the independent-coin plants (extra penalties), not measured."
+}

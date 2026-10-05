@@ -1,0 +1,45 @@
+{
+ "id": "M-J7",
+ "title": "2retooz 27x27 claim for pages 0-2 ('AS I GO, THE WEATHER TURNS COLD...')",
+ "origin": "community",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 18:00",
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md §4",
+  "scripts": "community-retry/scripts/claim_2retooz_null.py"
+ },
+ "map_rows": [
+  "J7"
+ ],
+ "question": "Does the straight-line triple method on the 27x27 grid of pages 0-2 decrypt?",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ],
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "17,328 straight triples (8 directions, steps 1-4); all 24,389 3-rune outputs",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "count of (cipher, key) pairs producing each word",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "n/a"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "OVERFIT",
+ "best": "~12,000 pairs per word (SEE 11,860, THE 13,061); all outputs reachable",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

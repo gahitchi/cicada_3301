@@ -1,0 +1,44 @@
+{
+ "id": "T26",
+ "title": "Key set by word shape / one shift per word",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "B8",
+  "B9"
+ ],
+ "question": "Key is a function of word shape/position ('its words are the map'), or constant per word.",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "none"
+  ]
+ },
+ "range": "7 families (length, position in word, neighbour lengths, clause position, page); in-word difference statistics",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "not stated",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "controls 140-590 sigma (B8), 1,776 (B9); count not stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "all < 1.2 sigma; in-word stat 35.8 vs 27 expected",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

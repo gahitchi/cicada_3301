@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:31",
+ "confidence": "medium",
+ "result": "CHANCE",
+ "id": "T332",
+ "title": "Copies and mirrors in the word-length sequence",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T332)",
+  "scripts": "lab-architecture/tests/T332/wlops.py"
+ },
+ "question": "Is any stretch of word lengths a copy or mirror of another?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Copy run 7 (img 22/47), mirror run 11 (palindrome img 43); 20 own-shuffles give copy 7-10, mirror 8-13.",
+ "notes": ""
+}

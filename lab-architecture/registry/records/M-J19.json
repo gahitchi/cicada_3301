@@ -1,0 +1,39 @@
+{
+ "id": "M-J19",
+ "title": "LP1 literal-F rule in LP2",
+ "origin": "this project",
+ "thread": "Map of closed research lanes",
+ "date_local": "2026-09-28 22:40",
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "map v2 check; R26 (Leo-Y-Zhang)"
+ },
+ "map_rows": [
+  "J19"
+ ],
+ "question": "Does LP2 leave plaintext F bare as LP1 did (would add ~280 extra F runes)?",
+ "coverage": {},
+ "range": "rune F count over LP2",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "444 expected",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "estimate",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "455 vs 444 expected (rule would give ~720)",
+ "residues": [
+  "R26"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "LP2 does not use the literal-F rule, or its plaintext has almost no F."
+}

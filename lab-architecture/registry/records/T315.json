@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 21:33",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T315",
+ "title": "Drawing shapes as simple functions",
+ "origin": "user: \"not pixels read as keys, but pixels read as information... patterns, numbers, schemes, math functions\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T315)",
+  "scripts": "lab-architecture/tests/T315/fits.py, spiral.py"
+ },
+ "question": "Drawing shapes as simple functions",
+ "range": "LP2 drawings img 17-74",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Five-dot not on a circle (rms 71 px vs 42 random), same 10 distances on 24/40/73; lemniscate lobes unequal (1.20 w); spiral curls: log b 0.149-0.297, Archimedean b 10 px/rad, rms 4-20 px, no single rule; stipple axis vertical.",
+ "notes": ""
+}

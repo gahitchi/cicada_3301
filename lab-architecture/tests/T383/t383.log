@@ -1,0 +1,19 @@
+Kybalion (1908) [runes] 34313 words: lag1 -0.158 lag12 0.021 (rank 2/40, shuffles>= 0/200) lag24 0.018 lag36 0.006; top lag 3 0.044; shuffle-max 95th 0.017; single peak True
+   windows of 1783 words: 19; lag 12 top in 2, top+above shuffle 95th in 0; most frequent top lag 3 (5); top lags [np.int64(10), np.int64(6), np.int64(12), np.int64(9), np.int64(3), np.int64(12), np.int64(40), np.int64(3), np.int64(17), np.int64(10), np.int64(3), np.int64(8), np.int64(10), np.int64(9), np.int64(19), np.int64(24), np.int64(8), np.int64(3), np.int64(3)]
+Kybalion (1908) [letters] 34313 words: lag1 -0.153 lag12 0.020 (rank 4/40, shuffles>= 0/200) lag24 0.019 lag36 0.006; top lag 3 0.045; shuffle-max 95th 0.017; single peak True
+Corpus Hermeticum, Mead 1906 [runes] 31566 words: lag1 -0.104 lag12 0.017 (rank 25/40, shuffles>= 0/200) lag24 0.008 lag36 0.012; top lag 3 0.047; shuffle-max 95th 0.017; single peak False
+   windows of 1783 words: 17; lag 12 top in 0, top+above shuffle 95th in 0; most frequent top lag 8 (3); top lags [np.int64(15), np.int64(8), np.int64(19), np.int64(8), np.int64(17), np.int64(32), np.int64(5), np.int64(8), np.int64(35), np.int64(31), np.int64(3), np.int64(13), np.int64(11), np.int64(7), np.int64(25), np.int64(40), np.int64(22)]
+Corpus Hermeticum, Mead 1906 [letters] 31566 words: lag1 -0.100 lag12 0.016 (rank 25/40, shuffles>= 3/200) lag24 0.006 lag36 0.011; top lag 3 0.048; shuffle-max 95th 0.017; single peak False
+Divine Pymander, Everard 1650/1657 [runes] 46326 words: lag1 -0.156 lag12 0.014 (rank 12/40, shuffles>= 0/200) lag24 0.009 lag36 0.005; top lag 3 0.033; shuffle-max 95th 0.014; single peak False
+   windows of 1783 words: 25; lag 12 top in 0, top+above shuffle 95th in 0; most frequent top lag 3 (6); top lags [np.int64(14), np.int64(5), np.int64(24), np.int64(15), np.int64(23), np.int64(2), np.int64(3), np.int64(9), np.int64(21), np.int64(7), np.int64(4), np.int64(39), np.int64(5), np.int64(7), np.int64(32), np.int64(3), np.int64(3), np.int64(3), np.int64(35), np.int64(3), np.int64(23), np.int64(34), np.int64(21), np.int64(3), np.int64(2)]
+Divine Pymander, Everard 1650/1657 [letters] 46326 words: lag1 -0.152 lag12 0.010 (rank 20/40, shuffles>= 4/200) lag24 0.008 lag36 0.005; top lag 3 0.034; shuffle-max 95th 0.014; single peak False
+Book of the Law (Crowley 1904) [runes] 5959 words: lag1 -0.133 lag12 0.009 (rank 14/40, shuffles>= 45/200) lag24 0.029 lag36 -0.002; top lag 3 0.039; shuffle-max 95th 0.039; single peak True
+   windows of 1783 words: 3; lag 12 top in 1, top+above shuffle 95th in 0; most frequent top lag 3 (1); top lags [np.int64(3), np.int64(12), np.int64(20)]
+Book of the Law (Crowley 1904) [letters] 5959 words: lag1 -0.119 lag12 0.006 (rank 20/40, shuffles>= 66/200) lag24 0.025 lag36 0.001; top lag 3 0.033; shuffle-max 95th 0.039; single peak False
+Emerald Tablet (Newton tr.) [runes] 230 words: lag1 -0.122 lag12 0.118 (rank 1/40, shuffles>= 11/200) lag24 0.031 lag36 -0.106; top lag 12 0.118; shuffle-max 95th 0.207; single peak False
+Emerald Tablet (Newton tr.) [letters] 230 words: lag1 -0.109 lag12 0.122 (rank 2/40, shuffles>= 5/200) lag24 0.052 lag36 -0.031; top lag 19 0.131; shuffle-max 95th 0.201; single peak False
+Kybalion (1908) | 1783-word windows 19: lag12 max 0.067, reaching 0.103: 0; 739-word windows 46: lag12 max 0.152, reaching 0.161: 0
+Corpus Hermeticum, Mead 1906 | 1783-word windows 17: lag12 max 0.039, reaching 0.103: 0; 739-word windows 42: lag12 max 0.058, reaching 0.161: 0
+Divine Pymander, Everard 1650/1657 | 1783-word windows 25: lag12 max 0.066, reaching 0.103: 0; 739-word windows 62: lag12 max 0.108, reaching 0.161: 0
+Book of the Law (Crowley 1904) | 1783-word windows 3: lag12 max 0.059, reaching 0.103: 0; 739-word windows 8: lag12 max 0.102, reaching 0.161: 0
+Emerald Tablet (Newton tr.) | 

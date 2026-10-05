@@ -1,0 +1,41 @@
+{
+ "id": "M-G7",
+ "title": "Original PDF provenance",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp-pdf-provenance.md",
+  "folder": "pdf-provenance/"
+ },
+ "map_rows": [
+  "G7"
+ ],
+ "question": "An original PDF or metadata exists and holds information.",
+ "coverage": {},
+ "range": "public sources; JPEG metadata",
+ "instrument": [
+  "web_or_archive_search",
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "never released; Ghostscript 9.05-9.10 at 400 dpi, 6x9 in, timestamps stripped",
+ "residues": [
+  "R17"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

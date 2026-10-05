@@ -1,0 +1,67 @@
+{
+ "id": "T63",
+ "title": "AN END's method backwards: 41 T34b sequences reversed",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 21:32",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t63.py",
+  "results": "map-road-direction/results/t63_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J15",
+  "J10"
+ ],
+ "question": "Is LP2 keyed by a T34b sequence running backwards from an end index?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "reversed_direction"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ]
+ },
+ "range": "41 sequences reversed, S and -S, offsets 0..16000, every page start",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "2 machine-sampler null streams",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "prime-1, phi, Fibonacci at random end indices: -2.10..-2.60 at exact offset"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "-3.177 (rad) vs nulls -3.029/-3.124",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Pre-registered as 42 sequences; list had 41. Map J15 calls this T66."
+}

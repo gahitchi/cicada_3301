@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:31",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T333",
+ "title": "Clause word counts per section",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T333)",
+  "scripts": "lab-architecture/tests/T332/clauses.py"
+ },
+ "question": "Do clause lengths form a pattern beyond the title rule?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Longest clause per section s1-s9: 36,40,58,129,69,70,64,47,64; post-title clauses 415 words over 12. Paragraph 26 = numbered list (img 66).",
+ "notes": ""
+}

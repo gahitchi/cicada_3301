@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 17:35",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T302",
+ "title": "AN END and PARABLE pages read in LP2 layout grammar",
+ "origin": "coordinator follow-up to T301",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T302 section)",
+  "scripts": "lab-architecture/tests/T290/red_end.py"
+ },
+ "question": "Do img 73-74 follow LP2 layout rules, and do they read as further LP2 sections?",
+ "range": "img 73, 74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Both open like LP2 sections (red title + drop cap, 13-dot grid), close paragraphs with red grids; AN END reads marked (comma, hex block, 10-dot = half-B element), PARABLE plain with closing insect picture and the only 23-dot grid at the book end. Titles followed by short sentences (about 12, 7 words), unlike LP2.",
+ "notes": " T309: img 73 does have a drawing, five large dots below the text."
+}

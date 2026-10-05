@@ -1,0 +1,55 @@
+{
+ "id": "M-B3",
+ "title": "Prime/totient streams from section starts (direct subtraction)",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9 (uploads/hearth lpc zip)"
+ },
+ "map_rows": [
+  "B3"
+ ],
+ "question": "Do AN END style prime/totient streams decrypt LP2 from section starts?",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": null,
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "none stated",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "no language",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T11"
+ ],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Subsumed by B2/T11 (any f, no drift) and T34b/T92 (drift-following). Exact range not in map."
+}

@@ -1,0 +1,47 @@
+{
+ "id": "T57",
+ "title": "LP pages as the AN END hash preimage",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 19:42",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t57.py",
+  "results": "map-road-direction/results/t57.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J14",
+  "I2"
+ ],
+ "question": "Does any LP page or book rendering hash to the AN END value?",
+ "coverage": {
+  "key_material": [
+   "an_end_page"
+  ]
+ },
+ "range": "3,258 renderings x SHA-512, SHA3-512, BLAKE2b-512 (9,774 hashes)",
+ "instrument": [
+  "hash_match"
+ ],
+ "null": "exact match",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none reported"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0 hits",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T184"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Extended by T184 (126,456 hashes, controls 13/13)."
+}

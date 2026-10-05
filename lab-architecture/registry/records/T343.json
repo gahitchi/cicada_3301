@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:16",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T343",
+ "title": "A 12-word grid column?",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T343)",
+  "scripts": "lab-architecture/tests/T342/grid.py"
+ },
+ "question": "Do long words sit in one column of a 12-word grid?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "mod 12 max 24/204 (459/1000 random reach); column moves per section; s7-s9 mod 29 col 14/139 = scatter, lag-29 pairs 19 vs 16.9.",
+ "notes": ""
+}

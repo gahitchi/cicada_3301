@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:22",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T380",
+ "title": "Step 12 in Cicadas own signed messages; LP1 clause cadence",
+ "origin": "coordinator note 10 Nov 23:20 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T380)",
+  "scripts": "lab-architecture/tests/T380/cicada.py"
+ },
+ "question": "Is a 12-word step a general habit of Cicadas writing?",
+ "range": "LP2 img 17-72",
+ "null": "300 within-message shuffles",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "10 signed messages (1,396 words): lag 12 0.026 (rank 24/40), no lag above shuffle 95th (0.117). LP1 clause starts 12 apart: 17 vs 11.6 random, but d=10 has 18; no cadence. Step 12 is an LP trait (LP1 plaintext, LP2 s1-s6), not general. Outside texts not used (user rule).",
+ "notes": ""
+}

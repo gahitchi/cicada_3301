@@ -1,0 +1,44 @@
+{
+ "id": "T264",
+ "origin": "Own assumption: structure first (prompted by quote-scan's shared quote opening 5,7,2,3,4 on p55/p68)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 14:55",
+ "title": "Does any local word order survive in LP2? Repeated word-length n-grams vs shuffles",
+ "files": {
+  "scripts": "lab-architecture/tests/T264/ngram_repeats.py",
+  "results": "lab-architecture/tests/T264/result.json"
+ },
+ "question": "LP2 holds more repeated word-length 4- to 8-grams than its own within-sentence (E) or global (B) shuffles (refrains or ordered stretches would add them).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "n = 4..8 over 2,896 LP2 words; 1,000 E and 1,000 B shuffles",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "E and B shuffles of LP2's own lengths",
+ "controls": {
+  "planted": 60,
+  "recovered": 60,
+  "note": "ordered English chunks: 5-gram repeats 417 vs shuffle ~290 (letters spelling, reference only)"
+ },
+ "power": 0.8,
+ "power_basis": "controls",
+ "blind_spots": [
+  "short ordered islands (a few words)",
+  "quote spans alone (86 words) too small"
+ ],
+ "result": "NULL",
+ "best": "n4 1894 (E 1978, P 0.84); n5 261 (292, P 0.91); n6 37 (43, P 0.77); n7 12 (6.3, P 0.066, scattered pages 20-67, logged); n8 0",
+ "confidence": "high",
+ "notes": "The p55/p68 quotes sharing an opening 5,7,2,3,4 is one of the ~260 chance 5-gram repeats LP2 has; post hoc P ~1e-3 for landing on two quote openings. No surviving order shown.",
+ "map_rows": [],
+ "residues": [
+  "n=7 length repeats 12 vs 6.3 (P 0.066)"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

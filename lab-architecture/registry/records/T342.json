@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:15",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T342",
+ "title": "What drives step 12 in s1-s6",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T342)",
+  "scripts": "lab-architecture/tests/T342/mech.py"
+ },
+ "question": "Which word lengths make step 12, and is it a word or rune step?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "8+ rune words 12 apart: 36 vs 23.2 expected (lag 11: 10, lag 13: 21); word step, not rune step; chains 145-169 across s1/s2 and 406-442 across s2/s3.",
+ "notes": ""
+}

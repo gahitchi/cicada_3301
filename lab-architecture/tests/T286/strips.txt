@@ -1,0 +1,11 @@
+S1 (158 words): 1:red8,5; 158:para-end; 158:para-end
+S2 (255 words): 1:red2,11,3; 22:para-end; 23:red3; 85:apostrophe; 129:COMMA; 176:para-end; 177:red4,1,4,2; 204:quote; 208:quote; 251:red2,4,3,2; 255:para-end; 255:para-end; 255:red3
+S3 (383 words): 1:red4,8; 150:digit 7; 222:COMMA; 383:para-end; 383:para-end
+S4 (437 words): 0:number block img32; 1:red4; 2:para-end; 2:para-end; 2:red5,4,2,5; 324:COMMA; 363:apostrophe; 425:quote; 430:quote; 437:para-end; 437:para-end
+S5 (224 words): 1:red2,6,3,5; 224:para-end; 224:para-end
+S6 (326 words): 1:red3,12,4; 326:para-end
+S7 (378 words): 1:red2,8; 23:para-end; 23:para-end; 24:red3,5; 130:apostrophe; 193:digit 1; 223:digit 2; 243:digit 3; 268:digit 4; 281:COMMA; 287:digit 5; 349:para-end; 350:red3; 378:para-end; 378:para-end
+S8 (669 words): 0:base-60 block img66-68; 1:red3,5; 17:quote; 19:quote; 40:quote; 54:quote; 105:apostrophe; 130:quote; 143:quote; 143:quote; 177:quote; 373:COMMA; 551:para-end; 551:para-end; 641:quote; 655:quote; 658:red5,4,4,11,2,3,2,6,5,5,2; 669:para-end; 669:red2
+S9 (66 words): 1:red1,8; 66:para-end; 66:para-end
+S3 first sentence sizes [4, 8, 3, 2, 3, 9, 4, 3, 4]; last sentences (words, end img): [(2, 31), (16, 31), (10, 31)]
+S8 first sentence sizes [3, 5, 5, 4, 2, 1, 5, 4]; last sentences (words, end img): [(31, 70), (18, 70), (14, 70)]

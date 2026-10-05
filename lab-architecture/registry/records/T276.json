@@ -1,0 +1,40 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 20:12",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "origin": "Block 7 (coordinator's three assumptions on the user's 'where would you move now?', run by the lab)",
+ "id": "T276",
+ "title": "Red-opening pages and red headings sit on sentence boundaries; headings are their own short sentences",
+ "files": {
+  "prereg": "lab-architecture/tests/T275/prereg.md",
+  "scripts": "lab-architecture/tests/T275/t275_t276.py",
+  "results": "lab-architecture/tests/T275/result.json"
+ },
+ "question": "The page before each of the 8 inner red-opening pages ends on a sentence mark more often than other page ends.",
+ "range": "8 red-opening pages vs 46 other page ends; all 16 red heading events",
+ "null": "binomial with the other page ends' share (0.043)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "LP1 headings as reference"
+ },
+ "power": 1.0,
+ "power_basis": "default",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "8/8 red-opening pages follow a sentence end vs 4.3% of other pages (P 1e-11). All 16 red heading events start a sentence (base 5.8% of words) and 14/16 are a sentence of their own (1-4 words, one of 12), as LP1's headings are ('A WARNING.', 'SOME WISDOM.').",
+ "confidence": "high",
+ "notes": "The punctuation frame is a book layout with title sentences in red, like LP1's own; sections hold whole sentences. Not a plain prose passage's frame (fits T270: no Gutenberg sentence pattern)."
+}

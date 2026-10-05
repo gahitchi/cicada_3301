@@ -1,0 +1,65 @@
+{
+ "id": "T254",
+ "title": "Key restarted at each of the 13 LP2 picture-run starts with any per-run shift: word-scored depth attack on run heads",
+ "origin": "Own assumption from the drawings (LP1 changes cipher where a picture run starts)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 12:45",
+ "files": [
+  "lab-architecture/tests/T254/prereg.md",
+  "lab-architecture/tests/T254/test.py",
+  "lab-architecture/tests/T254/jobs.jsonl",
+  "lab-architecture/tests/T254/result.json"
+ ],
+ "question": "Do the 13 picture runs restart one shared key (plus a constant per run)?",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "first 24 runes at runes 0, 729, 1874, 3466, 3603, 5375, 5506, 5719, 6527, 7839, 7960, 9640, 12469 (266 runes in whole words); signs vig, beau",
+ "instrument": [
+  "other"
+ ],
+ "null": "N1: 100 flat random ciphertexts on these heads' word spans; N2: 20 held-out flat-key heads",
+ "blind_spots": [
+  "redraws inside a head",
+  "picture-run list taken from image-key T180a (images 17-70)"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 5,
+  "recovered": 4,
+  "note": "plants -458 to -758 vs N1 max -942"
+ },
+ "power": 0.8,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "vig -970.2 (N1 mean -966.9, P 0.66); beau -967.0 (P 0.46)",
+ "warmth": {
+  "metric": "word score over 266 runes",
+  "real_vig": -970.2,
+  "null_mean": -966.9,
+  "control_median": -739
+ },
+ "residues": [],
+ "notes": "Run restarted twice after container resets; checkpointed per job.",
+ "runtime_s": 3600
+}

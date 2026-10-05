@@ -1,0 +1,39 @@
+{
+ "thread": "Sacred geometry in LP",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "SG3",
+ "title": "Transform graph batch 1: new drawing transforms",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "sacred-geometry/TRANSFORM_GRAPH_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Transform graph batch 1: new drawing transforms",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "N1 lemniscate img 32 -> loops img 17-19 x1/4.8; N2 grey tree 49~72 no flip; N3 LP1 lying man -> img 39 corpse mirrored; N4 LP1 side cicada -> img 19 same bitmap; N5 LP1 img 5 cicada -> 70/72 x2.324; N6 s2 scroll frames mirrored. No transform crosses s1-5 <-> s7-9.",
+ "notes": "filed by lab thread from the report"
+}

@@ -1,0 +1,43 @@
+{
+ "thread": "Fourier thread (filed by Architecting the research lab)",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "controls",
+ "power": 0.5,
+ "date_local": "2026-10-15 12:37",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T289",
+ "title": "LP2's explicit numbers used as drawing instructions",
+ "origin": "Fourier thread, 15 Oct (relayed by coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "prereg": "see report",
+  "scripts": "fourier/t289/",
+  "results": "fourier/REPORT_T289_numbers_drawn_2026-10-15.md, fourier/t289/grey_components.json"
+ },
+ "question": "Do the base-60 block (img 66-68) or the img-32 4x4 block draw a figure, or match any of the 47 drawings?",
+ "range": "base-60 block as 256 values 0-255 (161 distinct; alphabet 0-9,A-Z,a-x assumed) and img-32 4x4 block drawn as points, joined points, polar, turtle, epicycles, grey grid; rune-value and word-length streams as turtles on both halves",
+ "null": "visual: closure, repetition, mirror/rotation symmetry, resemblance to the 47 drawings",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "see report"
+ },
+ "blind_spots": [
+  "other alphabets for the base-60 block",
+  "other drawing grammars"
+ ],
+ "best": "No figure closes, repeats or shows mirror/rotation symmetry; none resembles any drawing. Plain fact: on img 32, 12 of 16 numbers lie in 2472-3299; the last row differs (report reads 4516, 1206, 708, 1820). Addenda (15 Oct 12:45): last row settled as 708 | 1820 from column spans in 32.jpg (PARAGRAPHS note corrected). Magic-square sums NULL for both blocks (base-60 as 16x16: only row 5 = col 9 = 2154; no 1033/3301, no totient pairs). FACT: '3299' on img 32 is printed in red (RGB ~184/14/16), the only red digit in LP2, block row 2 col 2, in paragraph 18 under the line-0 red heading. Grey ink img 17-72: 80 components, all inside pictures (half A 67, B 13), none in text, numbers or marks.",
+ "notes": "Last-row split resolved (addendum a). Files: fourier/REPORT_T289 Addenda 2-3, fourier/scripts/t289_grey.py, fourier/t289/grey_components.json. CORRECTED by T290: list numerals 1-5 (img 53-55) are red too; 3299 is not the only red number. 3299 is the start cell of the block spiral."
+}

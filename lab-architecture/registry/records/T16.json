@@ -1,0 +1,46 @@
+{
+ "id": "T16",
+ "title": "Ciphertext feedback / autokey, any function",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "A9"
+ ],
+ "question": "If k_i = g(c_{i-L}) for any g, grouping by c_{i-L} makes groups monoalphabetic.",
+ "coverage": {
+  "key_class": [
+   "feedback_autokey"
+  ],
+  "key_material": [
+   "none"
+  ]
+ },
+ "range": "lags L 1-200 on continuous p0-54 stream; pair feedback g(c_{i-1}, c_{i-2})",
+ "instrument": [
+  "grouped_ioc"
+ ],
+ "null": "same scan on 100 shuffled streams (filtered-uniform for lag 1)",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "English with k=g(c_{i-3}): z 298"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "lag-1 off-diagonal z 0.10; lags 2-200 max z 4.09 at lag 142 (P 0.02); pair z 0.83",
+ "residues": [
+  "R3"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Lag 142 later CLOSED (chance) by residue retest (split halves z 1.71/1.62). Extended to orders 1-3 by D-04/T31. Addendum Part 15."
+}

@@ -1,0 +1,41 @@
+{
+ "id": "M-F16",
+ "title": "Page-level gematria sums of lines/pages as primes (unsolved)",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9"
+ },
+ "map_rows": [
+  "F16"
+ ],
+ "question": "Are line/page gematria sums of unsolved pages prime beyond chance?",
+ "coverage": {},
+ "range": null,
+ "instrument": [
+  "prime_clause_oracle"
+ ],
+ "null": "direct count",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G9"
+ ],
+ "result": "NULL",
+ "best": "no signal",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T42-numerology"
+ ],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

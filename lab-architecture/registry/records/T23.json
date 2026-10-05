@@ -1,0 +1,69 @@
+{
+ "id": "T23",
+ "title": "Mirrored and alternative reading orders",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-27",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t23_all.txt"
+ },
+ "map_rows": [
+  "H1"
+ ],
+ "question": "The keystream runs along a mirrored or boustrophedon reading order.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "published_pad",
+   "crypto_stream"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php5_mt",
+   "glibc",
+   "drand48_perl",
+   "java",
+   "msvc",
+   "rc4",
+   "aes_ctr",
+   "hash_chain"
+  ],
+  "stream_start": [
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "pre_encryption_reorder": [
+   "none",
+   "local_reorder"
+  ]
+ },
+ "range": "R1 book reversed, R2 pages reversed, R3 boustrophedon, R4 words reversed x (T21 seeds 10 gens x 2^20; 10 core pads fwd/rev %29/rej232; T22 streams)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "pads -3.967, seeds -4.005, keyed -4.097",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "No separate controls stated. Only these 4 orders. pre_encryption_reorder tags approximate (orders were applied to the ciphertext reading, not a plaintext shuffle)."
+}

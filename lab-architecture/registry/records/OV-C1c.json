@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "OV-C1c",
+ "title": "Old curiosities with the s6 cut",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Old curiosities with the s6 cut",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Lag-12 mean product s1 .59 s2 .74 s3 .47 s4 .85 s5 -.21 s6 .71 s7 .01 s8 .14 s9 -.69 (x variance); carried by s1-s4, s6; does not follow the s6 cut.",
+ "notes": "filed by lab thread from the report"
+}

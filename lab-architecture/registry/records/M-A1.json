@@ -1,0 +1,36 @@
+{
+ "id": "M-A1",
+ "title": "Frequency / IoC flatness",
+ "origin": "Dukotah",
+ "thread": "Dukotah + user's prior chat research + this project",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A1"
+ ],
+ "question": "A non-uniform key or language leak would show in global or per-section IoC / unigram chi2.",
+ "coverage": {},
+ "range": "global and per-section, p0-54",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "random uniform runes",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "IoC*29 0.9998-1.0000 vs random 1.0000 +- 0.0006; chi2 25.7/28",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Constraint C1. Map status: flat to the limit of the data."
+}

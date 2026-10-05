@@ -1,0 +1,99 @@
+{
+ "files": 556,
+ "byte_strings": 2515,
+ "hashes": 12541,
+ "secs": 2737,
+ "hits": [
+  [
+   "CTRL:whirlpool:2014/complete-archive/2014/Websites/onion 5v2/img_diff.jpg:tojeoi",
+   "whirlpool",
+   "2014/complete-archive/2014/Websites/onion 5v2/img_diff.jpg",
+   "whole"
+  ],
+  [
+   "CTRL:whirlpool:2014/complete-archive/2014/Websites/onion 5v2/img_diff.jpg:tojeoi",
+   "whirlpool",
+   "2014/complete-archive/2014/Websites/onion 5v2/img_diff.jpg",
+   "tojeoi"
+  ],
+  [
+   "CTRL:sha3_512:2014/neuroretransmit/2014/003-second-onion/01.bin:rev",
+   "sha3_512",
+   "2014/neuroretransmit/2014/003-second-onion/01.bin",
+   "rev"
+  ],
+  [
+   "CTRL:sha3_512:2014/neuroretransmit/2014/003-second-onion/01.bin:rev",
+   "sha3_512",
+   "2014/neuroretransmit/2014/003-second-onion/02.jpg",
+   "whole"
+  ],
+  [
+   "CTRL:sha3_512:2014/neuroretransmit/2014/003-second-onion/01.bin:rev",
+   "sha3_512",
+   "2014/neuroretransmit/2014/003-second-onion/02.jpg",
+   "tojeoi"
+  ],
+  [
+   "CTRL:sha512:2014/neuroretransmit/2014/005-third-onion/05.jpg:tojeoi",
+   "sha512",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg",
+   "whole"
+  ],
+  [
+   "CTRL:streebog:2014/neuroretransmit/2014/005-third-onion/05.jpg:whole",
+   "streebog",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg",
+   "whole"
+  ],
+  [
+   "CTRL:sha512:2014/neuroretransmit/2014/005-third-onion/05.jpg:tojeoi",
+   "sha512",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg",
+   "tojeoi"
+  ],
+  [
+   "CTRL:streebog:2014/neuroretransmit/2014/005-third-onion/05.jpg:whole",
+   "streebog",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg",
+   "tojeoi"
+  ],
+  [
+   "CTRL:blake2b:2014/neuroretransmit/2014/005-third-onion/05.jpg.runes-possibilities.txt:lf",
+   "blake2b",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg.runes-possibilities.txt",
+   "whole"
+  ],
+  [
+   "CTRL:blake2b:2014/neuroretransmit/2014/005-third-onion/05.jpg.runes-possibilities.txt:lf",
+   "blake2b",
+   "2014/neuroretransmit/2014/005-third-onion/05.jpg.runes-possibilities.txt",
+   "lf"
+  ],
+  [
+   "CTRL:sha512:2014/neuroretransmit/2014/005-third-onion/05.jpg:tojeoi",
+   "sha512",
+   "2014/neuroretransmit/2014/005-third-onion/server-status-reversed.bin",
+   "tojeoi"
+  ],
+  [
+   "CTRL:streebog:2014/neuroretransmit/2014/005-third-onion/05.jpg:whole",
+   "streebog",
+   "2014/neuroretransmit/2014/005-third-onion/server-status-reversed.bin",
+   "tojeoi"
+  ],
+  [
+   "CTRL:sha512:2014/neuroretransmit/2014/005-third-onion/05.jpg:tojeoi",
+   "sha512",
+   "2014/neuroretransmit/2014/005-third-onion/server-status.bin",
+   "tojeoi"
+  ],
+  [
+   "CTRL:streebog:2014/neuroretransmit/2014/005-third-onion/05.jpg:whole",
+   "streebog",
+   "2014/neuroretransmit/2014/005-third-onion/server-status.bin",
+   "tojeoi"
+  ]
+ ],
+ "controls_planted": 5
+}

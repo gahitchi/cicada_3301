@@ -1,0 +1,41 @@
+{
+ "id": "M-A11",
+ "title": "Homophonic substitution (D-03)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred; memory lp2-key-hypotheses-t25-t30)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "A11"
+ ],
+ "question": "A homophonic apportionment of English letters to 29 runes could give flat frequencies.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ]
+ },
+ "range": "best apportionment of English letters to 29 runes",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "chi2 excess ~2,490 vs 25.7 observed",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Only a 5-6 letter alphabet fits, contradicting C8. key_class 'hand_made' is the closest factor value; no homophonic value exists."
+}

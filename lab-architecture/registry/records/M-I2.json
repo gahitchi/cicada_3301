@@ -1,0 +1,40 @@
+{
+ "id": "M-I2",
+ "title": "AN END 'page that hashes to...'",
+ "origin": "Dukotah",
+ "thread": "Dukotah archival hunt",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "I2"
+ ],
+ "question": "The AN END hash preimage page can be found in archives.",
+ "coverage": {
+  "key_material": [
+   "an_end_page"
+  ]
+ },
+ "range": "Dukotah archival hunt",
+ "instrument": [
+  "web_or_archive_search"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "null",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Still the most valuable missing object. Hash tests T57/T184 (renderings) also null; lost-page claims checked 2026-10-02."
+}

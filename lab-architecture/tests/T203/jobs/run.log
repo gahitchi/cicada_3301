@@ -1,0 +1,37 @@
+control key fwd 1 66.1 (6998, 728) 12 6 beau 35 s
+control plain rev 2 75.5 (10000, 300) 16 15 vig 35 s
+control cipher fwd 0 70.7 (3000, 800) 1 17 vig 35 s
+control cipher-prime fwd 3 45.4 (5501, 1501) 3 24 vig 36 s
+null cipher fwd 0 null 23.3 key fwd(3600, 2340)  05 null  23.61 key fwd  (6841, 553)beau 1 735 26  s vig23.6 
+ 35(40, 873)  s27 
+20 vig 34 s
+null cipher fwd 1 24.7 (4275, 1191) 9 0 beau 35 s
+null key fwd 3 24.6 (6731, 389) 21 11 vig 33 s
+null cipher fwd 3 24.3 (8313, 1402) 27 20 beau 34 s
+null key fwd 2 24.0 (8233, 1107) 25 15 vig 34 s
+null cipher fwd 2 25.0 (9760, 828) 16 0 beau 34 s
+null key fwd 4 23.2 (4627, 1484) 19 7 vig 33 s
+null cipher fwd 4 23.8 (11729, 1451) 25 24 vig 35 s
+null key fwd 5 23.7 (9023, 75) 8 23 vig 34 s
+null cipher fwd 5 25.1 (8136, 275) 5 4 beau 35 s
+null key fwd 6 24.3 (505, 397) 4 24 vig 34 s
+null cipher fwd 6 24.9 (618, 2603) 13 19 beau 35 s
+null cipher fwd 7 28.7 (4233, 1189) 24 14 vig 35 s
+null key fwd 7 25.1 (11592, 45) 17 17 beau 35 s
+null key fwd 8 24.7 (7350, 857) 5 14 vig 34 s
+null cipher fwd 8 23.2 (879, 1510) 9 3 vig 34 s
+null cipher fwd 9 24.3 (10241, 1501) 23 16 beau 35 s
+null key fwd 9 23.8 (2809, 1151) 19 13 beau 34 s
+null key fwd 10 23.0 (9347, 1168) 17 16 beau 34 s
+null cipher fwd 10 23.6 (10561, 1261) 11 3 beau 35 s
+null cipher fwd 11 26.5 (1869, 2361) 12 10 vig 35 s
+null key fwd 11 23.2 (952, 2436) 27 15 vig 35 s
+real cipher rev 0 22.8 (3213, 1910) 26 8 vig 35 s
+real cipher fwd 0 24.5 (2393, 2040) 19 0 beau 35 s
+real key fwd 0 23.2 (1713, 568) 12 10 beau 34 s
+real key rev 0 22.3 (5384, 2538) 17 12 beau 34 s
+real plain fwd 0 24.5 (2393, 2040) 19 0 beau 35 s
+real plain rev 0 25.1 (10461, 287) 20 21 vig 35 s
+real cipher-prime fwd 0 24.9 (2054, 146) 14 12 beau 35 s
+real cipher-prime rev 0 23.0 (1399, 1371) 1 14 vig 35 s
+ALL DONE

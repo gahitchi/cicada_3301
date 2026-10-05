@@ -1,0 +1,48 @@
+{
+ "id": "T81",
+ "title": "Per-page under-dispersion: page specificity",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t81_dispersion.py",
+  "results": "residue-retest/results/t81_dispersion.json"
+ },
+ "map_rows": [
+  "A7"
+ ],
+ "question": "R4: pages are more uniform than a filtered random stream because of a page-level cause (e.g. page-seeded PRNG).",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "real page windows vs same windows shifted 1/4, 1/2, 3/4 median page; secondaries lines and 9 segments",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2000 DG streams, same partition",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "per-page balanced stream P 0.001"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "D z -1.05, P 0.15; lines z -0.43; segments z -0.08 (original reproduced z -1.71)",
+ "residues": [
+  "R4"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

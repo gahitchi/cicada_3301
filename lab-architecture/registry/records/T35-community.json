@@ -1,0 +1,45 @@
+{
+ "id": "T35-community",
+ "title": "Block ciphers in ECB (Hill n x n or any lookup), n = 2..6",
+ "origin": "this project",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 17:43",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/",
+  "results": "community-retry/results/",
+  "memory": "silo/community-retry-t33-t37.md"
+ },
+ "map_rows": [
+  "J5",
+  "A12"
+ ],
+ "question": "Is LP2 a fixed n-rune block cipher in ECB mode (equal blocks give equal cipher blocks)?",
+ "coverage": {
+  "key_class": [
+   "block_cipher"
+  ]
+ },
+ "range": "n = 2..6, every phase, stream-aligned and word-aligned: 40 cells",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "repeated aligned blocks vs 20 null streams; Bonferroni",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "English under random Hill 2x2 z=726, 3x3 z=598"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "max |z| 1.65 over 40 cells",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Number shared with Mathematical analysis T35 (page-depth test), see T35-math. Covers ECB only."
+}

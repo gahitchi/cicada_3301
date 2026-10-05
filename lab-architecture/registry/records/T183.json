@@ -1,0 +1,57 @@
+{
+ "id": "T183",
+ "title": "Heading cribs through generator state recovery (31,823 guesses)",
+ "origin": "this project",
+ "thread": "Key hidden in the drawings",
+ "date_local": "2026-10-02 01:36",
+ "files": {
+  "prereg": null,
+  "report": "image-key/REPORT_T180_drawings_as_key_2026-10-02.md",
+  "scripts": "image-key/scripts/t183.py",
+  "results": "image-key/t183/"
+ },
+ "map_rows": [],
+ "question": "A guessed heading wording at one of 9 red headings would recover a Perl/C drand48 or Java generator state that decodes the following text.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "drand48_perl",
+   "java"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "red_headings"
+  ]
+ },
+ "range": "9 red headings with >= 11 runes (stream 0, 729, 1541, 1860, 1874, 3612, 5506, 6527, 12597); 31,823 cribs (LP1 titles any order, vocab combos <= 100k, n-grams of solved text, 8 sacred sources, T182 phrases); first 11-13 runes; T142 lattice, any seed, 3 signs, all coin models, 0-2 redraws in crib; survivors decoded 300 runes",
+ "instrument": [
+  "crib_match",
+  "english_trigram"
+ ],
+ "null": "pass = score > 0.00 and crib reproduced (<= 2 misses)",
+ "controls": {
+  "planted": 14,
+  "recovered": 14,
+  "note": "11-13-rune cribs at all heading positions"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "0 passed, best -0.44",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "This is the '31,823 heading-crib run' in MEMORY.md (01:15-01:36 local), so no U- record. Conditional on the crib set. Not covered: MT languages (done by T185), Java nextInt(29), glibc random(). No separate prereg file (addendum in T180 report)."
+}

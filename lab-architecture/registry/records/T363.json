@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:01",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T363",
+ "title": "Lag-5 echo pairs by word length, word place, line place",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T363)",
+  "scripts": "lab-architecture/tests/T360/t363.py"
+ },
+ "question": "Do the lag-5 echo pairs share a length, a place in the word or a place on the line?",
+ "range": "LP2 img 17-72",
+ "null": "80 word-boundary shifts (T354)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Excess mostly in 9+ rune words (54 vs 35), no word place; pairs straddling a line break high in both halves (A 17 vs 11, B 15 vs 8; share 0.308 vs 0.25, 5/80 shifts) - weak lead among ~14 cells.",
+ "notes": ""
+}

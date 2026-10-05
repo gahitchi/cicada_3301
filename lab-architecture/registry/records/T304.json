@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 17:50",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T304",
+ "title": "Five-dot marks and 13-dot grid variant checked by eye",
+ "origin": "user \"which are some cheap other tests?\"; coordinator pick",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T304 section)",
+  "scripts": "inline"
+ },
+ "question": "Is LP1 img 12 5-dot mark the same as the five dots on img 24/40? Is the half-A 13-dot variant real?",
+ "range": "img 12, 24, 40; 31 thirteen-dot grids img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Different marks (img 12: small in-line comma-like 1/3/1 cluster where English has a comma; img 24/40: five large round scattered dots outside the text). All 13-dot grids share one layout (1/2/1/2/1/2/1/2/1); variant was a transcription artefact.",
+ "notes": "Corrects T290/T300 grid-variant note."
+}

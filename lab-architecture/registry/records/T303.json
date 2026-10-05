@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 17:40",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T303",
+ "title": "LP2 frame rules on AN END and PARABLE plaintext",
+ "origin": "coordinator follow-up",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T303 section)",
+  "scripts": "inline"
+ },
+ "question": "Do the comma rule, plain rule and title-sentence rule hold on the readable end pages?",
+ "range": "img 73-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Plain rule holds on PARABLE (no comma even where English would put one); title sentences hold; comma rule not applicable on AN END (one red start; comma after WEB in first sentence). 10-dot between HASHES TO and hex block; 23-dot after AND EMERGE.",
+ "notes": ""
+}

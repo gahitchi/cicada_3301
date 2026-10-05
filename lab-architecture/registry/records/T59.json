@@ -1,0 +1,64 @@
+{
+ "id": "T59",
+ "title": "Agrippa's seven planetary magic squares as keys",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 20:04",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t58_59.py",
+  "results": "map-road-direction/results/t58_59_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J13"
+ ],
+ "question": "Is LP2 keyed by a planetary magic square read as a repeating key?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "Saturn 3x3 .. Moon 9x9, rows and columns, values and values-1 mod 29, fwd/rev",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "controls -2.15..-2.62 reported jointly, count not given"
+ },
+ "power": null,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.344 (Moon square by rows) vs nulls -3.285/-3.315/-3.348",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

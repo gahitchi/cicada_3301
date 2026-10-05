@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-29 17:07",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T354",
+ "title": "In-word lag-5 echo vs shifted word boundaries",
+ "origin": "user approval via coordinator 29 Oct: find the cause of the lag-5 echo",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T354)",
+  "scripts": "lab-architecture/tests/T354/shift.py"
+ },
+ "question": "Is the lag-5 echo tied to real word positions, a rune value, or doublets?",
+ "range": "LP2 img 17-72",
+ "null": "80 shifts of all word boundaries (d=-40..40) on the fixed stream",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Lag 5 real 104 vs shifted-boundary median 78 (0/80 reach; A 60 vs 42, 0/80; B 44 vs 35, 8/80); lag 6 32 vs 42 (1/80). Spread over start positions; not doublets (3 vs 2); no single value (max 11 = shift max). Word-bound; cause unidentified beyond tested word-key families.",
+ "notes": ""
+}

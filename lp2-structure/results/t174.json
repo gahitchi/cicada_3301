@@ -1,0 +1,68 @@
+{
+ "n_clauses": 113,
+ "controls": [
+  [
+   "kybalion",
+   14,
+   14
+  ],
+  [
+   "emerson",
+   18,
+   18
+  ],
+  [
+   "liberal",
+   25,
+   25
+  ]
+ ],
+ "real": {
+  "thomas": 44,
+  "discordia": 69,
+  "liberal": 49,
+  "emerald": 13,
+  "blake": 49,
+  "mabinogion": 83,
+  "emerson": 88,
+  "kybalion": 68,
+  "hermeticum": 72,
+  "book_of_lies": 68
+ },
+ "null_mean": {
+  "thomas": 49.65,
+  "discordia": 66.11,
+  "liberal": 52.74,
+  "emerald": 20.35,
+  "blake": 50.21,
+  "mabinogion": 81.82,
+  "emerson": 82.65,
+  "kybalion": 67.64,
+  "hermeticum": 75.68,
+  "book_of_lies": 68.32
+ },
+ "P": {
+  "thomas": 0.9603960396039604,
+  "discordia": 0.297029702970297,
+  "liberal": 0.8613861386138614,
+  "emerald": 0.9900990099009901,
+  "blake": 0.6633663366336634,
+  "mabinogion": 0.43564356435643564,
+  "emerson": 0.07920792079207921,
+  "kybalion": 0.5742574257425742,
+  "hermeticum": 0.8712871287128713,
+  "book_of_lies": 0.5643564356435643
+ },
+ "z": {
+  "thomas": -1.4192799496848232,
+  "discordia": 0.8072153337382415,
+  "liberal": -0.949581193179084,
+  "emerald": -2.2440786677547067,
+  "blake": -0.30377568850924763,
+  "mabinogion": 0.31217805155150546,
+  "emerson": 1.5287274286890298,
+  "kybalion": 0.10121628000759642,
+  "hermeticum": -0.902199286209174,
+  "book_of_lies": -0.09380333199931751
+ }
+}

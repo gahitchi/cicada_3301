@@ -1,0 +1,64 @@
+{
+ "id": "T58",
+ "title": "Phrases from Taoist, Gnostic, Kabbalist, Hermetic... traditions as repeating keys",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 20:04",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t58_59.py",
+  "results": "map-road-direction/results/t58_59_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J13"
+ ],
+ "question": "Is LP2 keyed by a short phrase from the traditions the 2016 message echoes?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "39 phrases/words (17 phrases + 22 words, fixed list in PREREG) x 5 derivations x 2 spellings x fwd/rev; every page start",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "controls -2.15..-2.62 reported jointly for T58/T59, count not given"
+ },
+ "power": null,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.350 (Tao phrase) vs nulls -3.285/-3.315/-3.348",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Run jointly with T59 (836 keys)."
+}

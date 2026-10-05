@@ -1,0 +1,42 @@
+[
+ {
+  "wi": 2059,
+  "alg": "md5",
+  "form": "latin",
+  "rule": "2h_rej232",
+  "sign": "vig",
+  "evidence": 126.44530397579291,
+  "words": 10,
+  "passed": true
+ },
+ {
+  "wi": 2161,
+  "alg": "sha1",
+  "form": "runes",
+  "rule": "3h",
+  "sign": "beau",
+  "evidence": 86.77499976690707,
+  "words": 9,
+  "passed": true
+ },
+ {
+  "wi": 2510,
+  "alg": "sha256",
+  "form": "latin",
+  "rule": "3h_rej4089",
+  "sign": "varb",
+  "evidence": 50.365810700056315,
+  "words": 9,
+  "passed": true
+ },
+ {
+  "wi": 2694,
+  "alg": "sha512",
+  "form": "runes",
+  "rule": "2h",
+  "sign": "vig",
+  "evidence": 53.785974475982904,
+  "words": 10,
+  "passed": true
+ }
+]

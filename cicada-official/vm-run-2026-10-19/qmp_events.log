@@ -1,0 +1,3 @@
+{"timestamp": {"seconds": 1792401772, "microseconds": 606747}, "event": "STOP"}
+{"timestamp": {"seconds": 1792401773, "microseconds": 372790}, "event": "DUMP_COMPLETED", "data": {"result": {"total": 285343744, "status": "completed", "completed": 285343744}}}
+{"timestamp": {"seconds": 1792401773, "microseconds": 373901}, "event": "RESUME"}

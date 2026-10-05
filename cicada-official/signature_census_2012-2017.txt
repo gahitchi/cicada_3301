@@ -1,0 +1,45 @@
+2012-01-05 03:46:03 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 206 | ./cicada-solvers_neuroretransmit-cicada/2012/003-subreddit/posts/KXLOP.jpg.asc
+2012-01-06 20:28:30 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 519 | ./cicada-solvers_neuroretransmit-cicada/2012/005-845145127.com/img/162667212858.
+2012-01-07 07:53:10 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 445 | ./cicada-solvers_neuroretransmit-cicada/2012/005-845145127.com/img/everywhere.jp
+2012-01-07 10:07:51 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 158 | ./cicada-solvers_neuroretransmit-cicada/2012/003-subreddit/posts/8D7hN.jpg.asc
+2012-01-07 19:45:24 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 118 | ./cicada-solvers_neuroretransmit-cicada/2012/005-845145127.com/README.md
+2012-01-08 22:34:35 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 338 | ./cicada-solvers_neuroretransmit-cicada/2012/005-845145127.com/locations/cicada.
+2012-01-08 23:39:04 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 559 | ./cicada-solvers_neuroretransmit-cicada/2012/007-onions/sq6wmgv2zcsrix6t.onion/s
+2012-01-11 05:07:59 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 131 | ./cicada-solvers_neuroretransmit-cicada/2012/005-845145127.com/whitespace/whites
+2012-01-11 07:22:18 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 196 | ./cicada-solvers_neuroretransmit-cicada/2012/008-second-chance/README.md
+2012-01-15 01:39:42 | SHA1 | 1.99 | hashalgo | 01 | bodyB | 1617 | ./cicada-solvers_neuroretransmit-cicada/2012/008-rsa-emails/README.md
+2012-01-15 12:16:52 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 316 | ./cicada-solvers_neuroretransmit-cicada/2012/008-rsa-emails/README.md
+2012-01-20 03:57:40 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 3440 | ./cicada-solvers_neuroretransmit-cicada/2012/009-midi-puzzle/midi.asc
+2012-02-06 22:59:40 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 515 | ./cicada-solvers_neuroretransmit-cicada/2012/011-valete/README.md
+2012-04-18 17:41:42 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 339 | ./cicada-solvers_neuroretransmit-cicada/2012/012-necrome/necrome.asc
+2013-01-03 00:08:11 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 64 | ./cicada-solvers_neuroretransmit-cicada/2013/002-3301/rootfs-contents/usr/local/
+2013-01-03 04:33:29 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 576 | ./cicada-solvers_neuroretransmit-cicada/2013/001-232.jpg/README.md
+2013-01-04 03:47:31 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 560 | ./cicada-solvers_neuroretransmit-cicada/2013/003-twitter/gematria.jpg.asc
+2013-01-06 07:38:19 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 95 | ./cicada-solvers_neuroretransmit-cicada/2013/004-first-onion/clue.txt.asc
+2013-01-06 07:51:35 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 113 | ./cicada-solvers_neuroretransmit-cicada/2013/004-first-onion/README.md
+2013-01-10 17:07:15 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 76 | ./cicada-solvers_neuroretransmit-cicada/2013/005-second-onion/README.md
+2013-01-11 23:20:28 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 27 | ./cicada-solvers_neuroretransmit-cicada/2013/006-third-onion/standby.txt.asc
+2013-01-12 20:39:51 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 20 | ./cicada-solvers_neuroretransmit-cicada/2013/006-third-onion/README.md
+2013-01-12 20:46:39 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 22 | ./cicada-solvers_neuroretransmit-cicada/2013/006-third-onion/README.md
+2013-01-14 05:31:07 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 133 | ./cicada-solvers_neuroretransmit-cicada/2013/005-second-onion/everything-you-nee
+2013-01-26 20:26:21 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 163 | ./cicada-solvers_neuroretransmit-cicada/2013/007-fourth-onion/no-email.txt.asc
+2013-03-03 05:32:58 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 2299 | ./cicada-solvers_neuroretransmit-cicada/2013/008-invitation/README.md
+2014-01-06 04:59:26 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 267 | ./cicada-solvers_neuroretransmit-cicada/2014/001-twitter/README.md
+2014-01-06 07:35:27 | SHA1 | 1.99 | hashalgo | 01 | bodyB | 615 | ./cicada-solvers_neuroretransmit-cicada/2014/002-first-onion/README.md
+2014-01-07 03:00:31 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 108 | ./cicada-solvers_neuroretransmit-cicada/2014/004-first-three-pages/README.md
+2014-01-07 03:16:41 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 2016 | ./cicada-solvers_neuroretransmit-cicada/2014/003-second-onion/README.md
+2014-01-07 03:16:44 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 2016 | ./cicada-solvers_neuroretransmit-cicada/2014/003-second-onion/README.md
+2014-01-07 03:16:48 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 2016 | ./cicada-solvers_neuroretransmit-cicada/2014/003-second-onion/01.jpg.asc
+2014-01-10 05:42:54 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 30926 | ./cicada-solvers_neuroretransmit-cicada/2014/005-third-onion/03.jpg.asc
+2014-01-18 01:03:57 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 13525476 | ./cicada-solvers_neuroretransmit-cicada/2014/007-fifth-onion/q4utgdi2n4m4uim5.as
+2014-01-19 06:28:06 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 24660 | ./cicada-solvers_neuroretransmit-cicada/2014/007-fifth-onion/q4utgdi2n4m4uim5.on
+2014-01-19 07:39:32 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 351 | ./cicada-solvers_neuroretransmit-cicada/2014/008-sixth-onion/README.md
+2014-01-19 07:39:42 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 351 | ./cicada-solvers_neuroretransmit-cicada/2014/008-sixth-onion/README.md
+2014-01-19 07:39:50 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 351 | ./cicada-solvers_neuroretransmit-cicada/2014/008-sixth-onion/README.md
+2014-01-19 07:39:57 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 351 | ./cicada-solvers_neuroretransmit-cicada/2014/008-sixth-onion/13.jpg.asc
+2014-01-25 08:26:57 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 468 | ./cicada-solvers_neuroretransmit-cicada/2014/008-sixth-onion/README.md
+2014-04-02 08:49:51 | SHA1 | GnuPG v1.4.11 (GNU/Linux) | hashalgo | 01 | bodyB | 345 | ./cicada-solvers_neuroretransmit-cicada/2014/010-hidden-service-reply/message.tx
+2015-07-28 05:12:39 | SHA1 | GnuPG v1 | hashalgo | 01 | bodyB | 359 | ./cicada-solvers_neuroretransmit-cicada/2015/planned-parenthood.txt.asc
+2016-01-01 00:01:07 | SHA1 | GnuPG v1 | hashalgo | 01 | bodyB | 270 | ./cicada-solvers_neuroretransmit-cicada/2016/4gq25.jpg.asc
+2017-04-04 23:23:28 | SHA512 | CicadaPG v.3301 | hashalgo | 01 | bodyB | 73 | ./cicada-solvers_documenting-cicada3301-scream314/2017.md
+44

@@ -1,0 +1,47 @@
+{
+ "id": "M-B5",
+ "title": "Natural-language running key, any text (IoC argument)",
+ "origin": "user prior research",
+ "thread": "prior chat research + Dukotah",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "IoC argument; T13 (prior research); Dukotah ~200 texts"
+ },
+ "map_rows": [
+  "B5"
+ ],
+ "question": "Is LP2's key a natural-language text used as a running key?",
+ "coverage": {
+  "key_class": [
+   "running_text"
+  ],
+  "key_material": [
+   "external_texts",
+   "solved_lp_text"
+  ]
+ },
+ "range": "any text: predicted IoC 1.051-1.067 vs observed 1.0000; T13 chains 2-4; Dukotah ~200 texts incl. Blake MHH",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "random IoC 1.0000 +- 0.0006",
+ "controls": {
+  "planted": 20,
+  "recovered": 20,
+  "note": "T13 partial control 20/20"
+ },
+ "power": 1.0,
+ "power_basis": "estimate",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "NULL",
+ "best": "~85-100 sigma below prediction",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Mechanism-level exclusion, covers every text. Power from IoC margin and T13 control (T13 is w1's id)."
+}

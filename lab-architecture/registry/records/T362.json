@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 00:00",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T362",
+ "title": "Doublet leaks by word place vs LP1 plaintext doubling",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T362)",
+  "scripts": "lab-architecture/tests/T360/t362.py"
+ },
+ "question": "Are the 86 leaks plaintext doubles showing through?",
+ "range": "LP2 img 17-72",
+ "null": "LP1 solved plaintext as template; LP2 slot counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Leaks first/middle/last/across 12/33/18/23; LP1-plaintext-shaped would be 0/39/23/24 (plaintext never doubles on a word-first pair, 0 of 712); even over slots 19/32/16/19. Leak runes led by AE, X, W, not L, S, E.",
+ "notes": ""
+}

@@ -1,0 +1,143 @@
+{
+ "record": {
+  "id": "T203",
+  "title": "The solved book (LP1 ciphertext, key stream, plaintext) as the key from any point, k = a*x + b, skip rule",
+  "origin": "this project",
+  "thread": "Architecting the research lab",
+  "date_local": "2026-10-04 02:48",
+  "files": {
+   "prereg": "lab-architecture/tests/T203/prereg.md",
+   "report": "lab-architecture/tests/T203/result.json",
+   "scripts": "lab-architecture/tests/T203/"
+  },
+  "question": "Is any stretch of LP2 keyed by a stretch of the solved book read as numbers?",
+  "coverage": {
+   "key_class": [
+    "running_text",
+    "progressive_text"
+   ],
+   "key_material": [
+    "solved_lp_text"
+   ],
+   "stream_start": [
+    "arbitrary_offset",
+    "section_starts",
+    "page0",
+    "reversed_direction"
+   ],
+   "coin_model": [
+    "independent_coin"
+   ],
+   "alphabet": [
+    "gp_order"
+   ],
+   "plaintext": [
+    "english_ordered",
+    "english_global_shuffle",
+    "english_local_reorder",
+    "decoy_breaks"
+   ]
+  },
+  "range": "LP1 2,797 runes: cipher, key (c-p), plain, cipher gematria prime; fwd/rev, wrapping; every LP2 rune; a 1..28, every b, 3 signs",
+  "instrument": [
+   "other"
+  ],
+  "null": "synthetic ciphertexts x12 vs 2 streams (24 maxima), Gumbel best-of-8",
+  "blind_spots": [
+   "secret alphabet",
+   "other reading orders of LP1",
+   "unigram scorer: needs ~100+ runes of one alignment"
+  ],
+  "backfilled": false,
+  "confidence": "high",
+  "controls": {
+   "planted": 4,
+   "recovered": 3,
+   "note": "key fwd a=7 beau 120 runes"
+  },
+  "power": 0.75,
+  "power_basis": "controls",
+  "result": "NULL",
+  "best": "best of 8 streams (plain rev, a=20): 25.11 vs null mean 26.3, max 37.33, z -0.98, P 0.863 (gate 0.01/1)",
+  "residues": [],
+  "notes": "Null maxima (24): mean 24.3, max 28.7. Controls: cipher-prime fwd 45.4; cipher fwd 70.7; key fwd 66.1; plain rev 75.5. Per stream: plain rev 25.1; cipher-prime fwd 24.9; cipher fwd 24.5; plain fwd 24.5; key fwd 23.2; cipher-prime rev 23.0; cipher rev 22.8; key rev 22.3.",
+  "runtime_s": 0.0
+ },
+ "controls": [
+  {
+   "name": "cipher-prime fwd a=3 vig 100 runes",
+   "ok": true,
+   "detail": {
+    "score": 45.43646240234375,
+    "start": [
+     5501,
+     1501
+    ],
+    "found": [
+     3,
+     24,
+     "vig"
+    ]
+   }
+  },
+  {
+   "name": "cipher fwd a=1 vig 150 runes",
+   "ok": true,
+   "detail": {
+    "score": 70.72581481933594,
+    "start": [
+     3000,
+     800
+    ],
+    "found": [
+     1,
+     17,
+     "vig"
+    ]
+   }
+  },
+  {
+   "name": "key fwd a=7 beau 120 runes",
+   "ok": false,
+   "detail": {
+    "score": 66.06957244873047,
+    "start": [
+     6998,
+     728
+    ],
+    "found": [
+     12,
+     6,
+     "beau"
+    ]
+   }
+  },
+  {
+   "name": "plain rev a=13 varb 150 runes",
+   "ok": true,
+   "detail": {
+    "score": 75.48445129394531,
+    "start": [
+     10000,
+     300
+    ],
+    "found": [
+     16,
+     15,
+     "vig"
+    ]
+   }
+  }
+ ],
+ "gated": [
+  {
+   "P": 0.8628068596570172,
+   "z": -0.9805264056912956,
+   "null_mean": 26.304009331475076,
+   "null_max": 37.33243717328407,
+   "n_null": 20000,
+   "label": "best of 8 streams (plain rev, a=20)",
+   "best": 25.105728149414062
+  }
+ ]
+}

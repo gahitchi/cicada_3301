@@ -1,0 +1,214 @@
+{
+ "control_clause_rev": {
+  "scrambled": {
+   "z_fwd": -3.06,
+   "z_bwd": 18.59,
+   "best": 18.585606223866183
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_inter": {
+  "scrambled": {
+   "z_fwd": 1.28,
+   "z_bwd": -2.29,
+   "best": 1.2791890785728952
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_deinter": {
+  "scrambled": {
+   "z_fwd": -1.05,
+   "z_bwd": 1.79,
+   "best": 1.7860671329795805
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_midout": {
+  "scrambled": {
+   "z_fwd": 1.87,
+   "z_bwd": 0.05,
+   "best": 1.868385888231367
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_inv_midout": {
+  "scrambled": {
+   "z_fwd": 1.49,
+   "z_bwd": -0.35,
+   "best": 1.4943529916148122
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot+1": {
+  "scrambled": {
+   "z_fwd": 12.72,
+   "z_bwd": 4.38,
+   "best": 12.723430339487749
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot-1": {
+  "scrambled": {
+   "z_fwd": 12.09,
+   "z_bwd": 1.73,
+   "best": 12.09064827603575
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot+2": {
+  "scrambled": {
+   "z_fwd": 12.85,
+   "z_bwd": -0.64,
+   "best": 12.850215139230373
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot-2": {
+  "scrambled": {
+   "z_fwd": 15.42,
+   "z_bwd": 0.49,
+   "best": 15.417307143453224
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot+3": {
+  "scrambled": {
+   "z_fwd": 14.57,
+   "z_bwd": -1.18,
+   "best": 14.57138194858714
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "control_clause_rot-3": {
+  "scrambled": {
+   "z_fwd": 14.82,
+   "z_bwd": 0.05,
+   "best": 14.815843712259674
+  },
+  "restored": {
+   "z_fwd": 20.66,
+   "z_bwd": -3.31,
+   "best": 20.655722581845307
+  }
+ },
+ "LP2_identity": {
+  "z_fwd": -0.83,
+  "z_bwd": 0.21,
+  "best": 0.20664252255676682
+ },
+ "LP2_clause_rev": {
+  "z_fwd": 0.04,
+  "z_bwd": -1.07,
+  "best": 0.03754760711195493
+ },
+ "LP2_clause_inter": {
+  "z_fwd": 0.3,
+  "z_bwd": 0.05,
+  "best": 0.2984594585055356
+ },
+ "LP2_clause_deinter": {
+  "z_fwd": -1.12,
+  "z_bwd": 0.25,
+  "best": 0.2495059860527667
+ },
+ "LP2_clause_midout": {
+  "z_fwd": -0.02,
+  "z_bwd": -0.56,
+  "best": -0.0198268768356049
+ },
+ "LP2_clause_inv_midout": {
+  "z_fwd": -0.43,
+  "z_bwd": -0.15,
+  "best": -0.14904764849197838
+ },
+ "LP2_clause_rot+1": {
+  "z_fwd": -1.28,
+  "z_bwd": 0.58,
+  "best": 0.5780919160141578
+ },
+ "LP2_clause_rot-1": {
+  "z_fwd": -0.64,
+  "z_bwd": -0.34,
+  "best": -0.34018609823670487
+ },
+ "LP2_clause_rot+2": {
+  "z_fwd": 0.4,
+  "z_bwd": -1.12,
+  "best": 0.39965477168297325
+ },
+ "LP2_clause_rot-2": {
+  "z_fwd": -0.34,
+  "z_bwd": 0.21,
+  "best": 0.20808652821679702
+ },
+ "LP2_clause_rot+3": {
+  "z_fwd": -0.4,
+  "z_bwd": -0.36,
+  "best": -0.36384784879451043
+ },
+ "LP2_clause_rot-3": {
+  "z_fwd": -0.64,
+  "z_bwd": 0.26,
+  "best": 0.26422599945761405
+ },
+ "LP2_clause_rot_half": {
+  "z_fwd": -0.42,
+  "z_bwd": -0.5,
+  "best": -0.42388369504321205
+ },
+ "LP2_page_clauses_reversed": {
+  "z_fwd": -1.07,
+  "z_bwd": -0.01,
+  "best": -0.00814384529674384
+ },
+ "LP2_page_words_reversed": {
+  "z_fwd": 0.43,
+  "z_bwd": -0.79,
+  "best": 0.43376825842528377
+ },
+ "LP2_text_clauses_reversed": {
+  "z_fwd": -0.9,
+  "z_bwd": 0.09,
+  "best": 0.09423000727333997
+ }
+}

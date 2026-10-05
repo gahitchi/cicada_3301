@@ -1,0 +1,47 @@
+control pi base-29 digits 2 41.9 (10996, 24996) vig 3 443 s
+control prime gaps 1 67.7 (9000, 12345) varb 0 507 s
+control primes 0 143.9 (2999, 29999) beau 7 543 s
+control totient phi(n) 3 132.7 (5995, 39995) vig 0 549 s
+real primes 0 23.9 (6407, 79) varb 4 549 s
+real primes-1 (phi of primes) 0 23.9 (6407, 79) varb 5 541 s
+real prime gaps 0 24.8 (12296, 32180) beau 2 508 s
+real primes mod 1033 0 23.9 (6407, 79) varb 4 537 s
+real prime index pi(n) 0 20.1 (10553, 45796) beau 12 181 s
+real primes mod 3301 0 23.9 (6407, 79) varb 4 539 s
+real prime running sum 0 23.7 (3167, 41809) beau 0 550 s
+real totient phi(n) 0 25.2 (11785, 15889) vig 11 544 s
+real beatty n*phi 0 17.5 (1118, 4748) vig 0 126 s
+real sigma(n) 0 26.3 (2210, 3445) varb 6 542 s
+real beatty n*pi 0 14.5 (11795, 1796) varb 0 131 s
+real beatty n*e 0 15.1 (3552, 133) beau 0 132 s
+real collatz steps 0 23.5 (10578, 37952) varb 19 420 s
+real partitions p(n) 0 23.6 (6865, 660) varb 13 545 s
+real pi base-29 digits 0 24.1 (7970, 27992) varb 17 430 s
+real e base-29 digits 0 29.5 (6976, 7315) varb 10 426 s
+real phi base-29 digits 0 24.8 (8479, 25453) beau 16 430 s
+real sqrt2 base-29 digits 0 22.3 (9090, 20945) beau 9 428 s
+null pi base-29 digits 0 24.7 (3095, 2145) varb 25 430 s
+null prime gaps 0 25.5 (9998, 14912) vig 17 502 s
+null primes 0 24.0 (10814, 38757) varb 22 535 s
+null primes 1 28.3 (4226, 14914) vig 27 541 s
+null pi base-29 digits 1 24.6 (12415, 22917) varb 25 430 s
+null prime gaps 1 24.2 (11605, 28110) varb 16 503 s
+null primes 2 24.6 (8071, 4693) vig 14 539 s
+null prime gaps 2 23.8 (8151, 38318) vig 0 512 s
+null pi base-29 digits 2 23.7 (10555, 39041) varb 12 430 s
+null primes 3 23.9 (3306, 4164) varb 25 540 s
+null prime gaps 3 24.5 (9477, 43463) beau 3 500 s
+null pi base-29 digits 3 23.5 (522, 2011) beau 26 436 s
+null primes 4 24.8 (1979, 1351) varb 7 538 s
+null pi base-29 digits 4 24.5 (11214, 13207) vig 6 432 s
+null prime gaps 4 24.8 (1837, 16731) varb 8 509 s
+null primes 5 22.9 (2413, 3767) varb 12 545 s
+null prime gaps 5 24.6 (8944, 1122) vig 27 514 s
+null pi base-29 digits 5 23.9 (8479, 18368) varb 21 434 s
+null primes 6 22.7 (7296, 13501) vig 23 542 s
+null prime gaps 6 25.8 (6687, 10195) vig 16 504 s
+null pi base-29 digits 6 22.2 (11973, 20165) varb 22 437 s
+null primes 7 23.8 (9267, 12648) vig 23 540 s
+null prime gaps 7 26.6 (9342, 38064) beau 26 505 s
+null pi base-29 digits 7 23.3 (12174, 9602) vig 10 431 s
+ALL DONE

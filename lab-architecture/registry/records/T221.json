@@ -1,0 +1,62 @@
+{
+ "id": "T221",
+ "title": "Each red heading is the password of the text under it (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:14",
+ "files": [
+  "lab-architecture/tests/T221/test.py",
+  "lab-architecture/tests/T221/run.json"
+ ],
+ "question": "Is the body after each red heading keyed by a hash of the heading as printed (runes, runes with dots, Latin, Latin with spaces, raw values)?",
+ "coverage": {
+  "key_class": [
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_headings"
+  ],
+  "generator": [
+   "hash_chain"
+  ],
+  "stream_start": [
+   "red_headings"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "13 red runs x start after / at the heading x 5 text forms x 4 hashes x chain/counter x 8 rules x 3 signs = 24,960 alignments",
+ "instrument": [
+  "other"
+ ],
+ "null": "fixed bar 30 on 80 runes (random-stream max 18.7 of 3,000)",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "one plant found under an identical source (one-word heading: Latin = Latin with spaces) and identical rule (3 hex with/without rejection), counted as recovered"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best 19.2 vs bar 30; 0 alignments >= 25",
+ "residues": [],
+ "notes": "Random-level.",
+ "runtime_s": 8
+}

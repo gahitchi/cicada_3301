@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:33",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T320",
+ "title": "244 px as a vertical layout unit",
+ "origin": "coordinator follow-up to T319 (user \"before using the ISO download, what could we do?\")",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T320)",
+  "scripts": "inline (lines.csv gaps)"
+ },
+ "question": "Is 244 px (730+244k text starts) a layout unit, and for what?",
+ "range": "all located lines img 1-74; edge-page pictures",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "244 = 188+56 extra line gap: 1 step between list items, before closing lines and after a title (LP1 4, 10-13; LP2 24, 53-56, 74); 2 steps (488) before mid-page red headings (20, 23, 50) and to lower plain openings (40); first line 974 on 44, 71, 74. Both books, both halves, end page. Picture edges and drop caps are not on it.",
+ "notes": ""
+}

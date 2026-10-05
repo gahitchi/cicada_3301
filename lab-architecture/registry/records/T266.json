@@ -1,0 +1,42 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 15:10",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "id": "T266",
+ "origin": "Own assumption from T255-T265 (structure first); user 6 Oct 'continue with the Gutenberg thing'",
+ "title": "Is each LP2 sentence a shuffled sentence (same bag of word lengths) from some Gutenberg book?",
+ "files": {
+  "prereg": "lab-architecture/tests/T266/prereg.md",
+  "scripts": "lab-architecture/tests/T266/scan.py, analyse.py",
+  "results": "lab-architecture/tests/T266/result.json, books_*.jsonl"
+ },
+ "question": "LP2 sentences of 12+ words find exact bag-of-length matches in the library more often than shuffled-LP2 decoy sentences of the same size.",
+ "range": "91 LP2 sentences (12-129 words) x 56,992 English GITenberg books; sentence and clause segmentation; two tokenizations",
+ "null": "20 decoy LP2s (lengths shuffled across the book under the same sentence frame)",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "shuffled sentences from Moby-Dick, Pride and Prejudice, Sherlock Holmes all at distance 0"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "only meaningful if words stayed inside their sentence (T265 leans book-wide)",
+  "sources outside Gutenberg; respelled text"
+ ],
+ "result": "NULL",
+ "best": "no LP2 sentence beats all 20 decoys; overall P 0.19 (LP2 53.1 vs decoys 50.8-64.8). 57/91 LP2 sentences have an exact match somewhere, as decoys do (chance).",
+ "confidence": "high"
+}

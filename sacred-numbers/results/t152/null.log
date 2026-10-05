@@ -1,0 +1,17 @@
+null 0 / 3200 stage1 best 1.391 3 s
+null 200 / 3200 stage1 best 1.526 158 s
+null 400 / 3200 stage1 best 1.531 332 s
+null 600 / 3200 stage1 best 1.627 505 s
+null 800 / 3200 stage1 best 1.627 679 s
+null 1000 / 3200 stage1 best 1.627 853 s
+null 1200 / 3200 stage1 best 1.627 1028 s
+null 1400 / 3200 stage1 best 1.627 1201 s
+null 1600 / 3200 stage1 best 1.627 1378 s
+null 1800 / 3200 stage1 best 1.627 1546 s
+null 2000 / 3200 stage1 best 1.627 1725 s
+null 2200 / 3200 stage1 best 1.627 1906 s
+null 2400 / 3200 stage1 best 1.627 2091 s
+null 2600 / 3200 stage1 best 1.627 2273 s
+null 2800 / 3200 stage1 best 1.627 2443 s
+null 3000 / 3200 stage1 best 1.627 2613 s
+null stage1 best 1.627 best {'stage1': 1.461029052734375, 'start': 5719, 'stream': 'p_n*p_n+1', 'o': 8742, 'dir': -1, 'mode': 1, 'gap': 2, 'skips': 9, 'n': 300, 'ioc': 1.3610925306577482, 'z': np.float64(14.451759079782633)}

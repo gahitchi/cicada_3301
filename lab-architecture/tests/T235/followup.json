@@ -1,0 +1,19 @@
+{
+ "real": {
+  "score": 26.610618591308594,
+  "b": 21,
+  "end": [
+   12897,
+   491
+  ],
+  "a": 25,
+  "sign": "vig"
+ },
+ "null": [
+  23.49028263092041,
+  1.1793980418294001,
+  28.27376937866211
+ ],
+ "P_emp": 0.016666666666666666,
+ "rigid_tail_decode": "H-D-L-X-(AE)-R-F-B-N-F-H-N-M-R-(EA)-I-T-S-O-E-N-S-E-O-A-L-T-S-W-T-U-D-C-A-O-L-T-U-E-R-N-S-H-R-R-U-R-O-T-U-(EA)-H-G-P-T-A-A-Y-A-A-O-I-O-P-N-N-T-A-I-S"
+}

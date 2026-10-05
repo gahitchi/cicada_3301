@@ -1,0 +1,56 @@
+{
+ "id": "T210",
+ "title": "Key stretch reused once under skip-rule drift (local alignment)",
+ "origin": "this project",
+ "thread": "Other lanes to close while tests run",
+ "date_local": "2026-10-03 13:55",
+ "files": {
+  "prereg": "lab-architecture/tests/T210/prereg.md",
+  "report": "lab-architecture/tests/T210/result.json",
+  "scripts": "lab-architecture/tests/T210/"
+ },
+ "question": "Was any stretch of the key used twice in LP2 (pad reuse), visible through plaintext differences under drift?",
+ "coverage": {
+  "key_class": [
+   "true_pad"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "decoy_breaks",
+   "non_english"
+  ]
+ },
+ "range": "all position pairs >= 20 apart, 4 sign relations x fwd/reversed key",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "synthetic ciphertexts (fresh key, same skip rule) x30",
+ "blind_spots": [
+  "unigram pair statistics only; a joint running-key decoder (bigram/trigram on both plaintexts) was not built"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 3,
+  "recovered": 0,
+  "note": "reuse 1500 runes, skip rule on; reuse 3000 runes, skip rule on; reuse 5000 runes, skip rule on"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "result": "PARTIAL",
+ "best": "fwd diff/Pd best alignment: 18.8 vs null mean 15.61, max 19.13, z 2.69, P 0.0645 (gate 0.01/1)",
+ "residues": [],
+ "notes": "no control recovered: instrument has no power here. Calibration with the skip rule off: plants of 1500/3000/5000 runes score far above the null; with the rule on they vanish. A reused key stretch is invisible to unigram key-free statistics under LP2 drift (0.026 nats per aligned rune vs ~0.21 nats per rune of drift-path entropy). Only a joint running-key decoder could see it. All 8 scorings on LP2: fwd diff/Pd 18.8; fwd diff/Ps 14.9; fwd sum/Pd 17.6; fwd sum/Ps 14.8; rev diff/Pd 16.9; rev diff/Ps 14.0; rev sum/Pd 14.9; rev sum/Ps 16.9",
+ "runtime_s": 25.8
+}

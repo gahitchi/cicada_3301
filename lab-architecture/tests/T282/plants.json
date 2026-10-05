@@ -1,0 +1,83 @@
+[
+ {
+  "tier": "1",
+  "order": "sentences>sections>book",
+  "picks": {
+   "sentences": "rev/0",
+   "sections": "stride/13/0",
+   "book": "proot/17/3301/1"
+  },
+  "text": "Beyond-Good-and-Evil_4363",
+  "top": [
+   [
+    0.022947112266561185,
+    "sentences>sections>book",
+    "rev/0",
+    "stride/13/0",
+    "proot/17/3301/1"
+   ],
+   [
+    0.0007342354617545768,
+    "sections>sentences>book",
+    "stride/13/0",
+    "col/29/0",
+    "proot/17/3301/1"
+   ]
+  ],
+  "truth_found": true
+ },
+ {
+  "tier": "1",
+  "order": "book>sections>sentences",
+  "picks": {
+   "book": "key/DIVINITY/0",
+   "sections": "nat/golden/1",
+   "sentences": "stride/17/0"
+  },
+  "text": "Dracula_345",
+  "top": [
+   [
+    0.02759073292475276,
+    "book>sections>sentences",
+    "key/DIVINITY/0",
+    "nat/golden/1",
+    "stride/17/0"
+   ],
+   [
+    -0.003955808750391262,
+    "book>sections>sentences",
+    "key/THE LOSS OF DIVINITY/0",
+    "col/17/1",
+    "stride/17/0"
+   ]
+  ],
+  "truth_found": true
+ },
+ {
+  "tier": "2",
+  "order": "sections>book>sentences",
+  "picks": {
+   "cfg": 0,
+   "sections": "stride/376/0",
+   "book": "col/643/1"
+  },
+  "text": "Beyond-Good-and-Evil_4363",
+  "top": [
+   [
+    0.020056138420822982,
+    "sections>book>sentences",
+    "stride/376/0",
+    "col/643/1",
+    "id"
+   ],
+   [
+    0.02005613842082295,
+    "sentences>sections>book",
+    "id",
+    "stride/376/0",
+    "col/643/1"
+   ]
+  ],
+  "truth_found": true
+ }
+]

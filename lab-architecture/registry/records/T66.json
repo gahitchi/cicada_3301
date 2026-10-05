@@ -1,0 +1,48 @@
+{
+ "id": "T66",
+ "title": "p3/p14 squares' bare numbers as printed words or phrases",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 21:27",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t66.py",
+  "results": "map-road-direction/results/t66.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J10",
+  "R25"
+ ],
+ "question": "Are the square numbers never shown as words matched by printed words beyond chance?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork",
+   "solved_lp_text"
+  ]
+ },
+ "range": "A: 5 p3 bare numbers vs words; B: 13 p14 numbers vs words and 2-6-word phrases",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "10,000 magnitude-matched random target sets",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no control"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "A 4/5 vs 3.13 (P 0.38); B 11/13 vs 10.32 (P 0.48)",
+ "residues": [
+  "R25"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Map J10/J15 numbering differs from the REPORT; REPORT used here."
+}

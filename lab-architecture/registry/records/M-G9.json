@@ -1,0 +1,37 @@
+{
+ "id": "M-G9",
+ "title": "Interconnectedness (2014) spectrogram",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF / image forensics (memory lp-images-forensics, lp-pdf-provenance)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp-images-forensics.md"
+ },
+ "map_rows": [
+  "G9"
+ ],
+ "question": "The 2014 Interconnectedness audio hides further data.",
+ "coverage": {},
+ "range": "full, 12-22 kHz, L-R",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "ordinary music, 18 kHz cutoff",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "OpenPuff payload already solved."
+}

@@ -1,0 +1,44 @@
+{
+ "origin": "Own assumption: structure first (user 5 Oct 13:00)",
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "id": "T255",
+ "title": "Which construction of LP2's visible word layer fits: ordered prose, words shuffled in sentences, in blocks, globally, or random marks",
+ "date_local": "2026-10-05 13:15",
+ "files": {
+  "prereg": "lab-architecture/tests/T255/prereg.md",
+  "scripts": "lab-architecture/tests/T255/",
+  "results": "lab-architecture/tests/T255/result*.json",
+  "robustness": "lab-architecture/tests/T257/result_book_spelling.json"
+ },
+ "question": "LP2's word lengths and clause marks fit ordered English prose (A) better than shuffled constructions E/F/B or random marks C.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "7 statistics (adjacent and lag 2-5 length MI, drift, sentence-final and -initial excess, sentence-size CV, long-short sentence length) on 2,896 LP2 words; 400 sims per construction from 20+ English prose books",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "each construction simulated from the same English chunks; multivariate normal fit",
+ "controls": {
+  "planted": 60,
+  "recovered": 60,
+  "note": "ordered English chunks classified A 60/60; E/F/B mutually confusable; C 49/60"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "E vs F vs B undecidable (s8 sentence F-ratio also flat)",
+  "G10+: reordered real words vs decoy breaks"
+ ],
+ "result": "FACT",
+ "best": "A: Mahalanobis2 19.1 (7 df, P 0.008; prereg exclusion bar 0.001 not reached); E 5.4 (P 0.61), C 5.6, B/F 7.2. LP2 MI z -3.1, sentence-final z -2.8 vs A. Same with LP1 book-spelling rune lengths (A P 0.012).",
+ "confidence": "high",
+ "notes": "Confirms T170/T192 with sentence-edge statistics: LP2 sentence-final words are not long (+-0.24 vs English +1.13, LP1 +1.70). LP1 ordered: MI 0.10."
+}

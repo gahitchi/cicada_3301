@@ -1,0 +1,89 @@
+{
+ "id": "T233",
+ "title": "Official Cicada files new to the project (byte-exact archives) as the pad",
+ "origin": "Claude (lab thread), after the coordinator relayed the byte-exact archives (cicada-official/, 14:06)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 16:55",
+ "files": [
+  "lab-architecture/tests/T233/tier1.py",
+  "lab-architecture/tests/T233/tier2.py",
+  "lab-architecture/tests/T233/tier1_gate.py",
+  "lab-architecture/tests/T233/sexa.py",
+  "lab-architecture/tests/T233/calib.py",
+  "lab-architecture/tests/T233/result.json",
+  "lab-architecture/tests/T233/tier2_result.json",
+  "lab-architecture/tests/T233/tier1_gate.json",
+  "lab-architecture/tests/T233/sexagesimal_check.json",
+  "lab-architecture/tests/T233/tier2_controls2.json"
+ ],
+ "question": "Is LP2's pad one of the official files the project did not hold: 2012 MIDI song, 2013 twitter.bin, 2014 onion 2 01.bin, 2014 OutGuess outputs 48/8, 2014 stage-11 56.bin and sexagesimal.bin, LP 00^01, onion-1 clue, onion-5 03.mp3, the pristine heads of 761.mp3 and Interconnectedness (tier 1, any rune); the 2012 phone audio 0.ogg and answering-machine MP3 (tier 2, any byte, at rune 0 and the 13 drop caps)?",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "tier 1: 12 files, 4 reductions, fwd/rev, a in {1,28}, every b, 3 signs, any offset (96 cells). Tier 2: 2 files x 4 reductions x 3 signs x 29 shifts x 14 windows of 80 runes",
+ "instrument": [
+  "other"
+ ],
+ "null": "tier 1: 6 byte shuffles per cell, then for flagged cells 10-200 synthetic ciphertexts with the exact pad and 100 shuffles; tier 2: one shuffle per file and reduction, Gumbel per window",
+ "blind_spots": [
+  "Cicada OS 560.x, 3301.img, vmlinuz not re-run (covered at every offset in research-map E1; data files, not store-altered)",
+  "2014 onion images (JPEG reconstructions)"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 10,
+  "recovered": 9,
+  "note": "tier 1 3/4 strict (onion2 plant 66 found at the right spot but its repetitive null max is high); tier 2 5/6 strict, 6/6 at the right byte, shift and sign"
+ },
+ "power": 0.9,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "tier 1: sexagesimal.bin rej232 reversed 25.3 (100 shuffles max 22.8, 200 synthetics max 24.5, z 4.3-4.8, per-cell P ~0.001, ~0.1 over 96 cells) decodes to 64 runes of gibberish; onion-2 01.bin low5 reversed 29.4 sits on a period-4 stretch of that repetitive file and decodes to gibberish; tier 2 family P 1.0",
+ "residues": [
+  "sexagesimal.bin (2014 stage 11) rej232 rev vs LP2 runes 2992-3055: unigram-only fit, P ~0.1 family, gibberish"
+ ],
+ "notes": "Both tier-1 outliers are unigram-only fits with no words; the onion-2 one is a short-period key stretch (periodic keys are excluded). Logged as residues, retired. Synthetic-ciphertext calibration: random pads score the same against LP2 and synthetics (19.1 vs 18.7). W1 re-read (tests/W1-reread/): sexagesimal cell is cold (f 0.003, LLR -1.9, random keys -1.3); onion-2 cell f 0.16, longest 27, LLR +1.5, top 1% of 300 other offsets of the same file, expected for the unigram-selected best offset (planted 120-rune control reads LLR +96).",
+ "runtime_s": 12000,
+ "warmth": [
+  {
+   "label": "T233 sexagesimal rej232 rev",
+   "f": 0.0033,
+   "longest": 0,
+   "llr": -1.9,
+   "random_key_llr_mean": -1.31,
+   "random_key_llr_max": 0.36
+  },
+  {
+   "label": "T233 onion2 01.bin low5 rev",
+   "f": 0.1562,
+   "longest": 27,
+   "llr": 1.49,
+   "random_key_llr_mean": -1.53,
+   "random_key_llr_max": -0.73
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "T40-math",
+ "title": "Adjudicator language/spelling recall and digraph-LM re-score",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 07:14",
+ "files": {
+  "report": "t37-t40/T38_T40_results.md",
+  "scripts": "t37-t40/lang.py, t37-t40/rescore.py",
+  "data": "t37-t40/langs.txt",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "§7 rank 4",
+  "G1"
+ ],
+ "question": "Would earlier sweeps have discarded a Latin, Old English or digraph-English decryption, and do stored survivors read as digraph English?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "non_english"
+  ],
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "stream_start": [
+   "page0"
+  ]
+ },
+ "range": "recall measured for letter/digraph English, Latin, Old English; re-score of top 30 stage-1 survivors of T24, T24b, T31 (18 generators, 5,910 candidates)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "held-out digraph English -2.33 vs random -5.6",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "planted control -2.23"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1"
+ ],
+ "result": "NULL",
+ "best": "best -4.21",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Fact: stage-1 abandon drops digraph English 15%, Latin 5-21%, OE letters 23%, OE digraphs 89%. Also holds a redraw-rule note (no boundary exceptions, variant not settleable key-free). Number collides with page-numerology T40."
+}

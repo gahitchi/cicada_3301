@@ -1,0 +1,36 @@
+{
+ "id": "M-A4",
+ "title": "Survivor doublets as a rare plaintext letter",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A4"
+ ],
+ "question": "Surviving doublets mark a rare plaintext digraph (EA, NG, IA), which would show a position profile.",
+ "coverage": {},
+ "range": "survivor position profile vs predictions for EA, NG, IA",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "start/mid/end 0.79/0.60/0.68%: flat",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

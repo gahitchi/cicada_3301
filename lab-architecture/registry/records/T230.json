@@ -1,0 +1,58 @@
+{
+ "id": "T230",
+ "title": "Key is a two-tap additive recurrence mod 29 (lagged Fibonacci), taps up to 40, under the skip rule (own assumption, gap G7)",
+ "origin": "Claude (lab thread), own assumption from the R8 residue; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:52",
+ "files": [
+  "lab-architecture/tests/T230/test.py",
+  "lab-architecture/tests/T230/result.json"
+ ],
+ "question": "Does k[n] = +-k[n-a] +-k[n-b] + g (a<b<=40, draw index) leave a key-free three-term signature in LP2?",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "780 tap pairs x 4 sign pairs x vig/beau, any constant g",
+ "instrument": [
+  "other"
+ ],
+ "null": "30 random-key encryptions, max over all cells",
+ "blind_spots": [
+  "key reuse with drift from skip-rule desync longer than the window",
+  "pairs closer than 50 runes"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 3,
+  "recovered": 0,
+  "note": "plants at taps (5,17),(11,24),(7,33) score 8.2-11.1 vs null max 11.7: no power. Without the skip rule a (5,17) plant scores 28"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "LP2 9.8 vs null mean 9.3 (P 0.27); uninformative",
+ "residues": [],
+ "notes": "Key-free power is nil: English three-letter combinations carry only 0.0025 nats and every skip inside the span breaks the relation. Confirms gap G7: linear-recurrence keys can only be tested with a crib or a decryption attack, not key-free.",
+ "runtime_s": 900
+}

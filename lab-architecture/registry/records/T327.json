@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:24",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T327",
+ "title": "In-word lag-5 echo: every instance, shared traits, operation check",
+ "origin": "user overnight brief (via coordinator): lag-5 pair echo",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T327)",
+  "scripts": "lab-architecture/tests/T327/lag5.py, models.py, pairs.json"
+ },
+ "question": "Where are all lag-5 in-word echoes and what do they share; does a simple operation reproduce the lag profile?",
+ "range": "LP2 img 17-72",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "104 pairs/93 words, A 60 B 44, sections proportional to long words, P 27/228 M 77/587; positions follow slots; values and stream offsets flat. In-word lag profile 2-10: 252,181,131,104,32,30,10,5,2 (surplus at 4-5, shortfall at 6), absent across word gaps. Flat key+skip 259,168,111,70,47,...; plaintext, per-word fixed sequence and prev-rune addition do not reproduce it.",
+ "notes": ""
+}

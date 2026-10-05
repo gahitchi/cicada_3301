@@ -1,0 +1,61 @@
+{
+ "per_heading": {
+  "3612": {
+   "n": 334,
+   "consistent": 9201,
+   "best": -0.510177731513977,
+   "best_crib": "LIFE OF TREES"
+  },
+  "1860": {
+   "n": 19,
+   "consistent": 2,
+   "best": -0.7732234597206116,
+   "best_crib": "OF THIS THE AT END"
+  },
+  "1541": {
+   "n": 5,
+   "consistent": 134,
+   "best": -0.5612987875938416,
+   "best_crib": "DUTY A ROAD AS"
+  },
+  "5506": {
+   "n": 9,
+   "consistent": 1,
+   "best": -0.6040492653846741,
+   "best_crib": "IN WINTER THE KNOWN"
+  },
+  "0": {
+   "n": 8,
+   "consistent": 2,
+   "best": -0.6771597862243652,
+   "best_crib": "DESIRING THIRD"
+  },
+  "1874": {
+   "n": 8,
+   "consistent": 8,
+   "best": -0.5812927484512329,
+   "best_crib": "KEYS DISCOUER"
+  },
+  "12597": {
+   "n": 14,
+   "consistent": 0,
+   "best": -99.0,
+   "best_crib": null
+  },
+  "729": {
+   "n": 2,
+   "consistent": 0,
+   "best": -99.0,
+   "best_crib": null
+  },
+  "6527": {
+   "n": 1,
+   "consistent": 0,
+   "best": -99.0,
+   "best_crib": null
+  }
+ },
+ "passed": [],
+ "n_items": 400,
+ "seconds": 12.957288026809692
+}

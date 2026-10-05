@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:31",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T319",
+ "title": "Section first/last pages as layout templates",
+ "origin": "user \"before using the ISO download, what could we do?\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T319)",
+  "scripts": "lab-architecture/tests/T319/edges.py, out.txt"
+ },
+ "question": "Do section edge pages repeat a layout, and by which operation?",
+ "range": "first and last pages of s1-s11",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Last-page templates: img 19 ~ 70 (9 lines from y 730, closing cicada below, swapped and scaled 1.66x; s1 P/A ~ s8 M/B) and img 39 ~ 49 (6 lines, centred upright picture; s4 M/A ~ s6 P/B); both pairs cross kinds and halves. Plain s5, s6, s9, s11 open lower (y 974/1218) than every marked section (730); s6 first ~ s9 first (11 lines from 974). img 73/74 share one picture slot. Closing ornament b a b everywhere except PARABLE b a a a b.",
+ "notes": ""
+}

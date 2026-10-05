@@ -1,0 +1,53 @@
+{
+ "id": "T101",
+ "title": "Local key relations at short-word cribs (autokey / any f)",
+ "origin": "this project",
+ "thread": "Key values from short words",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "short-word-cribs/PREREG_T100-T103.md",
+  "report": "short-word-cribs/REPORT_short_word_cribs_2026-09-30.md",
+  "scripts": "short-word-cribs/scripts/",
+  "results": "short-word-cribs/results/"
+ },
+ "map_rows": [
+  "A9",
+  "A10",
+  "B10"
+ ],
+ "question": "k_next = affine or any f of the previous key, ciphertext or plaintext rune.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "feedback_autokey"
+  ]
+ },
+ "range": "k_next = a*k+b, a*c+b, a*p+b and any f(k), f(c), f(p); Vigenere/Beaufort; no F-skip",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "1,000 nulls",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "k = c_prev+7: z 98"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "max z 2.15 (Beaufort plaintext-autokey affine), P 0.23",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Cribs: 1,251 unsolved 1-3-rune words (3,139 crib runes); priors from solved LP + KJV OT words, top 80 per length. Short-word cribs do not need word order."
+}

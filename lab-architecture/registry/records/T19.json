@@ -1,0 +1,62 @@
+{
+ "id": "T19",
+ "title": "Small seeds, 4 generators, page 0",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t19_real.txt"
+ },
+ "map_rows": [
+  "C3"
+ ],
+ "question": "LP2 key is glibc/Java/py2/py3 output from a seed < 2^20 starting at page 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "small_integer_seed"
+  ],
+  "generator": [
+   "glibc",
+   "java",
+   "py_mt"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "seeds 0..2^20-1; sub/add/beaufort",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0 (null max ~ -4.2)",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "py2 and Java seed 777777 at -2.31"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "glibc -4.156 (java -4.211, py2 -4.162, py3 -4.193)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T21"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Older stage 1. Same-generator coin not covered (T120 audit)."
+}

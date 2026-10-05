@@ -1,0 +1,49 @@
+{
+ "id": "M-F1",
+ "title": "PDD153 key PDTH is special",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth), Part H"
+ },
+ "map_rows": [
+  "F1"
+ ],
+ "question": "Is PDTH's dictionary-word output beyond chance?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ],
+  "key_material": [
+   "lp_headings"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "all 24,389 three-rune keys, top-5000 dictionary",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "all keys",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "PDTH 3 hits; 6.2% of keys as good (rank 310)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T71"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

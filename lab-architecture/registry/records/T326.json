@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:22",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T326",
+ "title": "Short-word deficit: location and mechanism",
+ "origin": "user overnight brief 19 Oct 22:12 (via coordinator): joined-short-words lead",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T326)",
+  "scripts": "lab-architecture/tests/T326/short.py + inline"
+ },
+ "question": "Where would the joined short words sit, and do the skip rule or the word-break layer explain them?",
+ "range": "LP2 img 17-72; LP1 and img 73-74 for the line-end convention",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "2-rune words even everywhere: A 243/1,524, B 222/1,404; sections 29/160 ... 106/680; P 126/783, M 339/2,145; same after/before clause marks and between word dots. No missing word dots in images (0 of 355 unlinked dots inside a word). LP1/end-page line ends never hide a word break. Skip rule cannot change lengths. Deficit belongs to the printed text, not layout or cipher.",
+ "notes": ""
+}

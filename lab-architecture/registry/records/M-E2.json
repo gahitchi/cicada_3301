@@ -1,0 +1,49 @@
+{
+ "id": "M-E2",
+ "title": "Dukotah public-pad sweep (R17, R28)",
+ "origin": "Dukotah",
+ "thread": "Dukotah/cicada3301 LEDGER (R17, R28)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "Dukotah LEDGER.json (commit 396001a)"
+ },
+ "map_rows": [
+  "E2"
+ ],
+ "question": "A public pad (Cicada OS etc.) at some offset keys LP2.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ]
+ },
+ "range": "~1.45e10 offsets, English scorer, mostly rigid decoder; Cicada OS pads at sampled offsets",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "null",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T18v"
+ ],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Superseded in coverage by E1/T18v. Changelog 2026-10-02: Dukotah R17 lane P0 also ran a beam decoder planted under 0.83 soft filter, 3.9e9 offsets, best -6.77; prefilter kept true offset 38-75% of the time."
+}

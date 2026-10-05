@@ -1,0 +1,48 @@
+{
+ "id": "T85",
+ "title": "Double/triple cumulative key via IoC of 2nd/3rd differences",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t85_t87_t90.py",
+  "results": "residue-retest/results/t85_t87_t90.json"
+ },
+ "map_rows": [
+  "B6"
+ ],
+ "question": "R11: the key is a double (or triple) cumulative text key.",
+ "coverage": {
+  "key_class": [
+   "progressive_text"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "IoC*29 of 2nd and 3rd differences, whole unsolved stream",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "DG null (IoC 1.00000 +- 0.0006); predictions from Pride and Prejudice under double/triple cumulative English key + redraw",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "control-predicted values only; double prediction 1.00142 is 1.6 sigma from null"
+ },
+ "power": null,
+ "power_basis": "estimate",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "double: real 1.00043 vs predicted 1.00142 (1.6 sigma) and null 1.00000 (0.7 sigma); triple: predicted 1.00064, real 1.00134",
+ "residues": [
+  "R11"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Closed as 'no power': this statistic cannot separate double/triple cumulative keys from uniform at this length. Not an exclusion of those keys."
+}

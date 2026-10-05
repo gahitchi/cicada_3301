@@ -1,0 +1,58 @@
+{
+ "id": "T250",
+ "title": "Shared key per page + per-page shift with the plaintext letter law learned (any language / plaintext substitution): power check",
+ "origin": "Own assumption, extending T238 to a secret plaintext alphabet",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 07:40",
+ "files": [
+  "lab-architecture/tests/T250/prereg.md",
+  "lab-architecture/tests/T250/anyalpha.py",
+  "lab-architecture/tests/T250/smoke.py",
+  "lab-architecture/tests/T250/smoke_head.py"
+ ],
+ "question": "Can a shared-key restart per page be detected when the plaintext alphabet or language is unknown?",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "every_page"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "secret_order"
+  ],
+  "plaintext": [
+   "non_english"
+  ]
+ },
+ "range": "pages (55 units), plants only",
+ "instrument": [
+  "other"
+ ],
+ "null": "synthetic flat-key ciphertexts (2)",
+ "blind_spots": [
+  "not identifiable on page heads with a free letter law; Quagmire-III style (both alphabets keyed) not modelled"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 2,
+  "recovered": 0,
+  "note": "accuracy 0.04-0.05"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "not run on LP2",
+ "warmth": null,
+ "residues": [],
+ "notes": "Fitted noise beats the true key under a learned letter law, so this lane needs a crib or word-level constraint.",
+ "runtime_s": 900
+}

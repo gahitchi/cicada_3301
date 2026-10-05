@@ -1,0 +1,60 @@
+{
+ "id": "T17b",
+ "title": "Phrases as PRNG seeds",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "C2"
+ ],
+ "question": "A Cicada phrase seeds a standard PRNG or hash stream that keys LP2.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "cicada_strings_hints",
+   "solved_lp_text"
+  ],
+  "generator": [
+   "py_mt",
+   "hash_chain"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "920 phrases x Py2.7 string-hash seeding, Py3 str seeding, SHA-256/MD5 counters; 13,800 runs",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "T17 random-seed null (max -4.181)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-4.181",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "No separate control stated; T17 pipeline control applies. Same-generator coin not covered (T120 audit)."
+}

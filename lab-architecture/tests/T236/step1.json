@@ -1,0 +1,5 @@
+{"block0_is_section_1": "runes 1-729 = pages 0-2 exactly; rune 730 is the second red drop cap (page 3)",
+ "section_lengths": [729, 119, 693, 333, 1738, 1894, 1021, 1433, 91, 1468, 121, 3008, 308],
+ "block0": {"doublet": 0.0055, "IoC": 0.988, "lag2_repeat": 0.022, "mean_word_len": 4.61},
+ "blocks1_16_mean_sd": {"doublet": [0.0068, 0.0032], "IoC": [0.9955, 0.0109], "lag2_repeat": [0.0349, 0.0082], "mean_word_len": [4.45, 0.19]},
+ "max_abs_z": 1.6}

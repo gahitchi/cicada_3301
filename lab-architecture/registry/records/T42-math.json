@@ -1,0 +1,46 @@
+{
+ "id": "T42-math",
+ "title": "Quotes as quotations, third pass (6.61M words + Cicada's own words)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 13:43",
+ "files": {
+  "report": "t41/T42_quotes_second_corpus.md",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "§7 rank 3",
+  "B13"
+ ],
+ "question": "Is any LP2 quote a passage of a known text or of Cicada's own writing?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "Corpus A 6.61M words (T38 set + Emerson, Gita, Mahabharata, Vedas, Zarathustra, Dhammapada...); Corpus B 19k words of Cicada texts",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "100 shuffled-skeleton nulls",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none reported"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "NULL",
+ "best": "A: p57a P 0.10; B: p57a P 0.040",
+ "residues": [],
+ "supersedes": [
+  "T38"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "T192 later weakens in-sentence word cribs. Number collides with page-numerology T42."
+}

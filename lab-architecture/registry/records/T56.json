@@ -1,0 +1,64 @@
+{
+ "id": "T56",
+ "title": "Buddhist phrases, words and numbers as repeating keys",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 19:41",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t56.py",
+  "results": "map-road-direction/results/t56_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J13"
+ ],
+ "question": "Is LP2 keyed by a short Buddhist phrase or number set?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "630 keys: 9 phrases, 22 words, 5 number sets x 5 derivations x 2 spellings x fwd/rev; every page start",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no T56-specific control file; same machinery as T54"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.345 vs nulls -3.329/-3.310/-3.273",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

@@ -1,0 +1,61 @@
+{
+ "id": "T34-math",
+ "title": "Marsaglia Random Number CD-ROM as a pad",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md",
+  "data": "external/marsaglia-cdrom/"
+ },
+ "map_rows": [
+  "E (pads)"
+ ],
+ "question": "Is LP2 enciphered with a pad taken from the Marsaglia CD-ROM bit files?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "63 files x 3 byte reductions, every offset, page 0 + all 54 page starts (r1)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "unknown (stage-2 best compared to bar)",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "control -2.13"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "stage-2 best -3.92",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Only source is the memory note; no REPORT file found. Number collides with community-retry T34. 'byte reductions' detail not in files."
+}

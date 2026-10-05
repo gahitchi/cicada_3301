@@ -1,0 +1,56 @@
+{
+ "id": "U-cicadaos-pads-2013-review",
+ "title": "2013 CicadaOS pads through a skip-aware decoder (R10 top priority) - coverage review",
+ "origin": "user prior research",
+ "thread": "Your r10 handoff",
+ "date_local": "2026-10-02 00:15",
+ "files": {
+  "prereg": null,
+  "report": null,
+  "scripts": null,
+  "memory": "MEMORY.md"
+ },
+ "map_rows": [
+  "E1",
+  "E2"
+ ],
+ "question": "One of the 2013 CicadaOS files (_560.00, 560.17, 560.13, 761.MP3, twitter.txt) read as a pad with the skip rule would decrypt LP2.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction"
+  ]
+ },
+ "range": "already run twice: our E1/T18v (every offset, fwd/rev, 4 byte reductions, skip-aware Viterbi, best -3.93) and Dukotah R17 lane P0 (all six blobs, every offset, 196 configs, 3.9e9 offsets, best -6.77 vs bar -5.5)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "shuffled-pad null (E1); Dukotah bar -5.5",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "E1 controls 5/5; P0 prefilter kept the true offset only 38-75% of the time"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G6"
+ ],
+ "result": "NULL",
+ "best": "no new run; prior bests -3.93 (E1) and -6.77 (P0)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Review confirming coverage; R10 cited the stale Dukotah Round 10b PA-3 note. Only gap: P0's prefilter; closable if the user attaches the 560.x files. Power left null because the review itself planted nothing (E1 had 5/5)."
+}

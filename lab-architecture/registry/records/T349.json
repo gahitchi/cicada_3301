@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:22",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T349",
+ "title": "Exact scale between the two grey trees",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T349)",
+  "scripts": "lab-architecture/tests/T349/treescale.py"
+ },
+ "question": "Is the tree 72 -> 49 an exact scaling (0.94 = 2 x 0.47?)",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Extents h 1.021, w 0.938; single-scale fit broad top 0.99 (0.638); uneven stretch or re-drawn; no exact 0.94.",
+ "notes": ""
+}

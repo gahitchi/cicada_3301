@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 21:23",
+ "confidence": "high",
+ "result": "NULL",
+ "id": "T313",
+ "title": "Altered first-of-run art copies (img 17, 20, 25, 42)",
+ "origin": "user (via coordinator): \"maybe the composition of the drawing itself is a clue. how the pixels were positioned\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T313)",
+  "scripts": "lab-architecture/tests/T313/diff2.py, diff_*.png"
+ },
+ "question": "Where do pixels differ between the first copy of each art run and a later copy, and do they form a shape?",
+ "range": "img 17 vs 18, 20 vs 21, 25 vs 27, 42 vs 43, tar originals (2014.tar), RGB",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "text block masked"
+ },
+ "blind_spots": [],
+ "best": "Changed px 13,913 / 8,100 / 16,075 / 7,072; on ink edges 13,731 / 8,093 / 16,064 / 5,655; away from edges 182 / 7 / 11 / 1,417 (largest blob 7/2/2 px; img 42 blobs are 1-px lines along the body, a 1-px diagonal shift, best shift dy-1 dx-1 cuts XOR 7,038 to 2,382). Ink only-in-A vs only-in-B balanced (4,388/4,598; 2,334/2,335; 5,432/5,604; 3,484/3,469). Spread evenly left/right and by height. No shape, letter, digit or line. 17, 20, 25: re-rendered outlines, no shift; 42: 1-px shift.",
+ "notes": ""
+}

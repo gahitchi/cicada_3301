@@ -1,0 +1,41 @@
+{
+ "thread": "Fourier thread (filed by Architecting the research lab)",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "controls",
+ "power": 0.5,
+ "date_local": "2026-10-15 12:22",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T288",
+ "title": "2D FFT of LP2 page images and traced drawings",
+ "origin": "Fourier thread, 15 Oct (relayed by coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "prereg": "see report",
+  "scripts": "fourier/scripts/",
+  "results": "fourier/REPORT_T288_images_2026-10-15.md, fourier/t288_*.json"
+ },
+ "question": "Do page images or the drawings carry shared periodic structure?",
+ "range": "page images 17-72 (55 pages) 2D FFT; 47 drawings traced as contour, rows, columns and polar",
+ "null": "cross-drawing and cross-half comparison",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "see report"
+ },
+ "blind_spots": [
+  "see report"
+ ],
+ "best": "Only the 188 px line pitch (same on all 55 pages) plus picture and table pages; each drawing harmonic belongs to one drawing; raster peaks equal scan row/column counts; nothing shared across drawings or halves."
+}

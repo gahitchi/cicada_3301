@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:23",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T381",
+ "title": "LP1 step 12 up close: pairs, residue, every-12th rows, layout",
+ "origin": "coordinator note 10 Nov 23:22 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T381)",
+  "scripts": "lab-architecture/tests/T381/rows.py"
+ },
+ "question": "In LP1 plaintext, what carries the lag-12 peak: refrains, a grid phase, a readable row, or the page layout?",
+ "range": "LP2 img 17-72",
+ "null": "other 11 rows per text",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Pairs are unrelated long words (no refrains); long-word residues differ across texts (seg 1 res 5, seg 4 res 1 after titles, seg 3 flat); rows differ only in mean length (WELCOME row 6 JOURNEY TRIP NECESSARY STRUGGLE ULTIMATELY PILGRIMAGE reads as a theme chain - reading, post hoc); 12 words = ~48 runes = ~2.4 lines, no layout tie.",
+ "notes": ""
+}

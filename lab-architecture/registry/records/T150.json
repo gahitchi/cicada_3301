@@ -1,0 +1,41 @@
+{
+ "id": "T150",
+ "title": "Is the 1-in-5 doublet escape a counting rule?",
+ "origin": "this project",
+ "thread": "Sacred numbers key",
+ "date_local": "2026-10-01 20:25",
+ "files": {
+  "prereg": "sacred-numbers/PREREG_T150-T151.md",
+  "report": "sacred-numbers/REPORT_sacred_numbers_2026-10-01.md",
+  "scripts": "sacred-numbers/scripts/",
+  "results": "sacred-numbers/results/t150.json"
+ },
+ "map_rows": [],
+ "question": "The 86 surviving doublets would be spaced by a collision-counting rule (every k-th, prime-numbered, per page) instead of a coin.",
+ "coverage": {
+  "coin_model": [
+   "rigid_skip"
+  ]
+ },
+ "range": "184 rules: n mod k = r for k 2-13 (global and per page), n prime, n+1 prime (global/per page); doublet positions prime under 4 numbering conventions",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "20,000 simulated streams per rule (i.i.d. key, collision prob 1/29); stats count, gap CV, first-half share, page dispersion; 99.5% two-sided",
+ "controls": {
+  "planted": 184,
+  "recovered": 184,
+  "note": "power = share of each rule's own simulations the coin ranges reject; 182/184 rules >= 0.99, weakest 0.61"
+ },
+ "power": 0.61,
+ "power_basis": "measured curve",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "coin fits (gap CV 0.94 vs coin 0.98, P 0.79); all 184 rules excluded",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Key-free test of the escape mechanism, not of a key. No factor value for 'deterministic counting escape'; rigid_skip used as nearest (suggest a new coin_model value). An escape driven by a random-looking sequence is indistinguishable from the coin (stated limit). Amendment 1 fixed a PRIME(n+1) coding slip and re-simulated all rules."
+}

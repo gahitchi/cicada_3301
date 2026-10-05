@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-10 23:58",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T360",
+ "title": "Distance-5 equal excess vs difference-19 shortfall: same words or sections?",
+ "origin": "user via coordinator 10 Nov 21:56: six ranked traces (ledger s12)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T360)",
+  "scripts": "lab-architecture/tests/T360/traces.py"
+ },
+ "question": "Do the extra difference-0 and missing difference-19 pairs at distance 5 come from the same words or sections?",
+ "range": "LP2 img 17-72",
+ "null": "80 word-boundary shifts per section (T354)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Different words (5 hold both vs 5.0 if independent); both spread over sections, same lean in both halves (A d0 56/41, d19 19/30; B 48/38, 28/36).",
+ "notes": ""
+}

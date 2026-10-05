@@ -1,0 +1,44 @@
+{
+ "id": "T164",
+ "title": "Rings, sectors and diagonals on the page",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:30",
+ "files": {
+  "prereg": "geometry/PREREG_T160-T164_geometric_key.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/",
+  "results": "geometry/results/"
+ },
+ "map_rows": [],
+ "question": "Runes on the same ring around the page centre or golden points, the same angular sector, or the same diagonal would share a key value.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "26 figures: rings around centre and golden-section points, sectors 8/12/13/29, diagonals line+c / line-c, per page and shared",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1,000 permutations",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "C4 rings z 282"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 0.10, P 1.0",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

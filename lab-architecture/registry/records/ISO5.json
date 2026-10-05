@@ -1,0 +1,39 @@
+{
+ "thread": "Official Cicada files and data",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "ISO5",
+ "title": "Primes across all official Cicada material 2012-2017 (section 13)",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Primes across all official Cicada material 2012-2017 (section 13)",
+ "range": "official Cicada files",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Year-opener images sized by consecutive primes #96-#106 except #100 (541); trailing-space prime counts incl. mirrors 2012 (to 13 and back) and 2013 (5 3 2 2 3 5), 2014 run 2..37 missing 19; LP2 shares only prime-list selection and 3301 anchor (half A).",
+ "notes": "filed by lab thread from the report"
+}

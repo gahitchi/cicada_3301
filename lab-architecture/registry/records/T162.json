@@ -1,0 +1,51 @@
+{
+ "id": "T162",
+ "title": "Tiled 2-D key (column mod a, line mod b)",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:30",
+ "files": {
+  "prereg": "geometry/PREREG_T160-T164_geometric_key.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/",
+  "results": "geometry/results/"
+ },
+ "map_rows": [],
+ "question": "The key would repeat on a 2-D tile of the printed page (classes column mod a x line mod b).",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "hand_made"
+  ],
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "755 tilings: a 1-32, b 1-12, page and global line counts",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "1,000 permutations; later 200-300 greedy-wrap re-typesettings",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "C3 tile 7x5 z 207"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G10+"
+ ],
+ "result": "EXPLAINED",
+ "best": "family P 0.003 (column parity z 4.75) -> R29; after removing first/last rune per line max z 3.71, family P 0.07",
+ "residues": [
+  "R29"
+ ],
+ "supersedes": [],
+ "superseded_by": [
+  "T166"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Passed the gate, then explained by T166 as greedy character-wrap typesetting (line-start glyph bias). G10+: layout nulls must use character wrap with right limit ~1800 px. Residual in-line column parity logged sub-threshold."
+}

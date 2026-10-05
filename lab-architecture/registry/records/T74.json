@@ -1,0 +1,44 @@
+{
+ "id": "T74",
+ "title": "Review of user's checkpoint R5 (page-number loop)",
+ "origin": "this project",
+ "thread": "State-machine methodology",
+ "date_local": "2026-09-30 07:28",
+ "files": {
+  "report": "state-machine/REPORT_R5_review_2026-09-30.md",
+  "scripts": "state-machine/scripts/t74_r5_loop.py",
+  "results": "state-machine/results/t74_r5_loop.json",
+  "memory": "silo/state-machine-t70-t73.md"
+ },
+ "map_rows": [
+  "F3",
+  "F4"
+ ],
+ "question": "Do R5's page-number chains (39->40->56 loop, self-addresses) beat shuffled page orders?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "carriers rune/word/F/line counts, page GP, H(F)-line GP; chains H, HP, HPH, HMP; all LP2 pages",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "page labels shuffled 2,000x",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "n/a"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "3-cycles 364 vs 418 (P 0.92); 39|40 seam P 0.066; triangular family P 0.29",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Not in the source list; number taken from scripts/t74_r5_loop.py. Also found an arithmetic error in R5: phi(116)=56."
+}

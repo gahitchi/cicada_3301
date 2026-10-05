@@ -1,0 +1,52 @@
+{
+ "id": "M-C8",
+ "title": "Py2.7 int(random()*29), full 2^32 (Dukotah R27)",
+ "origin": "Dukotah",
+ "thread": "Dukotah/cicada3301 LEDGER (R27)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "Dukotah/cicada3301 ELIMINATION-LEDGER.md, LEDGER.json (commit 396001a)"
+ },
+ "map_rows": [
+  "C8"
+ ],
+ "question": "LP2 key is Python 2.7 random() with any init_by_array seed at offset 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "py_mt"
+  ],
+  "stream_start": [
+   "page0"
+  ]
+ },
+ "range": "all 2^32 init_by_array seeds; keyskip and pair relations; offset 0",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "null",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "External, not reproduced here. Coin model not stated. Only offset 0."
+}

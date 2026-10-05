@@ -1,0 +1,62 @@
+{
+ "id": "T182",
+ "title": "Stage phrases as generator / crypto passwords",
+ "origin": "this project",
+ "thread": "Key hidden in the drawings",
+ "date_local": "2026-10-02 01:15",
+ "files": {
+  "prereg": "image-key/PREREG_T180_drawings_as_key.md",
+  "report": "image-key/REPORT_T180_drawings_as_key_2026-10-02.md",
+  "scripts": "image-key/scripts/",
+  "results": "image-key/results/t182_*.json"
+ },
+ "map_rows": [],
+ "question": "A phrase tied to each death/rebirth stage, used as a password of a standard PRNG or crypto stream, would be the key.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_drawings_stage_phrases",
+   "external_texts"
+  ],
+  "generator": [
+   "py_mt"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings"
+  ]
+ },
+ "range": "2,179 strings (~150 hand-written death/rebirth phrases x 6 casings + runes; keyword sentences of 8 sacred texts), reseeded at each of 61 starts; T120 engine py3/py2, T130 engine 11 crypto streams",
+ "instrument": [
+  "english_trigram",
+  "ioc"
+ ],
+ "null": "random-key nulls for 2,000 keys -0.335..-0.345",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "engines and controls as T180a (3/3 + 3/3)"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "T120 best -0.385 (6.4M candidates); T130 best -0.333, IoC 1.302",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Repeated phrase keys already excluded by periodicity/T111. T130 crypto streams: generator list not itemised here (see cipher-design/)."
+}

@@ -1,0 +1,69 @@
+{
+ "id": "T260",
+ "origin": "Coordinator handoff: red-opening rule (T262)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 17:05",
+ "title": "One key restarted at the 9 LP2 red-opening pages (and with run 8 split at page 68), any per-run shift: word-scored depth attack",
+ "files": {
+  "prereg": "lab-architecture/tests/T260/prereg.md",
+  "scripts": "lab-architecture/tests/T260/test.py",
+  "results": "lab-architecture/tests/T260/result_red9*.json"
+ },
+ "question": "The 9 red-opening runs (runes 0, 729, 1874, 3603, 5506, 6527, 7960, 9640, 12648) share one key restarted with a shift per run; variant adds rune 12469 (page 68).",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream",
+   "true_pad"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "first 36 runes of each run (whole words only); signs vig, beau",
+ "instrument": [
+  "other"
+ ],
+ "null": "N1: 100 flat random heads on the same word spans; N2: 20 independent-key heads (control bar)",
+ "blind_spots": [
+  "redraws inside a head",
+  "a NEW key per run (as the solved half mostly does) is untestable this way"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 10,
+  "recovered": 9,
+  "note": "red9 4/5, red9+p68 5/5"
+ },
+ "power": 0.9,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "red9: vig -1074.7 (N1 mean -1090.1, max -1064.9, P 0.04; below N2 max -1054.2; decodes to gibberish), beau P 0.59. red9+p68: vig P 0.54, beau P 0.32",
+ "warmth": {
+  "metric": "word score over 9-10 heads x 36 runes",
+  "real_vig": -1074.7,
+  "null_mean": -1090.1,
+  "control_median": -810
+ },
+ "residues": [
+  "red9 vig P 0.04, vanished when the p68 unit was added (P 0.54): chance"
+ ],
+ "notes": "",
+ "runtime_s": 12600,
+ "map_rows": [],
+ "supersedes": [],
+ "superseded_by": []
+}

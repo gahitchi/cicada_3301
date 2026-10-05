@@ -1,0 +1,30 @@
+[
+ {
+  "img": 42,
+  "rule": "b_mod",
+  "sign": "vig",
+  "score": 37.849056243896484,
+  "recovered": true
+ },
+ {
+  "img": 42,
+  "rule": "b_rej232",
+  "sign": "beau",
+  "score": 33.129371643066406,
+  "recovered": true
+ },
+ {
+  "img": 70,
+  "rule": "b_low5",
+  "sign": "varb",
+  "score": 44.3642463684082,
+  "recovered": true
+ },
+ {
+  "img": 45,
+  "rule": "b_high5",
+  "sign": "vig",
+  "score": 41.97625732421875,
+  "recovered": true
+ }
+]

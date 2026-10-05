@@ -1,0 +1,82 @@
+[
+ {
+  "case": "right key, skip rule ignored",
+  "f": 0.009,
+  "longest": 73,
+  "llr": -46.6,
+  "old": -4.803,
+  "note": "drifts at each discard"
+ },
+ {
+  "case": "right key, right rule (Viterbi)",
+  "f": 1.0,
+  "longest": 12954,
+  "llr": 13735.4,
+  "old": -2.297,
+  "note": "reference"
+ },
+ {
+  "case": "right generator, seed 3302 instead of 3301",
+  "f": 0.005,
+  "longest": 10,
+  "llr": -117.7,
+  "old": -4.831,
+  "note": "no gradient in seed space"
+ },
+ {
+  "case": "right floats, key map round(28u) not floor(29u)",
+  "f": 0.009,
+  "longest": 36,
+  "llr": -90.1,
+  "old": -4.811,
+  "note": "maps agree on some values"
+ },
+ {
+  "case": "right key, alphabet order 0/29 letters right",
+  "f": 0.001,
+  "longest": 0,
+  "llr": -127.1,
+  "old": -4.866,
+  "note": "hill-climbable"
+ },
+ {
+  "case": "right key, alphabet order 10/29 letters right",
+  "f": 0.023,
+  "longest": 24,
+  "llr": -64.5,
+  "old": -4.735,
+  "note": "hill-climbable"
+ },
+ {
+  "case": "right key, alphabet order 20/29 letters right",
+  "f": 0.726,
+  "longest": 211,
+  "llr": 5246.7,
+  "old": -3.077,
+  "note": "hill-climbable"
+ },
+ {
+  "case": "right key, alphabet order 26/29 letters right",
+  "f": 0.949,
+  "longest": 370,
+  "llr": 10230.3,
+  "old": -2.611,
+  "note": "hill-climbable"
+ },
+ {
+  "case": "right key, alphabet order 29/29 letters right",
+  "f": 1.0,
+  "longest": 12954,
+  "llr": 13735.4,
+  "old": -2.297,
+  "note": "hill-climbable"
+ },
+ {
+  "case": "key right on one page only (240 runes)",
+  "f": 0.023,
+  "longest": 238,
+  "llr": 145.9,
+  "old": -4.768,
+  "note": "local stretch"
+ }
+]

@@ -1,0 +1,48 @@
+{
+ "id": "T100",
+ "title": "Key-value skew at short-word crib runes",
+ "origin": "this project",
+ "thread": "Key values from short words",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "short-word-cribs/PREREG_T100-T103.md",
+  "report": "short-word-cribs/REPORT_short_word_cribs_2026-09-30.md",
+  "scripts": "short-word-cribs/scripts/",
+  "results": "short-word-cribs/results/"
+ },
+ "map_rows": [
+  "B11",
+  "B12"
+ ],
+ "question": "The key is skewed toward some values (non-uniform key alphabet).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ]
+ },
+ "range": "3,139 crib runes; EM fit; Vigenere/Beaufort; +-F-skip",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "1,000 random-ciphertext (primary) and 1,000 word shuffles (blind to skew)",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "12-value key: z 189 vs random ciphertext"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1"
+ ],
+ "result": "NULL",
+ "best": "max z 0.28, P 0.67 (random ciphertext); 0.00, P 0.53 (shuffles)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Cribs: 1,251 unsolved 1-3-rune words (3,139 crib runes); priors from solved LP + KJV OT words, top 80 per length. Short-word cribs do not need word order."
+}

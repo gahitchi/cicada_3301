@@ -1,0 +1,54 @@
+{
+ "id": "T44",
+ "title": "R14 page-15 grid as key (3301 - p_{F(n)+1})",
+ "origin": "this project",
+ "thread": "Page dots, cicadas and number patterns",
+ "date_local": "2026-09-28 18:15",
+ "files": {
+  "prereg": "page-numerology/PREREG_T40-T44.md",
+  "report": "page-numerology/REPORT_page_numerology_2026-09-28.md",
+  "scripts": "page-numerology/scripts/numerology.py",
+  "results": "page-numerology/results/t40_t42.json",
+  "memory": "silo/page-numerology-t40-t42.md"
+ },
+ "map_rows": [
+  "J1",
+  "R14"
+ ],
+ "question": "Is the Fibonacci-indexed prime stream on the p15 grid LP2's key?",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "not run here; five variants handed to the per-page crib oracle",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "n/a",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "n/a"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G8"
+ ],
+ "result": "NOT_RUN",
+ "best": "n/a",
+ "residues": [
+  "R14"
+ ],
+ "supersedes": [],
+ "superseded_by": [
+  "T33-math"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Run inside the Mathematical analysis thread's per-page crib test (map J1, 'five page-15 grid key variants'), stage-2 best -3.87 null."
+}

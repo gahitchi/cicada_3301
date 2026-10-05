@@ -1,0 +1,36 @@
+{
+ "id": "M-A8",
+ "title": "Hidden higher-order structure (D-02)",
+ "origin": "this project",
+ "thread": "this project (T31 batch: D-02 matched-null model test)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A8"
+ ],
+ "question": "Orders 0-6 transition structure beyond the doublet filter.",
+ "coverage": {},
+ "range": "orders 0-6 vs 100 filtered random streams",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "100 filtered random streams",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "|z| < 0.8",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Dukotah's 'anomaly' was the doublet filter. Run as part of T31 per memory."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 00:31",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T334",
+ "title": "Lines per page and line edges",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T334)",
+  "scripts": "lab-architecture/tests/T332/pagelines.py"
+ },
+ "question": "Do lines per page copy or mirror between halves; are lines justified?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Copy 10/28, mirror 13/28 pages equal, driven by 12-line pages; left x 600, ragged right 1640-1760.",
+ "notes": ""
+}

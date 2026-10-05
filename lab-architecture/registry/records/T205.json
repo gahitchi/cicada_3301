@@ -1,0 +1,65 @@
+{
+ "id": "T205",
+ "title": "Whole key from a decimal digit stream, skip coin = next digit (own assumption from the 0.2 escape rate)",
+ "origin": "this project",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 04:44",
+ "files": {
+  "prereg": "lab-architecture/tests/T205/prereg.md",
+  "report": "lab-architecture/tests/T205/result.json",
+  "scripts": "lab-architecture/tests/T205/"
+ },
+ "question": "Was LP2 keyed by a decimal digit stream with the skip coin read from the same stream?",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none",
+   "lp_numbers_artwork"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "8 digit streams x 200,000 digits; rules 2d, 2d reject>=87, 3d, 3d reject>=986; coin = 1 digit at collisions (any keep pair); every LP2 rune; every b; 3 signs",
+ "instrument": [
+  "other"
+ ],
+ "null": "synthetic ciphertexts x3 vs pi and Champernowne x 4 rules (24 maxima), Gumbel best-of-32",
+ "blind_spots": [
+  "coin read on every rune",
+  "other bases",
+  "digits beyond 200,000",
+  "secret alphabet",
+  "unigram scorer: ~100+ runes"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best of 32 cells (primes_concat 2d vig): 30.3 vs null mean 29.11, max 37.73, z 0.97, P 0.147 (gate 0.01/1)",
+ "residues": [],
+ "notes": "Null maxima (24): mean 25.8, max 29.4. Controls: champernowne 3d 100.3; e 2d_rej87 62.2; pi 2d 71.5; pow3301 2d_rej87 77.7; primes_concat 3d_rej986 49.1; sqrt2 2d 74.6. Top cells: primes_concat 2d 30.3; e 2d_rej87 30.2; sqrt2 3d_rej986 28.5; fib_concat 3d_rej986 28.1; pow3301 3d 27.7; pow3301 2d_rej87 27.6; primes_concat 3d 27.3; primes_concat 3d_rej986 27.3; phi 2d_rej87 26.8; pi 3d 26.8; phi 3d 26.5; phi 3d_rej986 26.5.",
+ "runtime_s": 0.0
+}

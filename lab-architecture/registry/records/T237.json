@@ -1,0 +1,74 @@
+{
+ "id": "T237",
+ "title": "Position (tabula) key k = R[row] + K[col] on fixed grids: section 1 as 27x27/9x81/81x9, printed lines with shared or per-page column key",
+ "origin": "Own assumption from section 1 = 729 = 27^2 runes and LP2's printed line layout; coordinator brief 20:40",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 21:05",
+ "files": [
+  "lab-architecture/tests/T237/prereg.md",
+  "lab-architecture/tests/T237/test.py",
+  "lab-architecture/tests/T237/fitem.py",
+  "lab-architecture/tests/T237/result.json"
+ ],
+ "question": "Is the key a function of the rune's position in a grid (row key plus column key mod 29), so that skip-rule drift does not accumulate?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "hand_made"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "G1 27x27, G2 9x81, G3 81x9 on runes 1-729; G4 594 printed lines x rune-in-line (shared column key); G5 same with per-page column keys; signs vig and beau",
+ "instrument": [
+  "other"
+ ],
+ "null": "100 synthetic ciphertexts per grid (held-out English, flat random key, skip rule); bar P<0.01 per grid, Bonferroni 10",
+ "blind_spots": [
+  "G2/G3 have no power (9 or 81 runes per key value: controls 2/3 and 1/3)",
+  "G5 power marginal (controls 3/3 but null mean already LLR 449)",
+  "rune index in a printed line ignores word separators",
+  "key = f(row,col) other than additive not covered"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 15,
+  "recovered": 12,
+  "note": "G1 3/3 (LLR 608-688 vs null max 14.7), G4 3/3 (LLR ~12,000 vs null max -46), G5 3/3, G2 2/3, G3 1/3"
+ },
+ "power": 1.0,
+ "power_basis": "controls (G1, G4)",
+ "result": "NULL",
+ "best": "G3 beau LLR 30.5 P 0.04 and G4 beau -52.7 P 0.04 (both inside null range, uncorrected); G1 vig 5.5 P 0.27",
+ "warmth": {
+  "G1_vig": {
+   "f": 0.093,
+   "llr": 5.5
+  },
+  "G4_vig": {
+   "f": 0.026,
+   "llr": -67.3
+  },
+  "control_G1": {
+   "llr": 608
+  }
+ },
+ "residues": [],
+ "notes": "Prereg amendment 1 (before real results read): hard coordinate ascent had no power on many-row grids; replaced by annealed soft EM (fitem.py). Excludes a row+column tabula key on section 1 as a 27x27 square and a line-shift + column key on the printed layout.",
+ "runtime_s": 960
+}

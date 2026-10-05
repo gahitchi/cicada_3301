@@ -1,0 +1,32 @@
+[
+ {
+  "cls": "English text as running key (runes)",
+  "sign": "beau",
+  "llr_obs": -269.12,
+  "llr_if_true": 301.7,
+  "llr_if_flat": -284.99,
+  "sd_flat": 21.48,
+  "z_vs_flat": 0.74,
+  "separable": true
+ },
+ {
+  "cls": "English text ASCII bytes mod 29",
+  "sign": "beau",
+  "llr_obs": -211.56,
+  "llr_if_true": 207.5,
+  "llr_if_flat": -209.72,
+  "sd_flat": 20.25,
+  "z_vs_flat": -0.09,
+  "separable": true
+ },
+ {
+  "cls": "GP primes of English runes mod 29",
+  "sign": "vig",
+  "llr_obs": -448.82,
+  "llr_if_true": 466.4,
+  "llr_if_flat": -453.84,
+  "sd_flat": 33.79,
+  "z_vs_flat": 0.15,
+  "separable": true
+ }
+]

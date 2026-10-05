@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 15:10",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "id": "T270",
+ "origin": "Own assumption (structure first, block 6): the sentence frame is the source's own",
+ "title": "Does LP2's sequence of sentence sizes (words per sentence) occur in any Gutenberg book?",
+ "files": {
+  "prereg": "lab-architecture/tests/T270/prereg.md",
+  "scripts": "lab-architecture/tests/T266/scan.py (seq part), analyse_seq.py",
+  "results": "lab-architecture/tests/T270/result.json"
+ },
+ "question": "A run of consecutive LP2 sentence sizes matches a book's consecutive sentence sizes beyond what permuted LP2 size sequences reach.",
+ "range": "168 LP2 sentence sizes x 56,992 English GITenberg books; sentences on .!? and clauses on .!?;:, two tokenizations",
+ "null": "20 random orderings of LP2's sentence sizes, same scan",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "168-sentence Moby-Dick stretch found as a 168 run (and 75 in a second edition)"
+ },
+ "power": 0.9,
+ "power_basis": "controls",
+ "blind_spots": [
+  "sources outside Gutenberg",
+  "a source with different sentence punctuation or Cicada-edited sentences"
+ ],
+ "result": "NULL",
+ "best": "LP2 best run 6 sentences (Clayhanger); permuted sequences 6-8 (median 7). Chance level.",
+ "confidence": "high",
+ "notes": "Works under a book-wide word shuffle, unlike T266. With T247: LP2's text is not a Gutenberg passage, whole, per sentence, or by its sentence pattern."
+}

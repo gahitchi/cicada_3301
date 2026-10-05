@@ -1,0 +1,61 @@
+{
+ "id": "T234",
+ "title": "T220 re-run on byte-exact LP page images, and each page image's raw bytes as that page's pad (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 14:35",
+ "files": [
+  "lab-architecture/tests/T234/test.py",
+  "lab-architecture/tests/T234/control.py",
+  "lab-architecture/tests/T234/result.json",
+  "lab-architecture/tests/T234/controls.json"
+ ],
+ "question": "(A) Is a page keyed by a hash of the previous page's ORIGINAL image file? (B) Is a page's first 80 runes keyed by the raw bytes of its own or the previous page image, from any byte?",
+ "coverage": {
+  "key_class": [
+   "crypto_stream",
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ],
+  "stream_start": [
+   "every_page"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "A: 55 page starts x 4 hashes x chain/ctr x hex/byte rules x 3 signs (T220 machinery). B: 55 pages x own/previous image x 4 byte reductions x 3 signs x 29 shifts, any image offset, coin byte read on discard",
+ "instrument": [
+  "other"
+ ],
+ "null": "A: T220 fixed bar 30. B: one byte-shuffle per page image and reduction, Gumbel per reduction",
+ "blind_spots": [
+  "B: independent-coin model (covered at any rune by E1 for the altered copies)",
+  "windows other than page starts"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "B plants 33-44 vs null max 27.4; A uses T220's validated controls"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "A best 18.8 vs bar 30 (T220 had 20.5 on the altered files); B best P 0.001 per cell (page 61 from page 60's image, high5, 28.2), family P 0.45 over 440 cells",
+ "residues": [],
+ "notes": "The shared folder inserts a 5,771-byte C2PA segment into each LP JPEG; T220's image-hash sources were therefore of altered files. This re-run on the byte-exact pages from cicada-official/archives/2014.tar closes that slice again.",
+ "runtime_s": 1500
+}

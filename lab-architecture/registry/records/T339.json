@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:14",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T339",
+ "title": "Text measures by drawing group",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T339)",
+  "scripts": "lab-architecture/tests/T339/groups.py"
+ },
+ "question": "Do word measures change at the drawing-group switch?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "G1/s6/G2 equal on word length, 2-rune, 9+, lag-5, doublets; change points img 29 and 33.",
+ "notes": ""
+}

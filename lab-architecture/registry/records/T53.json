@@ -1,0 +1,37 @@
+{
+ "id": "T53",
+ "title": "'Their meaning is the road' as reading order (reasoning check)",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md"
+ },
+ "map_rows": [
+  "H2"
+ ],
+ "question": "Could solved instructions naming an order (JOURNEY DEEP WITHIN...) apply to the ciphertext order?",
+ "coverage": {},
+ "range": "reasoning against H2 and skeleton results; no run",
+ "instrument": [
+  "other"
+ ],
+ "null": "n/a",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "n/a"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NOT_RUN",
+ "best": "excluded by argument: doublet suppression only in printed order (H2)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Reasoning check, no decryption run. T192 later found no English word order in LP2, which reopens word-order readings at word level."
+}

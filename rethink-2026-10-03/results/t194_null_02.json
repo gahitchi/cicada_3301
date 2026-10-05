@@ -1,0 +1,56 @@
+{
+ "best": -0.30736929178237915,
+ "n_candidates": 932306704,
+ "n_hits": 19,
+ "top": [
+  {
+   "score": -0.30736929178237915,
+   "uni": -0.27858516573905945,
+   "orc": -8.635238647460938,
+   "off": 4204,
+   "start": 0,
+   "variant": 0,
+   "prog": [
+    1,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:A3"
+  },
+  {
+   "score": -0.31133222579956055,
+   "uni": -0.25897902250289917,
+   "orc": -15.705962181091309,
+   "off": 0,
+   "start": 10690,
+   "variant": 3,
+   "prog": [
+    0,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "part": "A",
+   "seed": "str:Man Thought For A Moment And Replied"
+  },
+  {
+   "score": -0.3116622269153595,
+   "uni": -0.2700888514518738,
+   "orc": -12.472015380859375,
+   "off": 4289,
+   "start": 0,
+   "variant": 7,
+   "prog": [
+    2,
+    0,
+    1
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:Arriue Outside"
+  }
+ ],
+ "seconds": 1158
+}

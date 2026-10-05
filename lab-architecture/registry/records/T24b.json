@@ -1,0 +1,56 @@
+{
+ "id": "T24b",
+ "title": "Full 2^32 seeds, PHP mt_rand and glibc, page 0",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/t24-full-seed-sweep.md"
+ },
+ "map_rows": [
+  "C7"
+ ],
+ "question": "LP2 key is PHP mt_rand or glibc random() output from any 32-bit seed starting at page 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "glibc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "PHP mt_rand, glibc random()%29, glibc scaled; all 2^32 seeds; page 0",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 12,
+  "recovered": 12,
+  "note": ""
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "-3.86",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "PHP mt_rand variant (PHP 5 legacy vs PHP 7+) not stated in sources, so not tagged in generator. Same-generator coin caveat as T24."
+}

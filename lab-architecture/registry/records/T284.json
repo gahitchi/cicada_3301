@@ -1,0 +1,43 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "power_basis": "controls",
+ "confidence": "medium",
+ "date_local": "2026-10-14 11:25",
+ "id": "T284",
+ "title": "Do specific words stand in for commas? Word-length surplus check",
+ "origin": "User 14 Oct: 'maybe specific words match commas' / 'a word has a meaning/number that constitutes the comma'",
+ "files": {
+  "prereg": "none (observational)",
+  "scripts": "lab-architecture/tests/T284/commas.py",
+  "results": "lab-architecture/tests/T284/result.json"
+ },
+ "question": "LP2 has 5 comma marks (3-dot cluster) in 2,896 words; English long-sentence prose has ~200 (5-12 per 100 words). If a fixed word marks each comma, its length shows a ~7% surplus.",
+ "range": "LP2 rune-length mix vs 32 English books in rune spelling (commas removed); both halves",
+ "null": "spread across the 32 books per length",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "expected surplus ~200 words (7%) vs book sd 0.3-2.1%"
+ },
+ "power": 0.9,
+ "blind_spots": [
+  "a comma marked by a word's value (GP sum etc.) is hidden by the key: testable only after decryption",
+  "several different comma words of different lengths"
+ ],
+ "result": "NULL",
+ "best": "No length has a surplus near 7%: largest +2.3% at 3 runes (z 1.1). Seen instead: 2-rune words 15.5% vs 21.8-27.9% in every book and 24.1% in LP1 (z -5.2, H1 -5.2, H2 -5.1).",
+ "notes": "Comma marks per decoded-pages inventory: LP2 images 22, 28, 37, 55, 63."
+}

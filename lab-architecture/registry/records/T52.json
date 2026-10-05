@@ -1,0 +1,44 @@
+{
+ "id": "T52",
+ "title": "Number blocks p3/p14/p30 as LP2 cipher word/clause GP sums",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 18:28",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t52.py",
+  "results": "map-road-direction/results/t52.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J10"
+ ],
+ "question": "Do LP2 cipher words or clauses sum to the book's printed numbers?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "3 sets x 2 units (2,896 words, 168 clauses)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2,000 magnitude-matched random target sets",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "20 planted S14 words: P 0.0005"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "all cells P >= 0.15",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

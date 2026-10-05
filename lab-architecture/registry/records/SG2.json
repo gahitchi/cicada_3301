@@ -1,0 +1,39 @@
+{
+ "thread": "Sacred geometry",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-17",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "SG2",
+ "title": "Ornament column grammar",
+ "origin": "Sacred geometry thread (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "sacred-geometry/REPORT_SG2_2026-10-17.md",
+  "scripts": "sacred-geometry/scripts"
+ },
+ "question": "Are the ornaments built from shared dot columns, and do other figures sit on the ornament lattice?",
+ "range": "ornaments LP1 and LP2, img 17, 56, 74; other dot figures",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Columns a (5 dots, 19 px), b (4 dots, 17 px), c (3 dots, 20 px), 15 px apart. LP1 11-dot = c a c; LP2 13-dot = b a b; 10-dot = c b c; 23-dot = b a a a b (mean residual 0.65 px, max 1.07). 13-dot img 17 = img 56 within 0.5 px. PARABLE insect on pixel grid, number blocks rectangular, three-dot rows a line, five dots on no ornament lattice.",
+ "notes": "Lane covered: ornament column grammar / dot figures on ornament lattice."
+}

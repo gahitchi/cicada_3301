@@ -1,0 +1,45 @@
+{
+ "id": "M-B13",
+ "title": "Keys as word-length skeleton (quoted or repeated passage)",
+ "origin": "user prior research",
+ "thread": "prior chat research + Dukotah",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "C-01, v7 Part 3, Part U; Dukotah 224 texts; T31 (memory lp2-key-hypotheses)"
+ },
+ "map_rows": [
+  "B13"
+ ],
+ "question": "Does LP2's word-length skeleton repeat itself, the solved text, or a known text?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "LP2 vs itself, solved text, 91 local texts x 3 spellings, 5.8M words (Bible, Shakespeare, Brown, 16 philosophy texts)",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "shuffled skeletons",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "NULL",
+ "best": "self run 7 (null 6-10); vs solved 14/20 P 0.08; C-01 longest 11 (null 12-15)",
+ "residues": [
+  "R9"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Dukotah scan assumed LP1 spelling (G5). R9 closed by residue retest (letter-level 12/20, P 0.99)."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "T12f",
+ "title": "Letter-level spelling replicated in each third of LP2",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "§1 C8"
+ ],
+ "question": "Each third of LP2 (pages 0-17, 18-36, 37-54) would exceed the V0-English 99th percentile of LLR(V1 vs V0).",
+ "coverage": {},
+ "range": "3 page thirds (970, 1056, 885 words)",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "V0-English per-chunk-size 99th percentile",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "calibration from V0-English chunks"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "z +4.3 / +4.1 / +4.5, all three pass",
+ "residues": [],
+ "supersedes": [
+  "T12"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Pre-registered confirmatory replication. Addendum Part 12 T."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 14:55",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T295",
+ "title": "LP2 pictures as a layer, against red layer, number pairs, section kinds",
+ "origin": "user \"do the first two you said\" 15 Oct",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T295 section)",
+  "scripts": "inline; image-key/results/drawings.json"
+ },
+ "question": "Where do the 47 drawings and repeated frames sit relative to the red layer, number pairs and section kinds, on both halves?",
+ "range": "47 pieces img 17-72",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Frames on every page of s1,2,3,7,8,9 (s5 on 41-43); only s4 (M) and s6 (P) unframed, with pictures on first/last page and bare pages between. Vine frames cross s8->s9. Red-ending pages 24, 70 are last pages of framed sections. Only the 4x4 block has its own drawing (lemniscate under it). Pieces A 30 / B 17.",
+ "notes": "Names from T180/T286 catalogue; img 67-68 small pieces checked by eye (vine sprigs)."
+}

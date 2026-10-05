@@ -1,0 +1,12 @@
+hypotheses 1260 x 3 modes 8 s
+control ('java', 'book line', 7) mode 0 all ('java', 'book line', 7, 0, 0) 1.4202 | early ('java', 'book line', 7, 0, 0) 1.6233
+control ('py3', '3301+g', 0) mode 1 all ('py3', '3301+g', 0, 0, 1) 1.4225 | early ('py3', '3301+g', 0, 0, 1) 1.6167
+control ('glibc', 'page*100+line', 10) mode 2 all ('glibc', 'page*100+line', 10, 0, 0) 1.4322 | early ('glibc', 'page*100+line', 10, 0, 0) 1.6446
+REAL all ('java', 'g+1', 8, 1, 0) 1.0024 | early ('java', '1000+g', 8, 0, 0) 1.0072
+null 0 all ('glibc', '2012+g', 11, 1, 0) 1.0023 | early ('ruby', 'g+1', 6, 0, 1) 1.0066
+null 1 all ('rubyg', 'book line', 1, 0, 0) 1.0027 | early ('java', 'line in page+1', 7, 1, 1) 1.0063
+null 2 all ('ruby', 'line in page+1', 6, 1, 0) 1.0026 | early ('msvc', 'g+1', 13, 1, 1) 1.0081
+null 3 all ('php5', '1000+g', 5, 1, 0) 1.003 | early ('java', 'book line', 7, 0, 0) 1.0071
+null 4 all ('rubyg', 'image*100+line', 1, 0, 0) 1.0025 | early ('msvc', '1033+g', 13, 1, 1) 1.0074
+{'z_all': np.float64(-1.1360091605436586), 'z_early': np.float64(0.11564750108357334), 'real_above_all_nulls': [False, False]}
+secs 14

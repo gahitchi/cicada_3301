@@ -1,0 +1,71 @@
+{
+ "id": "T91",
+ "title": "Cipher-construction fingerprint matrix (109 constructions x 44 features)",
+ "origin": "this project",
+ "thread": "Which cipher fits the unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "cipher-fingerprint/PREREG_T91_cipher_fingerprint.md",
+  "report": "cipher-fingerprint/REPORT_T91_cipher_fingerprint_2026-09-30.md",
+  "scripts": "cipher-fingerprint/scripts/",
+  "results": "cipher-fingerprint/results/"
+ },
+ "map_rows": [
+  "A2",
+  "A9",
+  "A10",
+  "B5",
+  "B6",
+  "B9",
+  "J19"
+ ],
+ "question": "Which cipher constructions can reproduce the LP2 fingerprint; any structured key family would leave a visible feature.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "key_class": [
+   "periodic",
+   "running_text",
+   "progressive_text",
+   "math_sequence",
+   "feedback_autokey",
+   "word_level",
+   "prng"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "no_skip_model"
+  ],
+  "alphabet": [
+   "gp_order"
+  ]
+ },
+ "range": "109 constructions (keyless; DIVINITY/FIRFUMFERENFE any restart; periodic 5-97; totient/primes/Fibonacci/squares/triangular; progressive; autokeys lags 1-12 continuous and in-word; running keys English and solved LP; i.i.d. key; key reuse per page/line/word; lag-5 repeats; two-layer compositions; 5 collision rules) x 2 plaintext models x 100 copies",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "100 simulated copies per construction; excluded needs |z|>=4 and outside all copies, under both plaintext models",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "pseudo-real Holmes streams: period 21, totient, plaintext autokey lag 3, in-word lag-5 r 0.6"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "FACT",
+ "best": "Survivors: random-looking key + redraw (q ~0.80): i.i.d./PRNG, primes/totients without F rule, totient+DIVINITY, per-word random-step keys, in-word plaintext autokey lags >=6",
+ "residues": [
+  "R8",
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Includes T91b (Addendum A): in-word lag-5 differences flat off zero (chi2 23.2/27), key-repeat explanations of lag-5 disfavoured (z -2.4 to -5.5; control z 7.6). Output+1 collision rule excluded. Non-English plaintext and Beaufort conventions not modelled."
+}

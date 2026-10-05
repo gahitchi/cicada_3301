@@ -1,0 +1,40 @@
+{
+ "id": "T166",
+ "title": "What makes line-start runes different (R29)",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 18:25",
+ "files": {
+  "prereg": "geometry/PREREG_T166_line_starts.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/"
+ },
+ "map_rows": [],
+ "question": "Line starts would carry a line-by-line encipherment (1/29 doublets at line breaks) or a decodable line-start key.",
+ "coverage": {},
+ "range": "A: doublet rate at 539 line breaks vs in-line rates; B: line-start vs word-start runes, solved pages; B2: glyph-width truncation model, right limit 1799-1803 px; C dropped",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "binomial/Fisher vs in-line across-word rate; truncation model simulations",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "part C controls registered but C was dropped"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "EXPLAINED",
+ "best": "line-break doublets 4/539 = 0.74% (vs 3.45% for line-by-line, P 4e-5); col 0 fits truncation model chi2 20.0, P 0.85",
+ "residues": [
+  "R29"
+ ],
+ "supersedes": [
+  "T162"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Explains R29 and A14 as greedy character-wrap typesetting (420/594 lines start mid-word); rules out line-by-line encipherment. Coverage left empty: key-free layout test."
+}

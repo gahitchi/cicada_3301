@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 13:50",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T292",
+ "title": "Red layer on the solved LP1 pages read through plaintext, matched to LP2",
+ "origin": "coordinator relay after user \"now what?\" 15 Oct",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T292 section)",
+  "scripts": "lab-architecture/tests/T290/red_lp1.py"
+ },
+ "question": "What do LP1 red elements (pages ending red, red closing sentences, black ornaments, red numbers) carry in plaintext, and which LP2 elements share their form?",
+ "range": "LP1 img 1-16, RGB scan + atomic plaintext",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "LP1 pages ending red: img 1 (FOR ALL IS SACRED, after black 4-dot stop; = LP2 img 70 form) and img 4 (AN INSTRUCTION. COMMAND YOUR OWN SELF., after black grid, between red grids; = LP2 img 24 form, closes the section before). Red KNOW THIS headings (no drop cap) introduce black number blocks (= LP2 img 32 L0). Red list numerals 1,2 in LP1 too; no LP1 counterpart of red 3299.",
+ "notes": "Assumption: same layout habits in LP1 and LP2. atomic red flag missed the small red line on img 4. TWO READINGS of img 24 red line, undecided: A (T286) section 3 title carried on page before; B (T292) closing line of section 2 like LP1 img 4."
+}

@@ -1,0 +1,42 @@
+{
+ "id": "T35-math",
+ "title": "Page-aligned depth test of the overlay lead (per-page key restart)",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "C4"
+ ],
+ "question": "Does the key restart at each page (page-on-page coincidence in the first slots)?",
+ "coverage": {
+  "stream_start": [
+   "every_page"
+  ]
+ },
+ "range": "first 20 and 40 slots of each page aligned",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "unknown",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "control 1.64 vs real 1.000 at first 20 slots"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "1.000 at T=20; T=40 P 0.033 (sub-threshold)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Only in memory; residue-retest REPORT notes no file records the T=40 P 0.033. Cited by T91 REPORT as excluding per-page key restart. Number collides with community T35."
+}

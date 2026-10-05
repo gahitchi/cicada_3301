@@ -1,0 +1,66 @@
+{
+ "id": "T20v",
+ "title": "Unix-second seeds, 10 generators, new instrument",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-27",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t20v_window.txt"
+ },
+ "map_rows": [
+  "C5"
+ ],
+ "question": "LP2 key is one of 10 standard PRNGs seeded with a Unix time 2013-01-01..2014-06-01, starting at page 0.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "clock_dates"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php5_mt",
+   "glibc",
+   "drand48_perl",
+   "java",
+   "msvc"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "10 generators x 44,582,400 seeds x 3 modes (4.46e8 seeds)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no separate controls; same engine as T21 (40/40)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "-4.020 (py2)",
+ "residues": [],
+ "supersedes": [
+  "T20"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "LP2 release time 1396428591 lies in range (J16). Same-generator coin not covered (T120 audit); T121 later covered 2012-2016 seconds coin-aware."
+}

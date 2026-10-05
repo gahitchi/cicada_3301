@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "LR2-2",
+ "title": "Leads round 2 follow-up: base-60 block vs img 32 block",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/LEADS_round2_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Leads round 2 follow-up: base-60 block vs img 32 block",
+ "range": "base-60 block img 66-68; 4x4 block img 32",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "256-value base-60 block repeats nothing of the img 32 4x4 block: no shared values, no magic or symmetric tiles, no spiral order; neither block magic or symmetric.",
+ "notes": "Lane covered: number blocks as magic/symmetric or shared."
+}

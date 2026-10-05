@@ -1,0 +1,41 @@
+{
+ "origin": "Own assumption: structure first (user 5 Oct 13:00)",
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "id": "T257",
+ "title": "Does any part of LP2 read like ordered prose? Per-segment A vs shuffled likelihood ratio",
+ "date_local": "2026-10-05 13:15",
+ "files": {
+  "scripts": "lab-architecture/tests/T257/sections.py",
+  "results": "lab-architecture/tests/T257/result_sections.json"
+ },
+ "question": "At least one LP2 segment (drop-cap section) shows English word order (MI, sentence-final, sentence-initial).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "8 segments of 158-735 words; 300 A and B sims each at matched size",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "B (global shuffle) at same size",
+ "controls": {
+  "planted": 8,
+  "recovered": 7,
+  "note": "A chunks below observed LLR: segment 7 0.33, others 0.00-0.06"
+ },
+ "power": 0.6,
+ "power_basis": "controls",
+ "blind_spots": [
+  "segment 7 (pages 15-17, 158 words) underpowered: LLR +0.23"
+ ],
+ "result": "NULL",
+ "best": "total LLR A:B -15.3 (shuffled favoured); every segment from page 18 on leans shuffled, strongest pages 55-end (LLR -4.7). Only segment 7 (first 158 words) leans ordered, not significantly.",
+ "confidence": "high",
+ "notes": "Disorder is book-wide, not local; matches T170 per page/section."
+}

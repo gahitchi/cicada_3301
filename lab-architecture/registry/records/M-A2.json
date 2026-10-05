@@ -1,0 +1,43 @@
+{
+ "id": "M-A2",
+ "title": "Periodic key, any period",
+ "origin": "this project",
+ "thread": "this project + Dukotah",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A2"
+ ],
+ "question": "A Vigenere/Beaufort key of some period would raise column IoC.",
+ "coverage": {
+  "key_class": [
+   "periodic"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "periods 1-400 (project), 1-2000 (Dukotah); autocorrelation shifts 1-400",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "not stated",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "max column IoC <= 1.03",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Constraint C4. Drift from redraws blurs exact periods; T111 later closed drift-aware periods ~100-6,500."
+}

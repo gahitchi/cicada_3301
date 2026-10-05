@@ -1,0 +1,64 @@
+{
+ "id": "T67",
+ "title": "Squares read as rings and spirals as keys",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 21:27",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t67.py",
+  "results": "map-road-direction/results/t67_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J10"
+ ],
+ "question": "Is LP2 keyed by the p3 or p14 square read around its circumference?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "16 keys: spiral in/out, ring cw/acw, mod 29 and minus 1, repeating; every page start",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "2 keys x 2 windows: -2.08..-2.43"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.483 vs nulls -3.299/-3.413/-3.449",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Map J15 calls the acrostic test T67; REPORT numbering used."
+}

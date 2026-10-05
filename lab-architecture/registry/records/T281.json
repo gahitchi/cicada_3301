@@ -1,0 +1,44 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition"
+  ]
+ },
+ "power_basis": "controls",
+ "date_local": "2026-10-13 19:06",
+ "id": "T281",
+ "title": "Two-step shuffle chains on the real LP2",
+ "origin": "Block 9, user 13 Oct ('use the real one'), coordinator: chains of two orderings",
+ "files": {
+  "prereg": "lab-architecture/tests/T281/prereg.md",
+  "scripts": "lab-architecture/tests/T281/",
+  "results": "lab-architecture/tests/T281/*.json"
+ },
+ "question": "Printed order = two chained orderings (inside sections/sentences + book-wide, either order; sentence order + words in sentences; T280 links + book-wide).",
+ "range": "94 inner orderings (golden etc. alphas, prime strides, vdc, primitive-root powers mod next prime and 3301, x^e mod p, phi sort) x 1,651 book-wide (all coprime strides, columnar 2-60, the inner set); units book/9 sections/168 sentences; TE: 426 link rules x 1,651",
+ "null": "analytic single-chain null (20,000 shuffles) x number of chains, checked by 9 full searches of shuffled LP2",
+ "controls": {
+  "planted": 16,
+  "recovered": 13,
+  "note": "TA-TC 11/12; TE link-rule plants 2/4 (collisions)"
+ },
+ "power": 0.81,
+ "blind_spots": [
+  "3+ steps (see T282)",
+  "units other than book/section/sentence",
+  "TE link rules with collisions weak"
+ ],
+ "result": "NULL",
+ "best": "TA z 4.36 (null max median 4.55), TB 4.51 (4.41), TC 2.89 (2.87), TE 4.92 (4.57); empirical P 0.2-0.7",
+ "confidence": "medium",
+ "notes": "Null cut from 100 to 9 full searches (amendment 1, CPU), gate analytic."
+}

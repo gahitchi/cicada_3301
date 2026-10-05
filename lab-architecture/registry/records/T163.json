@@ -1,0 +1,53 @@
+{
+ "id": "T163",
+ "title": "Known number streams along geometric paths",
+ "origin": "this project",
+ "thread": "Geometry behind Liber Primus",
+ "date_local": "2026-10-01 17:30",
+ "files": {
+  "prereg": "geometry/PREREG_T160-T164_geometric_key.md",
+  "report": "geometry/REPORT_geometry_2026-10-01.md",
+  "scripts": "geometry/scripts/",
+  "results": "geometry/results/"
+ },
+ "map_rows": [],
+ "question": "A known stream laid along a page path (columns, snake, spiral, diagonals...) instead of reading order would be the key.",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "stream_start": [
+   "every_page",
+   "page0"
+  ]
+ },
+ "range": "8 streams (primes, p-1, n, n^2, triangular, Fibonacci, p mod 1033/3301) x 12 paths x 2 signs; per page s 0-300, continuous s 0-5000",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "20 permuted copies through the full search (family max)",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "C5 primes column-major per page, C6 phi(p) spiral continuous s=1234; IoCx29 1.71 at planted offset"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "best IoCx29 1.0038 vs null max 1.0037-1.0042, family P 0.48",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Decode without drift modelling along paths (skip rule handled only as noise); controls planted with q 0.81 still recovered."
+}

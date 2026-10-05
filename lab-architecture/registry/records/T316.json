@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 21:33",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T316",
+ "title": "Drawing proportions and mirror axes",
+ "origin": "user: \"not pixels read as keys, but pixels read as information... patterns, numbers, schemes, math functions\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T316)",
+  "scripts": "lab-architecture/tests/T316/sym.py"
+ },
+ "question": "Drawing proportions and mirror axes",
+ "range": "LP2 drawings img 17-74",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Half A side frames (trees, insects) = same drawing copied, axis x 1156-1192; half B vines = true mirror (overlap 0.983), axis x 1204-1206; crosses img 17 axis 1199.5.",
+ "notes": ""
+}

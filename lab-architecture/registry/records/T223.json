@@ -1,0 +1,64 @@
+{
+ "id": "T223",
+ "title": "Each picture stage restarts the same key at its red drop cap (own assumption from the drop-cap/picture alignment)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:22",
+ "files": [
+  "lab-architecture/tests/T223/test.py",
+  "lab-architecture/tests/T223/result.json"
+ ],
+ "question": "Does every drop-cap section restart one shared key stream (optionally plus a per-section constant)?",
+ "coverage": {
+  "key_class": [
+   "true_pad",
+   "prng",
+   "crypto_stream",
+   "hand_made"
+  ],
+  "key_material": [
+   "unpublished",
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "13 drop caps, all pairs, first 30/60/120 runes; same key or same key + per-section shift",
+ "instrument": [
+  "other"
+ ],
+ "null": "200 random start sets of the same size",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 10,
+  "recovered": 10,
+  "note": "same-key restart plants: power 1.0 at P 0.01 (z 5.3-7.2); shift variant power 0.2-0.5 only"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "same key: P 0.69 / 0.70 / 0.91 (W 30/60/120); shift variant P 0.49-0.83 (underpowered)",
+ "residues": [],
+ "notes": "A shared key restarted at each drop cap is excluded; with a per-section shift the test is too weak to decide.",
+ "runtime_s": 600
+}

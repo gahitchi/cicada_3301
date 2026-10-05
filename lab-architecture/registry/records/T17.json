@@ -1,0 +1,63 @@
+{
+ "id": "T17",
+ "title": "Artwork and Cicada numbers as PRNG seeds",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "C1"
+ ],
+ "question": "An artwork or Cicada number seeds a standard PRNG or hash stream that keys LP2.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_numbers_artwork",
+   "small_integer_seed"
+  ],
+  "generator": [
+   "py_mt",
+   "glibc",
+   "java",
+   "hash_chain"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "106 numbers (t17_seeds.json) + page indices 0-57 x 9 generators (py3 randrange, py2.7 random()*29, MT%29, glibc %29, Java nextInt, SHA-256/SHA-1/MD5 counters, SHA-256 rejection) x 3 modes x continuous/per-page reseed; 5,724 runs",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3,000 random seeds (27,000 runs); pass > null max + 0.3",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "py2 seed 1033 + filter q 0.8: -2.125 vs wrong -4.459"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G6"
+ ],
+ "result": "NULL",
+ "best": "-4.258 vs null max -4.181",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Older decoder (score over first 150 runes). T120 audit: a coin drawn from the same generator would not be recovered (0-13%), so same_generator_coin is not covered. Addendum Part 16."
+}

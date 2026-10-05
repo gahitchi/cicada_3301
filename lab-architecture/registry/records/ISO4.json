@@ -1,0 +1,39 @@
+{
+ "thread": "Official Cicada files and data",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "FACT",
+ "id": "ISO4",
+ "title": "Disc vs stock TinyCore 4.7.7 (section 12)",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "Disc vs stock TinyCore 4.7.7 (section 12)",
+ "range": "official Cicada files",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "612 files: 558 byte-identical, 7 disc-only (cicada, prime_echo, message, folly/wisdom), 48 differ = release churn except tc-config (2 bytes) and passwd shell. vmlinuz and isolinux.bin: no stock copy reachable, open.",
+ "notes": "filed by lab thread from the report"
+}

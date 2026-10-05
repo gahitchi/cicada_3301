@@ -1,0 +1,44 @@
+{
+ "id": "T193",
+ "title": "Shuffle all words then encrypt with one seeded generator",
+ "origin": "this project",
+ "thread": "Rethinking where to search",
+ "date_local": "2026-10-03 13:01",
+ "files": {
+  "prereg": "rethink-2026-10-03/PREREG_T193_shuffle_then_encrypt.md",
+  "report": null,
+  "scripts": "rethink-2026-10-03/scripts/"
+ },
+ "map_rows": [],
+ "question": "A program that shuffles the 2,896 words with a seeded PRNG and then draws the key from the same generator would decode LP2.",
+ "coverage": {
+  "plaintext": [
+   "english_global_shuffle"
+  ],
+  "key_class": [
+   "prng"
+  ],
+  "pre_encryption_reorder": [
+   "global_word_shuffle_same_prng"
+  ]
+ },
+ "range": "planned: T120 seed list (21,507 strings py3/py2, 4,310 numbers), 9 generator families, key after exact per-library shuffle consumption +-60 units, cipher start rune 0",
+ "instrument": [],
+ "null": "planned: 10 surrogate ciphertexts",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "planned 9 (one per family)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NOT_RUN",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "running 2026-10-03"
+}

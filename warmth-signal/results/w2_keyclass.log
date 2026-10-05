@@ -1,0 +1,34 @@
+flat (true random, floats, big integers)   beau obs    -0.78 | if flat   -0.18+-1.62 | if this class      -0.3 | z  -0.37 NO POWER
+bytes mod 29 (0-255)                       beau obs    -1.07 | if flat    0.17+-1.65 | if this class       0.5 | z  -0.75 NO POWER
+printable ASCII codes mod 29 (32-126)      beau obs    -2.05 | if flat   -3.46+-3.91 | if this class       2.5 | z   0.36 NO POWER
+uppercase ASCII codes mod 29 (65-90)       varb obs   -27.43 | if flat  -28.46+-9.23 | if this class      25.2 | z   0.11 separable
+lowercase ASCII codes mod 29 (97-122)      varb obs   -27.00 | if flat  -26.35+-5.35 | if this class      27.3 | z  -0.12 separable
+letter index A-Z (0-25)                    vig  obs   -16.56 | if flat  -30.82+-6.93 | if this class      25.9 | z   2.06 separable
+hex digit (0-15)                           beau obs  -101.91 | if flat -133.74+-14.66 | if this class     107.8 | z   2.17 separable
+decimal digit (0-9)                        beau obs  -387.35 | if flat -442.21+-31.34 | if this class     353.5 | z   1.75 separable
+two decimal digits mod 29 (00-99)          vig  obs    -2.37 | if flat   -4.29+-3.30 | if this class       3.8 | z   0.58 NO POWER
+three decimal digits mod 29 (000-999)      beau obs     0.98 | if flat    0.33+-1.64 | if this class      -0.1 | z   0.40 NO POWER
+base64 index mod 29 (0-63)                 beau obs    -3.41 | if flat   -5.49+-3.09 | if this class       6.3 | z   0.67 NO POWER
+card from 52-card deck mod 29              beau obs    -2.60 | if flat   -9.30+-4.74 | if this class       8.2 | z   1.41 separable
+two dice 6x6 index mod 29 (0-35)           beau obs   -15.16 | if flat  -23.39+-6.25 | if this class      20.6 | z   1.32 separable
+GP prime of a random rune, mod 29          varb obs   -79.51 | if flat  -92.18+-13.41 | if this class      83.6 | z   0.94 separable
+English text as running key (runes)        varb obs  -255.95 | if flat -273.70+-26.77 | if this class     287.1 | z   0.66 separable
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/warmth-signal/scripts/w2_keyclass.py", line 82, in <module>
+    m = model(name, sign)
+        ^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/warmth-signal/scripts/w2_keyclass.py", line 66, in model
+    p = P_TRAIN[:nsim]; c = encrypt(p, keystream(name, int(nsim * 1.2), rng), sign)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/warmth-signal/scripts/w2_keyclass.py", line 63, in keystream
+    return SERIAL[name](n, r)
+           ^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/warmth-signal/scripts/w2_keyclass.py", line 38, in <lambda>
+    'English text ASCII bytes mod 29': lambda n, r: (lambda b: b[(a := int(r.integers(0, len(b) - 2 * n))):a + 2 * n] % M)(TB),
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/warmth-signal/scripts/w2_keyclass.py", line 38, in <lambda>
+    'English text ASCII bytes mod 29': lambda n, r: (lambda b: b[(a := int(r.integers(0, len(b) - 2 * n))):a + 2 * n] % M)(TB),
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 674, in numpy.random._generator.Generator.integers
+  File "numpy/random/_bounded_integers.pyx", line 1334, in numpy.random._bounded_integers._rand_int64
+ValueError: high <= 0

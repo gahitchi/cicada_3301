@@ -1,0 +1,37 @@
+{
+ "id": "T8",
+ "title": "Clause-aligned 3301/1033/761 windows in the solved stream",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-24",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "F11"
+ ],
+ "question": "Clause-aligned windows of the solved stream sum to 3301, 1033 or 761 more often than chance.",
+ "coverage": {},
+ "range": "windows starting/ending on '.', '&', '$', '§', '%'",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "same shuffle, 2000x; alpha 0.01",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0 vs 0.19",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Addendum Part 8 M."
+}

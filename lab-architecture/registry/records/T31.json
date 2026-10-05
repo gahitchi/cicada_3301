@@ -1,0 +1,69 @@
+{
+ "id": "T31",
+ "title": "Dukotah open leads + new-generator full sweeps",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md",
+  "prereg": "t24/t31/PREREG_T31.md (ephemeral scratchpad, not in shared folder)"
+ },
+ "map_rows": [
+  "C13",
+  "A8",
+  "A9",
+  "C11",
+  "D4",
+  "B13"
+ ],
+ "question": "Full-seed sweeps of .NET, bash $RANDOM, ANSI C rand, Delphi, pgf, MINSTD at page 0 (plus D-04, D-02, running key, H-01, C-01 checks) find the key.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "dotnet",
+   "bash_random",
+   "ansi_c",
+   "delphi",
+   "tex_pgf",
+   "minstd_postscript"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "full seed spaces of 6 generators, 8 cells, page 0; also D-04 feedback order <= 3 any f, D-02 matched-null model, running key IoC, H-01 onion numbers/strings, C-01 skeleton over 5.8M words",
+ "instrument": [
+  "english_trigram",
+  "grouped_ioc",
+  "word_shape"
+ ],
+ "null": "pass > -3.0 for sweeps",
+ "controls": {
+  "planted": 8,
+  "recovered": 8,
+  "note": "generator sweeps"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "stage-2 -3.78",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Coverage tags describe the generator-sweep part only; the side checks are recorded as M-A8, M-C11, M-D4 and row B13. Same-generator coin caveat (T120 audit, T24/T31 rescoring 13-97%)."
+}

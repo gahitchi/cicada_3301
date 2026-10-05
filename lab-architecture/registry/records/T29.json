@@ -1,0 +1,38 @@
+{
+ "id": "T29",
+ "title": "Surviving doublets as a hidden channel",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "A5"
+ ],
+ "question": "The ~86 surviving doublets carry information in positions, values or gaps.",
+ "coverage": {},
+ "range": "positions, values, gaps of surviving doublets",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "not stated",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "P 0.59 / 0.30",
+ "residues": [
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Later T93-T95 characterised survivors as a random coin per collision."
+}

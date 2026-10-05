@@ -1,0 +1,44 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "date_local": "2026-10-05 14:20",
+ "id": "T259",
+ "origin": "Own assumption: structure first",
+ "title": "Were LP2's real words reordered by a whole-book columnar transposition (2-60 columns)?",
+ "files": {
+  "prereg": "lab-architecture/tests/T259/prereg.md",
+  "scripts": "lab-architecture/tests/T259/",
+  "results": "lab-architecture/tests/T259/result.json"
+ },
+ "question": "LP2's word-length sequence is a columnar transposition (W = 2..60, any column order) of ordered English.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "W = 2..60 over all 2,896 words; symmetric English length PMI; Hungarian successor assignment",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "100 global shuffles of LP2 lengths, whole search rerun (max z over W)",
+ "controls": {
+  "planted": 12,
+  "recovered": 7,
+  "note": "7/12 plants flagged above the null 99th percentile at some W, 0/12 at the exact W (start-offset maximisation inflates neighbours)"
+ },
+ "power": 0.58,
+ "power_basis": "controls",
+ "blind_spots": [
+  "per-page or per-sentence transpositions",
+  "W > 60",
+  "non-columnar permutations"
+ ],
+ "result": "NULL",
+ "best": "LP2 max z 2.35 at W 7 (null q99 3.78, P 0.48)",
+ "confidence": "medium",
+ "notes": "Word-length MI is weak (~0.05 nats per pair), so only whole-book transpositions are within reach; T172 closed constant-lag reorders."
+}

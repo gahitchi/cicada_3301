@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 17:10",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T300",
+ "title": "Ornament grammar: dot counts and shapes, LP2 vs solved LP1 template",
+ "origin": "user \"what could the next step be?\"; coordinator pick",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T300 section)",
+  "scripts": "inline, atomic/marks.csv"
+ },
+ "question": "What do dot counts and grid shapes say, read with LP1 as template, and do they repeat on both halves?",
+ "range": "31 LP2 grids, 34 LP1 grids",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "LP1 11-dot (3-5-3) = LP2 13-dot (4-5-4): close titles/paragraphs; black = text closing before red on same page. 10-dot (3-4-3) same shape in both books and only in the stretch with the red-numbered list (LP1 img 10-12 sub-parts; LP2 img 53, 55, 66, half B only). LP1 5-dot black mid-sentence has no LP2 counterpart.",
+ "notes": "Assumption: same layout habits in LP1 and LP2. CORRECTED by T301: LP1 11-dot holds for img 1-16 only; img 73-74 use 13-dot; img 73 has a 10-dot grid before its hex block. T304: the 4-grid bottom-row variant is a transcription artefact; one 13-dot shape."
+}

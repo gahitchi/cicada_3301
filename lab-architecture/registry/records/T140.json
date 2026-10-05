@@ -1,0 +1,91 @@
+{
+ "id": "T140",
+ "title": "Pages 49-51 payload as key, and reverse reading direction for T120/T130",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-09-30 23:35",
+ "files": {
+  "prereg": "directions/PREREG_T140_payload_and_reverse_direction.md",
+  "report": "directions/DIRECTIONS_where_to_move_2026-09-30.md",
+  "scripts": "directions/scripts/",
+  "results": "directions/results/"
+ },
+ "map_rows": [
+  "J18",
+  "H1",
+  "C1",
+  "D1"
+ ],
+ "question": "(A) the pp49-51 payload seeds a standard generator or crypto stream that decodes LP2; (B) the T120/T130 key spaces decode LP2 when encryption ran from the end.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ],
+  "key_class": [
+   "prng",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "lp_payload_pp49_51",
+   "solved_lp_text",
+   "cicada_strings_hints",
+   "small_integer_seed",
+   "clock_dates",
+   "cicada_published_files"
+  ],
+  "generator": [
+   "py_mt",
+   "php7_mt",
+   "php5_mt",
+   "ruby_mt",
+   "java",
+   "drand48_perl",
+   "glibc",
+   "msvc",
+   "hash_chain",
+   "rc4",
+   "aes_ctr"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "red_headings",
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order",
+   "secret_order"
+  ]
+ },
+ "range": "A: payload (4 parse variants) as int seed (both endians), py3 bytes seed, hex/base-60 strings, raw key for T130 streams + quarters/halves + key-then-chain, both directions. B: all 25,817 T120 seeds and all 25,778 T130 keys on the reversed stream, starts at every unit end",
+ "instrument": [
+  "other",
+  "ioc"
+ ],
+ "null": "T120/T130 random-text nulls (-0.34; -0.335..-0.345)",
+ "controls": {
+  "planted": 5,
+  "recovered": 5,
+  "note": "incl. reversed, anagram, substitution"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "A: -0.437 (T130 engine), -0.520 (T120 engine), IoC 1.25; B: T120 rev -0.346, T130 rev -0.316 / IoC 1.344 (bars 0.00 / 1.40)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Key material for B is the T120/T130 lists; A is payload only. Results: results/t140_*.json."
+}

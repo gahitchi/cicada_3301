@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:14",
+ "confidence": "medium",
+ "result": "EXPLAINED",
+ "id": "T341",
+ "title": "Step 12 by section; change point vs section-order shuffles",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T341)",
+  "scripts": "lab-architecture/tests/T339/reconcile.py"
+ },
+ "question": "Which sections carry step 12; does the stop at s7 mean anything?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s2,s3,s4,s6 positive, s5 -0.035, s7-s9 ~0; change point near a section start in 317,297/362,879 orders, near s7 in 153,114: not extra evidence.",
+ "notes": ""
+}

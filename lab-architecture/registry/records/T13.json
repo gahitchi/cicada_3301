@@ -1,0 +1,53 @@
+{
+ "id": "T13",
+ "title": "Letter-level running key over Cicada-canon texts",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "B5"
+ ],
+ "question": "LP2 key is a running key from a Cicada-canon text tokenised one rune per letter.",
+ "coverage": {
+  "key_class": [
+   "running_text"
+  ],
+  "key_material": [
+   "external_texts",
+   "solved_lp_text",
+   "cicada_strings_hints"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "13 texts planned (Liber AL, Emerson, Blake MHH, KJV books, Tao Te Ching, Crowley, Agrippa, Cicada texts); modes c-k, c+k, k-c; fwd/rev; run stopped after the first texts",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "same scan on letter-shuffled key texts",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "Liber AL running key + key-skip filter q 0.8: chain 20/20"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1"
+ ],
+ "result": "NULL",
+ "best": "longest window chains 2-4",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T14"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Partial run, superseded by the IoC mechanism argument (running key predicts IoC*29 1.067 vs 1.0000, ~100 sd) which excludes every natural-language running key. Addendum Part 13 V."
+}

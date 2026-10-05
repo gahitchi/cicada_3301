@@ -1,0 +1,66 @@
+{
+ "id": "T60",
+ "title": "LP1 key rule: every printed solved word as LP2's key",
+ "origin": "this project",
+ "thread": "Words map, meaning road, numbers direction",
+ "date_local": "2026-09-28 20:47",
+ "files": {
+  "prereg": "map-road-direction/PREREG_T50-T53.md",
+  "report": "map-road-direction/REPORT_map_road_direction_2026-09-28.md",
+  "scripts": "map-road-direction/scripts/t60.py",
+  "results": "map-road-direction/results/t60_*.json",
+  "memory": "silo/map-road-direction-t50-t54.md"
+ },
+ "map_rows": [
+  "J12"
+ ],
+ "question": "Is LP2 keyed by a word printed in plain in the book, as DIVINITY and CIRCUMFERENCE keyed LP1?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "red_headings"
+  ],
+  "key_class": [
+   "periodic"
+  ],
+  "key_material": [
+   "solved_lp_text",
+   "lp_headings"
+  ]
+ },
+ "range": "251 words (3+ runes) + VITRIOL; as printed, C->F, letter-level; k and 28-k; fwd/rev; 1,468 keys; 60 windows (page starts and red headings)",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "3 machine-sampler null streams",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "DIVINITY 28-k, CIRCUMFERENCE, INSTAR at 2 windows: -2.25..-2.36"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.308 (PRESERVE) vs nulls -3.283/-3.068/-3.349",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

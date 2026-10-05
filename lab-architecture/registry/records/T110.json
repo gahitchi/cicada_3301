@@ -1,0 +1,42 @@
+{
+ "id": "T110",
+ "title": "Which plaintext language and collision rule fit the word lengths",
+ "origin": "this project",
+ "thread": "Questioning expected test results",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "assumption-audit/PREREG_T110-T112.md",
+  "report": "assumption-audit/REPORT_T110-T112_2026-09-30.md",
+  "ledger": "assumption-audit/LEDGER_assumptions_2026-09-30.md",
+  "scripts": "assumption-audit/scripts/t110.py",
+  "results": "assumption-audit/results/"
+ },
+ "map_rows": [
+  "J11"
+ ],
+ "question": "LP2's printed word lengths fit a non-English language, a cross-word transposition, or a plaintext-dropping collision rule.",
+ "coverage": {},
+ "range": "LP2 word-length histogram (1-12, 13+) vs English (4 corpora) and 14 other languages (UD + Old English), letter-level and book spelling, collision variants none/skip-plaintext/insert-null",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "model comparison by G (12 df); delta G > 10 decisive; no P gate",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none (model-comparison readout)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "FACT",
+ "best": "English letter-level best (G 45 Moby-Dick) vs best other language 228 (historical Icelandic); drop-plaintext rule disfavoured (G +20 to +63); insert-null undecided",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Consequence: any extra layer must keep word lengths (in-word anagram, substitution, reversal). Later T170/T192 add that word ORDER is not English."
+}

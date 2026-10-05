@@ -1,0 +1,51 @@
+{
+ "id": "T14",
+ "title": "Text key + Cicada number stream (layered)",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "B7"
+ ],
+ "question": "If k = t + g with t English-like and g a known number stream, c -/+ g would show IoC ~1.067.",
+ "coverage": {
+  "key_class": [
+   "running_text",
+   "math_sequence"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ]
+ },
+ "range": "g in {a*i (a 1-28), p_i, p_i-1, phi(i), i^2, triangular, Fibonacci} mod 29; offsets <= 1000; continuous and per-page; +-F; s = +-1",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "same scan on uniform streams; pass z > 8",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "control z 94"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "max z 8.6 vs uniform nulls 7.7-10.4 (F-removed artifacts)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Addendum Part 13 W. Also progressive key (diff-IoC 1.0012 vs 1.0045 predicted, excluded ~5 sd) and double cumulative (~2.3 sd, R11) recorded there."
+}

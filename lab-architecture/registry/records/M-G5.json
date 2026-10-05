@@ -1,0 +1,37 @@
+{
+ "id": "M-G5",
+ "title": "Glyph micro-spacing channel",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF / image forensics (memory lp-images-forensics, lp-pdf-provenance)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp-images-forensics.md"
+ },
+ "map_rows": [
+  "G5"
+ ],
+ "question": "Glyph positions carry a hidden channel.",
+ "coverage": {},
+ "range": "1,538 glyph edges fitted",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "RMS 0.38 px, max 1.13, unimodal",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

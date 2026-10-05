@@ -1,0 +1,694 @@
+{
+ "gutenberg": {
+  "books": 57747,
+  "words": 3645432558,
+  "missing": 189
+ },
+ "victorian": {
+  "files": 39,
+  "snippets": 136943959,
+  "words": 3608464337
+ },
+ "quotes": {
+  "p55-55": {
+   "m": 14,
+   "gut_best": 13,
+   "gut_books_at_best": 1,
+   "gut_decoy_best": [
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    14
+   ],
+   "vic_best": 12,
+   "vic_decoy_best": [
+    10,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13
+   ],
+   "P_gut": 0.5714285714285714,
+   "P_vic": 0.9523809523809523,
+   "gut_hits": [
+    [
+     "The-Mayor-of-Casterbridge_143",
+     12,
+     "s",
+     "been nearly forgotten it was again revived Oh please maam we know how the bird cage came there That farmers man who called on"
+    ],
+    [
+     "Moran-of-the-Lady-Letty_321",
+     12,
+     "s",
+     "yet clear He could not bring himself to run away before them all but he would have given much to have discovered a good"
+    ],
+    [
+     "Moran-of-the-Lady-Letty_321",
+     12,
+     "j",
+     "yet clear He could not bring himself to run away before them all but he would have given much to have discovered a good"
+    ],
+    [
+     "Plutarch-Lives-of-the-noble-Grecians-and-Romans_674",
+     12,
+     "s",
+     "to see the works The comic writers of the town when they had got hold of this story made much of it and bespattered"
+    ],
+    [
+     "Plutarch-Lives-of-the-noble-Grecians-and-Romans_674",
+     12,
+     "j",
+     "to see the works The comic writers of the town when they had got hold of this story made much of it and bespattered"
+    ],
+    [
+     "The-Brick-Moon-and-Other-Stories_1633",
+     12,
+     "s",
+     "in an instant with all our friends it had been hurled into the sky They have gone up said Haliburton She has gone up"
+    ],
+    [
+     "The-Brick-Moon-and-Other-Stories_1633",
+     12,
+     "j",
+     "in an instant with all our friends it had been hurled into the sky They have gone up said Haliburton She has gone up"
+    ],
+    [
+     "Nostromo--A-Tale-of-the-Seaboard_2021",
+     12,
+     "s",
+     "and a pair of spurs stood looking at his wife The heat and dust must have been awful this afternoon by the waterside he"
+    ],
+    [
+     "Nostromo--A-Tale-of-the-Seaboard_2021",
+     12,
+     "j",
+     "and a pair of spurs stood looking at his wife The heat and dust must have been awful this afternoon by the waterside he"
+    ],
+    [
+     "Complete-Poetical-Works_2507",
+     12,
+     "s",
+     "Harry Lee Harry Lee the English foreman of the mine Brings them out and sets them free I will give that man said he"
+    ],
+    [
+     "Complete-Poetical-Works_2507",
+     12,
+     "j",
+     "Harry Lee Harry Lee the English foreman of the mine Brings them out and sets them free I will give that man said he"
+    ],
+    [
+     "The-Age-of-Big-Business--A-Chronicle-of-the-Captains-of-Industry_3037",
+     12,
+     "s",
+     "of years therefore his career apparently belongs to the ante bellum days yet the most remarkable fact about this remarkable man is that his"
+    ],
+    [
+     "Old-Fritz-and-the-New-Era_3460",
+     12,
+     "s",
+     "saluted An expression of imperishable youth lighted up his pale sunken face and his eyes flashed with as much daring and fire as thirty"
+    ],
+    [
+     "Old-Fritz-and-the-New-Era_3460",
+     12,
+     "j",
+     "saluted An expression of imperishable youth lighted up his pale sunken face and his eyes flashed with as much daring and fire as thirtyeight"
+    ],
+    [
+     "File-No.-113_3803",
+     12,
+     "s",
+     "infamy that Madeleine will drive every thought of him from her mind and her love will turn to hate Louiss tone of rage and"
+    ],
+    [
+     "File-No.-113_3803",
+     12,
+     "j",
+     "infamy that Madeleine will drive every thought of him from her mind and her love will turn to hate Louiss tone of rage and"
+    ],
+    [
+     "At-the-Mercy-of-Tiberius_4209",
+     12,
+     "s",
+     "not suffered enough at your hands Between me and mine not even you can come Take care For your sake I am here hoping"
+    ],
+    [
+     "At-the-Mercy-of-Tiberius_4209",
+     12,
+     "j",
+     "not suffered enough at your hands Between me and mine not even you can come Take care For your sake I am here hoping"
+    ],
+    [
+     "Waverley--Or-Tis-Sixty-Years-Since---Volume-1_4964",
+     12,
+     "s",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "Waverley--Or-Tis-Sixty-Years-Since---Volume-1_4964",
+     12,
+     "j",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "Waverley-Or-Tis-Sixty-Years-Since-Complete_4966",
+     12,
+     "s",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "Waverley-Or-Tis-Sixty-Years-Since-Complete_4966",
+     12,
+     "j",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "Waverley--Or-Tis-Sixty-Years-Since_5998",
+     12,
+     "s",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "Waverley--Or-Tis-Sixty-Years-Since_5998",
+     12,
+     "j",
+     "the cow drank the ale while standing on her feet adding that had she been near she would have made her use them to"
+    ],
+    [
+     "History-of-King-Charles-the-Second-of-England_6659",
+     12,
+     "s",
+     "and confessors of her household These persons had all been extremely sick and had been tied into their beds on account of the excessive"
+    ],
+    [
+     "History-of-King-Charles-the-Second-of-England_6659",
+     12,
+     "j",
+     "and confessors of her household These persons had all been extremely sick and had been tied into their beds on account of the excessive"
+    ],
+    [
+     "Tales-of-the-Jazz-Age_6695",
+     12,
+     "s",
+     "walk back into town Shucks Clark grunted Do you good to step out You dont have to dance just get out there on the"
+    ],
+    [
+     "Tales-of-the-Jazz-Age_6695",
+     12,
+     "j",
+     "walk back into town Shucks Clark grunted Do you good to step out You dont have to dance just get out there on the"
+    ],
+    [
+     "Observations-of-a-Retired-Veteran_6730",
+     13,
+     "s",
+     "in the sombre and often shiny costume of the more humble crow And now that I have asked that audacious question let me ask"
+    ],
+    [
+     "Observations-of-a-Retired-Veteran_6730",
+     13,
+     "j",
+     "in the sombre and often shiny costume of the more humble crow And now that I have asked that audacious question let me ask"
+    ],
+    [
+     "Higher-Lessons-in-English-A-work-on-English-grammar-and-composition_7188",
+     12,
+     "s",
+     "we to night boys Good and upright is the Lord Hotter grew the air Pale looks your Grace Dark rolled the waves Louder waxed"
+    ],
+    [
+     "Higher-Lessons-in-English-A-work-on-English-grammar-and-composition_7188",
+     12,
+     "j",
+     "are we tonight boys Good and upright is the Lord Hotter grew the air Pale looks your Grace Dark rolled the waves Louder waxed"
+    ],
+    [
+     "In-and-out-of-Three-Normandy-Inns_7961",
+     12,
+     "s",
+     "on the cobbles and the great blaze of the fire within made the old room seem more beautiful than we had yet seen it"
+    ],
+    [
+     "In-and-out-of-Three-Normandy-Inns_7961",
+     12,
+     "j",
+     "on the cobbles and the great blaze of the fire within made the old room seem more beautiful than we had yet seen it"
+    ],
+    [
+     "Georgian-Poetry-1920-22_9640",
+     12,
+     "s",
+     "the bright noon day But night to no man doth belong When the sad ghosts play From Kelso town I took the road By"
+    ],
+    [
+     "Georgian-Poetry-1920-22_9640",
+     12,
+     "j",
+     "And the bright noonday But night to no man doth belong When the sad ghosts play From Kelso town I took the road By"
+    ],
+    [
+     "The-World-s-Greatest-Books---Volume-07---Fiction_11527",
+     12,
+     "s",
+     "to him that he can think himself in the same county with you and much more that he can tread in your footsteps to"
+    ],
+    [
+     "The-World-s-Greatest-Books---Volume-07---Fiction_11527",
+     12,
+     "j",
+     "to him that he can think himself in the same county with you and much more that he can tread in your footsteps to"
+    ],
+    [
+     "The-Mystery-of-31-New-Inn_12187",
+     12,
+     "s",
+     "neighbourhood and that they are mighty anxious to get that letter and cut the last link that binds them to this house I suppose"
+    ],
+    [
+     "The-Mystery-of-31-New-Inn_12187",
+     12,
+     "j",
+     "neighbourhood and that they are mighty anxious to get that letter and cut the last link that binds them to this house I suppose"
+    ]
+   ],
+   "vic_hits": []
+  },
+  "p57-57": {
+   "m": 13,
+   "gut_best": 11,
+   "gut_books_at_best": 6,
+   "gut_decoy_best": [
+    10,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "vic_best": 11,
+   "vic_decoy_best": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12
+   ],
+   "P_gut": 0.9523809523809523,
+   "P_vic": 0.6666666666666666,
+   "gut_hits": [
+    [
+     "B-arn-and-the-PyreneesA-Legendary-Tour-to-the-Country-of-Henri-Quatre_20124",
+     11,
+     "s",
+     "verses addressed to certain Moussus Messieurs Footnote The curl papers The history of this singular person is told by himself in a series"
+    ],
+    [
+     "The-Looking-Glass-for-the-Mindor-Intellectual-Mirror_26885",
+     11,
+     "s",
+     "would have given all her little treasure and even all her playthings to have brought Cherry to life but it was now too"
+    ],
+    [
+     "The-Looking-Glass-for-the-Mindor-Intellectual-Mirror_26885",
+     11,
+     "j",
+     "would have given all her little treasure and even all her playthings to have brought Cherry to life but it was now too"
+    ],
+    [
+     "Mohawks-Volume-1-of-3A-Novel_41374",
+     11,
+     "s",
+     "in the City and Court milliners at the West End who speculated in Lady Judiths beauty as they might have done in some"
+    ],
+    [
+     "Mohawks-Volume-1-of-3A-Novel_41374",
+     11,
+     "j",
+     "in the City and Court milliners at the West End who speculated in Lady Judiths beauty as they might have done in some"
+    ],
+    [
+     "The-Mystery-Girl_44984",
+     11,
+     "s",
+     "have had a stroke or something Nonsense Hes just asleep Hes overworked of late anyway Well Im glad youre here And Mrs Peyton"
+    ],
+    [
+     "The-Mystery-Girl_44984",
+     11,
+     "j",
+     "have had a stroke or something Nonsense Hes just asleep Hes overworked of late anyway Well Im glad youre here And Mrs Peyton"
+    ],
+    [
+     "The-Adventures-of-Gil-Blas-of-Santillane-Volume-III-of-3_66679",
+     11,
+     "s",
+     "the exact model of a trusty domestic Far from having any complaints to make against him my debt is infinite On the fatal"
+    ],
+    [
+     "The-Adventures-of-Gil-Blas-of-Santillane-Volume-III-of-3_66679",
+     11,
+     "j",
+     "the exact model of a trusty domestic Far from having any complaints to make against him my debt is infinite On the fatal"
+    ],
+    [
+     "Nouvelettes-of-the-musicians_71344",
+     11,
+     "s",
+     "company sat down to a collation under the tent Mozart was astonished to find Cecilia grown so much The last time he had"
+    ],
+    [
+     "Nouvelettes-of-the-musicians_71344",
+     11,
+     "j",
+     "company sat down to a collation under the tent Mozart was astonished to find Cecilia grown so much The last time he had"
+    ]
+   ],
+   "vic_hits": [
+    [
+     11,
+     "Year book of pharmacy",
+     "1886",
+     "paration than is now, in most cases, available for them. It is therefore in the hope that the expression of some opinion hereon by this meeting of the Conference ma"
+    ],
+    [
+     11,
+     "The Pharmaceutical journal ...",
+     "1887",
+     "paration than is now, in most cases, available for them. It is therefore in the hope that the expression of some opinion hereon by this meeting of the Conference ma"
+    ],
+    [
+     11,
+     "A New manual of devotions",
+     "1810",
+     "cqnstant i and never lei apy'sinful Passions any; more, ruffle and discompose my Mind. Blessed &e thy /Name for tha"
+    ]
+   ]
+  },
+  "p57-58": {
+   "m": 34,
+   "gut_best": 20,
+   "gut_books_at_best": 3,
+   "gut_decoy_best": [
+    19,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    22,
+    22,
+    24
+   ],
+   "vic_best": 19,
+   "vic_decoy_best": [
+    18,
+    18,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    21,
+    21,
+    22,
+    22
+   ],
+   "P_gut": 0.9523809523809523,
+   "P_vic": 0.9047619047619048,
+   "gut_hits": [],
+   "vic_hits": []
+  },
+  "p68-68": {
+   "m": 14,
+   "gut_best": 12,
+   "gut_books_at_best": 7,
+   "gut_decoy_best": [
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    13,
+    13,
+    14
+   ],
+   "vic_best": 11,
+   "vic_decoy_best": [
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13
+   ],
+   "P_gut": 0.9047619047619048,
+   "P_vic": 1.0,
+   "gut_hits": [
+    [
+     "Darkwater--Voices-from-Within-the-Veil_15210",
+     12,
+     "s",
+     "The girl glanced at the white drapery in the hall but the young officer was bending over her and the fires of life burned"
+    ],
+    [
+     "Darkwater--Voices-from-Within-the-Veil_15210",
+     12,
+     "j",
+     "The girl glanced at the white drapery in the hall but the young officer was bending over her and the fires of life burned"
+    ],
+    [
+     "The-Truce-of-GodA-Tale-of-the-Eleventh-Century_15289",
+     12,
+     "s",
+     "to the frenzy of the noble Forbear In the name of God I command you forbear Such was his exclamation as with one arm"
+    ],
+    [
+     "The-Truce-of-GodA-Tale-of-the-Eleventh-Century_15289",
+     12,
+     "j",
+     "to the frenzy of the noble Forbear In the name of God I command you forbear Such was his exclamation as with one arm"
+    ],
+    [
+     "Ceremonial-of-Hasjelti-Dailjis-and-Mythical-Sand-Painting-of-theNavajo-Indians_19331",
+     12,
+     "s",
+     "pendent to the backs of their girdles As the gods approached the sweat house the patient came out and sat upon the blanket and"
+    ],
+    [
+     "Ceremonial-of-Hasjelti-Dailjis-and-Mythical-Sand-Painting-of-theNavajo-Indians_19331",
+     12,
+     "j",
+     "pendent to the backs of their girdles As the gods approached the sweat house the patient came out and sat upon the blanket and"
+    ],
+    [
+     "Eighth-Annual-ReportOffice-Washington-1891_20784",
+     12,
+     "s",
+     "pendent to the backs of their girdles As the gods approached the sweat house the patient came out and sat upon the blanket and"
+    ],
+    [
+     "Eighth-Annual-ReportOffice-Washington-1891_20784",
+     12,
+     "j",
+     "pendent to the backs of their girdles As the gods approached the sweat house the patient came out and sat upon the blanket and"
+    ],
+    [
+     "The-Go-Ahead-Boys-on-Smugglers-Island_35483",
+     12,
+     "s",
+     "John rowed slowly along the shore Neither of the boys discovered any house however nor did they see any indications that the region was"
+    ],
+    [
+     "The-Go-Ahead-Boys-on-Smugglers-Island_35483",
+     12,
+     "j",
+     "John rowed slowly along the shore Neither of the boys discovered any house however nor did they see any indications that the region was"
+    ],
+    [
+     "Regiment-of-Women_40264",
+     12,
+     "s",
+     "to her aunt and had never guessed as she was chidden for sacrilege against the picture over her bed at the exquisite pleasure she"
+    ],
+    [
+     "Regiment-of-Women_40264",
+     12,
+     "j",
+     "to her aunt and had never guessed as she was chidden for sacrilege against the picture over her bed at the exquisite pleasure she"
+    ],
+    [
+     "British-Political-Leaders_40923",
+     12,
+     "s",
+     "in Ireland by the then Chief Secretary to the Lord Lieutenant the relations between the Liberal Government and the Home Rule party were severely"
+    ]
+   ],
+   "vic_hits": []
+  }
+ },
+ "controls": {
+  "ctl_moby_14": {
+   "m": 14,
+   "exact_found_in": [
+    [
+     "Moby-Dick--Or-The-Whale_2701",
+     14
+    ]
+   ]
+  },
+  "ctl_moby_34": {
+   "m": 34,
+   "exact_found_in": [
+    [
+     "Moby-Dick-Or-The-Whale_2489",
+     34
+    ],
+    [
+     "Moby-Dick--Or-The-Whale_2701",
+     34
+    ]
+   ]
+  },
+  "ctl_pride_14": {
+   "m": 14,
+   "exact_found_in": [
+    [
+     "Pride-and-Prejudice_1342",
+     14
+    ],
+    [
+     "The-Complete-Project-Gutenberg-Works-of-Jane-AustenA-Linked-Index-of-all-PG-Editions-of-Jane-__31100",
+     14
+    ],
+    [
+     "Pride-and-Prejudice_42671",
+     14
+    ]
+   ]
+  },
+  "ctl_pride_34": {
+   "m": 34,
+   "exact_found_in": [
+    [
+     "Pride-and-Prejudice_1342",
+     34
+    ],
+    [
+     "The-Complete-Project-Gutenberg-Works-of-Jane-AustenA-Linked-Index-of-all-PG-Editions-of-Jane-__31100",
+     34
+    ],
+    [
+     "Pride-and-Prejudice_42671",
+     34
+    ]
+   ]
+  }
+ }
+}

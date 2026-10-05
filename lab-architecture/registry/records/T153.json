@@ -1,0 +1,62 @@
+{
+ "id": "T153",
+ "title": "Cicada numbers as stride or modulus of the prime stream",
+ "origin": "this project",
+ "thread": "Sacred numbers key",
+ "date_local": "2026-10-01 20:25",
+ "files": {
+  "prereg": "sacred-numbers/PREREG_T150-T151.md",
+  "report": "sacred-numbers/REPORT_sacred_numbers_2026-10-01.md",
+  "scripts": "sacred-numbers/scripts/",
+  "results": "sacred-numbers/results/t153/"
+ },
+ "map_rows": [],
+ "question": "The key would be the primes stepped by a Cicada stride (incl. step 11, R27) or reduced by a Cicada modulus, under redraw drift.",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "lp_numbers_artwork",
+   "cicada_strings_hints"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts",
+   "every_page",
+   "reversed_direction"
+  ]
+ },
+ "range": "stride s in {2,3,5,7,8,11,13,17,21,29}; modulus m in {107,167,229,503,509,563,569,729,761,1031,1229,1259,1729,2131,2819,2999}; offsets 0-19,999; both directions; 61 starts",
+ "instrument": [
+  "ioc"
+ ],
+ "null": "quarter-start null (best 11.6), then full 61-start null (best 13.1) per Amendment 4; English unigram language check on the candidate",
+ "controls": {
+  "planted": 4,
+  "recovered": 3,
+  "note": "stride-29 anagram plant missed; re-measured stride 29 power ~75% (English 5/6, anagram 4/6); strides 2, 11: 6/6"
+ },
+ "power": 0.75,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "real best IoC z 13.9 (p mod 1031, rune 7,570), gibberish heavy in N (unigram <= -0.50 at every shift); T152 null reached 14.45",
+ "residues": [
+  "R27"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Formally above the full-start null (13.1) but failed the registered language check; read as noise."
+}

@@ -1,0 +1,65 @@
+{
+ "id": "T22",
+ "title": "Keyed crypto streams from published strings",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-27",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t22_real.txt"
+ },
+ "map_rows": [
+  "D1"
+ ],
+ "question": "LP2 key is RC4/AES/openssl/hash-chain output keyed by a published Cicada string or file digest.",
+ "coverage": {
+  "key_class": [
+   "crypto_stream"
+  ],
+  "key_material": [
+   "cicada_strings_hints",
+   "solved_lp_text",
+   "cicada_published_files",
+   "an_end_page"
+  ],
+  "generator": [
+   "rc4",
+   "aes_ctr",
+   "hash_chain"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "2,074 items (920 phrases, every solved line x4 casings, 2013 message, AN END SHA-512, PGP IDs, digests of every file) x 13 constructions (RC4 drop 0-3072, AES-128/256-CTR, openssl aes-256-cbc -nosalt, MD5/SHA chains, counters) x 4 reductions x 15 starts",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 30,
+  "recovered": 30,
+  "note": "at -2.14"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.991",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T130"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "'an_end_page' tag = the AN END SHA-512 value used as key material, not the lost page. Re-run with exact skip rule as T130."
+}

@@ -1,0 +1,201 @@
+{
+ "record": {
+  "id": "T200",
+  "title": "Python 3 MT, all 32-bit seeds, coin drawn every loop test (cm3), page 0",
+  "origin": "this project",
+  "thread": "Architecting the research lab",
+  "date_local": "2026-10-03 16:32",
+  "files": {
+   "prereg": "lab-architecture/tests/T200/prereg.md",
+   "report": "lab-architecture/tests/T200/result.json",
+   "scripts": "lab-architecture/tests/T200/"
+  },
+  "question": "",
+  "coverage": {
+   "plaintext": [
+    "english_ordered",
+    "english_global_shuffle",
+    "decoy_breaks"
+   ],
+   "key_class": [
+    "prng"
+   ],
+   "generator": [
+    "py_mt"
+   ],
+   "key_material": [
+    "small_integer_seed",
+    "clock_dates",
+    "full_seed_space"
+   ],
+   "stream_start": [
+    "page0"
+   ],
+   "coin_model": [
+    "same_generator_coin"
+   ],
+   "alphabet": [
+    "gp_order"
+   ]
+  },
+  "range": "integer seeds 0..2^32-1 (random.seed(n)), maps randrange/int(random()*29), signs 3, q 0.8, cm3 only, start rune 0",
+  "instrument": [
+   "english_trigram"
+  ],
+  "null": "keyspace: best 300-rune score over all 2^32 x 6 programs vs fixed bar -3.0 (random max -3.53 per 1e5)",
+  "blind_spots": [
+   "G1",
+   "G5"
+  ],
+  "backfilled": false,
+  "confidence": "high",
+  "controls": {
+   "planted": 24,
+   "recovered": 24,
+   "note": ""
+  },
+  "power": 1.0,
+  "power_basis": "controls",
+  "result": "NULL",
+  "best": "best 300-rune decode over all 2^32 seeds x 6 programs: -4.268 vs bar -3 (bar from controls (true paths -2.2 to -2.4) and random tail; 91 stage-1 survivors, best 40-rune -2.893)",
+  "residues": [],
+  "notes": "0 decodes >= -3.0 over 300 runes. cm1/cm2 not re-run here (decode3 audit 0.87-0.97 for most programs).",
+  "runtime_s": 0.0
+ },
+ "controls": [
+  {
+   "name": "seed 1010932965 map 0 sign 0 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 869849936 map 1 sign 0 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 764504484 map 0 sign 1 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 3734472793 map 1 sign 1 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2273879899 map 0 sign 2 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2569083147 map 1 sign 2 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 1778214026 map 0 sign 0 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 341690997 map 1 sign 0 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 1898738362 map 0 sign 1 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 4223116465 map 1 sign 1 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 4100114867 map 0 sign 2 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2997802909 map 1 sign 2 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2333760587 map 0 sign 0 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2220595751 map 1 sign 0 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2673200183 map 0 sign 1 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2110677451 map 1 sign 1 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 549048104 map 0 sign 2 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 3159873273 map 1 sign 2 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 1810693063 map 0 sign 0 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 1378570211 map 1 sign 0 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 2922001304 map 0 sign 1 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 3482710130 map 1 sign 1 ord",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 1387080789 map 0 sign 2 shuf",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "seed 3783875779 map 1 sign 2 shuf",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "gated": [
+  {
+   "label": "best 300-rune decode over all 2^32 seeds x 6 programs",
+   "best": -4.267531394958496,
+   "bar": -3.0,
+   "P": 1.0,
+   "z": -1.267531394958496,
+   "null_mean": NaN,
+   "null_max": NaN,
+   "n_null": 0,
+   "kind": "fixed_bar",
+   "note": "bar from controls (true paths -2.2 to -2.4) and random tail; 91 stage-1 survivors, best 40-rune -2.893"
+  }
+ ]
+}

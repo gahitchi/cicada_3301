@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:16",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T344",
+ "title": "Long-word pairs at lags 1-60",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T344)",
+  "scripts": "lab-architecture/tests/T342/lag29.py"
+ },
+ "question": "Is step 12 carried by long words alone?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s1-s6 lag 12: 36 vs 23 expected but 63/500 shuffles reach at some lag; s7-s9 top lag 23 (27), 130/500 reach.",
+ "notes": ""
+}

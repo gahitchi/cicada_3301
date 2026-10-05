@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 16:05",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T296",
+ "title": "What unframed sections 4 and 6 share",
+ "origin": "user \"you can do the things that take minutes\" 15 Oct; coordinator list",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T296 section)",
+  "scripts": "inline"
+ },
+ "question": "Which features do sections 4 and 6 share that no other section has?",
+ "range": "9 sections, T286-T295 data + pages.csv",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Only in s4 and s6: no frame; single picture on both first and last page; bare full 12-line middle pages (33-38, 45-48); 6-line last page. Differ: s4 marked (block, comma, quotes), s6 plain and straddles the half split.",
+ "notes": ""
+}

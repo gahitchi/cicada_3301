@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:34",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T322",
+ "title": "Text amount on T319 layout-matched pages",
+ "origin": "user \"do all the cheap checks now\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T322)",
+  "scripts": "inline (atomic csv)"
+ },
+ "question": "Text amount on T319 layout-matched pages",
+ "range": "img 19, 70, 39, 49, 44, 71",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "19/70: 201/179 runes, 39/49: 131/121, 44/71: 234/232; per-line counts differ; only layout repeats.",
+ "notes": ""
+}

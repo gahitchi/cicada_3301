@@ -1,0 +1,41 @@
+{
+ "id": "T263",
+ "origin": "Own assumption: structure first",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 14:40",
+ "title": "Could a deterministic in-sentence word sort (alphabetical, gematria, letter value) explain LP2's lost word order?",
+ "files": {
+  "scripts": "lab-architecture/tests/T263/sorts.py",
+  "results": "lab-architecture/tests/T263/result.json"
+ },
+ "question": "LP2's words were put in sorted order inside each sentence (alphabetical up/down, reversed-spelling, gematria, gematria mod 29, value mod 29, last letter).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "8 sort keys and a random shuffle, 40 English 2,896-word chunks each; stats s1, s4, s5 as T255",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "random within-sentence shuffle",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "exploratory"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "sorts by plaintext properties not tied to word length or spelling (e.g. by a hidden key)"
+ ],
+ "result": "NULL",
+ "best": "every sort keeps adjacent length MI at 0.053-0.29 (LP2 0.0204: z -1.4 to -3.5); only a random shuffle fits (0.022 +- 0.003, z -0.5)",
+ "confidence": "medium",
+ "notes": "LP2's word order is random-like with respect to word length: no sorting rule, a pseudo-random permutation (or a keyed one).",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

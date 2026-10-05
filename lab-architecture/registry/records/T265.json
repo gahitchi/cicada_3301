@@ -1,0 +1,41 @@
+{
+ "id": "T265",
+ "origin": "Own assumption: structure first",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-05 15:05",
+ "title": "Were LP2's words shuffled inside each sentence or across the whole book?",
+ "files": {
+  "scripts": "lab-architecture/tests/T265/e_vs_b.py",
+  "results": "lab-architecture/tests/T265/result.json"
+ },
+ "question": "Each LP2 sentence keeps a real sentence's multiset of word lengths (shuffle inside sentences, E) rather than a random draw from the book (B).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "dispersion across sentences of short (<=3), long (>=8) and mid (4-5) word counts; 400 English chunks (E) and 400 shuffles",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "B: LP2's own lengths shuffled globally under the same sentence marks",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "E and B separate by ~1 sd per statistic: weak power"
+ },
+ "power": 0.3,
+ "power_basis": "default",
+ "blind_spots": [
+  "correlated statistics; independence assumed for the likelihood ratio"
+ ],
+ "result": "PARTIAL",
+ "best": "LP2 1.02/0.97/0.99 = B means (1.00/0.98/1.01); E means 0.83/1.20/1.12 (sd ~0.2). Likelihood ratio ~e^2.0 toward a book-wide shuffle, weak",
+ "confidence": "low",
+ "notes": "Leans to words shuffled across the book under a fixed sentence frame; not decisive (T255 s8 neutral).",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

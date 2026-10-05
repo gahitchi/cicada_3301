@@ -1,0 +1,64 @@
+{
+ "id": "T224",
+ "title": "Shared key restarted at each drop cap, shifted by stage index or by the drop-cap rune (own assumption)",
+ "origin": "Claude (lab thread), own key-source assumption; user: \"go on\" (12:57)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 13:28",
+ "files": [
+  "lab-architecture/tests/T224/test.py",
+  "lab-architecture/tests/T224/result.json"
+ ],
+ "question": "Does every stage restart one key shifted by delta*stage, or by +/- the drop-cap rune value or its prime?",
+ "coverage": {
+  "key_class": [
+   "true_pad",
+   "prng",
+   "crypto_stream",
+   "hand_made"
+  ],
+  "key_material": [
+   "unpublished",
+   "none"
+  ],
+  "stream_start": [
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "13 drop caps, all pairs, 30/60/120 runes; 29 index multipliers + 4 drop-cap indicator rules",
+ "instrument": [
+  "other"
+ ],
+ "null": "150 random start sets of the same size, best over the 33 rules",
+ "blind_spots": [
+  "other text formats",
+  "pixel-derived keys",
+  "key restarts at other points"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "plants z 6.4 / 6.6 at 120 runes (2.6-2.9 at 60, none at 30)"
+ },
+ "power": 0.95,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "P 0.37 / 0.38 / 0.47 at 30/60/120 runes (best rule drop-cap value)",
+ "residues": [],
+ "notes": "Closes T223's shifted variant for stage-determined shifts; an arbitrary per-stage shift stays undecidable.",
+ "runtime_s": 600
+}

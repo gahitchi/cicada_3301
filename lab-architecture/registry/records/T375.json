@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:17",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T375",
+ "title": "Power: recover a planted fixed 12-block reorder from word lengths",
+ "origin": "coordinator note 10 Nov 23:16 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T375)",
+  "scripts": "lab-architecture/tests/T375/power.py"
+ },
+ "question": "Can word lengths alone recover the grid start and order of a planted fixed 12-block reorder (LP1 plaintext, 739 words)?",
+ "range": "LP2 img 17-72",
+ "null": "random paths; 12 grid starts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "6 trials: true start ranked 3-12 of 12 (never first); correct neighbour links 3-4 of 11 (random about 1.8). Not recoverable at this size; LP2 run skipped.",
+ "notes": ""
+}

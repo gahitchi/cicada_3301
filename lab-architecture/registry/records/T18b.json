@@ -1,0 +1,47 @@
+{
+ "id": "T18b",
+ "title": "Published pads, two-stage window scan (interim)",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md",
+  "results": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/results/t18b_*.txt"
+ },
+ "map_rows": [
+  "E1"
+ ],
+ "question": "A small published pad or Cicada OS file is the LP2 pad.",
+ "coverage": {
+  "key_class": [
+   "published_pad"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ]
+ },
+ "range": "14 objects (small pads, Cicada OS files, 761.MP3, VMLINUZ, 3301.IMG, Interconnectedness) x 4 reductions x 3 modes; W=16, top-50 offsets",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "shuffled pad (-4.06)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in sources"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "-3.942 (VMLINUZ %29 add)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T18v"
+ ],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Stopped and superseded by T18v. No control stated."
+}

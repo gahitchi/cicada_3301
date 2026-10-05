@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 18:05",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T307",
+ "title": "PARABLE insect vs LP2 closing cicadas",
+ "origin": "user \"do all the cheap ones you find.\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T305-T307)",
+  "scripts": "inline"
+ },
+ "question": "PARABLE insect vs LP2 closing cicadas",
+ "range": "img 1-16, 73-74, LP2",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "Stippled; not like the line-drawn cicadas of img 19, 70, 72; not pixel-identical. By eye same pose as the insect frames on img 41-43.",
+ "notes": ""
+}

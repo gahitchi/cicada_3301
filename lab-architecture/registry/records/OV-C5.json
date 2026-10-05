@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "OV-C5",
+ "title": "End pages draw on both groups",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "End pages draw on both groups",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "AN END five dots via G3 mirror (from 24) and G1 turn (from 40); G1 prime op + G3 10-dot data framing on img 73; PARABLE 23-dot holds LP1 11-dot and LP2 13-dot.",
+ "notes": "filed by lab thread from the report"
+}

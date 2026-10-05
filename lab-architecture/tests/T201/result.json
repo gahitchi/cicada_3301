@@ -1,0 +1,118 @@
+{
+ "record": {
+  "id": "T201",
+  "title": "Held Cicada files as a pad starting at any LP2 rune",
+  "origin": "this project",
+  "thread": "Architecting the research lab",
+  "date_local": "2026-10-03 21:27",
+  "files": {
+   "prereg": "lab-architecture/tests/T201/prereg.md",
+   "report": "lab-architecture/tests/T201/result.json",
+   "scripts": "lab-architecture/tests/T201/"
+  },
+  "question": "",
+  "coverage": {
+   "plaintext": [
+    "english_ordered",
+    "english_global_shuffle",
+    "english_local_reorder",
+    "decoy_breaks"
+   ],
+   "key_class": [
+    "published_pad"
+   ],
+   "key_material": [
+    "cicada_published_files"
+   ],
+   "stream_start": [
+    "page0",
+    "every_page",
+    "section_starts",
+    "red_headings",
+    "arbitrary_offset",
+    "reversed_direction"
+   ],
+   "coin_model": [
+    "independent_coin"
+   ],
+   "alphabet": [
+    "gp_order"
+   ]
+  },
+  "range": "Interconnectedness decoded 6.66 MB, 761.MP3 4.0 MB, folly; 4 byte reductions x fwd/rev x 3 signs; every LP2 rune; NOT 560.x CicadaOS files, 3301.IMG, VMLINUZ, onion images, LP images",
+  "instrument": [
+   "other"
+  ],
+  "null": "byte-shuffled slices per reduction (mod/rej232/low5/high5; folly whole-file), max ~ a + b ln N, bar = predicted max + 4; flagged cell vs its own 6 full-size shuffles, Gumbel best-of-72",
+  "blind_spots": [],
+  "backfilled": false,
+  "confidence": "high",
+  "controls": {
+   "planted": 6,
+   "recovered": 6,
+   "note": ""
+  },
+  "power": 1.0,
+  "power_basis": "controls",
+  "result": "NULL",
+  "best": "Interconnectedness low5 fwd varb vs own full-size null, best of 72: 30.07 vs null mean 28.33, max 36.23, z 1.61, P 0.0683 (gate 0.01/2)",
+  "residues": [],
+  "notes": "Sub-threshold lead logged: Interconnectedness low5 fwd varb, 119-rune local alignment at LP2 runes 173-292 vs stream terms 278105-278227, score 30.1; own full-size null maxima [22.9, 24.0, 24.2, 25.5, 25.8, 25.8] (per-cell Gumbel P 0.0010, about 0.07 over 72 cells). Decrypt reads as gibberish (trigram -4.19 vs English -2.3; unigram 0.26 nats/rune vs English 0.49). Only held files; 560.x would need the user to attach them.",
+  "runtime_s": 0.0
+ },
+ "controls": [
+  {
+   "name": "interconnectedness rej232 rev True vig at 6132",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "761mp3 low5 rev False varb at 3191",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "folly rej232 rev True vig at 7647",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "interconnectedness high5 rev True varb at 5832",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "761mp3 high5 rev False varb at 4577",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "folly rej232 rev False varb at 10496",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "gated": [
+  {
+   "label": "71 cells: best excess over predicted null max + 4",
+   "best": -0.24503900801097345,
+   "bar": 0.0,
+   "P": 1.0,
+   "z": -0.24503900801097345,
+   "null_mean": NaN,
+   "null_max": NaN,
+   "n_null": 0,
+   "kind": "fixed_bar",
+   "note": "best folly mod rev 1 beau score 20.7 (N 3368)"
+  },
+  {
+   "P": 0.06834658267086646,
+   "z": 1.6122428041833685,
+   "null_mean": 28.32951205021848,
+   "null_max": 36.234077147911215,
+   "n_null": 20000,
+   "label": "Interconnectedness low5 fwd varb vs own full-size null, best of 72",
+   "best": 30.06876579734014
+  }
+ ]
+}

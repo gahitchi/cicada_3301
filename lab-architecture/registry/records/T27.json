@@ -1,0 +1,47 @@
+{
+ "id": "T27",
+ "title": "The book keys itself with its own runes",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "B10"
+ ],
+ "question": "c = p +- f(c_j) for any f, with j a fixed lag, mirror, page-aligned spot, or the solved runes as pad.",
+ "coverage": {
+  "key_class": [
+   "feedback_autokey",
+   "published_pad"
+  ],
+  "key_material": [
+   "none",
+   "solved_lp_text"
+  ]
+ },
+ "range": "lags 2-12,000; mirror pairings; same spot 1-10 pages back (by count and by line/column); all 2,977 solved runes as pad fwd/rev; ~37,000 tries",
+ "instrument": [
+  "grouped_ioc"
+ ],
+ "null": "shuffles (solved-rune pad 4.2-5.5)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "controls 45-187 sigma; count not stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "max 4.4 sigma; solved-rune pad 5.3 (P ~ 0.2)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "No drift model stated."
+}

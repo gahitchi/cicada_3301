@@ -1,0 +1,50 @@
+{
+ "best": -0.3130945563316345,
+ "n_candidates": 241684908,
+ "n_hits": 5,
+ "top": [
+  {
+   "score": -0.3130945563316345,
+   "uni": -0.2213182896375656,
+   "orc": -27.532880783081055,
+   "off": 5736,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    0
+   ],
+   "fam": "py2",
+   "seed": "str:The master replied then you are welcome to"
+  },
+  {
+   "score": -0.3234565258026123,
+   "uni": -0.2316802442073822,
+   "orc": -27.532880783081055,
+   "off": 5734,
+   "mode": 2,
+   "prog": [
+    1,
+    0,
+    0
+   ],
+   "fam": "py2",
+   "seed": "str:The master replied then you are welcome to"
+  },
+  {
+   "score": -0.34414130449295044,
+   "uni": -0.28203973174095154,
+   "orc": -18.63047981262207,
+   "off": 4255,
+   "mode": 1,
+   "prog": [
+    0,
+    0,
+    0
+   ],
+   "fam": "py3",
+   "seed": "str:i:51:115"
+  }
+ ],
+ "seconds": 233
+}

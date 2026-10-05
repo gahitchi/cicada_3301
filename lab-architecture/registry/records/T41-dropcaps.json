@@ -1,0 +1,57 @@
+{
+ "id": "T41-dropcaps",
+ "title": "Red drop caps as pointers to decryption-relevant lines",
+ "origin": "this project",
+ "thread": "decoded pages",
+ "date_local": "2026-09-30 12:07",
+ "files": {
+  "prereg": "dropcap-lines/PREREG_T41_dropcaps.md",
+  "scripts": "dropcap-lines/scripts/",
+  "results": "dropcap-lines/line_scores.json",
+  "memory": "silo/decoded-pages-inventory.md"
+ },
+ "map_rows": [],
+ "question": "Do the 12 drop caps select unsolved lines that decrypt under simple book methods, or form a key?",
+ "coverage": {
+  "key_class": [
+   "periodic",
+   "math_sequence"
+  ],
+  "key_material": [
+   "lp_numbers_artwork",
+   "solved_lp_text"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "no_skip_model"
+  ]
+ },
+ "range": "readings A-E; line families: 29 shifts, Atbash+shift, DIVINITY/FIRFUMFERENFE/CIRCUMFERENCE/drop-cap Vigenere, totient stream j=0..199; E: 12-value key over first 150 runes/page",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "10,000 random line draws (A-D); 2,000 random 12-value keys (E)",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "planted lines n=9 and 12 detected 100%; E control recovered -2.24/-2.80"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "P 0.18-0.87",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Third test numbered T41 (also page-numerology T41, Mathematical analysis T41). Thread name inferred from memory decoded-pages-inventory. No skip-aware decoding (line-level)."
+}

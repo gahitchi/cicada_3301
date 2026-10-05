@@ -1,0 +1,50 @@
+[
+ {
+  "cell": [
+   "onion2_01bin",
+   "low5",
+   1
+  ],
+  "real": 29.367094039916992,
+  "synth_mean": 25.6994197845459,
+  "synth_max": 27.05677032470703,
+  "P_emp": 0.0,
+  "passed": true
+ },
+ {
+  "cell": [
+   "onion2_01bin",
+   "low5",
+   0
+  ],
+  "real": 28.349340438842773,
+  "synth_mean": 26.322787475585937,
+  "synth_max": 28.235530853271484,
+  "P_emp": 0.0,
+  "passed": true
+ },
+ {
+  "cell": [
+   "sexagesimal",
+   "rej232",
+   1
+  ],
+  "real": 25.2661190032959,
+  "synth_mean": 18.710172653198242,
+  "synth_max": 20.27730941772461,
+  "P_emp": 0.0,
+  "passed": true
+ },
+ {
+  "cell": [
+   "lp00x01",
+   "mod",
+   1
+  ],
+  "real": 23.74773406982422,
+  "synth_mean": 20.923398590087892,
+  "synth_max": 23.767114639282227,
+  "P_emp": 0.1,
+  "passed": false
+ }
+]

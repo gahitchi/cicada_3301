@@ -1,0 +1,42 @@
+{
+ "id": "T175",
+ "title": "Number-driven word reorderings incl. Cicada numbers",
+ "origin": "this project",
+ "thread": "Structure of LP2 and how it was encoded",
+ "date_local": "2026-10-01 21:20",
+ "files": {
+  "prereg": "lp2-structure/PREREG_T170-T171.md",
+  "report": "lp2-structure/REPORT_T170-T172_production_pipeline_2026-10-01.md",
+  "scripts": "lp2-structure/scripts/",
+  "results": "lp2-structure/results/t175_*.json"
+ },
+ "map_rows": [],
+ "question": "Words would have been reordered by a number rule (decimation, columnar routes, prime/Fibonacci-first, sort by GP sums) before encryption.",
+ "coverage": {
+  "pre_encryption_reorder": [
+   "keyed_transposition",
+   "local_reorder"
+  ]
+ },
+ "range": "9,090 candidates and inverses: decimation steps whole text 2-2895, pages 2-60, clauses 2-40; columnar routes same ranges; prime/Fib positions first; sort by GP/value sums; T153 Cicada numbers",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "shuffled-copy maxima (3.42 +- 0.30)",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "page decimation 7, text decimation 1033, page columnar 5, prime-first: each top, z 15.5"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best z 3.23 (decimation 1477), family P 0.73",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "17 recurs sub-threshold (columnar 17 z 3.01, decimation 17 z 2.81), same as T172 lag 17."
+}

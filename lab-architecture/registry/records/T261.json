@@ -1,0 +1,41 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "date_local": "2026-10-05 14:20",
+ "id": "T261",
+ "origin": "Coordinator handoff (red-opening rule) tested key-free",
+ "title": "Do LP2's cipher statistics change at the 9 red-opening pages?",
+ "files": {
+  "scripts": "lab-architecture/tests/T261/hetero.py",
+  "results": "lab-architecture/tests/T261/result.json"
+ },
+ "question": "Doublet (skip-rule escape) rate, rune frequencies and adjacent differences differ between the 9 red-opening runs more than between runs cut at random pages.",
+ "coverage": {
+  "stream_start": [
+   "section_starts"
+  ]
+ },
+ "range": "9 runs at runes 0, 729, 1874, 3603, 5506, 6527, 7960, 9640, 12648; 5,000 random 9-run page partitions",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "random page partitions (8 random inner page starts)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "descriptive"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "a fresh random key per run with the same method is invisible here"
+ ],
+ "result": "NULL",
+ "best": "doublet G P 0.88 (rates 0.005-0.011 per run, more uniform than random cuts); rune freq P 0.54; adjacent difference P 0.13; 0/8 doublets across boundaries",
+ "confidence": "high",
+ "notes": "Same method and coin across all 9 runs; a key change at red openings is possible only as a new key of the same kind."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:12",
+ "confidence": "medium",
+ "result": "CHANCE",
+ "id": "T338",
+ "title": "Word-length palindrome at the book middle",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T338)",
+  "scripts": "lab-architecture/tests/T337/middle.py, mirror.py"
+ },
+ "question": "Is there mirror symmetry in word lengths around the middle?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "11-word palindrome (words 1,440-1,450, img 43) centred 2 runes from the rune middle 6,477.5; strength inside own-shuffle spread (K=50: 46/200 shuffles >= LP2); location only notable.",
+ "notes": ""
+}

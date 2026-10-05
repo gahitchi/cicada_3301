@@ -1,0 +1,39 @@
+{
+ "thread": "Everything connected inside LP2",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:25",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "OV-C10",
+ "title": "Systematic layout matching over all 15 contiguous splits",
+ "origin": "coordinator relay: overnight results of other threads",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "connected/OVERNIGHT_2026-10-20.md",
+  "scripts": "see report"
+ },
+ "question": "Systematic layout matching over all 15 contiguous splits",
+ "range": "LP2 img 17-74",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Only non-default full-page match 39~49; of 16 distinctive section pairs the s5/s6 cut (s6 middle) leaves 3 within (all s7~s8 red lines), 10 cross; only cuts at s5/s6 keep every drawing link inside a group. Tendency for layout, exact for drawings.",
+ "notes": "filed by lab thread from the report"
+}

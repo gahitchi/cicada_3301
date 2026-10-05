@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:16",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T374",
+ "title": "Fixed reorder inside 12-word blocks as the s1-s6 word-order rule",
+ "origin": "user via coordinator 10 Nov 23:12: follow-up of T373 (queue #3)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T374)",
+  "scripts": "lab-architecture/tests/T374/blockperm.py, phase.py, lag1.py"
+ },
+ "question": "Does reordering every 12-word block the same way turn ordered text (LP1 plaintext) into LP2 s1-s6s profile?",
+ "range": "LP2 img 17-72",
+ "null": "100 orders per procedure; 500 shuffles for phases; 300 for lag 1",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Same order in every 12-block: lag1 0.004, lag12 0.156, top 100/100 (LP1 as is -0.092, 0.161); new order per block, blocks 10/11/13/24, full shuffle all lose lag 12. LP2 s1-s6: lag1 0.005, lag12 positive in all 12 phases (0/500 shuffles). s7-s9: lag1 -0.049 (11/300), no lag 12. Stand-in assumption; clashes with T359.",
+ "notes": ""
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Official Cicada files",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "ISO1",
+ "title": "ISO patterns (observation)",
+ "origin": "coordinator relay (observation threads)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "cicada-official/ISO_PATTERNS_2026-10-19.md",
+  "scripts": "see report"
+ },
+ "question": "ISO patterns (observation)",
+ "range": "official ISO / disc files",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "560.13 and 560.17 sizes are palindromic primes; prime_echo prints primes 2..3301 pausing only at 1033 and 3301; disc 66,601 sectors (prime), no padding or hidden areas; no disc number equals an LP2 section length.",
+ "notes": "Lane covered: ISO number patterns vs LP2 structure."
+}

@@ -1,0 +1,55 @@
+{
+ "id": "M-D2",
+ "title": "Thematic passphrases through modern KDF/stream ciphers",
+ "origin": "user prior research",
+ "thread": "user's pre-project chats",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "D2"
+ ],
+ "question": "A thematic passphrase via ChaCha20/Salsa20/scrypt/PBKDF2 keys LP2.",
+ "coverage": {
+  "key_class": [
+   "crypto_stream"
+  ],
+  "key_material": [
+   "cicada_strings_hints",
+   "external_texts",
+   "clock_dates"
+  ],
+  "generator": [
+   "chacha_salsa",
+   "kdf_pbkdf2_scrypt"
+  ],
+  "stream_start": [
+   "section_starts"
+  ]
+ },
+ "range": "2,398 phrases (Cicada/LP vocabulary, cicada biology, philosophy, numbers, dates, casings) x ChaCha20, Salsa20, scrypt, PBKDF2 x salts {none, cicada, 3301, liberprimus} x section starts",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-4.11",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Passphrase space is unbounded. Controls not recorded in the map."
+}

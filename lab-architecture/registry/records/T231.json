@@ -1,0 +1,59 @@
+{
+ "id": "T231",
+ "title": "LP2 keeps LP1's interrupter convention (plaintext F left unencrypted, key not advanced) (own assumption)",
+ "origin": "Claude (lab thread), own assumption from the R8 residue; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 14:05",
+ "files": [
+  "lab-architecture/tests/T231/result.json"
+ ],
+ "question": "Does LP2 carry an excess of the F rune, as it would if plaintext F were written in clear the way solved LP1 pages do (32 of 48 plaintext F)?",
+ "coverage": {
+  "key_class": [
+   "true_pad",
+   "prng",
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "whole LP2 unigram count of F; word-first and word-last F shares",
+ "instrument": [
+  "other"
+ ],
+ "null": "binomial at 1/29",
+ "blind_spots": [
+  "key reuse with drift from skip-rule desync longer than the window",
+  "pairs closer than 50 runes"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "expected effect computed: +261 F runes (z 12.5) if every plaintext F were left in clear"
+ },
+ "power": 1.0,
+ "power_basis": "analytic",
+ "result": "NULL",
+ "best": "458 F vs 446.8 expected (z 0.54); far below the +261 the convention would add",
+ "residues": [],
+ "notes": "LP2 does not leave plaintext F in clear at any rate above ~10% of F occurrences. A key-skip on F with F still encrypted remains possible and is invisible key-free.",
+ "runtime_s": 60
+}

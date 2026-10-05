@@ -1,0 +1,65 @@
+{
+ "id": "T144",
+ "title": "Shared p55/p68 quote opening (5,7,2,3,4) as a shared phrase",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-10-01 11:15",
+ "files": {
+  "prereg": "directions/PREREG_T144_shared_quote_opening.md",
+  "report": "directions/PREREG_T144_shared_quote_opening.md (Results section)",
+  "scripts": "directions/scripts/t144_partA_shared_stream.py, t144_partB_cribs.py",
+  "results": "directions/t144/"
+ },
+ "map_rows": [
+  "B11"
+ ],
+ "question": "The p55 and p68 quotes share an opening phrase, keyed by a known stream, an LCG, or an English running key.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "key_class": [
+   "running_text",
+   "math_sequence",
+   "prng",
+   "published_pad"
+  ],
+  "key_material": [
+   "external_texts",
+   "solved_lp_text",
+   "none",
+   "full_seed_space",
+   "cicada_strings_hints"
+  ],
+  "generator": [
+   "drand48_perl",
+   "java"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ]
+ },
+ "range": "A: 145 streams (NLTK Gutenberg/Brown both spellings and directions, number sequences, base-29 constants, 340,691 OEIS mod 29, LP itself), every offset pair, 107M runes. B1: 321 phrase cribs (THEIR MEANING IS THE ROAD + 320 corpus phrases) through drand48/Java lattice. B2: 13-gram lookup. B3: English-key score",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "A: expected false matches 7e-4; B: 320 corpus phrases as null set",
+ "controls": {
+  "planted": 24,
+  "recovered": 19,
+  "note": "A 19/24 (misses: discards inside windows); B1 14/14; B2 and B3 planted running key found"
+ },
+ "power": 0.79,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "A: no match; B1: 0 pass (none > 11/21 crib runes); B2: 0 hits; B3: primary rank 272/321",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Post-hoc lead (chance of matching openings ~6e-4) remains open under a random-looking key. Power 0.79 is part A; B1 14/14. Key restarting at each quote excluded."
+}

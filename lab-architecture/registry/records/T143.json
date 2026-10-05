@@ -1,0 +1,50 @@
+{
+ "id": "T143",
+ "title": "Word-shape known-plaintext scan vs user source texts",
+ "origin": "this project",
+ "thread": "Where to move next",
+ "date_local": "2026-10-01",
+ "files": {
+  "prereg": "directions/PREREG_T143_wordshape_scan.md",
+  "report": "directions/PREREG_T143_wordshape_scan.md (Results section)",
+  "scripts": "directions/scripts/t143_wordshape_scan.py",
+  "results": "directions/results/t143_*.json",
+  "sources": "directions/sources/"
+ },
+ "map_rows": [
+  "B13",
+  "B5"
+ ],
+ "question": "A passage of one of the user's source texts is the plaintext of a 16+-word stretch of LP2 (word lengths survive the cipher).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "key_material": [
+   "external_texts"
+  ]
+ },
+ "range": "10 texts (Gospel of Thomas, Principia Discordia, Liber AL, Emerald Tablet, Blake MHH, Mabinogion, Emerson Essays, Kybalion, Corpus Hermeticum, Book of Lies); letter and book spelling; both directions; whole stream + 7 quotes",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "null longest run / best 20-word window from shuffled lengths (max 11-13 words)",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "16, 20, 34-word plants found exactly; 12-word plant found (run 13) but not above null"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "NULL",
+ "best": "longest runs 7-11 vs null max 10-13; smallest P 0.010 (Kybalion reversed, at null max); CH 11/14 quote hit rejected on reading",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Power applies to passages of ~16+ words; 13-14-word quotes borderline. Weakened later by T170/T192 (no English word order in LP2), since it assumes word order. No report file; results are in the PREREG."
+}

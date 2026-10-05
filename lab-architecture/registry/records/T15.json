@@ -1,0 +1,37 @@
+{
+ "id": "T15",
+ "title": "Which letter-level spelling",
+ "origin": "user prior research",
+ "thread": "user's prior chat research (checkpoints v7-v9, PREREG T1-T23)",
+ "date_local": "2026-09-26",
+ "files": {
+  "prereg": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/prereg/PREREG_authored_sums.md",
+  "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
+ },
+ "map_rows": [
+  "§1 C8"
+ ],
+ "question": "Word lengths would single out one letter-level orthography (V1, V1n, V2, V2i) vs LP1 spelling V0.",
+ "coverage": {},
+ "range": "5 orthographies, unigram length models, 300 held-out 2,911-word chunks each",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "calibration confusion matrix (accuracy V1 38%, V1n 18%, V2 65%, V2i 17%, V0 63%)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "calibration only"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "letter-level variants indistinguishable; V0 rejected (margin 0.031 vs calibration median 0.004)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Only 'TH is not one rune' is established. Robust to transcription (krisyotam) and line breaks. Addendum Part 14 X-Y."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-19 10:34",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T321",
+ "title": "LP1 openings as layout template",
+ "origin": "user \"do all the cheap checks now\" (via coordinator)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T321)",
+  "scripts": "inline (atomic csv)"
+ },
+ "question": "LP1 openings as layout template",
+ "range": "LP1 img 1-16",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "All 15 LP1 pages start text at y 730, also under picture/frame art (img 1, 3-4, 6-13); no 974/1218 start: lowered opening is LP2 + img 74 only (40, 44, 71, 74).",
+ "notes": ""
+}

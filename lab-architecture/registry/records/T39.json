@@ -1,0 +1,44 @@
+{
+ "id": "T39",
+ "title": "Red headings as key-restart points",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 07:14",
+ "files": {
+  "prereg": "t37-t40/PREREG_T39.md",
+  "scripts": "t37-t40/t39.py",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "§7 rank 6"
+ ],
+ "question": "Does the key restart at each of the 13 red runs?",
+ "coverage": {
+  "stream_start": [
+   "red_headings"
+  ]
+ },
+ "range": "13 red-run units, coincidences over first T=20 and T=40 positions",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2,000 circular rotations of each unit",
+ "controls": {
+  "planted": 1,
+  "recovered": 0,
+  "note": "digraph English with shared restarting key: P 0.31 (T=20), 0.047 (T=40); misses gate"
+ },
+ "power": 0.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "PARTIAL",
+ "best": "ratio 0.985 (P 0.56) at T=20, 0.929 (P 0.79) at T=40",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Inconclusive: underpowered (13 units). Exact alignment only, blind under drift (assumption ledger M4)."
+}

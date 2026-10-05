@@ -1,0 +1,37 @@
+{
+ "id": "M-G12",
+ "title": "Hidden JPEG after 05.jpg",
+ "origin": "this project",
+ "thread": "Original Liber Primus PDF / image forensics (memory lp-images-forensics, lp-pdf-provenance)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "memory": "/tmp/claude/memory/team/silo/lp-images-forensics.md"
+ },
+ "map_rows": [
+  "G12"
+ ],
+ "question": "Trailer data after 05.jpg holds new content.",
+ "coverage": {},
+ "range": "trailer read",
+ "instrument": [
+  "other"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "reversed JPEG + 360 B ASCII giving the 1033 square (rows sum to 1033)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Known; LP1 batch."
+}

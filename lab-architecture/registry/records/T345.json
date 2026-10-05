@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:19",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T345",
+ "title": "Step 12 around the red titles",
+ "origin": "overnight follow-up of T342",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T345)",
+  "scripts": "lab-architecture/tests/T345/titles.py"
+ },
+ "question": "Does step 12 count the title words?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s1-s6 lag-12 pairs spanning a title mean 0.442 (57), with a title end 0.317 (56), others 0.084 (1,658); titles dropped: spanning pairs -0.053. Driven by s2 opening (sum 15.3/9 pairs) and s3 opening (6.0/5); other 6 titles 0.0-1.3; 26/2000 random block placements reach 0.442.",
+ "notes": ""
+}

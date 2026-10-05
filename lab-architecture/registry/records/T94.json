@@ -1,0 +1,44 @@
+{
+ "id": "T94",
+ "title": "Doublet escape vs key value at short-word cribs",
+ "origin": "this project",
+ "thread": "Which cipher fits the unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "cipher-fingerprint/PREREG_T94_escape_vs_key.md",
+  "report": "cipher-fingerprint/REPORT_T94_escape_vs_key_2026-09-30.md",
+  "scripts": "cipher-fingerprint/scripts/t94.py",
+  "results": "cipher-fingerprint/results/t94.json"
+ },
+ "map_rows": [
+  "A3"
+ ],
+ "question": "The 1-in-5 doublet escape depends on the key (key in a small set, key unchanged) or the plaintext class.",
+ "coverage": {},
+ "range": "20 escapes on crib runes (11 in-word) of 86 surviving doublets; H1 key in fixed 6/7-set, H2 key unchanged / change within +-2, H3 plaintext F / vowel; Vigenere and Beaufort",
+ "instrument": [
+  "crib_match",
+  "structural_stat"
+ ],
+ "null": "5,000-draw shuffle over crib positions; bar P<0.001 per statistic (10 statistics)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "planted-rule power: H2 100%, H1 key-set 1%"
+ },
+ "power": 1.0,
+ "power_basis": "measured curve",
+ "blind_spots": [
+  "G3"
+ ],
+ "result": "NULL",
+ "best": "H2 P 0.06; 4 in-word escapes where English cannot double (TH-TH, S-S-EA, E-E-W, W-W-P)",
+ "residues": [
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Power 1.0 applies to H2 (escape only where key unchanged / plaintext doubled), which is excluded. H1 key-subset untested (power 1%). Coverage left empty: a property of the skip rule, not a key family."
+}

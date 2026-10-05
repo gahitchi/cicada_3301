@@ -1,0 +1,43 @@
+{
+ "id": "T93",
+ "title": "Collision-check representation (rune identity vs letters/bytes)",
+ "origin": "this project",
+ "thread": "Which cipher fits the unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "cipher-fingerprint/PREREG_T93_collision_representation.md",
+  "report": "cipher-fingerprint/REPORT_T93_collision_representation_2026-09-30.md",
+  "scripts": "cipher-fingerprint/scripts/t93.py",
+  "results": "cipher-fingerprint/results/t93.json"
+ },
+ "map_rows": [
+  "A3"
+ ],
+ "question": "The doublet check compared a Latin-letter or byte representation rather than rune identity.",
+ "coverage": {},
+ "range": "7 representations (rune identity; last->first letter x3 spellings; first letter; last letter; any shared letter; OE rune-name initial; UTF-8 last byte)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "surrogate streams per representation (P 0.27-0.85); solved sections as negative control",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "negative control only (solved sections)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "FACT",
+ "best": "Rune identity; digraph doublets O/E 0.22 like the rest; predicted extra pairs O/E 0.92-1.13; survivors uniform over runes (chi2 27.8/28)",
+ "residues": [
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

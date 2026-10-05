@@ -1,0 +1,42 @@
+{
+ "origin": "Own assumption: structure first (user 5 Oct 13:00)",
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "id": "T256",
+ "title": "LP2's punctuation layer is real-text punctuation: double quotes sit beside clause marks",
+ "date_local": "2026-10-05 13:15",
+ "files": {
+  "scripts": "lab-architecture/tests/T256/quotes_at_marks.py",
+  "results": "lab-architecture/tests/T256/result_quotes.json"
+ },
+ "question": "LP2's 14 double-quote marks fall next to clause marks no more often than chance (0.058 per word break).",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "14 LP2 double quotes from atomic/derived/quotes.json; also clause ends at full line ends (interactive, script not kept)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "binomial with the clause-break share of word breaks",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "post hoc, not pre-registered"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "post hoc",
+  "LP1 quote pairing incomplete"
+ ],
+ "result": "FACT",
+ "best": "8 of 14 beside a clause mark vs 0.81 expected (binomial P 3e-7); pattern '. \"' and '\" .' as in English quotation. Clause ends at full line ends 15 vs 6.3 expected (LP1 14 vs 4.5): a typesetting habit shared with LP1.",
+ "confidence": "medium",
+ "notes": "Excludes construction C (random marks): sentence and quote marks come from a real punctuated text, while word order inside them is gone (T255)."
+}

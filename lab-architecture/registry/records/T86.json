@@ -1,0 +1,41 @@
+{
+ "id": "T86",
+ "title": "phi(page) mod 29 on held-out pages and fresh counts",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t86_totient.py",
+  "results": "residue-retest/results/t86_totient.json"
+ },
+ "map_rows": [
+  "J8"
+ ],
+ "question": "R20: page counts equal phi(page) mod 29 by design.",
+ "coverage": {},
+ "range": "(a) solved pages 0-14, 71, 72, same 9 count types; (b) 6 fresh counts on unsolved pages (F runes, surviving doublets, one-rune words, red runes, split words, ticks)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "shuffle each count across pages",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "original planted control fired"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "held-out 9 vs 7.9 P 0.39; fresh 15 vs 17.1 P 0.76",
+ "residues": [
+  "R20"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

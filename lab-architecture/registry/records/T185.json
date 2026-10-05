@@ -1,0 +1,62 @@
+{
+ "id": "T185",
+ "title": "Mersenne Twister full seeds restarting at red headings",
+ "origin": "this project",
+ "thread": "AN END page inside the book",
+ "date_local": "2026-10-02 16:20",
+ "files": {
+  "prereg": "image-key/t185/PREREG_T185.md",
+  "report": "image-key/t185/REPORT_T185_mt_heading_seeds_2026-10-02.md",
+  "scripts": "image-key/scripts/t185.py, t185.c",
+  "results": "image-key/t185/"
+ },
+ "map_rows": [],
+ "question": "A Python/Ruby/PHP Mersenne Twister reseeded at a red heading would reproduce one of the 31,823 T183 heading cribs.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "py_mt",
+   "ruby_mt",
+   "php7_mt",
+   "php5_mt"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "independent_coin",
+   "same_generator_coin"
+  ],
+  "stream_start": [
+   "red_headings"
+  ]
+ },
+ "range": "all 2^32 seeds; Python 3/2 seed(int), Ruby init_by_array and init_genrand, PHP 7 and PHP 5 mt_srand; 9 red headings; 33 key/coin programs (cm0-cm3); 3 signs; 0-2 redraws; first 11-13 draws vs 31,823 cribs",
+ "instrument": [
+  "crib_match"
+ ],
+ "null": "exact crib reproduction",
+ "controls": {
+  "planted": 20,
+  "recovered": 19,
+  "note": "miss had 3 redraws, outside the 0-2 limit"
+ },
+ "power": 0.95,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "0 crib hits (21.5 core-h)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Conditional on the crib set. glibc random() and MSVC rand() controls pass but not run (~3.5 h, held)."
+}

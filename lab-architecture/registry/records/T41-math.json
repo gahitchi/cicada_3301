@@ -1,0 +1,48 @@
+{
+ "id": "T41-math",
+ "title": "Where the in-word lag-5 excess lives; position-locked word keys; in-word self-keying",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages",
+ "date_local": "2026-09-30 07:36",
+ "files": {
+  "prereg": "t41/PREREG_T41.md",
+  "scripts": "t41/",
+  "memory": "silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "R28"
+ ],
+ "question": "Is the lag-5 excess explained by c = p + K[j] + o_w or by in-word self-keying c_i = p_i + f(c_{i-d})?",
+ "coverage": {
+  "key_class": [
+   "word_level",
+   "feedback_autokey"
+  ]
+ },
+ "range": "Test A: j=0..5, d=2..7 cells with >= 40 words; Test B: d=1..7, any f; plus quote retry (6.46M words)",
+ "instrument": [
+  "structural_stat",
+  "word_shape"
+ ],
+ "null": "1,000 (A) / 300 (B) synthetic streams with real word breaks and doublet rule",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "A control Z~170 P 0.003; B control z~29"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1"
+ ],
+ "result": "NULL",
+ "best": "A: Z -4.6, P 0.79; B: d=5 z +1.9 (P 0.043), others |z|<1.6; quotes P 0.54/0.066/0.95/1.0",
+ "residues": [
+  "R28"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Number collides with page-numerology T41 and drop-cap T41. With T37-math, all simple word-bound keys excluded."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 16:15",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T297",
+ "title": "Page fill: lines per page against the layout",
+ "origin": "own follow-up from layer map (user: minutes-long steps)",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T297 section)",
+  "scripts": "inline"
+ },
+ "question": "Does the number of lines per page carry structure beyond the mapped layout?",
+ "range": "56 pages",
+ "null": "none (observation)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation; RGB thresholds checked on crops"
+ },
+ "blind_spots": [],
+ "best": "All pages 12 lines except section first/last pages, img 23, list pages 53-55 (11) and base-60 pages 66-68 (13). Nothing beyond the layout.",
+ "notes": ""
+}

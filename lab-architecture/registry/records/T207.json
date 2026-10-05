@@ -1,0 +1,56 @@
+{
+ "id": "T207",
+ "title": "Own assumptions on how doubled runes were avoided (filler rune, letter swap, card deck) and encryption order",
+ "origin": "Claude (lab thread), own assumptions; user: \"go on with the research\" (10:38)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 10:55",
+ "files": [
+  "lab-architecture/tests/T207/test.py",
+  "lab-architecture/tests/T207/result.json"
+ ],
+ "question": "B1 filler rune inserted at a would-be doublet; B2 next two letters swapped; B3 key dealt from a shuffled 29-card deck (weighted lag statistic); B4 encryption runs in printed reading order across lines.",
+ "coverage": {
+  "key_class": [
+   "hand_made"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle"
+  ]
+ },
+ "range": "all 12,956 unsolved LP2 runes; atomic/runes.csv word, line, page, drop-cap fields",
+ "instrument": [
+  "other"
+ ],
+ "null": "simulated English under each mechanism vs the observed skip rule (20-40 sims each)",
+ "blind_spots": [
+  "B1/B2 differ from the skip rule only by ~1.5-1.8 sd in lag-1 rate",
+  "B3 deck power 0.48 at P 0.01: data-limited"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "simulation power per mechanism reported"
+ },
+ "power": 0.5,
+ "power_basis": "simulation",
+ "result": "PARTIAL",
+ "best": "B4 FACT: doublets across line breaks 4/593 vs 20.4 expected without the rule (encryption runs in reading order across lines and pages). B1 filler lag-1 ratio 0.25+-0.03, B2 swap 0.23+-0.02, skip rule 0.20+-0.02, LP2 0.192 (both disfavoured, not excluded). B3 deck: LR 2.5:1 for a random key, undecidable with LP2's length.",
+ "residues": [],
+ "notes": "Key-free evidence about the key mechanism is near exhausted: what remains differs from a random key by under 2 sd at LP2's length (also T210 information argument). Next own assumptions must name a key source.",
+ "runtime_s": 1500
+}

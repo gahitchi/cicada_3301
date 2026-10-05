@@ -1,0 +1,50 @@
+{
+ "id": "T83",
+ "title": "Word-length skeleton vs solved text, letter-level respelling",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t83_t84.py",
+  "results": "residue-retest/results/t83_t84.json"
+ },
+ "map_rows": [
+  "B13"
+ ],
+ "question": "R9: the unsolved word-length skeleton matches a window of the solved text (14/20) beyond chance once the spelling is right.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "key_material": [
+   "solved_lp_text"
+  ]
+ },
+ "range": "best 20-word window, solved plaintext respelled V2 (TH split) and V1 (all digraphs split)",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "1000 shuffles of the unsolved word-length order",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none (as original)"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5"
+ ],
+ "result": "EXPLAINED",
+ "best": "12/20 for both respellings, P 0.99 (original 14/20, P 0.08 came from LP1 printed spelling)",
+ "residues": [
+  "R9"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

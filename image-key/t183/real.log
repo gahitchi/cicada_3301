@@ -1,0 +1,26 @@
+  0/31823 3s passed 0
+  2000/31823 70s passed 0
+  4000/31823 138s passed 0
+  6000/31823 195s passed 0
+  8000/31823 265s passed 0
+  10000/31823 334s passed 0
+  12000/31823 404s passed 0
+  14000/31823 466s passed 0
+  16000/31823 519s passed 0
+  18000/31823 571s passed 0
+  20000/31823 623s passed 0
+  22000/31823 676s passed 0
+  24000/31823 736s passed 0
+  26000/31823 804s passed 0
+  28000/31823 871s passed 0
+  30000/31823 940s passed 0
+0 (15, [8, 5]) {'n': 3135, 'consistent': 159, 'best': -0.5402958393096924, 'best_crib': 'DIUINITY ALONG'}
+729 (18, [2, 11, 3]) {'n': 967, 'consistent': 54, 'best': -0.6497557163238525, 'best_crib': 'OF QUETZLCOATL'}
+1541 (21, [4, 1, 4, 2]) {'n': 1538, 'consistent': 42952, 'best': -0.43900537490844727, 'best_crib': 'WILL I BEAR MY'}
+1860 (22, [2, 4, 3, 2, 3]) {'n': 7577, 'consistent': 363, 'best': -0.5150020122528076, 'best_crib': 'TO LAST THE OF THE'}
+1874 (23, [4, 8]) {'n': 4730, 'consistent': 6131, 'best': -0.46420958638191223, 'best_crib': 'THEM FOLLOWNG'}
+3612 (30, [4, 2, 5]) {'n': 5081, 'consistent': 141034, 'best': -0.4584583640098572, 'best_crib': 'THIS HE DOING'}
+5506 (38, [2, 6, 3, 5]) {'n': 3192, 'consistent': 164, 'best': -0.5797231197357178, 'best_crib': 'OF MASTER THE KNOWN'}
+6527 (42, [3, 12, 4]) {'n': 680, 'consistent': 30, 'best': -0.6803096532821655, 'best_crib': 'AND IMPERMANENCE'}
+12597 (68, [5, 4, 4, 11, 2, 3, 2, 6, 5, 5, 2, 2]) {'n': 4923, 'consistent': 241, 'best': -0.5863088965415955, 'best_crib': 'PAINS THAT HAVE'}
+items 31823 passed 0 1002s

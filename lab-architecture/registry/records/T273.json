@@ -1,0 +1,40 @@
+{
+ "id": "T273",
+ "origin": "Own assumption: structure first (block 6)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 12:35",
+ "title": "Were LP2's red headings left out of the word shuffle (heading-like word lengths)?",
+ "files": {
+  "data": "atomic/derived/lp2_red_spans.json (computed inline, numbers in this record)"
+ },
+ "question": "Red heading spans start with a short word (A/AN/THE/SOME as in LP1's headings) more often than body words.",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "16 red heading events (50 words) vs 2,896 LP2 words",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "binomial with the body share of <= 3-rune words (0.432)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "no power at n = 16"
+ },
+ "power": 0.2,
+ "power_basis": "default",
+ "blind_spots": [
+  "n = 16"
+ ],
+ "result": "NULL",
+ "best": "first word <= 3 runes in 10/16 (P 0.10); heading words mean 4.26 vs body 4.47 (z -0.65)",
+ "confidence": "low",
+ "notes": "Cannot tell whether headings took part in the shuffle.",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false
+}

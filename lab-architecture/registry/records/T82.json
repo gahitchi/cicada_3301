@@ -1,0 +1,48 @@
+{
+ "id": "T82",
+ "title": "Repeated 5-grams with identical word split (DJU-BEI)",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t82_repeats.py",
+  "results": "residue-retest/results/t82_repeats.json"
+ },
+ "map_rows": [
+  "A13"
+ ],
+ "question": "R8: repeated ciphertext stretches with the same word split mark key reuse over repeated plaintext.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "periodic"
+  ]
+ },
+ "range": "all repeated n-grams n>=5 in unsolved LP2",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2000 (or 1000) DG surrogate streams: uniform runes + probability-q redraw (q 0.813), real word breaks where needed",
+ "controls": {
+  "planted": 6,
+  "recovered": 6,
+  "note": "6 planted 8-rune plaintext+key reuse repeats"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "as registered 5/6 share split (null 0.73, P 0.0015) but 2 are DJU-BEI's own 5-grams; discovery-free 3/4, P 0.029 (DG) / 0.036 (position-preserving)",
+ "residues": [
+  "R8"
+ ],
+ "supersedes": [],
+ "superseded_by": [
+  "T82b"
+ ],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Passed as registered but not independent of the discovery; sub-threshold, not promoted. Confirmatory extension is T82b (Addendum A). Pairs to check under any key candidate: BMRNM img39 l3/img65 l10, OUNWM img45 l9/img50 l3, I|MNGYA img60 l11/img71 l5. Coverage key_class is the reuse readings (PRNG with restarts, periodic) the statistic targets."
+}

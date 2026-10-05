@@ -1,0 +1,37 @@
+{
+ "id": "M-J17",
+ "title": "TheronEagle word-length repeat [6,7,6,3,6,4,3,3]",
+ "origin": "community",
+ "thread": "Unanalysed external files",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "report": "external/ANOMALIES.md A2"
+ },
+ "map_rows": [
+  "J17"
+ ],
+ "question": "Does the claimed repeating word-length pattern recur in LP2?",
+ "coverage": {},
+ "range": "pages 0-54",
+ "instrument": [
+  "word_shape"
+ ],
+ "null": "200 word-order shuffles",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "once (page 30); 0 repeated 8-patterns vs 0.95 null",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

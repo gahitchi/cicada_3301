@@ -1,0 +1,44 @@
+{
+ "id": "M-dukotah",
+ "title": "Lanes closed only by Dukotah (map §3)",
+ "origin": "Dukotah",
+ "thread": "Dukotah/cicada3301 (external)",
+ "date_local": "2026-08-31",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "Dukotah/cicada3301 ELIMINATION-LEDGER.md, LEDGER.json (commit 396001a, 2026-08-31)"
+ },
+ "map_rows": [
+  "§3"
+ ],
+ "question": "Summary of LP2 lanes closed by Dukotah and not reproduced here.",
+ "coverage": {},
+ "range": "periodic keys to 2000 and page-on-page reuse; ~200 running-key texts (incl. ARMADA-20 Blake MHH); 224-text skeleton scan (LP1 spelling); R11/R22/R23 hinted artwork channels; R17 public pads; R27 Py2.7 full 2^32; B-04 keyed-stream dictionary slices; E-01 payload RSA",
+ "instrument": [
+  "ioc",
+  "english_trigram",
+  "word_shape",
+  "other"
+ ],
+ "null": "Dukotah's own nulls (not reviewed here)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not reviewed; external"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [
+  "G5",
+  "G1",
+  "G4"
+ ],
+ "result": "NULL",
+ "best": "all null per ledger",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Independent, not reproduced. Skeleton scan assumed LP1 spelling (G5), so it is misspecified for letter-level LP2 (C8). Row-level records: M-A2 (periods), M-C8 (R27), M-E2 (R17/R28). Running keys are excluded independently by the IoC argument (B5)."
+}

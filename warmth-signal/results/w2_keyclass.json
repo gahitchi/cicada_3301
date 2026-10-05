@@ -1,0 +1,182 @@
+[
+ {
+  "cls": "flat (true random, floats, big integers)",
+  "sign": "beau",
+  "llr_obs": -0.78,
+  "llr_if_flat": -0.18,
+  "sd_flat": 1.62,
+  "llr_if_true": -0.3,
+  "z_vs_flat": -0.37,
+  "separable": false
+ },
+ {
+  "cls": "bytes mod 29 (0-255)",
+  "sign": "beau",
+  "llr_obs": -1.07,
+  "llr_if_flat": 0.17,
+  "sd_flat": 1.65,
+  "llr_if_true": 0.5,
+  "z_vs_flat": -0.75,
+  "separable": false
+ },
+ {
+  "cls": "printable ASCII codes mod 29 (32-126)",
+  "sign": "beau",
+  "llr_obs": -2.05,
+  "llr_if_flat": -3.46,
+  "sd_flat": 3.91,
+  "llr_if_true": 2.5,
+  "z_vs_flat": 0.36,
+  "separable": false
+ },
+ {
+  "cls": "uppercase ASCII codes mod 29 (65-90)",
+  "sign": "varb",
+  "llr_obs": -27.43,
+  "llr_if_flat": -28.46,
+  "sd_flat": 9.23,
+  "llr_if_true": 25.2,
+  "z_vs_flat": 0.11,
+  "separable": true
+ },
+ {
+  "cls": "lowercase ASCII codes mod 29 (97-122)",
+  "sign": "varb",
+  "llr_obs": -27.0,
+  "llr_if_flat": -26.35,
+  "sd_flat": 5.35,
+  "llr_if_true": 27.3,
+  "z_vs_flat": -0.12,
+  "separable": true
+ },
+ {
+  "cls": "letter index A-Z (0-25)",
+  "sign": "vig",
+  "llr_obs": -16.56,
+  "llr_if_flat": -30.82,
+  "sd_flat": 6.93,
+  "llr_if_true": 25.9,
+  "z_vs_flat": 2.06,
+  "separable": true
+ },
+ {
+  "cls": "hex digit (0-15)",
+  "sign": "beau",
+  "llr_obs": -101.91,
+  "llr_if_flat": -133.74,
+  "sd_flat": 14.66,
+  "llr_if_true": 107.8,
+  "z_vs_flat": 2.17,
+  "separable": true
+ },
+ {
+  "cls": "decimal digit (0-9)",
+  "sign": "beau",
+  "llr_obs": -387.35,
+  "llr_if_flat": -442.21,
+  "sd_flat": 31.34,
+  "llr_if_true": 353.5,
+  "z_vs_flat": 1.75,
+  "separable": true
+ },
+ {
+  "cls": "two decimal digits mod 29 (00-99)",
+  "sign": "vig",
+  "llr_obs": -2.37,
+  "llr_if_flat": -4.29,
+  "sd_flat": 3.3,
+  "llr_if_true": 3.8,
+  "z_vs_flat": 0.58,
+  "separable": false
+ },
+ {
+  "cls": "three decimal digits mod 29 (000-999)",
+  "sign": "beau",
+  "llr_obs": 0.98,
+  "llr_if_flat": 0.33,
+  "sd_flat": 1.64,
+  "llr_if_true": -0.1,
+  "z_vs_flat": 0.4,
+  "separable": false
+ },
+ {
+  "cls": "base64 index mod 29 (0-63)",
+  "sign": "beau",
+  "llr_obs": -3.41,
+  "llr_if_flat": -5.49,
+  "sd_flat": 3.09,
+  "llr_if_true": 6.3,
+  "z_vs_flat": 0.67,
+  "separable": false
+ },
+ {
+  "cls": "card from 52-card deck mod 29",
+  "sign": "beau",
+  "llr_obs": -2.6,
+  "llr_if_flat": -9.3,
+  "sd_flat": 4.74,
+  "llr_if_true": 8.2,
+  "z_vs_flat": 1.41,
+  "separable": true
+ },
+ {
+  "cls": "two dice 6x6 index mod 29 (0-35)",
+  "sign": "beau",
+  "llr_obs": -15.16,
+  "llr_if_flat": -23.39,
+  "sd_flat": 6.25,
+  "llr_if_true": 20.6,
+  "z_vs_flat": 1.32,
+  "separable": true
+ },
+ {
+  "cls": "GP prime of a random rune, mod 29",
+  "sign": "varb",
+  "llr_obs": -79.51,
+  "llr_if_flat": -92.18,
+  "sd_flat": 13.41,
+  "llr_if_true": 83.6,
+  "z_vs_flat": 0.94,
+  "separable": true
+ },
+ {
+  "cls": "English text as running key (runes)",
+  "sign": "varb",
+  "llr_obs": -255.95,
+  "llr_if_flat": -273.7,
+  "sd_flat": 26.77,
+  "llr_if_true": 287.1,
+  "z_vs_flat": 0.66,
+  "separable": true
+ },
+ {
+  "cls": "English text as running key (runes)",
+  "sign": "beau",
+  "llr_obs": -269.12,
+  "llr_if_flat": -284.99,
+  "sd_flat": 21.48,
+  "llr_if_true": 301.7,
+  "z_vs_flat": 0.74,
+  "separable": true
+ },
+ {
+  "cls": "English text ASCII bytes mod 29",
+  "sign": "beau",
+  "llr_obs": -211.56,
+  "llr_if_flat": -209.72,
+  "sd_flat": 20.25,
+  "llr_if_true": 207.5,
+  "z_vs_flat": -0.09,
+  "separable": true
+ },
+ {
+  "cls": "GP primes of English runes mod 29",
+  "sign": "vig",
+  "llr_obs": -448.82,
+  "llr_if_flat": -453.84,
+  "sd_flat": 33.79,
+  "llr_if_true": 466.4,
+  "z_vs_flat": 0.15,
+  "separable": true
+ }
+]

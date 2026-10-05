@@ -1,0 +1,1 @@
+{"score": 79.85564422607422, "b": 11, "end": [7651, 60332], "sign": "varb", "kind": "control", "name": "phi", "rule": "2h_rej232", "k": 5, "secs": 414, "start": 60000, "n": 150, "at": 7500, "sign_plant": "varb", "b_plant": 18, "keep": [11, 13, 3], "end_plant": [7649, 60331]}

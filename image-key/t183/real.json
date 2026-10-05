@@ -1,0 +1,61 @@
+{
+ "per_heading": {
+  "0": {
+   "n": 3135,
+   "consistent": 159,
+   "best": -0.5402958393096924,
+   "best_crib": "DIUINITY ALONG"
+  },
+  "729": {
+   "n": 967,
+   "consistent": 54,
+   "best": -0.6497557163238525,
+   "best_crib": "OF QUETZLCOATL"
+  },
+  "1541": {
+   "n": 1538,
+   "consistent": 42952,
+   "best": -0.43900537490844727,
+   "best_crib": "WILL I BEAR MY"
+  },
+  "1860": {
+   "n": 7577,
+   "consistent": 363,
+   "best": -0.5150020122528076,
+   "best_crib": "TO LAST THE OF THE"
+  },
+  "1874": {
+   "n": 4730,
+   "consistent": 6131,
+   "best": -0.46420958638191223,
+   "best_crib": "THEM FOLLOWNG"
+  },
+  "3612": {
+   "n": 5081,
+   "consistent": 141034,
+   "best": -0.4584583640098572,
+   "best_crib": "THIS HE DOING"
+  },
+  "5506": {
+   "n": 3192,
+   "consistent": 164,
+   "best": -0.5797231197357178,
+   "best_crib": "OF MASTER THE KNOWN"
+  },
+  "6527": {
+   "n": 680,
+   "consistent": 30,
+   "best": -0.6803096532821655,
+   "best_crib": "AND IMPERMANENCE"
+  },
+  "12597": {
+   "n": 4923,
+   "consistent": 241,
+   "best": -0.5863088965415955,
+   "best_crib": "PAINS THAT HAVE"
+  }
+ },
+ "passed": [],
+ "n_items": 31823,
+ "seconds": 1002.3843560218811
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:15",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T373",
+ "title": "Step-12 fingerprint vs word-dealing procedures (LP1 plaintext stand-in)",
+ "origin": "user via coordinator 10 Nov 23:12 (continue until 01:00 local): queue #2",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T373)",
+  "scripts": "lab-architecture/tests/T373/deal.py, lp1prof.py, lp1mech.py, segcheck.py"
+ },
+ "question": "Which dealing procedures leave a single word-length peak at one step, as LP2 s1-s6 at 12?",
+ "range": "LP2 img 17-72",
+ "null": "200-300 own-shuffles of word lengths",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "LP1 plaintext unscrambled already has it: lag 12 0.161 (0/200 shuffles), 24 0.027, 36 -0.041; seg 3 and 4 top lag 12 (0/300, 2/300). Carried by long words ~12 apart, no repeated phrases. Piles/every-k-th divide the lag, riffle multiplies it, block reversal keeps 12 only for k dividing 12. Step 12 looks like an authorial prose trait.",
+ "notes": ""
+}

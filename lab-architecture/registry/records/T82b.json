@@ -1,0 +1,48 @@
+{
+ "id": "T82b",
+ "title": "Repeated 4-grams (not inside longer repeats) with identical word split",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (Addendum A 06:20 UTC = 08:20 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t82b_repeats4.py",
+  "results": "residue-retest/results/t82b_repeats4.json"
+ },
+ "map_rows": [
+  "A13"
+ ],
+ "question": "R8 confirmatory: repeated 4-grams outside longer repeats share their word split more often than chance.",
+ "coverage": {
+  "key_class": [
+   "prng",
+   "periodic"
+  ]
+ },
+ "range": "repeated non-overlapping 4-grams not contained in any repeated 5+-gram (118 pairs)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "2000 DG streams with real word breaks; 2000 position-preserving shuffles (position in word, word length capped 8)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "T82 control (6/6) applies; no separate 4-gram plant stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "33/118 vs 30.1 (P 0.33 DG) and 28.2 (P 0.20 position-preserving)",
+ "residues": [
+  "R8"
+ ],
+ "supersedes": [
+  "T82"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Id from PREREG Addendum A (suffix b, same thread). Not in the w3 id list but registered as its own test."
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-11-11 01:20",
+ "confidence": "medium",
+ "result": "PARTIAL",
+ "id": "T379",
+ "title": "Where step 12 lives in LP1 plaintext",
+ "origin": "coordinator note 10 Nov 23:20 under user approval until 01:00 local",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T379)",
+  "scripts": "lab-architecture/tests/T379/where.py"
+ },
+ "question": "Which LP1 pages carry the lag-12 peak, and what kind of text are they?",
+ "range": "LP2 img 17-72",
+ "null": "leave-one-page-out",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Spread over running prose: leave-one-page-out 0.115-0.182 (all 0.161); 14 of 17 pages positive; top carriers koan (img 7-9), warning (1), welcome (3-4), LOSS essay (10). Survives dropping 2 strongest (0.113, top); fades after 4. No formula, list or fixed-length unit. LP2 chain spots show no visible feature that s5, s7-s9 lack.",
+ "notes": ""
+}

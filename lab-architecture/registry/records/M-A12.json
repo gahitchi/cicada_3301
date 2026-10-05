@@ -1,0 +1,41 @@
+{
+ "id": "M-A12",
+ "title": "Classic hand ciphers and rotor machines",
+ "origin": "this project",
+ "thread": "Map of closed research lanes (research map v2)",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "A12"
+ ],
+ "question": "Chaocipher, Solitaire, keyed autokey or a rotor machine would explain LP2.",
+ "coverage": {
+  "key_class": [
+   "classic_machine",
+   "feedback_autokey"
+  ]
+ },
+ "range": "Chaocipher-29 (234 variants), Solitaire-31, keyed autokey, 1-3 rotor machines",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "doublet ratio 0.7-1.2 (LP2 0.19); 1-2 rotors would give 1.97x at lag 841 (LP2 1.03)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "None avoids repeats; 3+ rotors undetectable by period but also do not avoid repeats."
+}

@@ -1,0 +1,20 @@
+T160 {'best': 'T160 spot line,c', 'max_z': np.float64(1.1603209331999638), 'p_family': np.float64(0.6513486513486514), 'null_maxz_95': 2.476256198887085, 'n': 1000}
+T161 {'best': 'T161 f(row)+g(col) same-page pairs, cols from start', 'max_z': np.float64(1.6948830019420504), 'p_family': np.float64(0.18081918081918083), 'null_maxz_95': 2.317538853425075, 'n': 1000}
+T162 {'best': 'T162 tile c%2 page-line%1', 'max_z': np.float64(4.748741808458421), 'p_family': np.float64(0.002997002997002997), 'null_maxz_95': 3.76412103419024, 'n': 1000}
+T164 {'best': 'T164 diag line-c shared', 'max_z': np.float64(0.10488710316962269), 'p_family': np.float64(1.0), 'null_maxz_95': 2.9101234274906944, 'n': 1000}
+T162 tile c%2 page-line%1                               real 0.03457 null 0.03448 z 4.75 p 0.001
+T162 tile c%10 page-line%1                              real 0.03472 null 0.03448 z 4.24 p 0.001
+T162 tile c%18 page-line%1                              real 0.03480 null 0.03448 z 4.16 p 0.001
+T162 tile c%10 global-line%2                            real 0.03482 null 0.03448 z 3.98 p 0.001
+T162 tile c%22 global-line%2                            real 0.03499 null 0.03448 z 3.94 p 0.001
+T162 tile c%25 global-line%2                            real 0.03500 null 0.03448 z 3.93 p 0.001
+T162 tile c%26 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%27 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%28 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%29 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%30 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%31 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%32 global-line%2                            real 0.03500 null 0.03448 z 3.89 p 0.001
+T162 tile c%18 global-line%2                            real 0.03492 null 0.03448 z 3.88 p 0.001
+T162 tile c%20 global-line%2                            real 0.03495 null 0.03448 z 3.84 p 0.001
+secs 95.8764636516571

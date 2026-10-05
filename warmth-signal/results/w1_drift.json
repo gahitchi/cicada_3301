@@ -1,0 +1,110 @@
+[
+ {
+  "rep": 0,
+  "case": "right key stream",
+  "discards": 387,
+  "f": 0.9998276118193568,
+  "longest": 12954,
+  "llr": 8605.425640169167,
+  "final_offset": 387
+ },
+ {
+  "rep": 0,
+  "case": "seed off by one",
+  "discards": 387,
+  "f": 0.01918183533679402,
+  "longest": 16,
+  "llr": -105.13945307580434,
+  "final_offset": 566
+ },
+ {
+  "rep": 0,
+  "case": "right key, first 60% only then random",
+  "discards": 387,
+  "f": 0.6077498985424152,
+  "longest": 7782,
+  "llr": 5354.908110135897,
+  "final_offset": 461
+ },
+ {
+  "rep": 0,
+  "case": "random key",
+  "discards": 387,
+  "f": 0.02010350721010893,
+  "longest": 13,
+  "llr": -105.0378447737603,
+  "final_offset": 61
+ },
+ {
+  "rep": 1,
+  "case": "right key stream",
+  "discards": 374,
+  "f": 0.9999179684582092,
+  "longest": 12956,
+  "llr": 8628.289262437218,
+  "final_offset": 374
+ },
+ {
+  "rep": 1,
+  "case": "seed off by one",
+  "discards": 374,
+  "f": 0.019803140867774714,
+  "longest": 22,
+  "llr": -104.68443170217506,
+  "final_offset": 498
+ },
+ {
+  "rep": 1,
+  "case": "right key, first 60% only then random",
+  "discards": 374,
+  "f": 0.610339151775039,
+  "longest": 7780,
+  "llr": 5368.924707281876,
+  "final_offset": 513
+ },
+ {
+  "rep": 1,
+  "case": "random key",
+  "discards": 374,
+  "f": 0.02259858620172514,
+  "longest": 23,
+  "llr": -100.86967180258216,
+  "final_offset": 426
+ },
+ {
+  "rep": 2,
+  "case": "right key stream",
+  "discards": 380,
+  "f": 0.9999128895838678,
+  "longest": 12955,
+  "llr": 9262.792882147187,
+  "final_offset": 380
+ },
+ {
+  "rep": 2,
+  "case": "seed off by one",
+  "discards": 380,
+  "f": 0.01988838892258304,
+  "longest": 0,
+  "llr": -105.3334298237969,
+  "final_offset": 91
+ },
+ {
+  "rep": 2,
+  "case": "right key, first 60% only then random",
+  "discards": 380,
+  "f": 0.6065670370086118,
+  "longest": 7779,
+  "llr": 5574.490780786698,
+  "final_offset": 333
+ },
+ {
+  "rep": 2,
+  "case": "random key",
+  "discards": 380,
+  "f": 0.020689400155447374,
+  "longest": 24,
+  "llr": -104.90677456423145,
+  "final_offset": 490
+ }
+]

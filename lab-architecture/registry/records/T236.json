@@ -1,0 +1,61 @@
+{
+ "id": "T236",
+ "title": "27x27 map of LP2 runes 1-729: '2z/3z totient fork' of three-generator motifs (user hand-off) - whole-procedure null",
+ "origin": "User hand-off 18:00 (27x27 repo write-up); coordinator brief 20:28",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 20:45",
+ "files": [
+  "lab-architecture/tests/T236/prereg.md",
+  "lab-architecture/tests/T236/motifs.py",
+  "lab-architecture/tests/T236/test.py",
+  "lab-architecture/tests/T236/result.json",
+  "lab-architecture/tests/T236/step1.json"
+ ],
+ "question": "Is the pair of three-generator motifs sharing phi(A)=2z, phi(Q)=3z in the 27x27 grid rarer than what a search like the one that found it would turn up in generator-made maps? And is block 0 built differently from blocks 1-16?",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "hand_made"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0",
+   "section_starts"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "range": "1,000 synthetic 729-rune maps (uniform 29, adjacent repeat redrawn with prob 0.8363); motifs = 3 equal-step a-m-c structures, same end values, 3 distinct centres sharing phi, endpoints at one end forming an equal-step line",
+ "instrument": [
+  "other"
+ ],
+ "null": "1,000 generator maps; pre-registered bar: success under 1% live, over 5% closed",
+ "blind_spots": [
+  "the repo has no code; detector re-implemented from its markdown, so their extra geometry conditions (behind their 0.4%) are not reproduced"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 20,
+  "recovered": 20,
+  "note": "planted L-{C,I,EO}-EA with EA mirror and I-{O,R,G}-N with N mirror found in 20/20 maps"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "real grid: 7 mirror-tied three-generator motifs (generator maps: mean 9.6, 71% have 7 or more); 28.8% of generator maps hold two motifs sharing one totient-ratio description (bar 5%): CLOSED. Narrow 2z/3z count: 10.4% of maps have one, 1.9% have two",
+ "residues": [
+  "section 1 is exactly 729 = 27^2 runes (and section 11 is 121 = 11^2); descriptive only"
+ ],
+ "notes": "The two named motifs are 2 of 7 mirror-tied motifs in the real grid; a shared clean totient description of some pair appears in 29% of random maps. Step 1: block 0 is exactly section 1 (pages 0-2, ends at the second drop cap), but its doublet rate, IoC, lag-2 repeats and word lengths sit within 1.6 sd of blocks 1-16. Forward prediction (step 3) not run: the lead did not survive step 2.",
+ "runtime_s": 600
+}

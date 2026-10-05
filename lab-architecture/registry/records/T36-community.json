@@ -1,0 +1,45 @@
+{
+ "id": "T36-community",
+ "title": "Word-level deterministic cipher (equal plaintext words give equal cipher words)",
+ "origin": "this project",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 17:43",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/",
+  "results": "community-retry/results/",
+  "memory": "silo/community-retry-t33-t37.md"
+ },
+ "map_rows": [
+  "J6"
+ ],
+ "question": "Do equal plaintext words always give equal cipher words?",
+ "coverage": {
+  "key_class": [
+   "word_level"
+  ]
+ },
+ "range": "83 one-rune words (A or I in plaintext; bar <= 4 distinct values); repeated cipher words of length 2-4",
+ "instrument": [
+  "crib_match",
+  "structural_stat"
+ ],
+ "null": "runes shuffled within each word-length class (repeats)",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted cipher; reference: English plaintext has 31,757 repeated short-word pairs"
+ },
+ "power": null,
+ "power_basis": "estimate",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "83 one-rune words take 28 values (bar 4); repeats 123 vs 129 +- 12",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Excluded by construction (map: 'Excluded'). Number shared with Mathematical analysis T36 (in-word lag-5), see T36-math."
+}

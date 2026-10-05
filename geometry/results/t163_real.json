@@ -1,0 +1,1650 @@
+{
+ "real_max": 1.003764163813538,
+ "null_max": [
+  1.003842950799005,
+  1.0038229084956847,
+  1.003419643530596,
+  1.0038761242665701,
+  1.0041639732090886,
+  1.0037171680678207,
+  1.0038077039897173,
+  1.0037607082439999,
+  1.0036096998551878,
+  1.0035989875896199,
+  1.0034507436564382,
+  1.0036173021081716,
+  1.003922083341426,
+  1.0037202780804049,
+  1.0039231200122876,
+  1.0036978168784076,
+  1.0035675419068237,
+  1.003873014253986,
+  1.0038619564314641,
+  1.0035623585525169
+ ],
+ "p_family": 0.47619047619047616,
+ "top": [
+  [
+   "columns from line end, down | primes | -1 | continuous",
+   [
+    1.003764163813538,
+    2994
+   ]
+  ],
+  [
+   "columns from line end, down | phi(p) | -1 | continuous",
+   [
+    1.003764163813538,
+    2994
+   ]
+  ],
+  [
+   "x-columns (54px) | p mod 1033 | -1 | continuous",
+   [
+    1.0037188958525896,
+    793
+   ]
+  ],
+  [
+   "x-columns (54px) | primes | -1 | continuous",
+   [
+    1.0036238676902938,
+    2075
+   ]
+  ],
+  [
+   "x-columns (54px) | phi(p) | -1 | continuous",
+   [
+    1.0036238676902938,
+    2075
+   ]
+  ],
+  [
+   "spiral inward clockwise | p mod 1033 | -1 | continuous",
+   [
+    1.0034697492888973,
+    3895
+   ]
+  ],
+  [
+   "columns up L-R | p mod 1033 | 1 | continuous",
+   [
+    1.0032910963437809,
+    4733
+   ]
+  ],
+  [
+   "columns up L-R | primes | -1 | continuous",
+   [
+    1.003285912989474,
+    4142
+   ]
+  ],
+  [
+   "columns up L-R | phi(p) | -1 | continuous",
+   [
+    1.003285912989474,
+    4142
+   ]
+  ],
+  [
+   "boustrophedon | primes | -1 | continuous",
+   [
+    1.0032651795722458,
+    1805
+   ]
+  ],
+  [
+   "boustrophedon | phi(p) | -1 | continuous",
+   [
+    1.0032651795722458,
+    1805
+   ]
+  ],
+  [
+   "columns down L-R | p mod 3301 | 1 | continuous",
+   [
+    1.0032209482821588,
+    4218
+   ]
+  ]
+ ],
+ "all": {
+  "reading (calibration) | primes | 1 | per page": [
+   1.0018774228457712,
+   146
+  ],
+  "reading (calibration) | primes | 1 | continuous": [
+   1.0030678665516242,
+   1768
+  ],
+  "reading (calibration) | primes | -1 | per page": [
+   1.002204319724069,
+   228
+  ],
+  "reading (calibration) | primes | -1 | continuous": [
+   1.002665292700443,
+   2989
+  ],
+  "reading (calibration) | phi(p) | 1 | per page": [
+   1.0018774228457712,
+   146
+  ],
+  "reading (calibration) | phi(p) | 1 | continuous": [
+   1.0030678665516242,
+   1768
+  ],
+  "reading (calibration) | phi(p) | -1 | per page": [
+   1.002204319724069,
+   228
+  ],
+  "reading (calibration) | phi(p) | -1 | continuous": [
+   1.002665292700443,
+   2989
+  ],
+  "reading (calibration) | n | 1 | per page": [
+   1.0006230511034646,
+   0
+  ],
+  "reading (calibration) | n | 1 | continuous": [
+   0.9993182280459029,
+   0
+  ],
+  "reading (calibration) | n | -1 | per page": [
+   0.9991813874921968,
+   0
+  ],
+  "reading (calibration) | n | -1 | continuous": [
+   1.00109508190236,
+   0
+  ],
+  "reading (calibration) | n^2 | 1 | per page": [
+   1.0011002652566672,
+   9
+  ],
+  "reading (calibration) | n^2 | 1 | continuous": [
+   1.0009364712605644,
+   4
+  ],
+  "reading (calibration) | n^2 | -1 | per page": [
+   1.0017447289755108,
+   5
+  ],
+  "reading (calibration) | n^2 | -1 | continuous": [
+   1.0011382765215857,
+   21
+  ],
+  "reading (calibration) | triangular | 1 | per page": [
+   1.0014485866661011,
+   26
+  ],
+  "reading (calibration) | triangular | 1 | continuous": [
+   1.001694968774163,
+   17
+  ],
+  "reading (calibration) | triangular | -1 | per page": [
+   1.0012847926699981,
+   6
+  ],
+  "reading (calibration) | triangular | -1 | continuous": [
+   1.0017765202152604,
+   27
+  ],
+  "reading (calibration) | fibonacci | 1 | per page": [
+   1.0015111324747397,
+   12
+  ],
+  "reading (calibration) | fibonacci | 1 | continuous": [
+   1.0011984034315473,
+   2
+  ],
+  "reading (calibration) | fibonacci | -1 | per page": [
+   1.0006005899014674,
+   12
+  ],
+  "reading (calibration) | fibonacci | -1 | continuous": [
+   1.0021338261054933,
+   6
+  ],
+  "reading (calibration) | p mod 1033 | 1 | per page": [
+   1.0021189671564799,
+   282
+  ],
+  "reading (calibration) | p mod 1033 | 1 | continuous": [
+   1.003108642272173,
+   2845
+  ],
+  "reading (calibration) | p mod 1033 | -1 | per page": [
+   1.0021175849286645,
+   92
+  ],
+  "reading (calibration) | p mod 1033 | -1 | continuous": [
+   1.0027668864448611,
+   2294
+  ],
+  "reading (calibration) | p mod 3301 | 1 | per page": [
+   1.0018774228457712,
+   146
+  ],
+  "reading (calibration) | p mod 3301 | 1 | continuous": [
+   1.002361202581096,
+   1004
+  ],
+  "reading (calibration) | p mod 3301 | -1 | per page": [
+   1.0020612591451945,
+   231
+  ],
+  "reading (calibration) | p mod 3301 | -1 | continuous": [
+   1.0025322532732286,
+   2808
+  ],
+  "reverse reading | primes | 1 | per page": [
+   1.0013936431104464,
+   50
+  ],
+  "reverse reading | primes | 1 | continuous": [
+   1.0027261107243124,
+   3038
+  ],
+  "reverse reading | primes | -1 | per page": [
+   1.001642098560231,
+   184
+  ],
+  "reverse reading | primes | -1 | continuous": [
+   1.0027361318759727,
+   2539
+  ],
+  "reverse reading | phi(p) | 1 | per page": [
+   1.0013936431104464,
+   50
+  ],
+  "reverse reading | phi(p) | 1 | continuous": [
+   1.0027261107243124,
+   3038
+  ],
+  "reverse reading | phi(p) | -1 | per page": [
+   1.001642098560231,
+   184
+  ],
+  "reverse reading | phi(p) | -1 | continuous": [
+   1.0027361318759727,
+   2539
+  ],
+  "reverse reading | n | 1 | per page": [
+   0.9992187076432074,
+   0
+  ],
+  "reverse reading | n | 1 | continuous": [
+   1.0004723882716062,
+   0
+  ],
+  "reverse reading | n | -1 | per page": [
+   0.999935047208442,
+   0
+  ],
+  "reverse reading | n | -1 | continuous": [
+   0.9996074592162363,
+   0
+  ],
+  "reverse reading | n^2 | 1 | per page": [
+   1.0020643691577789,
+   24
+  ],
+  "reverse reading | n^2 | 1 | continuous": [
+   1.0010069648791402,
+   19
+  ],
+  "reverse reading | n^2 | -1 | per page": [
+   1.0010446305871048,
+   2
+  ],
+  "reverse reading | n^2 | -1 | continuous": [
+   1.0010142215751703,
+   21
+  ],
+  "reverse reading | triangular | 1 | per page": [
+   1.0008784176923253,
+   15
+  ],
+  "reverse reading | triangular | 1 | continuous": [
+   1.0007972118081816,
+   25
+  ],
+  "reverse reading | triangular | -1 | per page": [
+   1.0010045459804637,
+   14
+  ],
+  "reverse reading | triangular | -1 | continuous": [
+   1.0010677829030097,
+   7
+  ],
+  "reverse reading | fibonacci | 1 | per page": [
+   1.0014268165780116,
+   5
+  ],
+  "reverse reading | fibonacci | 1 | continuous": [
+   1.000944419070502,
+   6
+  ],
+  "reverse reading | fibonacci | -1 | per page": [
+   1.0016220562569105,
+   6
+  ],
+  "reverse reading | fibonacci | -1 | continuous": [
+   1.0010080015500018,
+   11
+  ],
+  "reverse reading | p mod 1033 | 1 | per page": [
+   1.0017150110774835,
+   63
+  ],
+  "reverse reading | p mod 1033 | 1 | continuous": [
+   1.0026258992077095,
+   2245
+  ],
+  "reverse reading | p mod 1033 | -1 | per page": [
+   1.0018611816689424,
+   285
+  ],
+  "reverse reading | p mod 1033 | -1 | continuous": [
+   1.0027064139779458,
+   3946
+  ],
+  "reverse reading | p mod 3301 | 1 | per page": [
+   1.001631386294663,
+   290
+  ],
+  "reverse reading | p mod 3301 | 1 | continuous": [
+   1.0027786353812904,
+   3789
+  ],
+  "reverse reading | p mod 3301 | -1 | per page": [
+   1.001642098560231,
+   184
+  ],
+  "reverse reading | p mod 3301 | -1 | continuous": [
+   1.0024510473890849,
+   3358
+  ],
+  "columns down L-R | primes | 1 | per page": [
+   1.001735053380804,
+   149
+  ],
+  "columns down L-R | primes | 1 | continuous": [
+   1.0029330993396406,
+   3332
+  ],
+  "columns down L-R | primes | -1 | per page": [
+   1.001867401694111,
+   272
+  ],
+  "columns down L-R | primes | -1 | continuous": [
+   1.0024904408818185,
+   1875
+  ],
+  "columns down L-R | phi(p) | 1 | per page": [
+   1.001735053380804,
+   149
+  ],
+  "columns down L-R | phi(p) | 1 | continuous": [
+   1.0029330993396406,
+   3332
+  ],
+  "columns down L-R | phi(p) | -1 | per page": [
+   1.001867401694111,
+   272
+  ],
+  "columns down L-R | phi(p) | -1 | continuous": [
+   1.0024904408818185,
+   1875
+  ],
+  "columns down L-R | n | 1 | per page": [
+   1.001331097301808,
+   0
+  ],
+  "columns down L-R | n | 1 | continuous": [
+   1.0001098990270665,
+   0
+  ],
+  "columns down L-R | n | -1 | per page": [
+   0.9993355058935929,
+   0
+  ],
+  "columns down L-R | n | -1 | continuous": [
+   0.9996568738606302,
+   0
+  ],
+  "columns down L-R | n^2 | 1 | per page": [
+   1.0013863864144164,
+   25
+  ],
+  "columns down L-R | n^2 | 1 | continuous": [
+   1.0013926064395848,
+   5
+  ],
+  "columns down L-R | n^2 | -1 | per page": [
+   1.001974178792836,
+   26
+  ],
+  "columns down L-R | n^2 | -1 | continuous": [
+   1.0010242427268303,
+   17
+  ],
+  "columns down L-R | triangular | 1 | per page": [
+   1.0011372398507241,
+   5
+  ],
+  "columns down L-R | triangular | 1 | continuous": [
+   1.0024866397553267,
+   0
+  ],
+  "columns down L-R | triangular | -1 | per page": [
+   1.0010784951685776,
+   14
+  ],
+  "columns down L-R | triangular | -1 | continuous": [
+   1.0018172959358091,
+   14
+  ],
+  "columns down L-R | fibonacci | 1 | per page": [
+   1.0008507731360212,
+   9
+  ],
+  "columns down L-R | fibonacci | 1 | continuous": [
+   1.0009810481076051,
+   12
+  ],
+  "columns down L-R | fibonacci | -1 | per page": [
+   1.000667973507459,
+   3
+  ],
+  "columns down L-R | fibonacci | -1 | continuous": [
+   1.0017409278490188,
+   10
+  ],
+  "columns down L-R | p mod 1033 | 1 | per page": [
+   1.0021863507624713,
+   166
+  ],
+  "columns down L-R | p mod 1033 | 1 | continuous": [
+   1.0024945875652642,
+   3141
+  ],
+  "columns down L-R | p mod 1033 | -1 | per page": [
+   1.0023363224804223,
+   155
+  ],
+  "columns down L-R | p mod 1033 | -1 | continuous": [
+   1.0027945310011657,
+   1310
+  ],
+  "columns down L-R | p mod 3301 | 1 | per page": [
+   1.001735053380804,
+   149
+  ],
+  "columns down L-R | p mod 3301 | 1 | continuous": [
+   1.0032209482821588,
+   4218
+  ],
+  "columns down L-R | p mod 3301 | -1 | per page": [
+   1.0018521971881436,
+   187
+  ],
+  "columns down L-R | p mod 3301 | -1 | continuous": [
+   1.002659763789182,
+   248
+  ],
+  "columns up L-R | primes | 1 | per page": [
+   1.001937204198779,
+   288
+  ],
+  "columns up L-R | primes | 1 | continuous": [
+   1.0025429655387967,
+   2507
+  ],
+  "columns up L-R | primes | -1 | per page": [
+   1.001932366401426,
+   239
+  ],
+  "columns up L-R | primes | -1 | continuous": [
+   1.003285912989474,
+   4142
+  ],
+  "columns up L-R | phi(p) | 1 | per page": [
+   1.001937204198779,
+   288
+  ],
+  "columns up L-R | phi(p) | 1 | continuous": [
+   1.0025429655387967,
+   2507
+  ],
+  "columns up L-R | phi(p) | -1 | per page": [
+   1.001932366401426,
+   239
+  ],
+  "columns up L-R | phi(p) | -1 | continuous": [
+   1.003285912989474,
+   4142
+  ],
+  "columns up L-R | n | 1 | per page": [
+   0.9987988559443364,
+   0
+  ],
+  "columns up L-R | n | 1 | continuous": [
+   0.9992069587067781,
+   0
+  ],
+  "columns up L-R | n | -1 | per page": [
+   0.9999792784985289,
+   0
+  ],
+  "columns up L-R | n | -1 | continuous": [
+   1.0010066193221865,
+   0
+  ],
+  "columns up L-R | n^2 | 1 | per page": [
+   1.0014081565025061,
+   7
+  ],
+  "columns up L-R | n^2 | 1 | continuous": [
+   1.0010809140672543,
+   6
+  ],
+  "columns up L-R | n^2 | -1 | per page": [
+   1.0017844680251982,
+   14
+  ],
+  "columns up L-R | n^2 | -1 | continuous": [
+   1.0008293486048854,
+   0
+  ],
+  "columns up L-R | triangular | 1 | per page": [
+   1.0023228457592237,
+   26
+  ],
+  "columns up L-R | triangular | 1 | continuous": [
+   1.0008442075538988,
+   12
+  ],
+  "columns up L-R | triangular | -1 | per page": [
+   1.0012595670123707,
+   13
+  ],
+  "columns up L-R | triangular | -1 | continuous": [
+   1.000587113180269,
+   21
+  ],
+  "columns up L-R | fibonacci | 1 | per page": [
+   1.0015688404860248,
+   4
+  ],
+  "columns up L-R | fibonacci | 1 | continuous": [
+   1.0012841015560907,
+   9
+  ],
+  "columns up L-R | fibonacci | -1 | per page": [
+   1.0015329025628292,
+   11
+  ],
+  "columns up L-R | fibonacci | -1 | continuous": [
+   1.001278227087876,
+   1
+  ],
+  "columns up L-R | p mod 1033 | 1 | per page": [
+   1.0016541930536143,
+   29
+  ],
+  "columns up L-R | p mod 1033 | 1 | continuous": [
+   1.0032910963437809,
+   4733
+  ],
+  "columns up L-R | p mod 1033 | -1 | per page": [
+   1.0021061815491892,
+   197
+  ],
+  "columns up L-R | p mod 1033 | -1 | continuous": [
+   1.003034347527105,
+   4978
+  ],
+  "columns up L-R | p mod 3301 | 1 | per page": [
+   1.0016766542556113,
+   231
+  ],
+  "columns up L-R | p mod 3301 | 1 | continuous": [
+   1.0024907864387722,
+   1681
+  ],
+  "columns up L-R | p mod 3301 | -1 | per page": [
+   1.001867401694111,
+   42
+  ],
+  "columns up L-R | p mod 3301 | -1 | continuous": [
+   1.0024617596546528,
+   4110
+  ],
+  "columns down R-L | primes | 1 | per page": [
+   1.0025785579050384,
+   110
+  ],
+  "columns down R-L | primes | 1 | continuous": [
+   1.0027772531534753,
+   3164
+  ],
+  "columns down R-L | primes | -1 | per page": [
+   1.00148210569062,
+   258
+  ],
+  "columns down R-L | primes | -1 | continuous": [
+   1.002659763789182,
+   3870
+  ],
+  "columns down R-L | phi(p) | 1 | per page": [
+   1.0025785579050384,
+   110
+  ],
+  "columns down R-L | phi(p) | 1 | continuous": [
+   1.0027772531534753,
+   3164
+  ],
+  "columns down R-L | phi(p) | -1 | per page": [
+   1.00148210569062,
+   258
+  ],
+  "columns down R-L | phi(p) | -1 | continuous": [
+   1.002659763789182,
+   3870
+  ],
+  "columns down R-L | n | 1 | per page": [
+   0.9990189757239091,
+   0
+  ],
+  "columns down R-L | n | 1 | continuous": [
+   0.9999322827528115,
+   0
+  ],
+  "columns down R-L | n | -1 | per page": [
+   0.9998731925137112,
+   0
+  ],
+  "columns down R-L | n | -1 | continuous": [
+   0.9995532067744891,
+   0
+  ],
+  "columns down R-L | n^2 | 1 | per page": [
+   1.0021770207247187,
+   13
+  ],
+  "columns down R-L | n^2 | 1 | continuous": [
+   1.001735053380804,
+   8
+  ],
+  "columns down R-L | n^2 | -1 | per page": [
+   1.0011579732679523,
+   16
+  ],
+  "columns down R-L | n^2 | -1 | continuous": [
+   1.0017416189629265,
+   22
+  ],
+  "columns down R-L | triangular | 1 | per page": [
+   1.0022084664075148,
+   12
+  ],
+  "columns down R-L | triangular | 1 | continuous": [
+   1.0018172959358091,
+   15
+  ],
+  "columns down R-L | triangular | -1 | per page": [
+   1.0022668655327076,
+   5
+  ],
+  "columns down R-L | triangular | -1 | continuous": [
+   1.001003854866556,
+   21
+  ],
+  "columns down R-L | fibonacci | 1 | per page": [
+   1.0012847926699981,
+   6
+  ],
+  "columns down R-L | fibonacci | 1 | continuous": [
+   1.0018929729086923,
+   6
+  ],
+  "columns down R-L | fibonacci | -1 | per page": [
+   1.0014551522482233,
+   13
+  ],
+  "columns down R-L | fibonacci | -1 | continuous": [
+   1.0016344963072472,
+   10
+  ],
+  "columns down R-L | p mod 1033 | 1 | per page": [
+   1.0019140518828742,
+   259
+  ],
+  "columns down R-L | p mod 1033 | 1 | continuous": [
+   1.0029541783138227,
+   4673
+  ],
+  "columns down R-L | p mod 1033 | -1 | per page": [
+   1.001714319963576,
+   279
+  ],
+  "columns down R-L | p mod 1033 | -1 | continuous": [
+   1.0027706875713531,
+   1060
+  ],
+  "columns down R-L | p mod 3301 | 1 | per page": [
+   1.0025785579050384,
+   110
+  ],
+  "columns down R-L | p mod 3301 | 1 | continuous": [
+   1.0025975635374975,
+   2801
+  ],
+  "columns down R-L | p mod 3301 | -1 | per page": [
+   1.0017184666470216,
+   258
+  ],
+  "columns down R-L | p mod 3301 | -1 | continuous": [
+   1.0024596863129298,
+   4925
+  ],
+  "columns from line end, down | primes | 1 | per page": [
+   1.0018978107060454,
+   29
+  ],
+  "columns from line end, down | primes | 1 | continuous": [
+   1.0027527186097553,
+   667
+  ],
+  "columns from line end, down | primes | -1 | per page": [
+   1.002053656892211,
+   40
+  ],
+  "columns from line end, down | primes | -1 | continuous": [
+   1.003764163813538,
+   2994
+  ],
+  "columns from line end, down | phi(p) | 1 | per page": [
+   1.0018978107060454,
+   29
+  ],
+  "columns from line end, down | phi(p) | 1 | continuous": [
+   1.0027527186097553,
+   667
+  ],
+  "columns from line end, down | phi(p) | -1 | per page": [
+   1.002053656892211,
+   40
+  ],
+  "columns from line end, down | phi(p) | -1 | continuous": [
+   1.003764163813538,
+   2994
+  ],
+  "columns from line end, down | n | 1 | per page": [
+   1.0007281004174209,
+   0
+  ],
+  "columns from line end, down | n | 1 | continuous": [
+   0.99993850277798,
+   0
+  ],
+  "columns from line end, down | n | -1 | per page": [
+   0.9995977836215298,
+   0
+  ],
+  "columns from line end, down | n | -1 | continuous": [
+   0.9999447228031484,
+   0
+  ],
+  "columns from line end, down | n^2 | 1 | per page": [
+   1.0016483185853995,
+   2
+  ],
+  "columns from line end, down | n^2 | 1 | continuous": [
+   1.0013386995547917,
+   12
+  ],
+  "columns from line end, down | n^2 | -1 | per page": [
+   1.0012678603792617,
+   18
+  ],
+  "columns from line end, down | n^2 | -1 | continuous": [
+   1.001760279038432,
+   22
+  ],
+  "columns from line end, down | triangular | 1 | per page": [
+   1.0015211536264,
+   5
+  ],
+  "columns from line end, down | triangular | 1 | continuous": [
+   1.0012875571256288,
+   5
+  ],
+  "columns from line end, down | triangular | -1 | per page": [
+   1.0017284877986818,
+   8
+  ],
+  "columns from line end, down | triangular | -1 | continuous": [
+   1.001504912449571,
+   12
+  ],
+  "columns from line end, down | fibonacci | 1 | per page": [
+   1.0018791506305402,
+   11
+  ],
+  "columns from line end, down | fibonacci | 1 | continuous": [
+   1.0009378534883797,
+   4
+  ],
+  "columns from line end, down | fibonacci | -1 | per page": [
+   1.0013774019336175,
+   5
+  ],
+  "columns from line end, down | fibonacci | -1 | continuous": [
+   1.0019067951868443,
+   8
+  ],
+  "columns from line end, down | p mod 1033 | 1 | per page": [
+   1.002135899447216,
+   108
+  ],
+  "columns from line end, down | p mod 1033 | 1 | continuous": [
+   1.0024178739215197,
+   2901
+  ],
+  "columns from line end, down | p mod 1033 | -1 | per page": [
+   1.0022661744188,
+   51
+  ],
+  "columns from line end, down | p mod 1033 | -1 | continuous": [
+   1.002787965419043,
+   3728
+  ],
+  "columns from line end, down | p mod 3301 | 1 | per page": [
+   1.0025049542738782,
+   284
+  ],
+  "columns from line end, down | p mod 3301 | 1 | continuous": [
+   1.0028501656707278,
+   2498
+  ],
+  "columns from line end, down | p mod 3301 | -1 | per page": [
+   1.002053656892211,
+   40
+  ],
+  "columns from line end, down | p mod 3301 | -1 | continuous": [
+   1.0030530076026105,
+   1518
+  ],
+  "column snake | primes | 1 | per page": [
+   1.0018069292271952,
+   119
+  ],
+  "column snake | primes | 1 | continuous": [
+   1.0030986211205126,
+   3674
+  ],
+  "column snake | primes | -1 | per page": [
+   1.0023885015804466,
+   232
+  ],
+  "column snake | primes | -1 | continuous": [
+   1.002600327993128,
+   2625
+  ],
+  "column snake | phi(p) | 1 | per page": [
+   1.0018069292271952,
+   119
+  ],
+  "column snake | phi(p) | 1 | continuous": [
+   1.0030986211205126,
+   3674
+  ],
+  "column snake | phi(p) | -1 | per page": [
+   1.0023885015804466,
+   232
+  ],
+  "column snake | phi(p) | -1 | continuous": [
+   1.002600327993128,
+   2625
+  ],
+  "column snake | n | 1 | per page": [
+   1.0004858649928048,
+   0
+  ],
+  "column snake | n | 1 | continuous": [
+   0.9999281360693659,
+   0
+  ],
+  "column snake | n | -1 | per page": [
+   1.0001016056601753,
+   0
+  ],
+  "column snake | n | -1 | continuous": [
+   0.9997608865037251,
+   0
+  ],
+  "column snake | n^2 | 1 | per page": [
+   1.001276499303107,
+   14
+  ],
+  "column snake | n^2 | 1 | continuous": [
+   1.0019890377418497,
+   12
+  ],
+  "column snake | n^2 | -1 | per page": [
+   1.0016759631417038,
+   9
+  ],
+  "column snake | n^2 | -1 | continuous": [
+   1.0021580150922595,
+   25
+  ],
+  "column snake | triangular | 1 | per page": [
+   1.0013611607567887,
+   26
+  ],
+  "column snake | triangular | 1 | continuous": [
+   1.001497655753541,
+   12
+  ],
+  "column snake | triangular | -1 | per page": [
+   1.0014427121978864,
+   5
+  ],
+  "column snake | triangular | -1 | continuous": [
+   1.0018027825437497,
+   9
+  ],
+  "column snake | fibonacci | 1 | per page": [
+   1.0007602372141247,
+   10
+  ],
+  "column snake | fibonacci | 1 | continuous": [
+   1.0012803004295987,
+   9
+  ],
+  "column snake | fibonacci | -1 | per page": [
+   1.0004882838914813,
+   6
+  ],
+  "column snake | fibonacci | -1 | continuous": [
+   1.0008994966665075,
+   3
+  ],
+  "column snake | p mod 1033 | 1 | per page": [
+   1.0021310616498629,
+   265
+  ],
+  "column snake | p mod 1033 | 1 | continuous": [
+   1.0031044955887272,
+   930
+  ],
+  "column snake | p mod 1033 | -1 | per page": [
+   1.002181858522072,
+   193
+  ],
+  "column snake | p mod 1033 | -1 | continuous": [
+   1.0031100244999882,
+   1033
+  ],
+  "column snake | p mod 3301 | 1 | per page": [
+   1.0021808218512105,
+   240
+  ],
+  "column snake | p mod 3301 | 1 | continuous": [
+   1.0027105606613913,
+   4218
+  ],
+  "column snake | p mod 3301 | -1 | per page": [
+   1.0027274929521275,
+   232
+  ],
+  "column snake | p mod 3301 | -1 | continuous": [
+   1.0025692278672855,
+   253
+  ],
+  "boustrophedon | primes | 1 | per page": [
+   1.0021030715366048,
+   77
+  ],
+  "boustrophedon | primes | 1 | continuous": [
+   1.002438607338748,
+   1226
+  ],
+  "boustrophedon | primes | -1 | per page": [
+   1.0019524087047464,
+   110
+  ],
+  "boustrophedon | primes | -1 | continuous": [
+   1.0032651795722458,
+   1805
+  ],
+  "boustrophedon | phi(p) | 1 | per page": [
+   1.0021030715366048,
+   77
+  ],
+  "boustrophedon | phi(p) | 1 | continuous": [
+   1.002438607338748,
+   1226
+  ],
+  "boustrophedon | phi(p) | -1 | per page": [
+   1.0019524087047464,
+   110
+  ],
+  "boustrophedon | phi(p) | -1 | continuous": [
+   1.0032651795722458,
+   1805
+  ],
+  "boustrophedon | n | 1 | per page": [
+   0.9996720783665974,
+   0
+  ],
+  "boustrophedon | n | 1 | continuous": [
+   0.9996779528348122,
+   0
+  ],
+  "boustrophedon | n | -1 | per page": [
+   0.9996634394427526,
+   0
+  ],
+  "boustrophedon | n | -1 | continuous": [
+   1.0014458222104707,
+   0
+  ],
+  "boustrophedon | n^2 | 1 | per page": [
+   1.0016486641423532,
+   2
+  ],
+  "boustrophedon | n^2 | 1 | continuous": [
+   1.0015211536264,
+   26
+  ],
+  "boustrophedon | n^2 | -1 | per page": [
+   1.0009692991711756,
+   15
+  ],
+  "boustrophedon | n^2 | -1 | continuous": [
+   1.0015360125754134,
+   0
+  ],
+  "boustrophedon | triangular | 1 | per page": [
+   1.0015553637648262,
+   4
+  ],
+  "boustrophedon | triangular | 1 | continuous": [
+   1.001573332726424,
+   8
+  ],
+  "boustrophedon | triangular | -1 | per page": [
+   1.00143303660318,
+   0
+  ],
+  "boustrophedon | triangular | -1 | continuous": [
+   1.0018152225940866,
+   27
+  ],
+  "boustrophedon | fibonacci | 1 | per page": [
+   1.0005677619908562,
+   2
+  ],
+  "boustrophedon | fibonacci | 1 | continuous": [
+   1.0008656320850347,
+   1
+  ],
+  "boustrophedon | fibonacci | -1 | per page": [
+   1.0007761328339995,
+   3
+  ],
+  "boustrophedon | fibonacci | -1 | continuous": [
+   1.0006406745081087,
+   12
+  ],
+  "boustrophedon | p mod 1033 | 1 | per page": [
+   1.0018276626444234,
+   43
+  ],
+  "boustrophedon | p mod 1033 | 1 | continuous": [
+   1.0030720132350697,
+   2025
+  ],
+  "boustrophedon | p mod 1033 | -1 | per page": [
+   1.0016766542556113,
+   245
+  ],
+  "boustrophedon | p mod 1033 | -1 | continuous": [
+   1.0024793830592968,
+   1099
+  ],
+  "boustrophedon | p mod 3301 | 1 | per page": [
+   1.002245441001572,
+   244
+  ],
+  "boustrophedon | p mod 3301 | 1 | continuous": [
+   1.0028774646700782,
+   3821
+  ],
+  "boustrophedon | p mod 3301 | -1 | per page": [
+   1.0019524087047464,
+   110
+  ],
+  "boustrophedon | p mod 3301 | -1 | continuous": [
+   1.002519467665938,
+   727
+  ],
+  "anti-diagonals | primes | 1 | per page": [
+   1.001860144998081,
+   94
+  ],
+  "anti-diagonals | primes | 1 | continuous": [
+   1.0031632402708737,
+   3537
+  ],
+  "anti-diagonals | primes | -1 | per page": [
+   1.002549531120919,
+   198
+  ],
+  "anti-diagonals | primes | -1 | continuous": [
+   1.0025222321215683,
+   4246
+  ],
+  "anti-diagonals | phi(p) | 1 | per page": [
+   1.001860144998081,
+   94
+  ],
+  "anti-diagonals | phi(p) | 1 | continuous": [
+   1.0031632402708737,
+   3537
+  ],
+  "anti-diagonals | phi(p) | -1 | per page": [
+   1.002549531120919,
+   198
+  ],
+  "anti-diagonals | phi(p) | -1 | continuous": [
+   1.0025222321215683,
+   4246
+  ],
+  "anti-diagonals | n | 1 | per page": [
+   0.9988147515642113,
+   0
+  ],
+  "anti-diagonals | n | 1 | continuous": [
+   1.000089856723746,
+   0
+  ],
+  "anti-diagonals | n | -1 | per page": [
+   1.000290279756952,
+   0
+  ],
+  "anti-diagonals | n | -1 | continuous": [
+   1.0001358157986018,
+   0
+  ],
+  "anti-diagonals | n^2 | 1 | per page": [
+   1.0011959845328708,
+   2
+  ],
+  "anti-diagonals | n^2 | 1 | continuous": [
+   1.002090285929314,
+   13
+  ],
+  "anti-diagonals | n^2 | -1 | per page": [
+   1.0010166404738468,
+   6
+  ],
+  "anti-diagonals | n^2 | -1 | continuous": [
+   1.0014071198316445,
+   6
+  ],
+  "anti-diagonals | triangular | 1 | per page": [
+   1.0012581847845554,
+   2
+  ],
+  "anti-diagonals | triangular | 1 | continuous": [
+   1.0011368942937704,
+   11
+  ],
+  "anti-diagonals | triangular | -1 | per page": [
+   1.0008414430982684,
+   24
+  ],
+  "anti-diagonals | triangular | -1 | continuous": [
+   1.0009558224499775,
+   13
+  ],
+  "anti-diagonals | fibonacci | 1 | per page": [
+   1.0008974233247845,
+   2
+  ],
+  "anti-diagonals | fibonacci | 1 | continuous": [
+   1.0017785935569834,
+   10
+  ],
+  "anti-diagonals | fibonacci | -1 | per page": [
+   1.0006983825193938,
+   0
+  ],
+  "anti-diagonals | fibonacci | -1 | continuous": [
+   1.001437874400533,
+   6
+  ],
+  "anti-diagonals | p mod 1033 | 1 | per page": [
+   1.001681146496011,
+   281
+  ],
+  "anti-diagonals | p mod 1033 | 1 | continuous": [
+   1.002765504217046,
+   1774
+  ],
+  "anti-diagonals | p mod 1033 | -1 | per page": [
+   1.001476922336313,
+   262
+  ],
+  "anti-diagonals | p mod 1033 | -1 | continuous": [
+   1.0025554055891335,
+   2008
+  ],
+  "anti-diagonals | p mod 3301 | 1 | per page": [
+   1.001860144998081,
+   94
+  ],
+  "anti-diagonals | p mod 3301 | 1 | continuous": [
+   1.0027081417627146,
+   1890
+  ],
+  "anti-diagonals | p mod 3301 | -1 | per page": [
+   1.002181858522072,
+   198
+  ],
+  "anti-diagonals | p mod 3301 | -1 | continuous": [
+   1.0027516819388937,
+   2293
+  ],
+  "diagonals | primes | 1 | per page": [
+   1.002137972788939,
+   58
+  ],
+  "diagonals | primes | 1 | continuous": [
+   1.0028048977097797,
+   1359
+  ],
+  "diagonals | primes | -1 | per page": [
+   1.0022409487611723,
+   197
+  ],
+  "diagonals | primes | -1 | continuous": [
+   1.00258961572756,
+   1635
+  ],
+  "diagonals | phi(p) | 1 | per page": [
+   1.002137972788939,
+   58
+  ],
+  "diagonals | phi(p) | 1 | continuous": [
+   1.0028048977097797,
+   1359
+  ],
+  "diagonals | phi(p) | -1 | per page": [
+   1.0022409487611723,
+   197
+  ],
+  "diagonals | phi(p) | -1 | continuous": [
+   1.00258961572756,
+   1635
+  ],
+  "diagonals | n | 1 | per page": [
+   1.0006620990392445,
+   0
+  ],
+  "diagonals | n | 1 | continuous": [
+   0.9994716553333916,
+   0
+  ],
+  "diagonals | n | -1 | per page": [
+   0.9991399206577403,
+   0
+  ],
+  "diagonals | n | -1 | continuous": [
+   0.9994675086499459,
+   0
+  ],
+  "diagonals | n^2 | 1 | per page": [
+   1.0016476274714918,
+   6
+  ],
+  "diagonals | n^2 | 1 | continuous": [
+   1.0008974233247845,
+   3
+  ],
+  "diagonals | n^2 | -1 | per page": [
+   1.0011417320911236,
+   28
+  ],
+  "diagonals | n^2 | -1 | continuous": [
+   1.0008531920346977,
+   18
+  ],
+  "diagonals | triangular | 1 | per page": [
+   1.0009983259552953,
+   16
+  ],
+  "diagonals | triangular | 1 | continuous": [
+   1.0009209211976433,
+   16
+  ],
+  "diagonals | triangular | -1 | per page": [
+   1.0009340523618877,
+   20
+  ],
+  "diagonals | triangular | -1 | continuous": [
+   1.0012080790262539,
+   14
+  ],
+  "diagonals | fibonacci | 1 | per page": [
+   1.000652423444538,
+   5
+  ],
+  "diagonals | fibonacci | 1 | continuous": [
+   1.0009420001718252,
+   12
+  ],
+  "diagonals | fibonacci | -1 | per page": [
+   1.0015446514992585,
+   10
+  ],
+  "diagonals | fibonacci | -1 | continuous": [
+   1.0005878042941767,
+   12
+  ],
+  "diagonals | p mod 1033 | 1 | per page": [
+   1.0018093481258719,
+   273
+  ],
+  "diagonals | p mod 1033 | 1 | continuous": [
+   1.00264594151103,
+   385
+  ],
+  "diagonals | p mod 1033 | -1 | per page": [
+   1.0028176833170703,
+   139
+  ],
+  "diagonals | p mod 1033 | -1 | continuous": [
+   1.0029949540343714,
+   4763
+  ],
+  "diagonals | p mod 3301 | 1 | per page": [
+   1.002137972788939,
+   58
+  ],
+  "diagonals | p mod 3301 | 1 | continuous": [
+   1.002712979560068,
+   4411
+  ],
+  "diagonals | p mod 3301 | -1 | per page": [
+   1.0024002505168759,
+   197
+  ],
+  "diagonals | p mod 3301 | -1 | continuous": [
+   1.003022253033722,
+   3840
+  ],
+  "x-columns (54px) | primes | 1 | per page": [
+   1.0018739672762331,
+   132
+  ],
+  "x-columns (54px) | primes | 1 | continuous": [
+   1.0025191221089842,
+   1115
+  ],
+  "x-columns (54px) | primes | -1 | per page": [
+   1.0016745809138885,
+   71
+  ],
+  "x-columns (54px) | primes | -1 | continuous": [
+   1.0036238676902938,
+   2075
+  ],
+  "x-columns (54px) | phi(p) | 1 | per page": [
+   1.0018739672762331,
+   132
+  ],
+  "x-columns (54px) | phi(p) | 1 | continuous": [
+   1.0025191221089842,
+   1115
+  ],
+  "x-columns (54px) | phi(p) | -1 | per page": [
+   1.0016745809138885,
+   71
+  ],
+  "x-columns (54px) | phi(p) | -1 | continuous": [
+   1.0036238676902938,
+   2075
+  ],
+  "x-columns (54px) | n | 1 | per page": [
+   1.0002664363271394,
+   0
+  ],
+  "x-columns (54px) | n | 1 | continuous": [
+   0.999405999512169,
+   0
+  ],
+  "x-columns (54px) | n | -1 | per page": [
+   1.0003061753768268,
+   0
+  ],
+  "x-columns (54px) | n | -1 | continuous": [
+   1.0006883613677333,
+   0
+  ],
+  "x-columns (54px) | n^2 | 1 | per page": [
+   1.0014745034376362,
+   28
+  ],
+  "x-columns (54px) | n^2 | 1 | continuous": [
+   1.0007757872770457,
+   25
+  ],
+  "x-columns (54px) | n^2 | -1 | per page": [
+   1.0010418661314744,
+   0
+  ],
+  "x-columns (54px) | n^2 | -1 | continuous": [
+   1.0016092706496198,
+   15
+  ],
+  "x-columns (54px) | triangular | 1 | per page": [
+   1.0016780364834266,
+   23
+  ],
+  "x-columns (54px) | triangular | 1 | continuous": [
+   1.000922994539366,
+   11
+  ],
+  "x-columns (54px) | triangular | -1 | per page": [
+   1.0021721829273653,
+   21
+  ],
+  "x-columns (54px) | triangular | -1 | continuous": [
+   1.0017274511278205,
+   2
+  ],
+  "x-columns (54px) | fibonacci | 1 | per page": [
+   1.0014751945515439,
+   0
+  ],
+  "x-columns (54px) | fibonacci | 1 | continuous": [
+   1.0018929729086923,
+   3
+  ],
+  "x-columns (54px) | fibonacci | -1 | per page": [
+   1.0010318449798141,
+   3
+  ],
+  "x-columns (54px) | fibonacci | -1 | continuous": [
+   1.0020667880564555,
+   9
+  ],
+  "x-columns (54px) | p mod 1033 | 1 | per page": [
+   1.0024759274897588,
+   168
+  ],
+  "x-columns (54px) | p mod 1033 | 1 | continuous": [
+   1.0030896366397137,
+   3227
+  ],
+  "x-columns (54px) | p mod 1033 | -1 | per page": [
+   1.0020740447524852,
+   33
+  ],
+  "x-columns (54px) | p mod 1033 | -1 | continuous": [
+   1.0037188958525896,
+   793
+  ],
+  "x-columns (54px) | p mod 3301 | 1 | per page": [
+   1.0018739672762331,
+   132
+  ],
+  "x-columns (54px) | p mod 3301 | 1 | continuous": [
+   1.0025056453877856,
+   3356
+  ],
+  "x-columns (54px) | p mod 3301 | -1 | per page": [
+   1.0018874439974315,
+   293
+  ],
+  "x-columns (54px) | p mod 3301 | -1 | continuous": [
+   1.0029313715548718,
+   1310
+  ],
+  "spiral inward clockwise | primes | 1 | per page": [
+   1.0021694184717351,
+   91
+  ],
+  "spiral inward clockwise | primes | 1 | continuous": [
+   1.0031183178668792,
+   2893
+  ],
+  "spiral inward clockwise | primes | -1 | per page": [
+   1.0024168372506583,
+   88
+  ],
+  "spiral inward clockwise | primes | -1 | continuous": [
+   1.0026106947017421,
+   3424
+  ],
+  "spiral inward clockwise | phi(p) | 1 | per page": [
+   1.0021694184717351,
+   91
+  ],
+  "spiral inward clockwise | phi(p) | 1 | continuous": [
+   1.0031183178668792,
+   2893
+  ],
+  "spiral inward clockwise | phi(p) | -1 | per page": [
+   1.0024168372506583,
+   88
+  ],
+  "spiral inward clockwise | phi(p) | -1 | continuous": [
+   1.0026106947017421,
+   3424
+  ],
+  "spiral inward clockwise | n | 1 | per page": [
+   1.0002916619847673,
+   0
+  ],
+  "spiral inward clockwise | n | 1 | continuous": [
+   1.000624087774326,
+   0
+  ],
+  "spiral inward clockwise | n | -1 | per page": [
+   0.9993672971333429,
+   0
+  ],
+  "spiral inward clockwise | n | -1 | continuous": [
+   0.99994575947401,
+   0
+  ],
+  "spiral inward clockwise | n^2 | 1 | per page": [
+   1.0009765558672055,
+   27
+  ],
+  "spiral inward clockwise | n^2 | 1 | continuous": [
+   1.002035687930613,
+   26
+  ],
+  "spiral inward clockwise | n^2 | -1 | per page": [
+   1.0011424232050312,
+   15
+  ],
+  "spiral inward clockwise | n^2 | -1 | continuous": [
+   1.0012650959236313,
+   5
+  ],
+  "spiral inward clockwise | triangular | 1 | per page": [
+   1.0013984809077994,
+   10
+  ],
+  "spiral inward clockwise | triangular | 1 | continuous": [
+   1.0015553637648262,
+   18
+  ],
+  "spiral inward clockwise | triangular | -1 | per page": [
+   1.0014869434879734,
+   2
+  ],
+  "spiral inward clockwise | triangular | -1 | continuous": [
+   1.0016763086986575,
+   20
+  ],
+  "spiral inward clockwise | fibonacci | 1 | per page": [
+   1.0015588193343643,
+   6
+  ],
+  "spiral inward clockwise | fibonacci | 1 | continuous": [
+   1.000784080643937,
+   5
+  ],
+  "spiral inward clockwise | fibonacci | -1 | per page": [
+   1.0007678394671085,
+   4
+  ],
+  "spiral inward clockwise | fibonacci | -1 | continuous": [
+   1.0015937205866985,
+   2
+  ],
+  "spiral inward clockwise | p mod 1033 | 1 | per page": [
+   1.002885412480016,
+   174
+  ],
+  "spiral inward clockwise | p mod 1033 | 1 | continuous": [
+   1.0024310050857643,
+   4209
+  ],
+  "spiral inward clockwise | p mod 1033 | -1 | per page": [
+   1.0023898838082617,
+   35
+  ],
+  "spiral inward clockwise | p mod 1033 | -1 | continuous": [
+   1.0034697492888973,
+   3895
+  ],
+  "spiral inward clockwise | p mod 3301 | 1 | per page": [
+   1.0021694184717351,
+   91
+  ],
+  "spiral inward clockwise | p mod 3301 | 1 | continuous": [
+   1.0028612234932497,
+   1345
+  ],
+  "spiral inward clockwise | p mod 3301 | -1 | per page": [
+   1.0024168372506583,
+   88
+  ],
+  "spiral inward clockwise | p mod 3301 | -1 | continuous": [
+   1.0024596863129298,
+   2985
+  ]
+ }
+}

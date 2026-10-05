@@ -1,0 +1,40 @@
+{
+ "id": "T41-numerology",
+ "title": "Clause-mark offsets and clause lengths vs number sets",
+ "origin": "this project",
+ "thread": "Page dots, cicadas and number patterns",
+ "date_local": "2026-09-28 18:15",
+ "files": {
+  "prereg": "page-numerology/PREREG_T40-T44.md",
+  "report": "page-numerology/REPORT_page_numerology_2026-09-28.md",
+  "scripts": "page-numerology/scripts/numerology.py",
+  "results": "page-numerology/results/t40_t42.json",
+  "memory": "silo/page-numerology-t40-t42.md"
+ },
+ "map_rows": [
+  "J8"
+ ],
+ "question": "Are clause marks placed at prime/Fibonacci/13/17/golden-section positions?",
+ "coverage": {},
+ "range": "13 cells: offsets and lengths (runes, words) x PRIME, FIB, DIV13, DIV17, GOLD",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "marks redrawn uniformly from each page's word ends, 20,000 draws",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "prime offsets on 40% of pages: P < 0.0001"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "all within 1 sd; min P 0.15",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Number collides with Mathematical analysis T41 and drop-cap T41."
+}

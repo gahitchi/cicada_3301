@@ -1,0 +1,50 @@
+{
+ "id": "T87",
+ "title": "Fibonacci key periods 34/55/89 as lag equality",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t85_t87_t90.py",
+  "results": "residue-retest/results/t85_t87_t90.json"
+ },
+ "map_rows": [
+  "A2"
+ ],
+ "question": "R21: the key is periodic with a Fibonacci period (next after 8, 13), leaving a lag-L equality excess under redraw drift.",
+ "coverage": {
+  "key_class": [
+   "periodic"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "lags 34, 55, 89",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "DG null",
+ "controls": {
+  "planted": 1,
+  "recovered": 1,
+  "note": "period-34 key with 81% redraw: 1.45, P 0.0005; 55 and 89 weaker under drift (no control)"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G7"
+ ],
+ "result": "NULL",
+ "best": "lag 34 0.966 P 0.77; 55 0.977 P 0.68; 89 0.943 P 0.88",
+ "residues": [
+  "R21"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": "Closed for period 34 only; power at 55/89 not measured."
+}

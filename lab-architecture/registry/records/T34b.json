@@ -1,0 +1,68 @@
+{
+ "id": "T34b",
+ "title": "42 integer sequences as direct keys, skip-aware, at every page start",
+ "origin": "this project",
+ "thread": "Community methods: survey and retry",
+ "date_local": "2026-09-28 17:50",
+ "files": {
+  "prereg": "community-retry/PREREG_T33-T36.md",
+  "report": "community-retry/REPORT_community_retry_2026-09-28.md",
+  "scripts": "community-retry/scripts/",
+  "results": "community-retry/results/",
+  "memory": "silo/community-retry-t33-t37.md"
+ },
+ "map_rows": [
+  "J3",
+  "B2"
+ ],
+ "question": "Is LP2's key k = S(j+o) mod 29 (or its negative) for one of 42 integer sequences, with redraw drift followed?",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "coin_model": [
+   "rigid_skip",
+   "independent_coin"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page"
+  ],
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ]
+ },
+ "range": "42 sequences (primes, phi, sigma, d, mu, Omega, omega, rad, pi(n), gaps, Collatz, Catalan, partitions, Fib, Lucas, Pell, tribonacci, Padovan, 2^n, 3^n, Thue-Morse, Stern, Recaman, Golomb, lucky, happy, 3301n...) mod 29; sign S and -S (3 sign modes); index continuous or restarting per page; all offsets; 56-rune windows at all 55 page starts; vit.c padscan",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "same scan on 3 machine-sampler null streams; bar best > -3.0 and above every null",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "prime-1, phi, Fibonacci, Collatz keys with drift recovered at -2.1..-2.4 at exact offset, incl. mid-text windows"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2",
+  "G8"
+ ],
+ "result": "NULL",
+ "best": "-3.249 vs nulls -3.229/-3.253/-3.263",
+ "residues": [],
+ "supersedes": [
+  "T34-community"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Only the sequence itself or its negative, not an arbitrary map f (G8). Reused by T63 (reversed)."
+}

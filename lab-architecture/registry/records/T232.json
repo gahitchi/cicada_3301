@@ -1,0 +1,59 @@
+{
+ "id": "T232",
+ "title": "The escape (kept doublet) rate changes by picture stage or page (own assumption: stage-dependent coin)",
+ "origin": "Claude (lab thread), own assumption from the R8 residue; user: \"continue reasoning for as much time as you want\" (13:26)",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 14:10",
+ "files": [
+  "lab-architecture/tests/T232/result.json"
+ ],
+ "question": "Is the doublet rate homogeneous across the 13 drop-cap sections and 55 pages?",
+ "coverage": {
+  "key_class": [
+   "true_pad",
+   "prng",
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "arbitrary_offset"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "chi-square homogeneity of ciphertext doublets",
+ "instrument": [
+  "other"
+ ],
+ "null": "binomial homogeneity",
+ "blind_spots": [
+  "key reuse with drift from skip-rule desync longer than the window",
+  "pairs closer than 50 runes"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "analytic test"
+ },
+ "power": 0.5,
+ "power_basis": "analytic; detects ~2x rate swings between large sections",
+ "result": "NULL",
+ "best": "sections chi2 7.4 on 12 df; pages 58.9 on 54 df",
+ "residues": [],
+ "notes": "One constant escape probability across the book; no stage-dependent coin.",
+ "runtime_s": 30
+}

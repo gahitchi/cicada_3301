@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:14",
+ "confidence": "medium",
+ "result": "STRUCTURE",
+ "id": "T340",
+ "title": "Word-length lag profile 1-40 per group",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T340)",
+  "scripts": "lab-architecture/tests/T339/lagprof.py"
+ },
+ "question": "Is step 12 a single peak or a repeating frame?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "s1-s6 lag 12 = 0.103, 0/200 own-shuffles reach it at any lag 1-40; no echo at 24/36; s7-s9 lag 12 = 0.011.",
+ "notes": ""
+}

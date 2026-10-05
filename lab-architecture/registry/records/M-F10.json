@@ -1,0 +1,43 @@
+{
+ "id": "M-F10",
+ "title": "Mayfly and cuneiform sets share phi = 384 -> PDD78",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "v7 addendum / PDD153 bundle FINDINGS (uploads/hearth)"
+ },
+ "map_rows": [
+  "F10"
+ ],
+ "question": "Is the shared pre-mod totient 384 a designed link?",
+ "coverage": {
+  "key_material": [
+   "lp_numbers_artwork"
+  ]
+ },
+ "range": "812,912 comparable pairs; literal follow-up prediction (IA)",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "comparable pairs",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "0.76% of pairs share; literal prediction failed",
+ "residues": [
+  "R7"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Exploratory; r10 handoff later re-confirmed 0.76%."
+}

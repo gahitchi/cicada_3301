@@ -1,0 +1,52 @@
+{
+ "id": "M-C14",
+ "title": "Pre-project chat sweeps of weak generators",
+ "origin": "user prior research",
+ "thread": "user's pre-project chats",
+ "date_local": "2026-09-28",
+ "files": {
+  "report": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md"
+ },
+ "map_rows": [
+  "C14"
+ ],
+ "question": "Weak generators (bash $RANDOM, MINSTD, glibc, PHP mt_rand) over full seed spaces key LP2.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ],
+  "key_material": [
+   "full_seed_space"
+  ],
+  "generator": [
+   "bash_random",
+   "minstd_postscript",
+   "glibc"
+  ]
+ },
+ "range": "full seed spaces, details not recorded",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": null,
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "no planted control stated"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "reported null or superseded",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [
+  "T24b",
+  "T30b",
+  "T31"
+ ],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Covered by C7/C10/C13 (T24b, T30b, T31). PHP mt_rand variant not stated, not tagged."
+}

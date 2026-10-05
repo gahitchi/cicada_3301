@@ -1,0 +1,38 @@
+{
+ "id": "T194",
+ "title": "Two key draws per rune (per-rune affine) from a book-seeded generator",
+ "origin": "this project",
+ "thread": "Rethinking where to search",
+ "date_local": "2026-10-03 13:05",
+ "files": {
+  "prereg": "rethink-2026-10-03/PREREG_T194_two_draws_per_rune.md",
+  "report": null,
+  "scripts": null
+ },
+ "map_rows": [],
+ "question": "A per-rune affine cipher c = a*p + b with a and b drawn from a book-seeded generator would decode LP2.",
+ "coverage": {
+  "key_class": [
+   "prng"
+  ]
+ },
+ "range": "planned: 8 variants, T120 key maps (mod 28/29), 4 coin models; Part A 61 starts, Part B after T193 shuffle offsets",
+ "instrument": [],
+ "null": "planned: 10 surrogate searches",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": ""
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NOT_RUN",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": "Pre-registered ~13:05 local 3 Oct, queued after T193 in the same thread; not started at back-fill time. Recorded from the prereg only (rethink folder not modified)."
+}

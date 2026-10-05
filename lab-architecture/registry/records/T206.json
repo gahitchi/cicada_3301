@@ -1,0 +1,66 @@
+{
+ "id": "T206",
+ "title": "Whole key from a hex digit stream, skip coin = next hex digit (own assumption from the 0.19 escape rate)",
+ "origin": "this project",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 05:52",
+ "files": {
+  "prereg": "lab-architecture/tests/T206/prereg.md",
+  "report": "lab-architecture/tests/T206/result.json",
+  "scripts": "lab-architecture/tests/T206/"
+ },
+ "question": "Was LP2 keyed by a hex digit stream with the skip coin read from the same stream?",
+ "coverage": {
+  "key_class": [
+   "math_sequence",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "none",
+   "cicada_strings_hints"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "section_starts",
+   "page0"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "hex of pi/e/phi/sqrt2 (200,000) + 8 named-seed SHA-512/256 chains (40,000); rules 2h, 2h reject>=232, 3h, 3h reject>=4089; coin = 1 hex digit at collisions (any keep pair); every LP2 rune; every b; 3 signs",
+ "instrument": [
+  "other"
+ ],
+ "null": "synthetic ciphertexts x3 vs pi-hex and SHA-512(AN END) chain x 4 rules (24 maxima), Gumbel best-of-48",
+ "blind_spots": [
+  "coin read on every rune",
+  "hash seeds beyond 4 named ones",
+  "digits beyond 200,000 / 40,000",
+  "secret alphabet",
+  "unigram scorer: ~100+ runes"
+ ],
+ "backfilled": false,
+ "confidence": "high",
+ "controls": {
+  "planted": 6,
+  "recovered": 5,
+  "note": "hash_3301_sha256 3h_rej4089 vig 100 runes keep [14, 13, 9]"
+ },
+ "power": 0.833,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "best of 48 cells (pi 2h beau): 28.67 vs null mean 32.35, max 46.34, z -1.77, P 0.995 (gate 0.01/1)",
+ "residues": [],
+ "notes": "Null maxima (24): mean 26.1, max 31.7. Controls: e 2h_rej232 52.7; hash_3301_sha256 3h_rej4089 29.6; hash_anend_sha512 3h 72.7; phi 2h_rej232 79.9; pi 2h 73.3; sqrt2 2h 77.5. Top cells: pi 2h 28.7; hash_liberprimus_sha256 3h 27.5; hash_liberprimus_sha256 3h_rej4089 27.5; hash_anend_sha512 2h 27.3; phi 2h 27.0; pi 3h 26.1; pi 3h_rej4089 26.1; sqrt2 2h 26.0; sqrt2 3h 25.7; e 2h 25.6; e 3h 25.4; e 3h_rej4089 25.4.",
+ "runtime_s": 0.0
+}

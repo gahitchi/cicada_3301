@@ -1,0 +1,42 @@
+{
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-12 20:12",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "origin": "Block 7 (coordinator's three assumptions on the user's 'where would you move now?', run by the lab)",
+ "id": "T275",
+ "title": "Were the 9 red-opening runs cut to designed word counts?",
+ "files": {
+  "prereg": "lab-architecture/tests/T275/prereg.md",
+  "scripts": "lab-architecture/tests/T275/t275_t276.py",
+  "results": "lab-architecture/tests/T275/result.json"
+ },
+ "question": "More of the runs' word counts fall in a pre-fixed designed set (squares, cubes, powers of 2 and 3, multiples of 29 and 100, 1033, 3301) than for random page partitions.",
+ "range": "word counts 158, 255, 383, 437, 224, 326, 378, 669, 66",
+ "null": "20,000 random 9-way page partitions",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "semi-blind: counts had been printed by T271"
+ },
+ "power": 0.5,
+ "power_basis": "default",
+ "blind_spots": [
+  "other designed families"
+ ],
+ "result": "NULL",
+ "best": "0 of 9 in the set (random partitions average 1.14; P 1.0)",
+ "confidence": "medium",
+ "notes": "Rune counts 729 and 1729 stay post hoc curiosities; word counts show no designed sizes."
+}

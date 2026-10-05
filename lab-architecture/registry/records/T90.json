@@ -1,0 +1,39 @@
+{
+ "id": "T90",
+ "title": "Lag-1 difference chi2 split-half",
+ "origin": "this project",
+ "thread": "Residue ledger retest",
+ "date_local": "2026-09-30 (prereg 05:55 UTC = 07:55 local)",
+ "files": {
+  "prereg": "residue-retest/PREREG_T80-T90.md",
+  "report": "residue-retest/REPORT_residue_retest_2026-09-30.md",
+  "scripts": "residue-retest/scripts/t85_t87_t90.py",
+  "results": "residue-retest/results/t85_t87_t90.json"
+ },
+ "map_rows": [
+  "A10"
+ ],
+ "question": "The lag-1 difference chi2 excess (41.4/27) is a stable stream property.",
+ "coverage": {},
+ "range": "27-bin residual vectors of the two halves of the unsolved stream",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "DG null conditioned on whole chi2 >= real",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "none"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "halves corr 0.02 vs 0.28 conditioned, P 0.98 (whole 42.1, P 0.031 reproduced)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": ""
+}

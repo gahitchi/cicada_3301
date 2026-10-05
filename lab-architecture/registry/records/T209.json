@@ -1,0 +1,67 @@
+{
+ "id": "T209",
+ "title": "Each word keyed by the hash of the previous plaintext word (own assumption, plaintext-feedback hash key)",
+ "origin": "Claude (lab thread), own assumption naming a key source; parallel lane to T208",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 11:45",
+ "files": [
+  "lab-architecture/tests/T209/prereg.md",
+  "lab-architecture/tests/T209/test.py",
+  "lab-architecture/tests/T209/run.json",
+  "lab-architecture/tests/T209/controls.json"
+ ],
+ "question": "Is each LP2 word keyed by the hex digest of the previous plaintext word, with the skip coin from the same digest?",
+ "coverage": {
+  "key_class": [
+   "feedback_autokey",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "generator": [
+   "hash_chain"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts"
+  ],
+  "coin_model": [
+   "same_generator_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder"
+  ]
+ },
+ "range": "60 starts x every vocabulary word of the start word length (30,000-word vocabulary, letter spelling) x MD5/SHA-1/SHA-256/SHA-512 x Latin/rune word form x 4 hex rules x 3 signs; forced chain up to 10 words",
+ "instrument": [
+  "other"
+ ],
+ "null": "random ciphertext with LP2 word lengths, same sweep: max evidence 13.2 / 13.6",
+ "blind_spots": [
+  "book spelling",
+  "ciphertext-word or multi-word feedback",
+  "decoy word breaks",
+  "words outside the vocabulary end a chain"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 4,
+  "recovered": 4,
+  "note": "10-word plants: evidence 126, 87, 50, 54 vs bar 25"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "max evidence 12.7 nats (CADIZ -> 3 words, sha1 latin) vs bar 25; random-ciphertext null 13.2-13.6",
+ "residues": [],
+ "notes": "Chains die at chance rate: no plaintext-feedback hash key of this form.",
+ "runtime_s": 181
+}

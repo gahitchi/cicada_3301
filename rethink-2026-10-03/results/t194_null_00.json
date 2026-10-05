@@ -1,0 +1,56 @@
+{
+ "best": -0.26765188574790955,
+ "n_candidates": 932306704,
+ "n_hits": 25,
+ "top": [
+  {
+   "score": -0.26765188574790955,
+   "uni": -0.21024209260940552,
+   "orc": -17.222936630249023,
+   "off": 4240,
+   "start": 0,
+   "variant": 4,
+   "prog": [
+    1,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:latertoobtainwhat"
+  },
+  {
+   "score": -0.29796773195266724,
+   "uni": -0.29877567291259766,
+   "orc": 0.24238044023513794,
+   "off": 4301,
+   "start": 0,
+   "variant": 4,
+   "prog": [
+    0,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "part": "B",
+   "seed": "str:Strong Enough To Gain Them Again"
+  },
+  {
+   "score": -0.3257356584072113,
+   "uni": -0.28575628995895386,
+   "orc": -11.99381160736084,
+   "off": 5761,
+   "start": 0,
+   "variant": 7,
+   "prog": [
+    1,
+    0,
+    2
+   ],
+   "fam": "py2",
+   "part": "B",
+   "seed": "str:EACHINTELLIGENCEIS"
+  }
+ ],
+ "seconds": 1167
+}

@@ -1,0 +1,111 @@
+{
+ "_about": "Controlled vocabulary for test coverage. A hypothesis about how LP2 was made is one value per axis. A test record lists, per axis, the values it covered ('any' = all values of that axis were covered by construction; omit an axis it does not constrain = also 'any'). Add a value only by appending here with a note.",
+ "plaintext": [
+  "english_ordered",
+  "english_global_shuffle",
+  "english_local_reorder",
+  "decoy_breaks",
+  "non_english",
+  "no_text"
+ ],
+ "key_class": [
+  "periodic",
+  "running_text",
+  "progressive_text",
+  "math_sequence",
+  "published_pad",
+  "prng",
+  "crypto_stream",
+  "feedback_autokey",
+  "hand_made",
+  "word_level",
+  "block_cipher",
+  "classic_machine",
+  "true_pad",
+  "mirrored_key",
+  "homophonic"
+ ],
+ "key_material": [
+  "none",
+  "solved_lp_text",
+  "lp_numbers_artwork",
+  "lp_headings",
+  "lp_drawings_stage_phrases",
+  "lp_payload_pp49_51",
+  "cicada_published_files",
+  "cicada_strings_hints",
+  "external_texts",
+  "clock_dates",
+  "small_integer_seed",
+  "full_seed_space",
+  "an_end_page",
+  "unpublished"
+ ],
+ "generator": [
+  "glibc",
+  "msvc",
+  "java",
+  "drand48_perl",
+  "minstd_postscript",
+  "py_mt",
+  "ruby_mt",
+  "php7_mt",
+  "php5_mt",
+  "tex_pgf",
+  "dotnet",
+  "bash_random",
+  "ansi_c",
+  "delphi",
+  "mathematica",
+  "matlab",
+  "excel",
+  "rc4",
+  "aes_ctr",
+  "chacha_salsa",
+  "hash_chain",
+  "kdf_pbkdf2_scrypt",
+  "other_generator"
+ ],
+ "stream_start": [
+  "page0",
+  "every_page",
+  "section_starts",
+  "red_headings",
+  "arbitrary_offset",
+  "reversed_direction",
+  "every_line"
+ ],
+ "coin_model": [
+  "rigid_skip",
+  "independent_coin",
+  "same_generator_coin",
+  "locked_doublet",
+  "no_skip_model",
+  "counting_escape",
+  "skip_by_two_independent"
+ ],
+ "alphabet": [
+  "gp_order",
+  "secret_order"
+ ],
+ "pre_encryption_reorder": [
+  "none",
+  "global_word_shuffle_same_prng",
+  "keyed_transposition",
+  "local_reorder"
+ ],
+ "instrument": [
+  "english_trigram",
+  "ioc",
+  "grouped_ioc",
+  "crib_match",
+  "word_shape",
+  "hash_match",
+  "prime_clause_oracle",
+  "structural_stat",
+  "web_or_archive_search",
+  "other"
+ ],
+ "_added_2026-10-03": "mirrored_key, homophonic, counting_escape, every_line added after back-fill (T147, T151, M-A11, T150, T165 used nearest values)",
+ "_added_2026-10-12": "coin_model skip_by_two_independent: a discard burns two key values, coin from a separate source (Dukotah's skip_by_two; bench/cipher.py coin 'pair'). With the coin taken from the same generator this program equals same_generator_coin."
+}

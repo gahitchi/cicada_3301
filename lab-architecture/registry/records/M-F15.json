@@ -1,0 +1,37 @@
+{
+ "id": "M-F15",
+ "title": "I+NG spelling tuned for primes",
+ "origin": "user prior research",
+ "thread": "prior chat research",
+ "date_local": null,
+ "files": {
+  "map": "research-map/RESEARCH_MAP_closed_lanes_2026-09-28.md",
+  "source": "checkpoints v6-v9"
+ },
+ "map_rows": [
+  "F15"
+ ],
+ "question": "Is the I+NG (ing) spelling chosen to make primes?",
+ "coverage": {},
+ "range": "31 NG sites",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "none",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "not stated in map"
+ },
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "RETRACTED",
+ "best": "always NG rune; '9 of 10' was a parity artifact",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "low",
+ "notes": ""
+}

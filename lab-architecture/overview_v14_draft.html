@@ -1,0 +1,185 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>LP2 from Above</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Alegreya+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column; the book drawn as four stacked layers, then one table per layer, then open questions. */
+:root {
+  --bg: #f2f3f5; --panel: #ffffff; --ink: #1d2128; --muted: #5b6372; --rule: #d6dae1;
+  --red: #a8231b; --fact: #1f6f4a; --lead: #9a6a00; --closed: #5b6372;
+  --display: "Alegreya SC", Georgia, serif; --body: "Alegreya Sans", "Segoe UI", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181d; --panel: #1d2128; --ink: #e6e8ec; --muted: #9aa3b2; --rule: #2e343e;
+  --red: #e2665c; --fact: #5cc493; --lead: #e0b04a; --closed: #9aa3b2; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15181d; --panel: #1d2128; --ink: #e6e8ec; --muted: #9aa3b2; --rule: #2e343e;
+  --red: #e2665c; --fact: #5cc493; --lead: #e0b04a; --closed: #9aa3b2; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 17px/1.55 var(--body); }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2 { font-family: var(--display); font-weight: 700; text-wrap: balance; margin: 0; }
+h1 { font-size: 2.2rem; line-height: 1.1; }
+h1 span { color: var(--red); }
+h2 { font-size: 1.35rem; display: flex; align-items: baseline; gap: 10px; }
+h2 small { font: 500 .78rem var(--mono); color: var(--muted); letter-spacing: .04em; }
+p { margin: 0; max-width: 65ch; }
+.lede { color: var(--muted); }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 18px; font: 500 .85rem var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.stack { display: grid; gap: 6px; }
+.layer { display: grid; grid-template-columns: 7.5rem 1fr; gap: 12px; align-items: center; background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 14px; }
+.layer b { font-family: var(--display); font-size: 1.05rem; }
+.layer span { color: var(--muted); font-size: .95rem; min-width: 0; }
+.layer.cipher { border-color: var(--red); }
+.arrow { text-align: center; color: var(--muted); font: .8rem var(--mono); }
+section { display: grid; gap: 10px; }
+.tbl { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+td { border-top: 1px solid var(--rule); padding: 9px 8px 9px 0; vertical-align: top; }
+td:first-child { width: 4.6rem; }
+td.ev { font: .78rem/1.5 var(--mono); color: var(--muted); width: 7.5rem; white-space: normal; }
+.chip { display: inline-block; font: 500 .7rem var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 2px 6px; border-radius: 3px; border: 1px solid currentColor; }
+.chip.f { color: var(--fact); } .chip.l { color: var(--lead); } .chip.c { color: var(--closed); }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 65ch; }
+.foot { font-size: .85rem; color: var(--muted); }
+@media (max-width: 480px) { .layer { grid-template-columns: 1fr; gap: 2px; } td.ev { width: 5.5rem; } h1 { font-size: 1.8rem; } }
+
+.strip { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); }
+table.map { width: auto; min-width: 100%; border-collapse: separate; border-spacing: 0; font: .78rem/1.3 var(--mono); }
+table.map caption { text-align: left; padding: 8px 10px; font: 700 .95rem var(--display); color: var(--ink); caption-side: top; }
+table.map th, table.map td { border-top: 1px solid var(--rule); padding: 5px 4px; text-align: center; vertical-align: middle; min-width: 2.6rem; width: auto; }
+table.map th[scope=row] { position: sticky; left: 0; z-index: 1; background: var(--panel); text-align: left; min-width: 7.2rem; max-width: 7.2rem; font: 500 .74rem var(--body); color: var(--muted); border-right: 1px solid var(--rule); }
+table.map thead th { color: var(--muted); font-weight: 500; }
+table.map thead th.hot { color: var(--red); font-weight: 700; } table.map thead th.end { font-style: italic; color: var(--fact); }
+table.map td.sec { font: 700 .74rem var(--body); } table.map td.sec.st { box-shadow: inset 2px 0 0 var(--ink); }
+h3.half { margin: 6px 0 0; font: 700 1rem var(--display); }
+table.map td.sec.m { background: color-mix(in srgb, var(--lead) 22%, transparent); }
+table.map td.sec.p { background: color-mix(in srgb, var(--muted) 14%, transparent); }
+table.map td.fr { background: color-mix(in srgb, var(--muted) 12%, transparent); }
+table.map b.r { color: var(--red); } table.map b.k { color: var(--ink); text-decoration: underline; }
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <h1>LP2 <span>from above</span></h1>
+    <p class="lede">Everything the lab has found about the unsolved pages of Liber Primus without reading them, and what each finding rests on. As of 20 Oct 2026.</p>
+    <div class="facts"><span>images 17–72</span><span>12,956 runes</span><span>2,896 words</span><span>168 sentences</span><span>9 sections</span></div>
+  </header>
+
+  <section aria-label="How LP2 was built">
+    <h2>How the book was built <small>top to bottom</small></h2>
+    <div class="stack">
+      <div class="layer"><b>Layout</b><span>Cicada's own book design: red title sentences open 9 sections of whole sentences, a numbered list, ornaments and pictures.</span></div>
+      <div class="arrow">holds</div>
+      <div class="layer"><b>Text</b><span>Real English words in a real sentence and quote frame, written as long-sentence prose.</span></div>
+      <div class="arrow">then</div>
+      <div class="layer"><b>Shuffle</b><span>Every word moved to a random-looking place across the whole book; the sentence frame stayed where it was.</span></div>
+      <div class="arrow">then</div>
+      <div class="layer cipher"><b>Cipher</b><span>One additive key mod 29 over the whole stream in reading order, with the skip rule that avoids doubled runes.</span></div>
+    </div>
+  </section>
+
+  <section aria-label="All layers page by page">
+    <h2>All layers, page by page <small>T286–T295</small></h2>
+    <p class="lede">One column per page image. Swipe sideways inside each strip; the row names stay put. Red marks are printed in red. Ornaments: 13 = 13-dot grid, 10 = 10-dot grid, underlined = the one black grid. ● = red digits. Section row: P = plain, M = marked; a dark left edge marks a section's first page. Half A is img 17–44, half B img 45–72; the split falls inside section 6. Img 73 (AN END) and 74 (PARABLE) are solved and read as s10 marked and s11 plain in LP2's grammar (T302), so the section order runs P M M M P P M M P | M P. A red 10-dot grid stands before a list and before a data block in both books (LP1 img 10-12 and 73; LP2 img 53/55 and 66; T301).</p>
+    <h3 class="half">Half A · img 17–44</h3><div class="strip"><table class="map"><thead><tr><th scope="row">image</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th class="hot">24<sup>*</sup></th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th><th>31</th><th>32</th><th>33</th><th>34</th><th>35</th><th>36</th><th>37</th><th>38</th><th>39</th><th>40</th><th>41</th><th>42</th><th>43</th><th>44</th></tr></thead><tbody><tr><th scope="row">section</th><td class="sec p st">s1<br>P</td><td class="sec p">s1<br>P</td><td class="sec p">s1<br>P</td><td class="sec m st">s2<br>M</td><td class="sec m">s2<br>M</td><td class="sec m">s2<br>M</td><td class="sec m">s2<br>M</td><td class="sec m">s2<br>M</td><td class="sec m st">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m">s3<br>M</td><td class="sec m st">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec m">s4<br>M</td><td class="sec p st">s5<br>P</td><td class="sec p">s5<br>P</td><td class="sec p">s5<br>P</td><td class="sec p">s5<br>P</td><td class="sec p st">s6<br>P</td></tr><tr><th scope="row">red runs</th><td><b class="r">1</b></td><td></td><td></td><td><b class="r">2</b></td><td></td><td></td><td><b class="r">1</b></td><td><b class="r">2</b></td><td><b class="r">1</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">2</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">1</b></td><td></td><td></td><td></td><td><b class="r">1</b></td></tr><tr><th scope="row">drop caps</th><td><b class="r">▮</b></td><td></td><td></td><td><b class="r">▮▮</b></td><td></td><td></td><td><b class="r">▮</b></td><td></td><td><b class="r">▮</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">▮</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">▮</b></td><td></td><td></td><td></td><td><b class="r">▮</b></td></tr><tr><th scope="row">page starts / ends red</th><td><b class="r">start</b></td><td></td><td></td><td><b class="r">start</b></td><td></td><td></td><td></td><td><b class="r">END</b></td><td><b class="r">start</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">start</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">start</b></td><td></td><td></td><td></td><td><b class="r">start</b></td></tr><tr><th scope="row">ornaments</th><td><b class="r">13</b></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="r">13</b></td><td></td><td></td><td><b class="r">13</b> <b class="r">13</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="k">13</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="r">13</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b></td><td></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b></td></tr><tr><th scope="row">numbers</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>7</td><td></td><td></td><td></td><td></td><td>4x4 <b class="r">●</b>3299</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">commas</th><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">quotes</th><td></td><td></td><td></td><td></td><td></td><td></td><td>“</td><td>“</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>““</td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">apostrophes</th><td></td><td></td><td></td><td></td><td>’</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>’</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">paragraph ends</th><td></td><td></td><td>¶</td><td>¶</td><td></td><td></td><td>¶</td><td>¶</td><td></td><td></td><td></td><td></td><td></td><td></td><td>¶</td><td>¶</td><td></td><td></td><td></td><td></td><td></td><td></td><td>¶</td><td></td><td></td><td></td><td>¶</td><td></td></tr><tr><th scope="row">frames</th><td class="fr">cross</td><td class="fr">cross</td><td class="fr">cross</td><td class="fr">scroll</td><td class="fr">scroll</td><td class="fr">scroll</td><td class="fr">scroll</td><td class="fr">scroll</td><td class="fr">tree</td><td class="fr">tree</td><td class="fr">tree</td><td class="fr">tree</td><td class="fr">tree</td><td class="fr">tree</td><td class="fr">tree</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="fr">insect</td><td class="fr">insect</td><td class="fr">insect</td><td class=""></td></tr><tr><th scope="row">single pictures</th><td></td><td></td><td>cicada</td><td></td><td></td><td></td><td></td><td>frame variant, 5 dots</td><td></td><td></td><td></td><td></td><td></td><td></td><td>mayfly</td><td>∞ under block</td><td></td><td></td><td></td><td></td><td></td><td></td><td>corpse, cross</td><td>5 dots</td><td></td><td></td><td></td><td>cicada wing</td></tr></tbody></table></div>
+    <h3 class="half">Half B · img 45–72, then the solved end pages 73–74</h3><div class="strip"><table class="map"><thead><tr><th scope="row">image</th><th>45</th><th>46</th><th>47</th><th>48</th><th>49</th><th>50</th><th>51</th><th>52</th><th>53</th><th>54</th><th>55</th><th>56</th><th>57</th><th>58</th><th>59</th><th>60</th><th>61</th><th>62</th><th>63</th><th>64</th><th>65</th><th>66</th><th>67</th><th>68</th><th>69</th><th class="hot">70</th><th>71</th><th>72</th><th class="end">73</th><th class="end">74</th></tr></thead><tbody><tr><th scope="row">section</th><td class="sec p">s6<br>P</td><td class="sec p">s6<br>P</td><td class="sec p">s6<br>P</td><td class="sec p">s6<br>P</td><td class="sec p">s6<br>P</td><td class="sec m st">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m">s7<br>M</td><td class="sec m st">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec m">s8<br>M</td><td class="sec p st">s9<br>P</td><td class="sec p">s9<br>P</td><td class="sec m st">s10<br>M</td><td class="sec p st">s11<br>P</td></tr><tr><th scope="row">red runs</th><td></td><td></td><td></td><td></td><td></td><td><b class="r">2</b></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">1</b></td><td><b class="r">1</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">1</b></td><td><b class="r">1</b></td><td></td><td><b class="r">1</b></td><td><b class="r">1</b></td></tr><tr><th scope="row">drop caps</th><td></td><td></td><td></td><td></td><td></td><td><b class="r">▮▮</b></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">▮</b></td><td><b class="r">▮</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">▮</b></td><td></td><td><b class="r">▮</b></td><td><b class="r">▮</b></td></tr><tr><th scope="row">page starts / ends red</th><td></td><td></td><td></td><td></td><td></td><td><b class="r">start</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">start</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">END</b></td><td><b class="r">start</b></td><td></td><td><b class="r">start</b></td><td><b class="r">start</b></td></tr><tr><th scope="row">ornaments</th><td></td><td></td><td></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="r">13</b></td><td></td><td></td><td><b class="r">10</b></td><td></td><td><b class="r">10</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="r">13</b></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><b class="r">10</b></td><td></td><td></td><td></td><td><b class="r">13</b></td><td><b class="r">13</b></td><td><b class="r">13</b></td><td><b class="r">13</b> <b class="r">13</b> <b class="r">10</b></td><td><b class="r">13</b> <b class="r">23</b></td></tr><tr><th scope="row">numbers</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>list <b class="r">●</b>1</td><td>list <b class="r">●</b>2-4</td><td>list <b class="r">●</b>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>base-60</td><td>base-60</td><td>base-60</td><td></td><td></td><td></td><td></td><td>hex block</td><td></td></tr><tr><th scope="row">commas</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>,</td><td></td></tr><tr><th scope="row">quotes</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>““““</td><td></td><td>“““</td><td>“</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>““</td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">apostrophes</th><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>’</td><td></td><td></td><td></td><td></td><td></td><td>’</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><th scope="row">paragraph ends</th><td></td><td></td><td></td><td></td><td>¶</td><td>¶</td><td></td><td></td><td></td><td></td><td></td><td>¶¶</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>¶</td><td></td><td>¶</td><td></td><td>¶</td><td></td><td>¶</td><td>¶¶¶</td><td>¶</td></tr><tr><th scope="row">frames</th><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="fr">row</td><td class="fr">row</td><td class="fr">row</td><td class="fr">row</td><td class="fr">row</td><td class="fr">row</td><td class="fr">row</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class="fr">vine</td><td class=""></td><td class=""></td></tr><tr><th scope="row">single pictures</th><td></td><td></td><td></td><td></td><td>grey blurred tree</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>cicada</td><td></td><td>cicada, grey tree</td><td></td><td>insect</td></tr></tbody></table></div>
+    <p class="foot"><sup>*</sup> Img 24: the red line at the page bottom has two readings; B is favoured (T299 L1). B (T292): a closing line of section 2, like solved img 4's “AN INSTRUCTION. COMMAND YOUR OWN SELF.” A (T286): section 3's title, carried on the page before. Img 70 ends with a red closing sentence of section 8.</p>
+  </section>
+
+  <section>
+    <h2>Layout and frame</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip f">fact</span></td><td>Nine pages open in red ink, exactly as the solved sections do.</td><td class="ev">T262</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>Each red opening follows a sentence end (8 of 8), and the red headings are their own 1–4 word title sentences, like LP1's "A WARNING."</td><td class="ev">T276</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>Punctuation is real: quote marks sit beside sentence marks, and all 4 apostrophes sit one rune before a word end.</td><td class="ev">T256, T258</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Five comma marks (three dots) in the whole of LP2, on images 22, 28, 37, 55 and 63. Each sits where a word dot would be, inside a sentence, never at its end. How many commas the hidden text "should" have is unknown.</td><td class="ev">decoded-pages inventory, T284</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Word sizes: 83 one-rune, 448 two-rune and 720 three-rune words out of 2,896; three-rune words are the most common size. Both halves agree (222 and 226 two-rune words). Reading this as "too few short words" or as joined words assumes LP2 behaves like ordinary English, which is not known.</td><td class="ev">T284, T285</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Sentences hold 21 words on average (median 17, longest 141); 38 of 153 non-heading sentences have 30 or more. Both halves agree (23 and 20).</td><td class="ev">T283</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>The sentence right after a red heading is long: 9 to 80 words, mostly over 30, on both halves; other sentences have a median of 16. LP1 does this only after its narrative and essay titles (short after SOME WISDOM, AN INSTRUCTION, A WARNING), so every LP2 title behaves like a narrative title.</td><td class="ev">T283, OV-C1b</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>A numbered list (images 53–55) between two 10-dot ornaments: 5 items, each exactly one sentence. LP1 has a 10-dot list too.</td><td class="ev">connected/ PARAGRAPHS</td></tr>
+      <tr><td><span class="chip l">lead</span></td><td>A single written numeral 7 stands as a word in running text on image 27. Its meaning is unknown.</td><td class="ev">connected/ PARAGRAPHS</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>Page 15's number block is 3301 minus the primes at Fibonacci-indexed positions.</td><td class="ev">T44 · M-F7</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>In that block, "3299" (row 2, column 2) is printed in red. The 16 numbers run as a clockwise spiral out from that cell (3299, 3298, 3296, ... 4516), so the red number is the spiral's first term. The last row reads 4516, 1206, 708, 1820.</td><td class="ev">T289, T290</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Red ink marks starts: 17 red runs (50 whole words, all titles or headings except the 12-word red sentence on img 70), 13 drop caps, the list numerals 1-5 and the spiral start 3299. Red dotted ornaments mark ends: 14 of 16 paragraph ends; the two without one close a number block. One ornament is black (img 24, line above the red line at the page bottom). No red in any picture.</td><td class="ev">T290</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>Designed counts: section, paragraph and page sizes show no chosen numbers (729 and 1729 rune counts are after-the-fact curiosities).</td><td class="ev">T275, T40–T42</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>The nine openings</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip f">seen</span></td><td>7 of 9 sections open with a red title of 2–4 words and a drop cap, followed by a long sentence (22 to 80 words).</td><td class="ev">T286</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Sections 3 and 8 open the same different way: red ink runs into a short ordinary sentence (9 and 8 words), with no title sentence on the start page.</td><td class="ev">T286</td></tr>
+      <tr><td><span class="chip l">B favoured</span></td><td>The red line at the bottom of img 24 (red ornaments both sides, 2 words then 3 words). Reading B, favoured (T292, T299 L1): a closing line of section 2, the same form as solved img 4's "AN INSTRUCTION. COMMAND YOUR OWN SELF."; all four black ornaments in LP1 sit at such a closing block. Reading A (T286): section 3's title, carried on the page before. Section 8's 1-word heading on img 56 is not affected.</td><td class="ev">T286, T292, T299</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Numbers come in two pairs of neighbouring sections, one per half: section 3 (the 7) + 4 (4x4 block), section 7 (list 1-5) + 8 (base-60 block); one red number set per pair. The two pages ending in red border these pairs: img 24 stands just before pair A, img 70 closes pair B.</td><td class="ev">T293</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Sections 2, 4 and 7 have a second red title with its own drop cap on line 5 or 6 of the start page.</td><td class="ev">T286</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Pictures and dot ornaments sit on a section's first or last page: cicadas close sections 1, 8 and 9; five dots close 2 and open 5; three-dot rows open and close 7.</td><td class="ev">T286, connected/ DRAWINGS</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>The five commas are in five different sections (2, 3, 4, 7, 8), each past the middle of its section. Section 3 also holds the numeral 7; section 7 holds the numbered list, with a comma inside its 4th item. This rule is LP2's own: LP1 has 6 commas in only 2 of its 7 sections, two of them before the middle.</td><td class="ev">T286, OV-C1a</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Two kinds of section. 1, 5, 6 and 9 are plain: one paragraph, one red title, only runes and full stops. 2, 3, 4, 7 and 8 hold every comma, quote, apostrophe, digit, extra red title and paragraph break. Through the book: plain, marked ×3, plain ×2, marked ×2, plain.</td><td class="ev">T286 (transcription)</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Ornaments and pictures</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip l">lead</span></td><td>8 of 13 picture changes fall on red drop caps.</td><td class="ev">post hoc</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>Each section has its own drawings: crosses, scroll frames, bare trees, a corpse under a fallen cross, insects, rooted vines; cicadas on 19, 70 and 72.</td><td class="ev">T180, connected/ DRAWINGS</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Every dotted ornament is built from three dot columns, 15 px apart: a (5 dots, 19 px apart), b (4 dots, 17 px), c (3 dots, 20 px). LP1's 11-dot = c a c, LP2's 13-dot = b a b, the 10-dot = c b c, and PARABLE's closing 23-dot = b a a a b, the 13-dot with its centre column tripled (fit within 0.65 px on average). LP2's 13-dot and 10-dot sit on a 60° lattice; LP1's 11-dot is rectangular.</td><td class="ev">SG1, SG2</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>The three five-dot figures are one figure under every flip: img 40 = img 24 flipped top to bottom, img 73 = img 24 flipped left to right and moved up 419 px, and img 73 = img 40 turned 180° about the page's centre line (error under 1 px). The three-dot row on img 56 is img 50's at 0.47 scale.</td><td class="ev">T311, operations catalogue</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Side frames: the trees (s3) and insects (s5) are the same drawing repeated unflipped on both sides; the scrolls (s2) and vines (s8–s9) are true mirror images about the page middle. Turned and mirrored pairs sit on the text centre within 3 px. The top-bottom flip and the 180° turn occur only in sections 1–5.</td><td class="ev">T316, SG3 N6, OV-C8, OV-C10</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>A cut between sections 5 and 6 splits the drawings cleanly: every drawing link (copy, flip, mirror, scale) stays inside sections 1–5 or inside 6–9, or goes to AN END. Of the 15 places the book could be cut, only cuts at s5/s6 do this. Page layouts lean the other way: 10 of 16 distinctive shared layout features join a section before the cut to one after it.</td><td class="ev">OV-C10, SG3</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>New drawing transforms: img 32's loop (∞) shrunk 4.8× is the small loop on img 17–19; LP1's lying man (img 14–16), mirrored, is img 39's corpse; LP1's side-view cicada is img 19's; LP1 img 5's winged cicada at 2.32× is img 70's and 72's; the grey tree of img 49 is redrawn on img 72 as an outline (no flip, width 0.94, height 1.02).</td><td class="ev">SG3 N1–N5, T349</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Grey ink sits only in sections 3, 4, 5, 6 and 9, and the large grey drawings always on a section's last page (img 31, 39, 43, 49, 72), never on an opening. Grey is in both halves, not half A only.</td><td class="ev">T346, T347</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>Img 72, the last cipher page, is a composite: its cicada comes from img 70 and its grey tree from img 49. Those are the layout twins of img 19 and img 39, so the last page joins both edge pairs.</td><td class="ev">T350</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>The 10-dot ornament is one identical stamp in both books (13 copies within half a pixel); LP2 changed only the main ornament (11-dot to 13-dot). In both books the 10-dot marks lists and data only.</td><td class="ev">OV-C2a</td></tr>
+      <tr><td><span class="chip f">seen</span></td><td>The unframed sections 4 and 6 end the same way: 6 text lines from y 730, then one picture in the lower half, centred near the page middle (cross x 1192, tree x 1161), same orientation. Their first pages differ: s4's loop sits between title and text mid-page, s6's wing sits above the text at the top.</td><td class="ev">T296, T317</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>Runes on a lattice: rune spacing varies with the glyph (39–59 px, 68–78 different widths), lines are 188 px apart, and runes on one line neither stack over the line above nor sit half a step over; the same on both halves, LP1 and the end pages.</td><td class="ev">T318</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>Drawing, dot and grid counts do not match any text count (with 9 sections a link cannot be told from chance).</td><td class="ev">connected/ DRAWINGS</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Words and their source</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip f">fact</span></td><td>Word breaks are real words of English, not decoys laid over the stream.</td><td class="ev">T258, T255</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>The text is not a Gutenberg book: not as a whole, not sentence by sentence, not by its pattern of sentence sizes. Not in Google Books snippets or ELTeC either.</td><td class="ev">T247, T266, T270</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>The shuffle</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip f">fact</span></td><td>Word order is destroyed everywhere, across the whole book, including the first and last words of sentences.</td><td class="ev">T255, T265, T271, T277</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>Any rule we could state: sorts, columns, every stride, the golden angle and other nature orderings, prime and root powers mod 3301, words linked by their length, two-step chains, and 250 million three-step chains built from Cicada's sacred numbers.</td><td class="ev">T172–T175, T259, T263, NM1–NM4, T280–T282</td></tr>
+      <tr><td><span class="chip l">open</span></td><td>Whether the order of the sentences was shuffled too.</td><td class="ev">T278</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>The cipher</h2>
+    <div class="tbl"><table>
+      <tr><td><span class="chip f">fact</span></td><td>A random-looking key is added mod 29 along the whole stream in reading order, over line and page breaks.</td><td class="ev">T207, T91</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>Skip rule: when the output would repeat the previous rune, the key value is dropped about 4 times in 5. Same rate on both halves.</td><td class="ev">T91, connected/ HALVES</td></tr>
+      <tr><td><span class="chip f">fact</span></td><td>One system throughout: no change at any red opening, page or section, and no restart of the key at any boundary.</td><td class="ev">T261, T238, T260</td></tr>
+      <tr><td><span class="chip l">lead</span></td><td>Inside words, a rune comes back exactly 5 places later more often than a flat key gives (half A 60 vs 38, half B 44 vs 34). In half A the extra pairs start at a word's first rune, mostly in sections 3 and 4; in half B they sit deeper in 8- and 10-rune words. Doubled runes are rarer inside words than across word gaps, so the echo belongs to the hidden words, not the key.</td><td class="ev">T327, T328</td></tr>
+      <tr><td><span class="chip l">lead</span></td><td>Word lengths 12 words apart are alike (long words recur 12 apart) in sections 2, 3, 4 and 6; none of 200 shuffles of LP2's own words reaches it. It is absent in section 5 and in 7–9, and it is not a grid, a rune step or a column on the page.</td><td class="ev">T340–T344, T348</td></tr>
+      <tr><td><span class="chip c">ruled out</span></td><td>Periodic keys to 97, no cycle to ~6,500, running keys from LP1 or books, primes, totients, constants, small seeds, common generators, Cicada files as pads.</td><td class="ev">research map</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Still open</h2>
+    <ul>
+      <li>What the hidden text is: long-sentence prose that no searchable library holds, so likely written by Cicada or taken from a library we cannot reach.</li>
+      <li>What made the shuffle and the key. One program could do both; that search is held because it is close to brute force.</li>
+      <li>Why the 5-place rune echo appears inside long words.</li>
+      <li>What the lone numeral 7 and the long section-opening sentences mean in the hidden text.</li>
+      <li>Missing piece: the hash page of AN END. (The disc file 560.13 is in hand; besides its first 64 KB, Cicada's own 2013 phone stage read keys at offsets inside it, so it is not unused.)</li>
+      <li>Why the drawings split at sections 5/6 while layouts cross that cut, and why grey marks the endings of sections 3–6 and 9.</li>
+    </ul>
+  </section>
+
+  <p class="foot">Test records: lab-architecture/registry/records/. Side notes: connected/, nature-math/. Fact means it held its pre-set test; lead means it was seen first or tested on one count; ruled out means a search with working controls found nothing.</p>
+</div>
+
+</body></html>

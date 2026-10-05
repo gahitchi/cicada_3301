@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-20 04:21",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T348",
+ "title": "Do step-12 pairs line up on the page?",
+ "origin": "overnight follow-up of T328 / layout exceptions",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T348)",
+  "scripts": "lab-architecture/tests/T342/xpos.py"
+ },
+ "question": "Are words 12 apart aligned in x?",
+ "range": "LP2 img 17-72",
+ "null": "observation, raw counts",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "|dx|<60 px: lag 11 178/1,420, lag 12 154/1,387, lag 13 119/1,354; long-long lag 12 4/22.",
+ "notes": ""
+}

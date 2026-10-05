@@ -1,0 +1,56 @@
+{
+ "fam": "py3",
+ "seed": "str:Journey Toward The End Of All Thngs",
+ "prog": [
+  2,
+  0,
+  2
+ ],
+ "mode": 1,
+ "off": 4360,
+ "top": [
+  {
+   "score": 0.5559006333351135,
+   "uni": 0.5033049583435059,
+   "orc": 15.778705596923828,
+   "off": 4360,
+   "mode": 1,
+   "prog": [
+    2,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "seed": "str:Journey Toward The End Of All Thngs"
+  },
+  {
+   "score": 0.5160136222839355,
+   "uni": 0.46341797709465027,
+   "orc": 15.778705596923828,
+   "off": 4358,
+   "mode": 1,
+   "prog": [
+    2,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "seed": "str:Journey Toward The End Of All Thngs"
+  },
+  {
+   "score": 0.48653924465179443,
+   "uni": 0.43394356966018677,
+   "orc": 15.778705596923828,
+   "off": 4356,
+   "mode": 1,
+   "prog": [
+    2,
+    0,
+    2
+   ],
+   "fam": "py3",
+   "seed": "str:Journey Toward The End Of All Thngs"
+  }
+ ],
+ "passed": true
+}

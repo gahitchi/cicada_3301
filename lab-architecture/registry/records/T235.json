@@ -1,0 +1,76 @@
+{
+ "id": "T235",
+ "title": "The 19 questions of Cicada's 2013 fourth onion as LP2 key material (hash of X, and running key)",
+ "origin": "Forensics lane via coordinator (14:23): exact-originals/questions_2013.txt is the only new key-like material",
+ "thread": "Architecting the research lab",
+ "date_local": "2026-10-04 14:55",
+ "files": [
+  "lab-architecture/tests/T235/test.py",
+  "lab-architecture/tests/T235/followup.py",
+  "lab-architecture/tests/T235/result.json",
+  "lab-architecture/tests/T235/followup.json"
+ ],
+ "question": "Is LP2 keyed by a hash of one of the 2013 question texts (or ids), or by the question texts themselves as a running key?",
+ "coverage": {
+  "key_class": [
+   "running_text",
+   "crypto_stream"
+  ],
+  "key_material": [
+   "cicada_published_files"
+  ],
+  "stream_start": [
+   "arbitrary_offset",
+   "reversed_direction",
+   "section_starts",
+   "every_page"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ],
+  "alphabet": [
+   "gp_order"
+  ],
+  "plaintext": [
+   "english_ordered",
+   "english_global_shuffle",
+   "english_local_reorder",
+   "decoy_breaks"
+  ]
+ },
+ "range": "A: 97 sources (19 ids, texts, upper, letters-only, id+text; whole set) x 4 hashes x chain/ctr x hex/byte rules x 3 signs at 67 page/section starts. B: 1,284 rune letters fwd/rev, a 1..28, every b, 2 signs, any offset, skip rule",
+ "instrument": [
+  "other"
+ ],
+ "null": "A: T220 fixed bar 30. B: 12 then 60 shuffles of the key letters",
+ "blind_spots": [
+  "other spellings of the texts",
+  "questions as hashed passwords combined with page numbers"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "controls": {
+  "planted": 2,
+  "recovered": 2,
+  "note": "B plants 42-62 vs null max 26.3; A uses T220's validated machinery"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "result": "NULL",
+ "best": "A best 20.5 vs bar 30; B reversed key 26.6, P 0.017 on 60 shuffles (0.033 over 2 directions), decodes to gibberish",
+ "residues": [
+  "T235-B reversed question key, P 0.03 family, gibberish"
+ ],
+ "notes": "Sub-threshold B cell logged (reversed key, a 25, b 21, vig, ends rune 12897): rigid decode HDLX.. no words.",
+ "runtime_s": 1500,
+ "warmth": [
+  {
+   "label": "T235 questions reversed",
+   "f": 0.03,
+   "longest": 0,
+   "llr": -1.5,
+   "random_key_llr_mean": -1.56,
+   "random_key_llr_max": -1.09
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "T25",
+ "title": "Digits of constants as keys",
+ "origin": "this project",
+ "thread": "Mathematical analysis of unsolved pages (inferred from memory notes)",
+ "date_local": "2026-09-28",
+ "files": {
+  "memory": "/tmp/claude/memory/team/silo/lp2-key-hypotheses-t25-t30.md"
+ },
+ "map_rows": [
+  "B4"
+ ],
+ "question": "LP2 key is the base-29 expansion (or digit pairs) of a mathematical constant.",
+ "coverage": {
+  "key_class": [
+   "math_sequence"
+  ],
+  "key_material": [
+   "none"
+  ],
+  "stream_start": [
+   "page0",
+   "every_page",
+   "section_starts",
+   "arbitrary_offset",
+   "reversed_direction"
+  ],
+  "coin_model": [
+   "independent_coin"
+  ]
+ },
+ "range": "pi, e, phi, sqrt2, sqrt3, sqrt5, sqrt29, sqrt3301, ln2, pi^2, 1/p for 2,118 primes; base 29 and digit pairs; fwd/rev; every offset x 59 starts",
+ "instrument": [
+  "english_trigram"
+ ],
+ "null": "pass > -3.0",
+ "controls": {
+  "planted": 3,
+  "recovered": 3,
+  "note": "at -2.1..-2.4"
+ },
+ "power": 1.0,
+ "power_basis": "controls",
+ "blind_spots": [
+  "G1",
+  "G2"
+ ],
+ "result": "NULL",
+ "best": "-3.95",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "notes": ""
+}

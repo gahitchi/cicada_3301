@@ -1,0 +1,46 @@
+{
+ "id": "T95",
+ "title": "Surviving doublets on a block grid",
+ "origin": "this project",
+ "thread": "Which cipher fits the unsolved pages",
+ "date_local": "2026-09-30",
+ "files": {
+  "prereg": "cipher-fingerprint/PREREG_T95_doublet_blocks.md",
+  "report": "cipher-fingerprint/REPORT_T95_doublet_blocks_2026-09-30.md",
+  "scripts": "cipher-fingerprint/scripts/t95.py",
+  "results": "cipher-fingerprint/results/t95.json"
+ },
+ "map_rows": [
+  "A3",
+  "A5"
+ ],
+ "question": "Doublet escapes happen at fixed-size block boundaries.",
+ "coverage": {
+  "coin_model": [
+   "rigid_skip"
+  ]
+ },
+ "range": "86 surviving doublets; 8 counting conventions (rune index global/segment/page/line; runes+separators global/page/line; every char) x k 2-12 (88 tests); gap divisibility",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "family-corrected residue-class null",
+ "controls": {
+  "planted": null,
+  "recovered": null,
+  "note": "simulated block rules: detected 99-100% even with 35-50% on grid"
+ },
+ "power": 1.0,
+ "power_basis": "measured curve",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best class 28 vs 22.1 (k=5, z 2.65), family P 0.67; gaps P 0.90",
+ "residues": [
+  "R1"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "high",
+ "notes": "Lag-5 in-word repeat pairs also uniform mod 5."
+}

@@ -1,0 +1,14 @@
+real max IoC*29 1.003764163813538 null max 1.003740804163461 1.0041639732090886 p 0.47619047619047616
+columns from line end, down | primes | -1 | continuous (1.003764163813538, 2994)
+columns from line end, down | phi(p) | -1 | continuous (1.003764163813538, 2994)
+x-columns (54px) | p mod 1033 | -1 | continuous (1.0037188958525896, 793)
+x-columns (54px) | primes | -1 | continuous (1.0036238676902938, 2075)
+x-columns (54px) | phi(p) | -1 | continuous (1.0036238676902938, 2075)
+spiral inward clockwise | p mod 1033 | -1 | continuous (1.0034697492888973, 3895)
+columns up L-R | p mod 1033 | 1 | continuous (1.0032910963437809, 4733)
+columns up L-R | primes | -1 | continuous (1.003285912989474, 4142)
+columns up L-R | phi(p) | -1 | continuous (1.003285912989474, 4142)
+boustrophedon | primes | -1 | continuous (1.0032651795722458, 1805)
+boustrophedon | phi(p) | -1 | continuous (1.0032651795722458, 1805)
+columns down L-R | p mod 3301 | 1 | continuous (1.0032209482821588, 4218)
+secs 2229.2409434318542

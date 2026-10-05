@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 21:23",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T312",
+ "title": "Drawing key points as pointers into the text grid",
+ "origin": "user (via coordinator): \"maybe the composition of the drawing itself is a clue. how the pixels were positioned\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T312)",
+  "scripts": "lab-architecture/tests/T312/points.py, out.txt"
+ },
+ "question": "Do drawing tips, extremes, centres and dot centres fall on special runes, marks or word boundaries of the same page?",
+ "range": "LP2 img 17-74, 47 crops + dot figures 24, 40, 50, 56, 73",
+ "null": "same points moved by random offsets (+-150 px x, +-94 px y) on own page, 50 runs (internal check)",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "352 points: 275 in line gaps, 0 on a rune, 4 at red drop-cap rows (shifted 3.5), 3 on a clause mark (img 56 dots, shifted 1.6). Only recurring alignment: both three-dot rows sit in the slot after a paragraph end before a red drop cap (img 50 empty line between L4 and L5; img 56 remainder of short last line L5, on the baseline). Five-dot figures sit outside the text block. No tail/tip/column alignment repeats.",
+ "notes": ""
+}

@@ -1,0 +1,39 @@
+{
+ "thread": "Architecting the research lab",
+ "map_rows": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "instrument": [
+  "structural_stat"
+ ],
+ "power_basis": "unknown",
+ "power": null,
+ "date_local": "2026-10-15 21:33",
+ "confidence": "medium",
+ "result": "NULL",
+ "id": "T314",
+ "title": "Drawing part counts and ink tones",
+ "origin": "user: \"not pixels read as keys, but pixels read as information... patterns, numbers, schemes, math functions\"",
+ "coverage": {
+  "plaintext": [
+   "english_ordered"
+  ]
+ },
+ "files": {
+  "report": "lab-architecture/tests/T290/REPORT.md (T314)",
+  "scripts": "lab-architecture/tests/T314/count.py, count2.py, counts.txt"
+ },
+ "question": "Drawing part counts and ink tones",
+ "range": "LP2 drawings img 17-74",
+ "null": "random/shuffled point sets where stated",
+ "controls": {
+  "planted": 0,
+  "recovered": 0,
+  "note": "observation"
+ },
+ "blind_spots": [],
+ "best": "Black ink only, no red; light grey (184-228) only on img 25-27 small figure, 39, 41-42 (half A). PARABLE stipple = 4x4 px dots, 814 pieces (128/511/175). Three tails on img 31, 41-43, 74. Frame runs 3,5,7,3,16 pages. No count equals a printed book number.",
+ "notes": ""
+}
