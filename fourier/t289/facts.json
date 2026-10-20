@@ -1,0 +1,52 @@
+{
+ "base60": {
+  "n": 256,
+  "distinct": 161,
+  "turtle_end_to_start_over_path": 0.053,
+  "turtle_shuffles_lower": 109,
+  "turtle_net_turn_deg": 15.46875,
+  "sum": 33035.0,
+  "point_symmetry": {
+   "points": 127,
+   "mirror_diag": 0,
+   "mirror_x": 0,
+   "mirror_y": 0,
+   "rot180": 0
+  },
+  "point_symmetry_shuffled_max": {
+   "points": 128,
+   "mirror_diag": 5,
+   "mirror_x": 4,
+   "mirror_y": 4,
+   "rot180": 4
+  }
+ },
+ "p30": {
+  "n": 16,
+  "distinct": 16,
+  "turtle_end_to_start_over_path": 0.2841,
+  "turtle_shuffles_lower": 92,
+  "turtle_net_turn_deg": 263.0,
+  "sum": 45983.0
+ },
+ "runes half A img 17-44": {
+  "n": 6761,
+  "end_over_path": 0.0101,
+  "shuffles_lower": 86
+ },
+ "words half A img 17-44": {
+  "n": 1508,
+  "end_over_path": 0.0055,
+  "shuffles_lower": 21
+ },
+ "runes half B img 45-72": {
+  "n": 6195,
+  "end_over_path": 0.0116,
+  "shuffles_lower": 106
+ },
+ "words half B img 45-72": {
+  "n": 1387,
+  "end_over_path": 0.0156,
+  "shuffles_lower": 120
+ }
+}

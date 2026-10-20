@@ -1,0 +1,221 @@
+220 jobs to run
+ctrl 3 40.2 golden
+ctrl 1 72.3 golden
+ctrl 0 74.2 golden
+ctrl 2 58.0 golden
+ctrl 5 113.8 alpha=0.548882203
+ctrl 4 58.5 golden
+ctrl 6 58.0 alpha=0.695468738
+ctrl 7 86.9 alpha=0.442474968
+ctrl 10 48.0 alpha=0.251931227
+ctrl 9 50.5 alpha=0.807183944
+ctrl 8 53.0 alpha=0.044624352
+ctrl 11 32.2 alpha=0.082574471
+ctrl 13 54.9 alpha=0.667147523
+ctrl 12 85.1 alpha=0.894016332
+ctrl 14 78.3 alpha=0.152002722
+ctrl 15 25.8 vdc5
+ctrl 16 29.3 vdc3
+ctrl 17 -15.2 vdc7
+ctrl 18 72.2 crt
+ctrl 19 13.3 crt
+null 0 -19.3 
+null 1 -20.7 
+null 2 -2.6 
+null 3 5.5 
+null 4 -5.8 
+null 5 -13.6 
+null 6 -6.9 
+null 7 -17.1 
+null 9 -4.8 
+null 8 -3.9 
+null 10 -8.5 
+null 11 -6.3 
+null 12 -9.1 
+null 13 -15.9 
+null 14 -9.4 
+null 15 -31.2 
+null 16 -5.0 
+null 17 -0.6 
+null 18 -8.8 
+null 19 -4.4 
+null 20 -2.5 
+null 21 -2.2 
+null 22 -17.2 
+null 23 -8.5 
+null 24 -0.4 
+null 25 -2.8 
+null 26 0.4 
+null 27 -12.2 
+null 28 -9.5 
+null 29 -7.0 
+null 30 -10.9 
+null 31 -13.7 
+null 32 -7.1 
+null 33 -2.6 
+null 34 -1.4 
+null 35 9.6 
+null 36 -0.3 
+null 37 -16.1 
+null 38 -0.6 
+null 39 1.3 
+null 40 -7.4 
+null 41 -13.5 
+null 42 -3.3 
+null 43 -20.5 
+null 44 1.0 
+null 45 -18.5 
+null 46 -7.3 
+null 47 1.7 
+null 48 -15.6 
+null 49 -10.7 
+null 50 7.5 
+null 51 -6.1 
+null 52 -8.8 
+null 53 1.0 
+null 54 4.4 
+null 55 -3.7 
+null 56 5.5 
+null 57 -5.7 
+null 58 -19.2 
+null 59 -6.8 
+null 60 -11.5 
+null 61 -19.3 
+null 62 -21.0 
+null 63 -11.0 
+null 64 -6.3 
+null 66 0.2 
+null 65 -3.3 
+null 67 -20.4 
+null 68 -0.6 
+null 69 -2.5 
+null 70 -10.1 
+null 71 -8.8 
+null 72 -10.0 
+null 73 -15.1 
+null 74 -1.5 
+null 75 -8.3 
+null 76 -10.5 
+null 77 2.5 
+null 78 -5.3 
+null 79 -8.0 
+null 80 -14.9 
+null 81 -6.4 
+null 82 -18.1 
+null 83 0.3 
+null 84 -7.7 
+null 85 -11.9 
+null 86 -6.3 
+null 87 -2.0 
+null 88 -12.8 
+null 89 -10.2 
+null 90 -14.5 
+null 91 -10.8 
+null 92 -8.6 
+null 93 -8.0 
+null 94 -16.0 
+null 95 -3.9 
+null 96 1.0 
+null 97 -9.1 
+null 98 -3.7 
+null 99 -10.4 
+null 100 -10.5 
+null 101 -9.1 
+null 102 -0.6 
+null 103 -9.3 
+null 104 -11.7 
+null 105 -12.9 
+null 107 -13.9 
+null 106 -24.8 
+null 108 -5.1 
+null 109 -2.4 
+null 110 -6.0 
+null 111 -4.4 
+null 112 -12.8 
+null 113 -4.7 
+null 114 4.1 
+null 115 -16.1 
+null 116 -16.4 
+null 117 -13.2 
+null 118 -21.1 
+null 119 -6.3 
+null 120 -21.1 
+null 121 -18.3 
+null 122 -25.2 
+null 123 -7.9 
+null 124 -16.7 
+null 125 -3.1 
+null 126 -12.3 
+null 127 -17.5 
+null 128 -7.5 
+null 130 -6.5 
+null 129 3.2 
+null 131 -8.8 
+null 132 -10.8 
+null 133 -16.4 
+null 134 -2.2 
+null 135 7.9 
+null 136 -22.6 
+null 137 -20.5 
+null 138 -14.8 
+null 139 -6.5 
+null 140 -1.1 
+null 141 -6.2 
+null 142 -22.3 
+null 143 -4.8 
+null 144 -5.0 
+null 145 -14.5 
+null 146 -13.0 
+null 147 -9.2 
+null 149 -18.6 
+null 148 -18.6 
+null 150 -18.1 
+null 151 -12.5 
+null 152 -16.8 
+null 153 -10.8 
+null 154 -5.8 
+null 155 -6.1 
+null 156 -2.9 
+null 157 -6.8 
+null 158 -0.9 
+null 159 2.1 
+null 160 -7.8 
+null 161 -8.6 
+null 162 -9.0 
+null 163 -20.0 
+null 164 -5.3 
+null 165 -16.0 
+null 166 -25.1 
+null 167 -4.2 
+null 168 -11.7 
+null 169 -8.7 
+null 170 -5.6 
+null 171 1.0 
+null 172 -22.6 
+null 173 -8.9 
+null 174 3.4 
+null 175 -8.2 
+null 176 -11.8 
+null 178 -10.5 
+null 177 -15.8 
+null 179 -2.9 
+null 180 -10.9 
+null 181 -23.7 
+null 182 8.0 
+null 183 -2.8 
+null 184 -6.0 
+null 186 -2.7 
+null 185 -6.7 
+null 187 -15.8 
+null 188 -2.0 
+null 189 1.2 
+null 190 -8.5 
+null 191 -15.6 
+null 192 -2.0 
+null 194 -8.9 
+null 193 -16.9 
+null 195 -0.7 
+null 196 -12.0 
+null 198 -0.9 
+null 197 -2.4 
+null 199 -5.9 

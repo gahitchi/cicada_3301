@@ -1,0 +1,354 @@
+{
+ "pairs": [
+  {
+   "pair": "odd_len x prime_len",
+   "z_H1": 20.2,
+   "z_H2": 19.6,
+   "lor_H1": 2.69,
+   "lor_H2": 2.81,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x prime_len",
+   "z_H1": 19.7,
+   "z_H2": 18.2,
+   "lor_H1": 3.06,
+   "lor_H2": 3.2,
+   "held": true
+  },
+  {
+   "pair": "len>=8 x all_distinct",
+   "z_H1": -14.5,
+   "z_H2": -13.8,
+   "lor_H1": -2.7,
+   "lor_H2": -2.55,
+   "held": true
+  },
+  {
+   "pair": "odd_len x gp_prime",
+   "z_H1": 13.7,
+   "z_H2": 12.6,
+   "lor_H1": 2.41,
+   "lor_H2": 2.67,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x all_distinct",
+   "z_H1": 12.4,
+   "z_H2": 11.2,
+   "lor_H1": 2.98,
+   "lor_H2": 2.47,
+   "held": true
+  },
+  {
+   "pair": "len>=8 x prime_len",
+   "z_H1": -11.0,
+   "z_H2": -11.1,
+   "lor_H1": -2.9,
+   "lor_H2": -2.95,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x odd_len",
+   "z_H1": 9.9,
+   "z_H2": 8.7,
+   "lor_H1": 1.06,
+   "lor_H2": 0.96,
+   "held": true
+  },
+  {
+   "pair": "prime_len x all_distinct",
+   "z_H1": 9.1,
+   "z_H2": 6.9,
+   "lor_H1": 1.17,
+   "lor_H2": 0.94,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x split_line",
+   "z_H1": -7.6,
+   "z_H2": -7.1,
+   "lor_H1": -1.52,
+   "lor_H2": -1.33,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x gp_prime",
+   "z_H1": 6.9,
+   "z_H2": 6.7,
+   "lor_H1": 0.88,
+   "lor_H2": 0.9,
+   "held": true
+  },
+  {
+   "pair": "len>=8 x split_line",
+   "z_H1": 6.9,
+   "z_H2": 7.1,
+   "lor_H1": 1.29,
+   "lor_H2": 1.33,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x has_F",
+   "z_H1": -6.8,
+   "z_H2": -5.2,
+   "lor_H1": -1.14,
+   "lor_H2": -0.89,
+   "held": true
+  },
+  {
+   "pair": "split_line x all_distinct",
+   "z_H1": -6.3,
+   "z_H2": -6.2,
+   "lor_H1": -1.02,
+   "lor_H2": -1.03,
+   "held": true
+  },
+  {
+   "pair": "sent_first x long_sent",
+   "z_H1": -6.2,
+   "z_H2": -6.3,
+   "lor_H1": -1.44,
+   "lor_H2": -1.59,
+   "held": true
+  },
+  {
+   "pair": "sent_last x long_sent",
+   "z_H1": -6.2,
+   "z_H2": -6.3,
+   "lor_H1": -1.48,
+   "lor_H2": -1.55,
+   "held": true
+  },
+  {
+   "pair": "len2 x gp_prime",
+   "z_H1": -6.1,
+   "z_H2": -5.2,
+   "lor_H1": -2.9,
+   "lor_H2": -3.34,
+   "held": true
+  },
+  {
+   "pair": "red x page_first",
+   "z_H1": 5.9,
+   "z_H2": 3.8,
+   "lor_H1": 2.9,
+   "lor_H2": 2.35,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x same_len_prev",
+   "z_H1": 5.8,
+   "z_H2": 3.9,
+   "lor_H1": 0.84,
+   "lor_H2": 0.63,
+   "held": true
+  },
+  {
+   "pair": "red x sent_last",
+   "z_H1": 5.4,
+   "z_H2": 2.8,
+   "lor_H1": 2.24,
+   "lor_H2": 1.54,
+   "held": true
+  },
+  {
+   "pair": "red x long_sent",
+   "z_H1": -5.3,
+   "z_H2": -4.3,
+   "lor_H1": -3.04,
+   "lor_H2": -2.9,
+   "held": true
+  },
+  {
+   "pair": "len1 x page_last",
+   "z_H1": 5.1,
+   "z_H2": 0.7,
+   "lor_H1": 2.3,
+   "lor_H2": 0.6,
+   "held": false
+  },
+  {
+   "pair": "len>=8 x has_F",
+   "z_H1": 5.1,
+   "z_H2": 5.6,
+   "lor_H1": 0.95,
+   "lor_H2": 1.07,
+   "held": true
+  },
+  {
+   "pair": "page_first x prev_len1",
+   "z_H1": 5.1,
+   "z_H2": 0.7,
+   "lor_H1": 2.3,
+   "lor_H2": 0.6,
+   "held": false
+  },
+  {
+   "pair": "len2 x len<=3",
+   "z_H1": 4.9,
+   "z_H2": 4.8,
+   "lor_H1": 6.88,
+   "lor_H2": 6.78,
+   "held": true
+  },
+  {
+   "pair": "len>=8 x odd_len",
+   "z_H1": -4.9,
+   "z_H2": -4.9,
+   "lor_H1": -0.84,
+   "lor_H2": -0.85,
+   "held": true
+  },
+  {
+   "pair": "red x line_first",
+   "z_H1": 4.9,
+   "z_H2": 3.9,
+   "lor_H1": 1.94,
+   "lor_H2": 1.88,
+   "held": true
+  },
+  {
+   "pair": "has_F x starts_F",
+   "z_H1": 4.9,
+   "z_H2": 4.7,
+   "lor_H1": 6.98,
+   "lor_H2": 6.75,
+   "held": true
+  },
+  {
+   "pair": "has_F x all_distinct",
+   "z_H1": -4.9,
+   "z_H2": -3.8,
+   "lor_H1": -0.76,
+   "lor_H2": -0.65,
+   "held": true
+  },
+  {
+   "pair": "line_first x page_first",
+   "z_H1": 4.8,
+   "z_H2": 4.9,
+   "lor_H1": 6.8,
+   "lor_H2": 7.05,
+   "held": true
+  },
+  {
+   "pair": "len2 x odd_len",
+   "z_H1": -4.6,
+   "z_H2": -4.6,
+   "lor_H1": -6.54,
+   "lor_H2": -6.52,
+   "held": true
+  },
+  {
+   "pair": "has_F x ends_F",
+   "z_H1": 4.5,
+   "z_H2": 4.6,
+   "lor_H1": 6.36,
+   "lor_H2": 6.56,
+   "held": true
+  },
+  {
+   "pair": "len1 x gp_prime",
+   "z_H1": 4.4,
+   "z_H2": 4.2,
+   "lor_H1": 6.21,
+   "lor_H2": 5.95,
+   "held": true
+  },
+  {
+   "pair": "len2 x prime_len",
+   "z_H1": 4.3,
+   "z_H2": 4.2,
+   "lor_H1": 6.14,
+   "lor_H2": 5.95,
+   "held": true
+  },
+  {
+   "pair": "prime_len x same_len_prev",
+   "z_H1": 4.3,
+   "z_H2": 2.9,
+   "lor_H1": 0.66,
+   "lor_H2": 0.5,
+   "held": true
+  },
+  {
+   "pair": "len2 x split_line",
+   "z_H1": -4.2,
+   "z_H2": -4.2,
+   "lor_H1": -1.42,
+   "lor_H2": -1.44,
+   "held": true
+  },
+  {
+   "pair": "len2 x has_F",
+   "z_H1": -4.2,
+   "z_H2": -3.6,
+   "lor_H1": -1.23,
+   "lor_H2": -1.05,
+   "held": true
+  },
+  {
+   "pair": "len<=3 x len>=8",
+   "z_H1": -4.1,
+   "z_H2": -4.1,
+   "lor_H1": -5.85,
+   "lor_H2": -5.8,
+   "held": true
+  },
+  {
+   "pair": "prime_len x gp_prime",
+   "z_H1": 4.1,
+   "z_H2": 5.2,
+   "lor_H1": 0.54,
+   "lor_H2": 0.77,
+   "held": true
+  },
+  {
+   "pair": "same_len_prev x all_distinct",
+   "z_H1": 4.1,
+   "z_H2": 3.7,
+   "lor_H1": 0.88,
+   "lor_H2": 0.96,
+   "held": true
+  },
+  {
+   "pair": "first_eq_last x all_distinct",
+   "z_H1": -4.1,
+   "z_H2": -4.3,
+   "lor_H1": -5.87,
+   "lor_H2": -6.15,
+   "held": true
+  }
+ ],
+ "rune_contexts": {
+  "word_first": {
+   "H1": -0.24008894405689063,
+   "H2": -0.9317107913175835
+  },
+  "line_first": {
+   "H1": 1.8703647943911224,
+   "H2": 8.232264916702288
+  },
+  "word_last": {
+   "H1": 1.053600530008659,
+   "H2": -1.528211587549023
+  },
+  "in_len1_word": {
+   "H1": -0.11099210071074261,
+   "H2": -0.5114095419228676
+  },
+  "red": {
+   "H1": -0.681391305531381,
+   "H2": 0.6090935524977188
+  },
+  "sent_first_word": {
+   "H1": -0.44650478354831347,
+   "H2": 2.1674063579478333
+  },
+  "after_dbl": {
+   "H1": -1.023177095028821,
+   "H2": -0.3638161180205617
+  }
+ }
+}

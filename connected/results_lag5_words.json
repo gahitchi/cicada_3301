@@ -1,0 +1,2428 @@
+[
+{
+"w": 59,
+"img": 18,
+"n": 8,
+"runes": "\u16cb\u16df\u16b1\u16a2\u16b9\u16cb\u16da\u16e1",
+"vals": [
+15,
+22,
+4,
+1,
+7,
+15,
+20,
+27
+],
+"pos": [
+0
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 90,
+"img": 18,
+"n": 10,
+"runes": "\u16c4\u16a0\u16c1\u16be\u16e1\u16b3\u16a3\u16e0\u16c1\u16e1",
+"vals": [
+11,
+0,
+10,
+9,
+27,
+5,
+26,
+28,
+10,
+27
+],
+"pos": [
+4
+],
+"val": [
+27
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 95,
+"img": 18,
+"n": 9,
+"runes": "\u16de\u16b3\u16da\u16e0\u16cb\u16c9\u16b3\u16b7\u16e1",
+"vals": [
+23,
+5,
+20,
+28,
+15,
+14,
+5,
+6,
+27
+],
+"pos": [
+1
+],
+"val": [
+5
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 123,
+"img": 19,
+"n": 7,
+"runes": "\u16d2\u16c7\u16da\u16de\u16bb\u16d2\u16d7",
+"vals": [
+17,
+12,
+20,
+23,
+8,
+17,
+19
+],
+"pos": [
+0
+],
+"val": [
+17
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 140,
+"img": 19,
+"n": 9,
+"runes": "\u16c8\u16cf\u16a0\u16bb\u16b1\u16de\u16d6\u16a0\u16cf",
+"vals": [
+13,
+16,
+0,
+8,
+4,
+23,
+18,
+0,
+16
+],
+"pos": [
+2
+],
+"val": [
+0
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 146,
+"img": 19,
+"n": 6,
+"runes": "\u16e0\u16c9\u16de\u16b9\u16bb\u16e0",
+"vals": [
+28,
+14,
+23,
+7,
+8,
+28
+],
+"pos": [
+0
+],
+"val": [
+28
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 150,
+"img": 19,
+"n": 8,
+"runes": "\u16b1\u16c1\u16b7\u16a6\u16e0\u16d6\u16cf\u16b7",
+"vals": [
+4,
+10,
+6,
+2,
+28,
+18,
+16,
+6
+],
+"pos": [
+2
+],
+"val": [
+6
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 162,
+"img": 20,
+"n": 7,
+"runes": "\u16a3\u16be\u16aa\u16b7\u16c7\u16dd\u16be",
+"vals": [
+26,
+9,
+24,
+6,
+12,
+21,
+9
+],
+"pos": [
+1
+],
+"val": [
+9
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 253,
+"img": 21,
+"n": 7,
+"runes": "\u16ab\u16c7\u16b7\u16be\u16ab\u16cb\u16c7",
+"vals": [
+25,
+12,
+6,
+9,
+25,
+15,
+12
+],
+"pos": [
+1
+],
+"val": [
+12
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 291,
+"img": 22,
+"n": 8,
+"runes": "\u16a6\u16a3\u16c7\u16a6\u16c4\u16a6\u16b1\u16a2",
+"vals": [
+2,
+26,
+12,
+2,
+11,
+2,
+4,
+1
+],
+"pos": [
+0
+],
+"val": [
+2
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 307,
+"img": 22,
+"n": 10,
+"runes": "\u16a2\u16d2\u16b7\u16dd\u16df\u16a2\u16dd\u16cb\u16a2\u16b3",
+"vals": [
+1,
+17,
+6,
+21,
+22,
+1,
+21,
+15,
+1,
+5
+],
+"pos": [
+0
+],
+"val": [
+1
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 325,
+"img": 23,
+"n": 10,
+"runes": "\u16b9\u16c1\u16e1\u16cb\u16c8\u16da\u16a6\u16aa\u16cb\u16c4",
+"vals": [
+7,
+10,
+27,
+15,
+13,
+20,
+2,
+24,
+15,
+11
+],
+"pos": [
+3
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 440,
+"img": 25,
+"n": 7,
+"runes": "\u16aa\u16a9\u16c4\u16e1\u16a2\u16aa\u16c9",
+"vals": [
+24,
+3,
+11,
+27,
+1,
+24,
+14
+],
+"pos": [
+0
+],
+"val": [
+24
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 473,
+"img": 26,
+"n": 11,
+"runes": "\u16df\u16bb\u16a0\u16a6\u16c9\u16c4\u16df\u16cb\u16a6\u16a3\u16a6",
+"vals": [
+22,
+8,
+0,
+2,
+14,
+11,
+22,
+15,
+2,
+26,
+2
+],
+"pos": [
+3
+],
+"val": [
+2
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 512,
+"img": 26,
+"n": 12,
+"runes": "\u16aa\u16cb\u16e1\u16a6\u16cb\u16a6\u16cb\u16a0\u16d7\u16b7\u16de\u16e0",
+"vals": [
+24,
+15,
+27,
+2,
+15,
+2,
+15,
+0,
+19,
+6,
+23,
+28
+],
+"pos": [
+1
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 513,
+"img": 26,
+"n": 8,
+"runes": "\u16dd\u16c8\u16a9\u16aa\u16a3\u16dd\u16c8\u16cb",
+"vals": [
+21,
+13,
+3,
+24,
+26,
+21,
+13,
+15
+],
+"pos": [
+0,
+1
+],
+"val": [
+21,
+13
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 519,
+"img": 26,
+"n": 11,
+"runes": "\u16b9\u16e1\u16e0\u16b1\u16ab\u16b9\u16e1\u16de\u16aa\u16a6\u16b3",
+"vals": [
+7,
+27,
+28,
+4,
+25,
+7,
+27,
+23,
+24,
+2,
+5
+],
+"pos": [
+0,
+1
+],
+"val": [
+7,
+27
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 552,
+"img": 27,
+"n": 7,
+"runes": "\u16a2\u16b9\u16dd\u16bb\u16ab\u16a2\u16c8",
+"vals": [
+1,
+7,
+21,
+8,
+25,
+1,
+13
+],
+"pos": [
+0
+],
+"val": [
+1
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 580,
+"img": 27,
+"n": 9,
+"runes": "\u16a0\u16b1\u16b3\u16d2\u16a2\u16c4\u16b1\u16ab\u16dd",
+"vals": [
+0,
+4,
+5,
+17,
+1,
+11,
+4,
+25,
+21
+],
+"pos": [
+1
+],
+"val": [
+4
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 589,
+"img": 28,
+"n": 6,
+"runes": "\u16be\u16a0\u16d7\u16a2\u16b7\u16be",
+"vals": [
+9,
+0,
+19,
+1,
+6,
+9
+],
+"pos": [
+0
+],
+"val": [
+9
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 591,
+"img": 28,
+"n": 9,
+"runes": "\u16dd\u16a3\u16c9\u16cb\u16aa\u16df\u16b1\u16c9\u16b3",
+"vals": [
+21,
+26,
+14,
+15,
+24,
+22,
+4,
+14,
+5
+],
+"pos": [
+2
+],
+"val": [
+14
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 605,
+"img": 28,
+"n": 11,
+"runes": "\u16ab\u16c7\u16a0\u16a6\u16b3\u16da\u16a9\u16c9\u16da\u16a9\u16da",
+"vals": [
+25,
+12,
+0,
+2,
+5,
+20,
+3,
+14,
+20,
+3,
+20
+],
+"pos": [
+5
+],
+"val": [
+20
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 631,
+"img": 28,
+"n": 13,
+"runes": "\u16c7\u16c8\u16cb\u16a2\u16da\u16aa\u16c8\u16a2\u16b3\u16d6\u16a0\u16de\u16c9",
+"vals": [
+12,
+13,
+15,
+1,
+20,
+24,
+13,
+1,
+5,
+18,
+0,
+23,
+14
+],
+"pos": [
+1
+],
+"val": [
+13
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 648,
+"img": 29,
+"n": 9,
+"runes": "\u16c4\u16c1\u16c8\u16bb\u16a0\u16c9\u16dd\u16c8\u16be",
+"vals": [
+11,
+10,
+13,
+8,
+0,
+14,
+21,
+13,
+9
+],
+"pos": [
+2
+],
+"val": [
+13
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 738,
+"img": 30,
+"n": 7,
+"runes": "\u16a0\u16a3\u16de\u16e0\u16c7\u16a0\u16ab",
+"vals": [
+0,
+26,
+23,
+28,
+12,
+0,
+25
+],
+"pos": [
+0
+],
+"val": [
+0
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 745,
+"img": 30,
+"n": 6,
+"runes": "\u16a6\u16b1\u16ab\u16d2\u16da\u16a6",
+"vals": [
+2,
+4,
+25,
+17,
+20,
+2
+],
+"pos": [
+0
+],
+"val": [
+2
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 748,
+"img": 30,
+"n": 9,
+"runes": "\u16df\u16d6\u16d2\u16c4\u16b1\u16c4\u16d6\u16c1\u16c8",
+"vals": [
+22,
+18,
+17,
+11,
+4,
+11,
+18,
+10,
+13
+],
+"pos": [
+1
+],
+"val": [
+18
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 754,
+"img": 30,
+"n": 14,
+"runes": "\u16d2\u16b7\u16de\u16c9\u16d7\u16d2\u16c9\u16b3\u16dd\u16a6\u16a3\u16de\u16ab\u16e0",
+"vals": [
+17,
+6,
+23,
+14,
+19,
+17,
+14,
+5,
+21,
+2,
+26,
+23,
+25,
+28
+],
+"pos": [
+0
+],
+"val": [
+17
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 833,
+"img": 33,
+"n": 13,
+"runes": "\u16d6\u16de\u16aa\u16ab\u16cf\u16a9\u16e0\u16d6\u16e0\u16c9\u16b3\u16e0\u16cf",
+"vals": [
+18,
+23,
+24,
+25,
+16,
+3,
+28,
+18,
+28,
+14,
+5,
+28,
+16
+],
+"pos": [
+6
+],
+"val": [
+28
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 841,
+"img": 33,
+"n": 6,
+"runes": "\u16dd\u16b9\u16cb\u16b1\u16c1\u16dd",
+"vals": [
+21,
+7,
+15,
+4,
+10,
+21
+],
+"pos": [
+0
+],
+"val": [
+21
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 865,
+"img": 33,
+"n": 8,
+"runes": "\u16c4\u16b7\u16c9\u16a9\u16a6\u16c4\u16b3\u16a3",
+"vals": [
+11,
+6,
+14,
+3,
+2,
+11,
+5,
+26
+],
+"pos": [
+0
+],
+"val": [
+11
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 874,
+"img": 33,
+"n": 12,
+"runes": "\u16b3\u16d2\u16a2\u16df\u16b3\u16d2\u16da\u16be\u16df\u16dd\u16c9\u16a9",
+"vals": [
+5,
+17,
+1,
+22,
+5,
+17,
+20,
+9,
+22,
+21,
+14,
+3
+],
+"pos": [
+3
+],
+"val": [
+22
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 888,
+"img": 33,
+"n": 8,
+"runes": "\u16a3\u16b7\u16a0\u16dd\u16e1\u16c8\u16b7\u16d2",
+"vals": [
+26,
+6,
+0,
+21,
+27,
+13,
+6,
+17
+],
+"pos": [
+1
+],
+"val": [
+6
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 890,
+"img": 33,
+"n": 6,
+"runes": "\u16df\u16be\u16b9\u16e1\u16c8\u16df",
+"vals": [
+22,
+9,
+7,
+27,
+13,
+22
+],
+"pos": [
+0
+],
+"val": [
+22
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 956,
+"img": 34,
+"n": 7,
+"runes": "\u16df\u16aa\u16a3\u16c1\u16e0\u16c4\u16aa",
+"vals": [
+22,
+24,
+26,
+10,
+28,
+11,
+24
+],
+"pos": [
+1
+],
+"val": [
+24
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 967,
+"img": 35,
+"n": 7,
+"runes": "\u16b7\u16aa\u16bb\u16e0\u16da\u16b7\u16a9",
+"vals": [
+6,
+24,
+8,
+28,
+20,
+6,
+3
+],
+"pos": [
+0
+],
+"val": [
+6
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 978,
+"img": 35,
+"n": 9,
+"runes": "\u16e0\u16de\u16c7\u16c9\u16b3\u16e0\u16a9\u16df\u16d6",
+"vals": [
+28,
+23,
+12,
+14,
+5,
+28,
+3,
+22,
+18
+],
+"pos": [
+0
+],
+"val": [
+28
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1019,
+"img": 35,
+"n": 9,
+"runes": "\u16a2\u16d6\u16dd\u16e0\u16b3\u16de\u16c8\u16a9\u16e0",
+"vals": [
+1,
+18,
+21,
+28,
+5,
+23,
+13,
+3,
+28
+],
+"pos": [
+3
+],
+"val": [
+28
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1124,
+"img": 37,
+"n": 8,
+"runes": "\u16a9\u16cb\u16cf\u16d7\u16b1\u16a3\u16cb\u16c9",
+"vals": [
+3,
+15,
+16,
+19,
+4,
+26,
+15,
+14
+],
+"pos": [
+1
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1125,
+"img": 37,
+"n": 6,
+"runes": "\u16c1\u16c4\u16da\u16dd\u16da\u16c1",
+"vals": [
+10,
+11,
+20,
+21,
+20,
+10
+],
+"pos": [
+0
+],
+"val": [
+10
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1147,
+"img": 37,
+"n": 7,
+"runes": "\u16d6\u16c9\u16a6\u16d7\u16aa\u16cb\u16c9",
+"vals": [
+18,
+14,
+2,
+19,
+24,
+15,
+14
+],
+"pos": [
+1
+],
+"val": [
+14
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1192,
+"img": 38,
+"n": 7,
+"runes": "\u16ab\u16cf\u16d6\u16a2\u16dd\u16ab\u16e1",
+"vals": [
+25,
+16,
+18,
+1,
+21,
+25,
+27
+],
+"pos": [
+0
+],
+"val": [
+25
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1205,
+"img": 38,
+"n": 10,
+"runes": "\u16c1\u16c8\u16aa\u16dd\u16cb\u16de\u16df\u16a9\u16dd\u16d7",
+"vals": [
+10,
+13,
+24,
+21,
+15,
+23,
+22,
+3,
+21,
+19
+],
+"pos": [
+3
+],
+"val": [
+21
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1211,
+"img": 39,
+"n": 7,
+"runes": "\u16c9\u16c4\u16b3\u16bb\u16c4\u16b1\u16c4",
+"vals": [
+14,
+11,
+5,
+8,
+11,
+4,
+11
+],
+"pos": [
+1
+],
+"val": [
+11
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1220,
+"img": 39,
+"n": 12,
+"runes": "\u16b9\u16d2\u16d7\u16b1\u16be\u16d7\u16bb\u16d7\u16c1\u16be\u16aa\u16de",
+"vals": [
+7,
+17,
+19,
+4,
+9,
+19,
+8,
+19,
+10,
+9,
+24,
+23
+],
+"pos": [
+2,
+4
+],
+"val": [
+19,
+9
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1271,
+"img": 40,
+"n": 7,
+"runes": "\u16aa\u16a6\u16c4\u16b1\u16c4\u16be\u16a6",
+"vals": [
+24,
+2,
+11,
+4,
+11,
+9,
+2
+],
+"pos": [
+1
+],
+"val": [
+2
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1353,
+"img": 42,
+"n": 14,
+"runes": "\u16e0\u16c1\u16e1\u16a6\u16dd\u16be\u16d6\u16be\u16a0\u16a9\u16d7\u16d6\u16a3\u16aa",
+"vals": [
+28,
+10,
+27,
+2,
+21,
+9,
+18,
+9,
+0,
+3,
+19,
+18,
+26,
+24
+],
+"pos": [
+6
+],
+"val": [
+18
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1356,
+"img": 42,
+"n": 10,
+"runes": "\u16e0\u16da\u16a2\u16be\u16a6\u16c8\u16cb\u16a2\u16c8\u16b1",
+"vals": [
+28,
+20,
+1,
+9,
+2,
+13,
+15,
+1,
+13,
+4
+],
+"pos": [
+2
+],
+"val": [
+1
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1360,
+"img": 42,
+"n": 9,
+"runes": "\u16a9\u16cb\u16df\u16aa\u16b1\u16d7\u16a6\u16df\u16c8",
+"vals": [
+3,
+15,
+22,
+24,
+4,
+19,
+2,
+22,
+13
+],
+"pos": [
+2
+],
+"val": [
+22
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1398,
+"img": 42,
+"n": 6,
+"runes": "\u16e1\u16d6\u16cf\u16e0\u16a2\u16e1",
+"vals": [
+27,
+18,
+16,
+28,
+1,
+27
+],
+"pos": [
+0
+],
+"val": [
+27
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1405,
+"img": 43,
+"n": 8,
+"runes": "\u16e0\u16a3\u16c8\u16df\u16a6\u16cb\u16a3\u16c8",
+"vals": [
+28,
+26,
+13,
+22,
+2,
+15,
+26,
+13
+],
+"pos": [
+1,
+2
+],
+"val": [
+26,
+13
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1439,
+"img": 43,
+"n": 7,
+"runes": "\u16d7\u16e1\u16d7\u16a2\u16aa\u16d7\u16dd",
+"vals": [
+19,
+27,
+19,
+1,
+24,
+19,
+21
+],
+"pos": [
+0
+],
+"val": [
+19
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1458,
+"img": 44,
+"n": 12,
+"runes": "\u16da\u16cb\u16a9\u16aa\u16ab\u16bb\u16da\u16d6\u16c7\u16c1\u16d7\u16da",
+"vals": [
+20,
+15,
+3,
+24,
+25,
+8,
+20,
+18,
+12,
+10,
+19,
+20
+],
+"pos": [
+6
+],
+"val": [
+20
+],
+"red": true,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1468,
+"img": 44,
+"n": 7,
+"runes": "\u16d2\u16b7\u16a3\u16d7\u16e0\u16d2\u16ab",
+"vals": [
+17,
+6,
+26,
+19,
+28,
+17,
+25
+],
+"pos": [
+0
+],
+"val": [
+17
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1500,
+"img": 44,
+"n": 10,
+"runes": "\u16be\u16aa\u16e0\u16a9\u16aa\u16be\u16aa\u16a6\u16b7\u16a9",
+"vals": [
+9,
+24,
+28,
+3,
+24,
+9,
+24,
+2,
+6,
+3
+],
+"pos": [
+0,
+1
+],
+"val": [
+9,
+24
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1512,
+"img": 45,
+"n": 7,
+"runes": "\u16cf\u16de\u16c9\u16a3\u16d6\u16b1\u16de",
+"vals": [
+16,
+23,
+14,
+26,
+18,
+4,
+23
+],
+"pos": [
+1
+],
+"val": [
+23
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1545,
+"img": 45,
+"n": 10,
+"runes": "\u16df\u16d7\u16d2\u16c1\u16dd\u16cf\u16aa\u16a2\u16c1\u16a6",
+"vals": [
+22,
+19,
+17,
+10,
+21,
+16,
+24,
+1,
+10,
+2
+],
+"pos": [
+3
+],
+"val": [
+10
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1580,
+"img": 46,
+"n": 11,
+"runes": "\u16c8\u16df\u16aa\u16df\u16de\u16b7\u16df\u16a3\u16c9\u16b7\u16da",
+"vals": [
+13,
+22,
+24,
+22,
+23,
+6,
+22,
+26,
+14,
+6,
+20
+],
+"pos": [
+1
+],
+"val": [
+22
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1615,
+"img": 46,
+"n": 7,
+"runes": "\u16de\u16b3\u16aa\u16d6\u16de\u16a0\u16b3",
+"vals": [
+23,
+5,
+24,
+18,
+23,
+0,
+5
+],
+"pos": [
+1
+],
+"val": [
+5
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 1712,
+"img": 48,
+"n": 8,
+"runes": "\u16d2\u16bb\u16a9\u16bb\u16c1\u16b7\u16bb\u16b3",
+"vals": [
+17,
+8,
+3,
+8,
+10,
+6,
+8,
+5
+],
+"pos": [
+1
+],
+"val": [
+8
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1853,
+"img": 51,
+"n": 9,
+"runes": "\u16be\u16a2\u16c9\u16ab\u16d7\u16cf\u16de\u16cf\u16ab",
+"vals": [
+9,
+1,
+14,
+25,
+19,
+16,
+23,
+16,
+25
+],
+"pos": [
+3
+],
+"val": [
+25
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1916,
+"img": 52,
+"n": 11,
+"runes": "\u16df\u16ab\u16b7\u16c4\u16dd\u16e1\u16be\u16d7\u16a3\u16df\u16e1",
+"vals": [
+22,
+25,
+6,
+11,
+21,
+27,
+9,
+19,
+26,
+22,
+27
+],
+"pos": [
+5
+],
+"val": [
+27
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 1967,
+"img": 53,
+"n": 10,
+"runes": "\u16c8\u16df\u16c4\u16aa\u16dd\u16c8\u16a6\u16c8\u16aa\u16dd",
+"vals": [
+13,
+22,
+11,
+24,
+21,
+13,
+2,
+13,
+24,
+21
+],
+"pos": [
+0,
+3,
+4
+],
+"val": [
+13,
+24,
+21
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2000,
+"img": 53,
+"n": 8,
+"runes": "\u16c1\u16d2\u16dd\u16c8\u16be\u16c1\u16b1\u16b7",
+"vals": [
+10,
+17,
+21,
+13,
+9,
+10,
+4,
+6
+],
+"pos": [
+0
+],
+"val": [
+10
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2010,
+"img": 54,
+"n": 10,
+"runes": "\u16aa\u16c1\u16c4\u16cb\u16b1\u16aa\u16cf\u16cb\u16dd\u16cf",
+"vals": [
+24,
+10,
+11,
+15,
+4,
+24,
+16,
+15,
+21,
+16
+],
+"pos": [
+0
+],
+"val": [
+24
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2023,
+"img": 54,
+"n": 9,
+"runes": "\u16be\u16a9\u16a6\u16b3\u16a6\u16be\u16d7\u16a9\u16d6",
+"vals": [
+9,
+3,
+2,
+5,
+2,
+9,
+19,
+3,
+18
+],
+"pos": [
+0
+],
+"val": [
+9
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2067,
+"img": 55,
+"n": 11,
+"runes": "\u16be\u16c8\u16b3\u16bb\u16b1\u16a3\u16b9\u16da\u16c9\u16b1\u16d2",
+"vals": [
+9,
+13,
+5,
+8,
+4,
+26,
+7,
+20,
+14,
+4,
+17
+],
+"pos": [
+4
+],
+"val": [
+4
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2085,
+"img": 55,
+"n": 9,
+"runes": "\u16bb\u16cf\u16dd\u16bb\u16aa\u16b7\u16a9\u16dd\u16ab",
+"vals": [
+8,
+16,
+21,
+8,
+24,
+6,
+3,
+21,
+25
+],
+"pos": [
+2
+],
+"val": [
+21
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2089,
+"img": 55,
+"n": 12,
+"runes": "\u16dd\u16be\u16b3\u16cb\u16be\u16de\u16c7\u16be\u16cb\u16c1\u16b3\u16e1",
+"vals": [
+21,
+9,
+5,
+15,
+9,
+23,
+12,
+9,
+15,
+10,
+5,
+27
+],
+"pos": [
+3
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2148,
+"img": 56,
+"n": 10,
+"runes": "\u16a2\u16c8\u16cb\u16a6\u16c1\u16b3\u16c8\u16cb\u16c1\u16b9",
+"vals": [
+1,
+13,
+15,
+2,
+10,
+5,
+13,
+15,
+10,
+7
+],
+"pos": [
+1,
+2
+],
+"val": [
+13,
+15
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2216,
+"img": 58,
+"n": 6,
+"runes": "\u16cb\u16a3\u16d7\u16de\u16a3\u16cb",
+"vals": [
+15,
+26,
+19,
+23,
+26,
+15
+],
+"pos": [
+0
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2230,
+"img": 58,
+"n": 9,
+"runes": "\u16ab\u16aa\u16a0\u16a9\u16a3\u16e1\u16aa\u16be\u16bb",
+"vals": [
+25,
+24,
+0,
+3,
+26,
+27,
+24,
+9,
+8
+],
+"pos": [
+1
+],
+"val": [
+24
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2235,
+"img": 58,
+"n": 10,
+"runes": "\u16c9\u16cf\u16df\u16a2\u16a9\u16df\u16a6\u16c8\u16cb\u16a9",
+"vals": [
+14,
+16,
+22,
+1,
+3,
+22,
+2,
+13,
+15,
+3
+],
+"pos": [
+4
+],
+"val": [
+3
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2297,
+"img": 59,
+"n": 10,
+"runes": "\u16a0\u16e1\u16aa\u16e1\u16d6\u16ab\u16de\u16c4\u16a2\u16d6",
+"vals": [
+0,
+27,
+24,
+27,
+18,
+25,
+23,
+11,
+1,
+18
+],
+"pos": [
+4
+],
+"val": [
+18
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2314,
+"img": 59,
+"n": 9,
+"runes": "\u16cb\u16b1\u16a0\u16de\u16dd\u16bb\u16d6\u16c4\u16de",
+"vals": [
+15,
+4,
+0,
+23,
+21,
+8,
+18,
+11,
+23
+],
+"pos": [
+3
+],
+"val": [
+23
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2344,
+"img": 60,
+"n": 10,
+"runes": "\u16a2\u16c1\u16a9\u16c4\u16a9\u16c7\u16df\u16c4\u16de\u16a9",
+"vals": [
+1,
+10,
+3,
+11,
+3,
+12,
+22,
+11,
+23,
+3
+],
+"pos": [
+4
+],
+"val": [
+3
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2350,
+"img": 60,
+"n": 8,
+"runes": "\u16e0\u16bb\u16e1\u16b1\u16e0\u16e0\u16c9\u16cb",
+"vals": [
+28,
+8,
+27,
+4,
+28,
+28,
+14,
+15
+],
+"pos": [
+0
+],
+"val": [
+28
+],
+"red": false,
+"dbl": true,
+"line_split": true
+},
+{
+"w": 2354,
+"img": 60,
+"n": 10,
+"runes": "\u16d2\u16e1\u16de\u16e0\u16ab\u16d2\u16e0\u16b3\u16c9\u16a0",
+"vals": [
+17,
+27,
+23,
+28,
+25,
+17,
+28,
+5,
+14,
+0
+],
+"pos": [
+0
+],
+"val": [
+17
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2408,
+"img": 61,
+"n": 8,
+"runes": "\u16a6\u16da\u16d6\u16cb\u16d6\u16df\u16ab\u16d6",
+"vals": [
+2,
+20,
+18,
+15,
+18,
+22,
+25,
+18
+],
+"pos": [
+2
+],
+"val": [
+18
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2437,
+"img": 61,
+"n": 7,
+"runes": "\u16c4\u16b1\u16b3\u16d6\u16cf\u16c4\u16b7",
+"vals": [
+11,
+4,
+5,
+18,
+16,
+11,
+6
+],
+"pos": [
+0
+],
+"val": [
+11
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2440,
+"img": 61,
+"n": 9,
+"runes": "\u16a3\u16d6\u16aa\u16cb\u16df\u16c7\u16a2\u16aa\u16e1",
+"vals": [
+26,
+18,
+24,
+15,
+22,
+12,
+1,
+24,
+27
+],
+"pos": [
+2
+],
+"val": [
+24
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2452,
+"img": 62,
+"n": 8,
+"runes": "\u16a2\u16c1\u16a6\u16c4\u16be\u16a0\u16b1\u16a6",
+"vals": [
+1,
+10,
+2,
+11,
+9,
+0,
+4,
+2
+],
+"pos": [
+2
+],
+"val": [
+2
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2486,
+"img": 62,
+"n": 8,
+"runes": "\u16d2\u16a3\u16cb\u16a3\u16a0\u16de\u16a3\u16dd",
+"vals": [
+17,
+26,
+15,
+26,
+0,
+23,
+26,
+21
+],
+"pos": [
+1
+],
+"val": [
+26
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2551,
+"img": 63,
+"n": 8,
+"runes": "\u16e1\u16a6\u16be\u16a0\u16c8\u16df\u16e1\u16be",
+"vals": [
+27,
+2,
+9,
+0,
+13,
+22,
+27,
+9
+],
+"pos": [
+2
+],
+"val": [
+9
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2572,
+"img": 64,
+"n": 10,
+"runes": "\u16a0\u16a2\u16c9\u16cb\u16c9\u16c1\u16a6\u16ab\u16cb\u16d7",
+"vals": [
+0,
+1,
+14,
+15,
+14,
+10,
+2,
+25,
+15,
+19
+],
+"pos": [
+3
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2580,
+"img": 64,
+"n": 11,
+"runes": "\u16e1\u16a3\u16d6\u16a9\u16d6\u16e1\u16b7\u16ab\u16a0\u16be\u16b9",
+"vals": [
+27,
+26,
+18,
+3,
+18,
+27,
+6,
+25,
+0,
+9,
+7
+],
+"pos": [
+0
+],
+"val": [
+27
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2593,
+"img": 64,
+"n": 8,
+"runes": "\u16d2\u16be\u16a0\u16aa\u16cb\u16b7\u16d2\u16a0",
+"vals": [
+17,
+9,
+0,
+24,
+15,
+6,
+17,
+0
+],
+"pos": [
+2
+],
+"val": [
+0
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2722,
+"img": 68,
+"n": 8,
+"runes": "\u16cb\u16de\u16dd\u16b7\u16da\u16cb\u16de\u16dd",
+"vals": [
+15,
+23,
+21,
+6,
+20,
+15,
+23,
+21
+],
+"pos": [
+0,
+1,
+2
+],
+"val": [
+15,
+23,
+21
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2748,
+"img": 69,
+"n": 6,
+"runes": "\u16cb\u16a9\u16e0\u16b3\u16d6\u16cb",
+"vals": [
+15,
+3,
+28,
+5,
+18,
+15
+],
+"pos": [
+0
+],
+"val": [
+15
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2752,
+"img": 69,
+"n": 13,
+"runes": "\u16c8\u16b3\u16c7\u16a2\u16cf\u16b3\u16e1\u16c7\u16dd\u16be\u16a2\u16bb\u16a6",
+"vals": [
+13,
+5,
+12,
+1,
+16,
+5,
+27,
+12,
+21,
+9,
+1,
+8,
+2
+],
+"pos": [
+2
+],
+"val": [
+12
+],
+"red": false,
+"dbl": false,
+"line_split": true
+},
+{
+"w": 2807,
+"img": 70,
+"n": 10,
+"runes": "\u16a2\u16dd\u16c4\u16c7\u16b7\u16a0\u16dd\u16b1\u16c1\u16a6",
+"vals": [
+1,
+21,
+11,
+12,
+6,
+0,
+21,
+4,
+10,
+2
+],
+"pos": [
+1
+],
+"val": [
+21
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2848,
+"img": 71,
+"n": 8,
+"runes": "\u16d7\u16a9\u16c8\u16a3\u16de\u16e1\u16da\u16c8",
+"vals": [
+19,
+3,
+13,
+26,
+23,
+27,
+20,
+13
+],
+"pos": [
+2
+],
+"val": [
+13
+],
+"red": false,
+"dbl": false,
+"line_split": false
+},
+{
+"w": 2891,
+"img": 72,
+"n": 7,
+"runes": "\u16d6\u16cb\u16c7\u16a6\u16a6\u16d6\u16cb",
+"vals": [
+18,
+15,
+12,
+2,
+2,
+18,
+15
+],
+"pos": [
+0,
+1
+],
+"val": [
+18,
+15
+],
+"red": false,
+"dbl": true,
+"line_split": false
+}
+]
