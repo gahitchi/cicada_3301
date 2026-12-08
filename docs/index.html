@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · Liber Primus structure research</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><span class="rune">ᛚᛈ</span> Liber Primus, structure first</a>
+<nav><a href="index.html" aria-current=page>Overview</a><a href="findings.html">Findings</a><a href="closed.html">Closed lanes</a><a href="open.html">Open questions</a><a href="timeline.html">Timeline</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<h1>What is in the unsolved part of Liber Primus?</h1>
+<p class="lead">Liber Primus is the runic book Cicada 3301 released in 2014. Its first part (LP1) was solved. The rest, <b>LP2</b> (page images 17-72, 12,956 runes), is still unsolved. This project did not guess keys. It asked a different question: <b>what in LP2 is not random, and what did its makers have to decide to produce it?</b></p>
+</section>
+
+<section class="grid3">
+<div class="stat"><b>12,956</b><span>runes in LP2</span></div>
+<div class="stat"><b>2,896</b><span>words</span></div>
+<div class="stat"><b>604</b><span>lines on 56 page images</span></div>
+<div class="stat"><b>9 + 2</b><span>red-opened sections, then AN END and PARABLE</span></div>
+<div class="stat"><b>~440</b><span>tests logged, in date order</span></div>
+<div class="stat"><b>0</b><span>decryptions</span></div>
+</section>
+
+<h2>The method</h2>
+<ol class="steps">
+<li><b>Structure first.</b> Look for patterns, numbers, schemes and layout rules in LP2. No key search, no brute force.</li>
+<li><b>LP2 against itself.</b> Every count is compared with shuffles of LP2's own runes or words, not with outside yardsticks such as English letter statistics.</li>
+<li><b>Planted controls.</b> Before a test reads LP2, it must find a pattern planted into a stand-in text of the same size. A test that cannot find a planted pattern cannot report a null.</li>
+<li><b>Both halves.</b> A result counts only if it shows up in both halves of LP2 (img 17-44 and img 45-72).</li>
+<li><b>Written down first.</b> Most tests have a pre-registration written before LP2 was looked at.</li>
+<li><b>Three kinds of numbers, kept apart.</b> Our own measurements, other people's numbers and our inferences are labelled separately.</li>
+</ol>
+
+<h2>LP2 in one paragraph</h2>
+<p><span class="tag own">Our measurement</span> The cipher is a random-looking shift mod 29 in reading order, with a rule that skips key values which would double a rune. Words are real English, but their order was changed before encryption: there is no sentence structure anywhere. Nine red openings split LP2 into sections of 729, 1,145, 1,729, 1,903, 1,021, 1,433, 1,680, 3,008 and 308 runes. Only sections 5 and 6 have prime counts. Odd sections hold every layout exception; even sections hold none.</p>
+<p><span class="tag inf">Inference</span> The book was built with care. The best remaining leads are the order of the words (step 12) and the choices visible in the layout. The key itself shows no structure at the sizes we can test.</p>
+
+<h2>Reading guide</h2>
+<ul class="cards">
+<li><a href="findings.html"><b>Findings</b><span>What is real, with counts and reports</span></a></li>
+<li><a href="closed.html"><b>Closed lanes</b><span>What was tested and found nothing</span></a></li>
+<li><a href="open.html"><b>Open questions</b><span>Where the work stands</span></a></li>
+<li><a href="timeline.html"><b>Timeline</b><span>Every test in date order</span></a></li>
+</ul>
+
+<h2>Words used on this site</h2>
+<dl class="gloss">
+<dt>img n</dt><dd>The n-th LP page image, 0-74. LP2 is img 17-72. Community "page n" of LP2 = img n+17.</dd>
+<dt>s1-s9</dt><dd>The nine LP2 sections, each opened by red ink. s10 = AN END, s11 = PARABLE.</dd>
+<dt>half A / half B</dt><dd>img 17-44 and img 45-72.</dd>
+<dt>lag k</dt><dd>Two runes (or words) k positions apart.</dd>
+<dt>NULL</dt><dd>Nothing beyond what LP2's own shuffles give.</dd>
+</dl>
+</main>
+<footer class="wrap"><p>Research by the repository owner with Claude (Anthropic), Sep-Dec 2026. Source, data and every report: <a href="https://github.com/gahitchi/cicada_3301">github.com/gahitchi/cicada_3301</a>. Nothing here decrypts LP2.</p></footer>
+</body></html>
