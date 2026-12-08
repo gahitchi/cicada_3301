@@ -1,0 +1,366 @@
+[
+ {
+  "unit": "rune",
+  "origin": "start_fwd",
+  "p": 19,
+  "img": "17",
+  "line": "0",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "start_fwd",
+  "p": 541,
+  "img": "19",
+  "line": "0",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "end_bwd",
+  "p": 19,
+  "img": "72",
+  "line": "2",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "end_bwd",
+  "p": 541,
+  "img": "69",
+  "line": "9",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "halfB_fwd",
+  "p": 19,
+  "img": "45",
+  "line": "0",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "halfB_fwd",
+  "p": 541,
+  "img": "46",
+  "line": "11",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "halfA_end_bwd",
+  "p": 19,
+  "img": "44",
+  "line": "10",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "rune",
+  "origin": "halfA_end_bwd",
+  "p": 541,
+  "img": "42",
+  "line": "10",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "start_fwd",
+  "p": 19,
+  "img": "17",
+  "line": "3",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "start_fwd",
+  "p": 541,
+  "img": "27",
+  "line": "3",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "end_bwd",
+  "p": 19,
+  "img": "71",
+  "line": "9",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "end_bwd",
+  "p": 541,
+  "img": "60",
+  "line": "5",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "halfB_fwd",
+  "p": 19,
+  "img": "45",
+  "line": "3",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "halfB_fwd",
+  "p": 541,
+  "img": "54",
+  "line": "8",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "halfA_end_bwd",
+  "p": 19,
+  "img": "44",
+  "line": "6",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "word",
+  "origin": "halfA_end_bwd",
+  "p": 541,
+  "img": "35",
+  "line": "1",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "start_fwd",
+  "p": 19,
+  "img": "18",
+  "line": "6",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 38,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "start_fwd",
+  "p": 541,
+  "img": "65",
+  "line": "1",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "end_bwd",
+  "p": 19,
+  "img": "70",
+  "line": "5",
+  "feats": [
+   "red"
+  ],
+  "score": 1,
+  "neigh_at_least": 15,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "end_bwd",
+  "p": 541,
+  "img": "21",
+  "line": "9",
+  "feats": [],
+  "score": 0,
+  "neigh_at_least": 40,
+  "neigh": 40,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "halfB_fwd",
+  "p": 19,
+  "img": "46",
+  "line": "6",
+  "feats": [
+   "leak"
+  ],
+  "score": 1,
+  "neigh_at_least": 13,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "line",
+  "origin": "halfA_end_bwd",
+  "p": 19,
+  "img": "43",
+  "line": "4",
+  "feats": [
+   "leak"
+  ],
+  "score": 1,
+  "neigh_at_least": 14,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "clause",
+  "origin": "start_fwd",
+  "p": 19,
+  "img": "22",
+  "line": "10",
+  "feats": [
+   "clause first",
+   "line last"
+  ],
+  "score": 2,
+  "neigh_at_least": 25,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "clause",
+  "origin": "end_bwd",
+  "p": 19,
+  "img": "64",
+  "line": "1",
+  "feats": [
+   "clause first",
+   "line first"
+  ],
+  "score": 2,
+  "neigh_at_least": 19,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "clause",
+  "origin": "halfB_fwd",
+  "p": 19,
+  "img": "49",
+  "line": "1",
+  "feats": [
+   "clause first",
+   "leak",
+   "line last",
+   "page last"
+  ],
+  "score": 4,
+  "neigh_at_least": 3,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "clause",
+  "origin": "halfA_end_bwd",
+  "p": 19,
+  "img": "36",
+  "line": "6",
+  "feats": [
+   "clause first",
+   "leak"
+  ],
+  "score": 2,
+  "neigh_at_least": 25,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "page",
+  "origin": "start_fwd",
+  "p": 19,
+  "img": "35",
+  "line": "0",
+  "feats": [
+   "leak",
+   "page first",
+   "page last"
+  ],
+  "score": 3,
+  "neigh_at_least": 31,
+  "neigh": 38,
+  "marked": false
+ },
+ {
+  "unit": "page",
+  "origin": "end_bwd",
+  "p": 19,
+  "img": "53",
+  "line": "0",
+  "feats": [
+   "leak",
+   "page first",
+   "page last"
+  ],
+  "score": 3,
+  "neigh_at_least": 33,
+  "neigh": 38,
+  "marked": false
+ }
+]

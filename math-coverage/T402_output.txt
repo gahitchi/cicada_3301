@@ -1,0 +1,98 @@
+== BASE60: 256 values
+A prime         46 (A 27, B 19) expected 54.0; null >= : 90594/100000, <= : 12336/100000
+A fibonacci     14 (A 4, B 10) expected 13.0; null >= : 42832/100000, <= : 67594/100000
+A lucas         9 (A 5, B 4) expected 12.0; null >= : 85183/100000, <= : 23504/100000
+A triangular    21 (A 8, B 13) expected 23.0; null >= : 69990/100000, <= : 38191/100000
+A square        20 (A 9, B 11) expected 16.0; null >= : 18212/100000, <= : 87516/100000
+A cube          3 (A 0, B 3) expected 7.0; null >= : 97138/100000, <= : 7886/100000
+A totient_value 92 (A 43, B 49) expected 87.0; null >= : 27540/100000, <= : 76717/100000
+A palindrome    25 (A 13, B 12) expected 35.0; null >= : 97594/100000, <= : 3738/100000
+A emirp         9 (A 7, B 2) expected 8.0; null >= : 40718/100000, <= : 71690/100000
+A mersenne      5 (A 4, B 1) expected 8.0; null >= : 90383/100000, <= : 18668/100000
+A perfect       3 (A 2, B 1) expected 2.0; null >= : 32260/100000, <= : 85724/100000
+A zeta_floor    118 (A 64, B 54) expected 106.0; null >= : 7285/100000, <= : 94262/100000
+A mu_zero       103 (A 45, B 58) expected 98.0; null >= : 28163/100000, <= : 76082/100000
+B benford chi2 61.0; uniform-byte null median 60.6; null <= LP (closer to Benford): 10263/20000
+C fibrec256     1 (A 1, B 0) shuffles reaching: 6325/10000
+C fibrec60      8 (A 3, B 5) shuffles reaching: 633/10000
+C collatz       0 (A 0, B 0) shuffles reaching: 10000/10000
+C totient_chain 1 (A 0, B 1) shuffles reaching: 6690/10000
+C ratio_257     6 (A 4, B 3) shuffles reaching: 1225/10000
+C ratio_263     5 (A 3, B 4) shuffles reaching: 5532/10000
+C ratio_269     5 (A 5, B 3) shuffles reaching: 5239/10000
+C ratio_271     4 (A 3, B 3) shuffles reaching: 9884/10000
+C ratio_277     4 (A 4, B 4) shuffles reaching: 9851/10000
+C ratio_281     4 (A 3, B 3) shuffles reaching: 9808/10000
+C ratio_283     4 (A 3, B 3) shuffles reaching: 9836/10000
+C ratio_293     4 (A 3, B 3) shuffles reaching: 9700/10000
+C ratio_307     4 (A 3, B 3) shuffles reaching: 9612/10000
+D ec pairing0 p=257: max points on one curve 7; shuffles reaching 19/200
+D ec pairing0 p=263: max points on one curve 6; shuffles reaching 109/200
+D ec pairing0 p=269: max points on one curve 5; shuffles reaching 200/200
+D ec pairing0 p=271: max points on one curve 7; shuffles reaching 11/200
+D ec pairing0 p=277: max points on one curve 6; shuffles reaching 99/200
+D ec pairing0 p=281: max points on one curve 5; shuffles reaching 200/200
+D ec pairing0 p=283: max points on one curve 5; shuffles reaching 200/200
+D ec pairing0 p=293: max points on one curve 6; shuffles reaching 98/200
+D ec pairing0 p=307: max points on one curve 6; shuffles reaching 89/200
+D ec pairing1 p=257: max points on one curve 5; shuffles reaching 200/200
+D ec pairing1 p=263: max points on one curve 6; shuffles reaching 102/200
+D ec pairing1 p=269: max points on one curve 6; shuffles reaching 96/200
+D ec pairing1 p=271: max points on one curve 6; shuffles reaching 93/200
+D ec pairing1 p=277: max points on one curve 5; shuffles reaching 200/200
+D ec pairing1 p=281: max points on one curve 5; shuffles reaching 200/200
+D ec pairing1 p=283: max points on one curve 6; shuffles reaching 76/200
+D ec pairing1 p=293: max points on one curve 5; shuffles reaching 200/200
+D ec pairing1 p=307: max points on one curve 5; shuffles reaching 200/200
+E 3301-family 16-bit words: 0; expected 0.019
+F prime row sums: 4 of 32; null reaching 13787/20000
+time 12
+== HEX(control): 64 values
+A prime         16 (A 5, B 11) expected 13.5; null >= : 26366/100000, <= : 82295/100000
+A fibonacci     2 (A 1, B 1) expected 3.2; null >= : 84305/100000, <= : 36199/100000
+A lucas         4 (A 1, B 3) expected 3.0; null >= : 35176/100000, <= : 81888/100000
+A triangular    5 (A 3, B 2) expected 5.8; null >= : 69389/100000, <= : 47702/100000
+A square        2 (A 1, B 1) expected 4.0; null >= : 91561/100000, <= : 22855/100000
+A cube          0 (A 0, B 0) expected 1.8; null >= : 100000/100000, <= : 16882/100000
+A totient_value 22 (A 13, B 9) expected 21.8; null >= : 52030/100000, <= : 58288/100000
+A palindrome    5 (A 4, B 1) expected 8.8; null >= : 94835/100000, <= : 11393/100000
+A emirp         3 (A 1, B 2) expected 2.0; null >= : 32250/100000, <= : 85932/100000
+A mersenne      0 (A 0, B 0) expected 2.0; null >= : 100000/100000, <= : 13113/100000
+A perfect       2 (A 1, B 1) expected 0.5; null >= : 8919/100000, <= : 98670/100000
+A zeta_floor    15 (A 7, B 8) expected 26.5; null >= : 99913/100000, <= : 216/100000
+A mu_zero       27 (A 16, B 11) expected 24.5; null >= : 30009/100000, <= : 78187/100000
+B benford chi2 12.6; uniform-byte null median 19.5; null <= LP (closer to Benford): 2492/20000
+C fibrec256     0 (A 0, B 0) shuffles reaching: 10000/10000
+C fibrec60      2 (A 1, B 1) shuffles reaching: 2793/10000
+C collatz       1 (A 1, B 0) shuffles reaching: 2235/10000
+C totient_chain 1 (A 1, B 0) shuffles reaching: 2789/10000
+C ratio_257     3 (A 1, B 2) shuffles reaching: 3957/10000
+C ratio_263     3 (A 2, B 2) shuffles reaching: 4029/10000
+C ratio_269     3 (A 2, B 2) shuffles reaching: 3780/10000
+C ratio_271     2 (A 1, B 2) shuffles reaching: 9999/10000
+C ratio_277     2 (A 1, B 2) shuffles reaching: 9997/10000
+C ratio_281     2 (A 1, B 1) shuffles reaching: 9997/10000
+C ratio_283     2 (A 2, B 1) shuffles reaching: 9994/10000
+C ratio_293     3 (A 2, B 2) shuffles reaching: 3168/10000
+C ratio_307     2 (A 2, B 2) shuffles reaching: 9997/10000
+D ec pairing0 p=257: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=263: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=269: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=271: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=277: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=281: max points on one curve 4; shuffles reaching 66/200
+D ec pairing0 p=283: max points on one curve 3; shuffles reaching 200/200
+D ec pairing0 p=293: max points on one curve 4; shuffles reaching 61/200
+D ec pairing0 p=307: max points on one curve 3; shuffles reaching 200/200
+D ec pairing1 p=257: max points on one curve 4; shuffles reaching 76/200
+D ec pairing1 p=263: max points on one curve 4; shuffles reaching 68/200
+D ec pairing1 p=269: max points on one curve 4; shuffles reaching 81/200
+D ec pairing1 p=271: max points on one curve 3; shuffles reaching 200/200
+D ec pairing1 p=277: max points on one curve 3; shuffles reaching 200/200
+D ec pairing1 p=281: max points on one curve 3; shuffles reaching 200/200
+D ec pairing1 p=283: max points on one curve 4; shuffles reaching 56/200
+D ec pairing1 p=293: max points on one curve 3; shuffles reaching 200/200
+D ec pairing1 p=307: max points on one curve 3; shuffles reaching 200/200
+E 3301-family 16-bit words: 0; expected 0.005
+F prime row sums: 0 of 8; null reaching 20000/20000
+time 16

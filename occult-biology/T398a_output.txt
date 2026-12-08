@@ -1,0 +1,11 @@
+LP2 runes 12956
+words 2896 per section [158, 255, 383, 437, 224, 326, 378, 669, 66]
+s1-s6 (ctrl)   n=1783 top lags [np.int64(12), np.int64(19), np.int64(2)] r=0.103 thr95(max)=0.071 single=True | r13=-0.018 (1525/2000 shuffles >=) r17=-0.035 (1848/2000) r12=0.103
+s5             n= 224 top lags [np.int64(34), np.int64(38), np.int64(15)] r=0.150 thr95(max)=0.210 single=False | r13=0.010 (823/2000 shuffles >=) r17=-0.019 (1145/2000) r12=-0.037
+s7             n= 378 top lags [np.int64(22), np.int64(36), np.int64(23)] r=0.103 thr95(max)=0.158 single=False | r13=0.008 (846/2000 shuffles >=) r17=-0.030 (1379/2000) r12=0.003
+s8             n= 669 top lags [np.int64(34), np.int64(36), np.int64(5)] r=0.062 thr95(max)=0.118 single=False | r13=0.027 (433/2000 shuffles >=) r17=-0.022 (1390/2000) r12=0.036
+s9             n=  66 top lags [np.int64(38), np.int64(35), np.int64(32)] r=0.292 thr95(max)=0.475 single=False | r13=0.107 (341/2000 shuffles >=) r17=0.022 (795/2000) r12=-0.115
+s8 first half  n= 334 top lags [np.int64(5), np.int64(33), np.int64(13)] r=0.122 thr95(max)=0.176 single=False | r13=0.068 (215/2000 shuffles >=) r17=0.014 (794/2000) r12=0.063
+s8 second half n= 335 top lags [np.int64(23), np.int64(25), np.int64(34)] r=0.127 thr95(max)=0.169 single=False | r13=-0.003 (986/2000 shuffles >=) r17=-0.068 (1751/2000) r12=-0.001
+s7-s9          n=1113 top lags [np.int64(36), np.int64(25), np.int64(22)] r=0.055 thr95(max)=0.092 single=False | r13=0.028 (349/2000 shuffles >=) r17=-0.031 (1701/2000) r12=0.011
+planted lag-13 (20% copies) top lag = 13 in 19 of 20

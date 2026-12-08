@@ -1,0 +1,32 @@
+{
+ "A_forms": 135,
+ "A_hashes": 675,
+ "A_hits": [
+  [
+   "CTRL2",
+   "streebog",
+   "n_dec"
+  ],
+  [
+   "CTRL1",
+   "sha3_512",
+   "cookies_both_nl"
+  ]
+ ],
+ "B_real": {
+  "div_by_section": 0,
+  "section_substr": 0,
+  "mod12956_on_doublet": 0
+ },
+ "B_reach": {
+  "div_by_section": 10000,
+  "section_substr": 10000,
+  "mod12956_on_doublet": 10000
+ },
+ "B_null_median": [
+  0,
+  1,
+  0
+ ],
+ "doublets": 86
+}

@@ -1,0 +1,60 @@
+T399 runs [729, 1145, 1729, 1903, 1021, 1433, 1680, 3008, 308]
+  prime       LP2 2 [1021, 1433]  null reaching it 85094/200000
+  primepow    LP2 1 [729]  null reaching it 31041/200000
+  square      LP2 1 [729]  null reaching it 40774/200000
+  cube        LP2 1 [729]  null reaching it 23600/200000
+  triangular  LP2 0 []  null reaching it 200000/200000
+  fibonacci   LP2 0 []  null reaching it 200000/200000
+  lucas       LP2 0 []  null reaching it 200000/200000
+  mersenne    LP2 0 []  null reaching it 200000/200000
+  perfect     LP2 0 []  null reaching it 200000/200000
+  palindrome  LP2 0 []  null reaching it 200000/200000
+  emirp       LP2 1 [1021]  null reaching it 50868/200000
+  beatty_lo   LP2 4 [729, 1145, 1729, 1433]  null reaching it 190718/200000
+  beatty_hi   LP2 5 [1903, 1021, 1680, 3008, 308]  null reaching it 30177/200000
+  cicadaF     LP2 2 [729, 1729]  null reaching it 182/200000
+  UNION       LP2 9 [729, 1145, 1729, 1903, 1021, 1433, 1680, 3008, 308]  null reaching it 200000/200000
+  UNION_noBeatty_noF LP2 3 [729, 1021, 1433]  null reaching it 95340/200000
+T400 doublets 86 in-word 63
+  all    off0 prime      LP2 7 (A 2, B 5) null reaching 8899/10000
+  all    off0 triangular LP2 0 (A 0, B 0) null reaching 10000/10000
+  all    off0 square     LP2 2 (A 2, B 0) null reaching 1721/10000
+  all    off0 beatty_lo  LP2 54 (A 29, B 25) null reaching 4637/10000
+  all    off0 beatty_hi  LP2 32 (A 16, B 16) null reaching 6462/10000
+  all    off0 mult12     LP2 3 (A 1, B 2) null reaching 9663/10000
+  all    off1 prime      LP2 3 (A 3, B 0) null reaching 9985/10000
+  all    off1 triangular LP2 4 (A 2, B 2) null reaching 231/10000
+  all    off1 square     LP2 2 (A 1, B 1) null reaching 1722/10000
+  all    off1 beatty_lo  LP2 55 (A 30, B 25) null reaching 3558/10000
+  all    off1 beatty_hi  LP2 31 (A 15, B 16) null reaching 7287/10000
+  all    off1 mult12     LP2 10 (A 5, B 5) null reaching 1833/10000
+  all    gaps prime      LP2 21 (A 13, B 8) null reaching 3365/10000
+  all    gaps fibonacci  LP2 0 (A 0, B 0) null reaching 10000/10000
+  all    gaps triangular LP2 4 (A 2, B 2) null reaching 9696/10000
+  inword off0 prime      LP2 5 (A 1, B 4) null reaching 8882/10000
+  inword off0 triangular LP2 0 (A 0, B 0) null reaching 10000/10000
+  inword off0 square     LP2 0 (A 0, B 0) null reaching 10000/10000
+  inword off0 beatty_lo  LP2 38 (A 21, B 17) null reaching 5670/10000
+  inword off0 beatty_hi  LP2 25 (A 15, B 10) null reaching 5324/10000
+  inword off0 mult12     LP2 2 (A 1, B 1) null reaching 9782/10000
+  inword off1 prime      LP2 2 (A 2, B 0) null reaching 9969/10000
+  inword off1 triangular LP2 2 (A 2, B 0) null reaching 1804/10000
+  inword off1 square     LP2 2 (A 1, B 1) null reaching 1014/10000
+  inword off1 beatty_lo  LP2 42 (A 25, B 17) null reaching 2351/10000
+  inword off1 beatty_hi  LP2 21 (A 11, B 10) null reaching 8098/10000
+  inword off1 mult12     LP2 6 (A 4, B 2) null reaching 5169/10000
+  inword gaps prime      LP2 19 (A 9, B 10) null reaching 439/10000
+  inword gaps fibonacci  LP2 0 (A 0, B 0) null reaching 10000/10000
+  inword gaps triangular LP2 1 (A 1, B 0) null reaching 9960/10000
+T401 img       prime      LP2 1/8  pool 12/54  exact chance of >= 1: 886560 in 1,000,000  hits [71]
+T401 img       fibonacci  LP2 0/8  pool 3/54  exact chance of >= 0: 1000000 in 1,000,000  hits []
+T401 img       triangular LP2 0/8  pool 6/54  exact chance of >= 0: 1000000 in 1,000,000  hits []
+T401 img       square     LP2 1/8  pool 4/54  exact chance of >= 1: 484002 in 1,000,000  hits [25]
+T401 user n-17 prime      LP2 2/8  pool 16/54  exact chance of >= 2: 758928 in 1,000,000  hits [3, 23]
+T401 user n-17 fibonacci  LP2 2/8  pool 9/54  exact chance of >= 2: 400298 in 1,000,000  hits [3, 8]
+T401 user n-17 triangular LP2 2/8  pool 10/54  exact chance of >= 2: 461358 in 1,000,000  hits [3, 15]
+T401 user n-17 square     LP2 0/8  pool 7/54  exact chance of >= 0: 1000000 in 1,000,000  hits []
+T401 lp2 index prime      LP2 3/8  pool 16/54  exact chance of >= 3: 440530 in 1,000,000  hits [3, 23, 53]
+T401 lp2 index fibonacci  LP2 2/8  pool 8/54  exact chance of >= 2: 337671 in 1,000,000  hits [3, 8]
+T401 lp2 index triangular LP2 2/8  pool 9/54  exact chance of >= 2: 400298 in 1,000,000  hits [3, 15]
+T401 lp2 index square     LP2 0/8  pool 7/54  exact chance of >= 0: 1000000 in 1,000,000  hits []

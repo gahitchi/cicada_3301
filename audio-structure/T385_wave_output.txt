@@ -1,0 +1,21 @@
+words: LP2 s1-s6 1783 LP2 s7-s9 1113 LP1 plain 739
+LP2 s1-s6 lag3:-0.009(shuf>= 195/300) lag4:+0.025(shuf>= 36/300) lag6:+0.003(shuf>= 125/300) lag12:+0.103(shuf>= 0/300) lag24:+0.021(shuf>= 66/300) lag36:-0.032(shuf>= 268/300) lag48:-0.012(shuf>= 209/300)
+   overtone sum 24+36+48 -0.023 shuffles >= 208 /300; top lag 1-60 12
+LP1 plain lag3:+0.038(shuf>= 35/300) lag4:+0.039(shuf>= 42/300) lag6:+0.020(shuf>= 78/300) lag12:+0.161(shuf>= 0/300) lag24:+0.027(shuf>= 76/300) lag36:-0.041(shuf>= 254/300) lag48:-0.027(shuf>= 210/300)
+   overtone sum 24+36+48 -0.041 shuffles >= 212 /300; top lag 1-60 12
+LP2 s1-s6 beats: windowed lag-12 range -0.089 .. 0.321 variance 0.0081 block-shuffle variance >= real 43 /300; non-overlap windows [-0.04, 0.32, 0.14, 0.15, 0.07, -0.01, 0.13, 0.14, 0.16, -0.03, 0.15, -0.0]
+LP1 plain beats: windowed lag-12 range -0.051 .. 0.444 variance 0.0154 block-shuffle variance >= real 2 /300; non-overlap windows [0.15, 0.15, 0.44, 0.1, -0.05]
+LP2 s1-s6 envelope: 60-word window mean variance 0.1231 shuffles >= 37 /500
+LP2 s7-s9 envelope: 60-word window mean variance 0.0551 shuffles >= 416 /500
+LP1 plain envelope: 60-word window mean variance 0.0619 shuffles >= 300 /500
+LP2 clauses 168 lag1..4 [-0.102, -0.013, -0.065, 0.027] shuffles >= lag1 447 /500, <= lag1 53 /500; drift(win 8) 24.53 shuf>= 390 /500
+LP1 clauses 94 lag1..4 [0.306, 0.145, -0.139, 0.046] shuffles >= lag1 1 /500, <= lag1 499 /500; drift(win 8) 6.39 shuf>= 18 /500
+LP2 lines 630 runes/line lag1..3 [0.807, 0.764, 0.715] shuffles >= lag1 0 /500
+section sizes direction changes 3 of 7 possible; orders with >= that 353556 of 362880
+ s1 peak phase (word index mod 12 from LP2 start) 0 profile [0.44, 0.2, 0.2, -0.07, -0.5, 0.16, 0.2, 0.16, 0.2, -0.46, -0.17, 0.36]
+ s2 peak phase (word index mod 12 from LP2 start) 7 profile [-0.36, 0.29, -0.18, 0.03, -0.06, 0.01, -0.08, 0.52, -0.12, 0.01, 0.11, -0.02]
+ s3 peak phase (word index mod 12 from LP2 start) 5 profile [0.14, 0.03, 0.14, -0.16, -0.14, 0.26, 0.18, 0.02, -0.01, -0.08, 0.06, -0.16]
+ s4 peak phase (word index mod 12 from LP2 start) 10 profile [-0.09, -0.02, -0.04, -0.04, -0.08, 0.24, -0.21, -0.14, -0.08, -0.19, 0.43, -0.33]
+ s5 peak phase (word index mod 12 from LP2 start) 6 profile [0.09, 0.23, -0.27, 0.07, -0.13, 0.02, 0.33, -0.01, 0.11, 0.12, 0.03, -0.09]
+ s6 peak phase (word index mod 12 from LP2 start) 0 profile [0.28, 0.07, -0.28, -0.12, 0.18, -0.17, 0.17, -0.23, 0.18, -0.1, -0.06, -0.28]
+section pairs whose best alignment is shift 0 (phase kept across sections): 2 of 15 (1 in 12 expected per pair if phase is free)

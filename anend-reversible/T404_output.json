@@ -1,0 +1,185 @@
+{
+ "pgp_sig_control": "21/21 held signatures verify to PKCS#1 under the 7A35090F modulus",
+ "n_decoders": 158,
+ "best12": [
+  [
+   "rsa_PGPprimary_pub",
+   0.455,
+   0.477,
+   5
+  ],
+  [
+   "xor_PGP_fingerprint_start",
+   0.594,
+   0.773,
+   11
+  ],
+  [
+   "xor_845145127_int_start",
+   0.676,
+   0.819,
+   14
+  ],
+  [
+   "xor_845145127_int_end",
+   0.676,
+   0.819,
+   14
+  ],
+  [
+   "raw_rev",
+   0.547,
+   0.755,
+   21
+  ],
+  [
+   "xor_1033_int_rev",
+   0.547,
+   0.723,
+   23
+  ],
+  [
+   "xor_sig_everything-you-need.txt.asc_end",
+   0.531,
+   0.804,
+   30
+  ],
+  [
+   "xor_1033_int_start",
+   0.531,
+   0.812,
+   31
+  ],
+  [
+   "xor_1033_int_end",
+   0.531,
+   0.812,
+   31
+  ],
+  [
+   "raw",
+   0.547,
+   0.899,
+   34
+  ],
+  [
+   "bytes_mod29_GP",
+   0.068,
+   0.154,
+   45
+  ],
+  [
+   "bitrev",
+   0.516,
+   0.838,
+   50
+  ]
+ ],
+ "anend_above_null_max": [],
+ "family_null_min_ge_over_200_randoms": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "anend_min_ge": 5,
+ "controls": {
+  "raw": [
+   1.489,
+   0
+  ],
+  "raw_rev": [
+   1.489,
+   0
+  ],
+  "bitrev": [
+   1.489,
+   0
+  ],
+  "base29_GP_BE": [
+   0.639,
+   0
+  ],
+  "xor_LP1_plaintext_start": [
+   1.489,
+   0
+  ],
+  "xor_gematria.jpg_end": [
+   1.489,
+   0
+  ],
+  "xor_sig": [
+   1.489,
+   0
+  ],
+  "rsa_PS2012_roundtrip_half": [
+   1.409,
+   "recovers"
+  ],
+  "base32_plant": [
+   0.524,
+   0
+  ]
+ },
+ "structure": {
+  "int_prime": [
+   false,
+   11
+  ],
+  "int_LE_prime": [
+   false,
+   6
+  ],
+  "halves_prime": [
+   0,
+   "null min 0 median 0 max 1; >= real 2000/2000"
+  ],
+  "u32_prime": [
+   1,
+   "null min 0 median 1 max 5; >= real 1058/2000"
+  ],
+  "u16_prime": [
+   6,
+   "null min 0 median 3 max 9; >= real 181/2000"
+  ],
+  "distinct_bytes": [
+   55,
+   "null min 49 median 57 max 64; >= real 1673/2000"
+  ],
+  "repeated_2grams": [
+   0,
+   "null min 0 median 0 max 2; >= real 2000/2000"
+  ],
+  "repeated_hexdigit_runs>=3": [
+   1,
+   "null min 0 median 0 max 4; >= real 752/2000"
+  ],
+  "gcd_n12": 1,
+  "gcd_n14": 1,
+  "gcd_pgp": 1,
+  "gcd_pgpsub": 1,
+  "mod3301": 824,
+  "mod1033": 810,
+  "mod845145127": 722833998,
+  "mod761": 446,
+  "decimal_has_3301": [
+   false,
+   35
+  ],
+  "decimal_has_1033": [
+   false,
+   42
+  ],
+  "fpr_common_3byte": [
+   0,
+   "null min 0 median 0 max 0; >= real 2000/2000"
+  ]
+ },
+ "note_onion_v2": "any 10 bytes base32 to a valid-looking v2 address; the reading cannot be told from chance without the address"
+}

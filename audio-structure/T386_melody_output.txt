@@ -1,0 +1,39 @@
+== LP2 cipher: 9 parts, 12947 steps
+  consonant real  1949  shuffles median  1909  range 1818-2059  shuffles >= real 50/300  <= real 254/300
+  unison    real    86  shuffles median   445  range 387-502  shuffles >= real 300/300  <= real 0/300
+  smooth    real  1774  shuffles median  1690  range 1576-1795  shuffles >= real 3/300  <= real 297/300
+  turns     real  8728  shuffles median  8478  range 8368-8613  shuffles >= real 0/300  <= real 300/300
+  best sine per part (period, power): [(55, np.float64(4.7)), (34, np.float64(5.7)), (22, np.float64(5.0)), (37, np.float64(5.7)), (45, np.float64(5.6)), (50, np.float64(4.5)), (23, np.float64(5.8)), (53, np.float64(6.3)), (2, np.float64(3.5))]
+  largest sine power 6.3; shuffles median 7.2, >= real 81/100
+  phase agreement across parts (periods 2-60): best period 18, resultant 0.689; shuffles median 0.678, >= real 44/100
+== LP1 cipher: 9 parts, 2968 steps
+  consonant real   461  shuffles median   440  range 393-494  shuffles >= real 47/300  <= real 256/300
+  unison    real    75  shuffles median   164  range 134-201  shuffles >= real 300/300  <= real 0/300
+  smooth    real   436  shuffles median   398  range 341-448  shuffles >= real 11/300  <= real 291/300
+  turns     real  2008  shuffles median  1915  range 1853-1987  shuffles >= real 0/300  <= real 300/300
+  best sine per part (period, power): [(8, np.float64(5.1)), (35, np.float64(4.7)), (21, np.float64(4.0)), (2, np.float64(4.7)), (16, np.float64(3.8)), (11, np.float64(3.8)), (2, np.float64(4.1)), (4, np.float64(3.2)), (9, np.float64(2.9))]
+  largest sine power 5.1; shuffles median 6.5, >= real 91/100
+  phase agreement across parts (periods 2-60): best period 55, resultant 0.779; shuffles median 0.762, >= real 36/100
+== LP1 plain: 9 parts, 2968 steps
+  consonant real   395  shuffles median   467  range 419-525  shuffles >= real 300/300  <= real 0/300
+  unison    real    77  shuffles median   186  range 154-234  shuffles >= real 300/300  <= real 0/300
+  smooth    real   511  shuffles median   419  range 369-469  shuffles >= real 0/300  <= real 300/300
+  turns     real  1978  shuffles median  1909  range 1843-1985  shuffles >= real 2/300  <= real 298/300
+  best sine per part (period, power): [(8, np.float64(4.8)), (10, np.float64(6.6)), (21, np.float64(4.0)), (85, np.float64(7.2)), (16, np.float64(3.8)), (106, np.float64(5.0)), (2, np.float64(4.1)), (10, np.float64(2.6)), (9, np.float64(2.9))]
+  largest sine power 7.2; shuffles median 6.6, >= real 35/100
+  phase agreement across parts (periods 2-60): best period 30, resultant 0.617; shuffles median 0.756, >= real 93/100
+== LP2 cipher vs shuffles with at most the real equal-neighbour count
+  consonant real  1949  shuffles median  1966  range 1827-2082  >= real 134/200  <= real 68/200
+  unison    real    86  shuffles median    46  range 30-66  >= real 0/200  <= real 200/200
+  smooth    real  1774  shuffles median  1745  range 1642-1871  >= real 49/200  <= real 153/200
+  turns     real  8728  shuffles median  8744  range 8609-8855  >= real 125/200  <= real 75/200
+== LP1 cipher vs shuffles with at most the real equal-neighbour count
+  consonant real   461  shuffles median   462  range 409-521  >= real 109/200  <= real 95/200
+  unison    real    75  shuffles median    39  range 21-63  >= real 0/200  <= real 200/200
+  smooth    real   436  shuffles median   419  range 366-464  >= real 29/200  <= real 172/200
+  turns     real  2008  shuffles median  1999  range 1947-2054  >= real 68/200  <= real 136/200
+== LP1 plain vs shuffles with at most the real equal-neighbour count
+  consonant real   395  shuffles median   492  range 440-549  >= real 200/200  <= real 0/200
+  unison    real    77  shuffles median    42  range 29-59  >= real 0/200  <= real 200/200
+  smooth    real   511  shuffles median   440  range 392-480  >= real 0/200  <= real 200/200
+  turns     real  1978  shuffles median  2006  range 1944-2074  >= real 181/200  <= real 21/200

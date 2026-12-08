@@ -1,0 +1,56 @@
+{
+ "passphrases": 563,
+ "combos_per_value": 42788,
+ "sec_per_value": 0.6,
+ "anend_top3": [
+  [
+   0.656,
+   "the primes are sac red",
+   "3des/md5/ecb",
+   "ed270a6428621fb47bee2d6d3e56c0823a5f44b35c707c1b66367553ae7d5234"
+  ],
+  [
+   0.643,
+   "an instructian command your own self",
+   "3des/sha256/cbcIVfirst",
+   "684919916ad446e4c07a7abe4f65553597fa1c725f378e24793b2d70522b1cb6"
+  ],
+  [
+   0.625,
+   "6D854CD7933322A601C3286D181F01E57A35090F",
+   "blowfish/sha256/cbc0",
+   "737b34ff36a4492f617c3a1a868cca312982f7252263624e596a6a78461fb364"
+  ]
+ ],
+ "anend_best_printable": 0.656,
+ "random_best_printable": {
+  "min": 0.609,
+  "median": 0.646,
+  "max": 0.729,
+  "n_ge_anend": 141,
+  "n": 300
+ },
+ "controls": [
+  [
+   "aes256 evp+iv cbc / CIRCUMFERENCE",
+   1.0,
+   "CIRCUMFERENCE",
+   "aes256/evp/cbcIVfirst",
+   "6kufc4m.onion/an-end/divinity-within/pag"
+  ],
+  [
+   "blowfish md5 ecb / welcome pilgrim",
+   1.0,
+   "welcome pilgrim",
+   "blowfish/md5/ecb",
+   "http://3g2upl4pq6kufc4m.onion/an-end/div"
+  ],
+  [
+   "3des sha256 cbc0 / 3301",
+   1.0,
+   "3301",
+   "3des/sha256/cbc0",
+   "http://3g2upl4pq6kufc4m.onion/an-end/div"
+  ]
+ ]
+}

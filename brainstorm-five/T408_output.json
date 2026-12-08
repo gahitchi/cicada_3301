@@ -1,0 +1,65 @@
+{
+ "amduat": {
+  "slots": [
+   "hour 1 c",
+   "hour 2 c",
+   "hour 3 c",
+   "hour 5 T",
+   "hour 6 c TURN",
+   "hour 7 T",
+   "hour 9 c",
+   "hour 11 T",
+   "hour 12 c REBIRTH"
+  ],
+  "H1_trial_eq_marked": 5,
+  "H2_turn_s5": 1,
+  "H3_rebirth_s9": 1,
+  "score": 7,
+  "orders_at_least": 46080,
+  "orders": 362880,
+  "H4_trial_eq_grey": 5,
+  "H4_orders_at_least": 216000
+ },
+ "bardo": {
+  "slots": [
+   "day 1.4 chikhai c",
+   "day 4.9 chonyid-peaceful c",
+   "day 10.4 chonyid-peaceful c",
+   "day 17.2 chonyid-wrathful T TURN",
+   "day 22.8 sidpa T",
+   "day 27.4 sidpa T",
+   "day 33.3 sidpa T",
+   "day 42.1 sidpa T",
+   "day 48.4 sidpa T REBIRTH"
+  ],
+  "H1_trial_eq_marked": 4,
+  "H2_turn_s5": 0,
+  "H3_rebirth_s9": 1,
+  "score": 5,
+  "orders_at_least": 187200,
+  "orders": 362880,
+  "H4_trial_eq_grey": 6,
+  "H4_orders_at_least": 146880
+ },
+ "mictlan": {
+  "slots": [
+   "level 1 T",
+   "level 2 T",
+   "level 3 T",
+   "level 4 T",
+   "level 5 T",
+   "level 6 T",
+   "level 7 T",
+   "level 8 T",
+   "level 9 c"
+  ],
+  "H1_trial_eq_marked": 6,
+  "H2_turn_s5": 0,
+  "H3_rebirth_s9": 0,
+  "score": 6,
+  "orders_at_least": 161280,
+  "orders": 362880,
+  "H4_trial_eq_grey": 4,
+  "H4_orders_at_least": 362880
+ }
+}
