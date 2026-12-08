@@ -36,7 +36,7 @@ Two summary pages live on claude.ai (they are private to the owner and may not o
 
 ## Closed lanes (all tested, nothing found)
 
-Periodic keys up to 97; running and auto keys; hash chains; constants, OEIS, primes, totients and other math streams; PRNG seeds and generators (including full 2^32 seed sweeps); known-plaintext scans; non-English plaintext; word reorders; designed section sizes; restarts; mirrors, geometry, the 27x27 grid; Cicada files and drawings as pads; OutGuess; numerology; about 85 public partial-decoding claims; Fourier views; sacred-geometry figures; the rune lattice; the 2013 ISO and VM; the 2013 Twitter account; 560.13 bytes; the LP2 prime map; centre-out readings; solved-page lenses; elliptic curves (T387); Riemann objects; audio files (T384-T386); occult and biology cycle numbers (T398); the AN END value as a reversible encoding (T404); death-journey maps (T408). The full list with reasons is in [research-map/](research-map/) and [INDEX_tests.md](INDEX_tests.md).
+Periodic keys up to 97; running and auto keys; hash chains; constants, OEIS, primes, totients and other math streams; PRNG seeds and generators (including full 2^32 seed sweeps); known-plaintext scans; non-English plaintext; word reorders; designed section sizes; restarts; mirrors, geometry, the 27x27 grid; Cicada files and drawings as pads; OutGuess; numerology; about 85 public partial-decoding claims; Fourier views; sacred-geometry figures; the rune lattice; the 2013 ISO and VM; the 2013 Twitter account; 560.13 bytes; the LP2 prime map; centre-out readings; solved-page lenses; elliptic curves (T387); Riemann objects; audio files (T384-T386); occult and biology cycle numbers (T398); the AN END value as a reversible encoding (T404); death-journey maps (T408); eigenvalues and matrix orders of Cicada's magic squares mod 29 (T409). The full list with reasons is in [research-map/](research-map/) and [INDEX_tests.md](INDEX_tests.md).
 
 ## Open routes
 
@@ -53,7 +53,7 @@ Each top-level folder is one line of work, named as it was in the project. Most 
 2. **29-30 Sep, cipher and assumptions:** `assumption-audit/`, `book-seeded-prng/`, `cipher-design/`, `cipher-fingerprint/`, `directions/`, `dropcap-lines/`, `residue-retest/`, `short-word-cribs/`, `state-machine/`, `t37-t40/`, `t41/`.
 3. **1-5 Oct, structure and the lab:** `geometry/`, `image-key/`, `lp2-structure/`, `sacred-numbers/`, `next-move-2026-10-02/`, `rethink-2026-10-03/`, `lab-architecture/`, `cicada-official/`, `exact-originals/`, `warmth-signal/`, `quote-scan/`, `solved-template/`.
 4. **13-20 Oct, connections and layout:** `connected/`, `nature-math/`, `fourier/`, `sacred-geometry/`, `reviews/`.
-5. **Nov-Dec, step 12 and follow-ups:** `riemann-check/`, `audio-structure/`, `elliptic-check/`, `fabric-check/`, `lag6-affine/`, `prior-searches/`, `dukotah-check/`, `archy-import-2026-12-08/`, `archy-import-review/`, `math-coverage/`, `occult-biology/`, `anend-reversible/`, `last-page-and-message/`, `brainstorm-five/`.
+5. **Nov-Dec, step 12 and follow-ups:** `riemann-check/`, `audio-structure/`, `elliptic-check/`, `fabric-check/`, `lag6-affine/`, `prior-searches/`, `dukotah-check/`, `archy-import-2026-12-08/`, `archy-import-review/`, `math-coverage/`, `occult-biology/`, `anend-reversible/`, `last-page-and-message/`, `brainstorm-five/`, `matrix-followup/`.
 
 Note that `lab-architecture/` was written to across the whole period (tests T200-T404); its date is when it was set up.
 

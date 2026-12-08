@@ -475,3 +475,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-08 | T404 | AN END value as reversible encoding (158 decoders) | NULL | [REPORT_T404](anend-reversible/REPORT_T404_2026-12-08.md) |
 | 2026-12-08 | - | Last page (PARABLE) and the 2017 "beware false paths" message | see report | [REPORT](last-page-and-message/REPORT_2026-12-08.md) |
 | 2026-12-08 | T406-T408 | Five brainstorm angles: doublet constraints, titles, P.S./cookies, 541/19 pointers, death-journey maps | NULL | [brainstorm-five/](brainstorm-five/) |
+| 2026-12-08 | T409 | Review of the owner's matrix follow-up bundle: eigenvalues, matrix orders and intertwiners of Cicada's magic squares mod 29 | NULL | [REPORT_T409](matrix-followup/REPORT_T409_2026-12-08.md) |
