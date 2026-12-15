@@ -50,10 +50,10 @@
  },
  "power": 0.0,
  "power_basis": "controls",
- "result": "NULL",
+ "result": "UNTESTABLE",
  "best": "not run on LP2",
  "warmth": null,
  "residues": [],
- "notes": "No power: periods above 97 remain untested. Gap for a future crib-free attack.",
+ "notes": "No power: periods above 97 remain untested. Gap for a future crib-free attack. | 15 Dec method review: power 0 = untestable key-free, not a NULL (was NULL)",
  "runtime_s": 600
 }

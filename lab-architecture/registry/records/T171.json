@@ -41,5 +41,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Closes T91's marginal per-word progressive survivor. In-word lag 5: 104 vs 72.3 expected (known residue, excluded from S4). key_class progressive_text used for 'per-word progressive'; stream_start arbitrary_offset = restart at every word."
+ "notes": "Closes T91's marginal per-word progressive survivor. In-word lag 5: 104 vs 72.3 expected (known residue, excluded from S4). key_class progressive_text used for 'per-word progressive'; stream_start arbitrary_offset = restart at every word.",
+ "frozen": true
 }

@@ -55,5 +55,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Language-free rule-aware beam (sgab.c). Null used only a quarter of the starts (Amendment 4 rule: real below null best = NULL). The 61 starts are T112's page/segment/heading starts; 'every_page' assumed from that list, check T112."
+ "notes": "Language-free rule-aware beam (sgab.c). Null used only a quarter of the starts (Amendment 4 rule: real below null best = NULL). The 61 starts are T112's page/segment/heading starts; 'every_page' assumed from that list, check T112.",
+ "frozen": true
 }

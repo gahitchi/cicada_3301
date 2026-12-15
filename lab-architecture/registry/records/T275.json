@@ -38,5 +38,6 @@
  "result": "NULL",
  "best": "0 of 9 in the set (random partitions average 1.14; P 1.0)",
  "confidence": "medium",
- "notes": "Rune counts 729 and 1729 stay post hoc curiosities; word counts show no designed sizes."
+ "notes": "Rune counts 729 and 1729 stay post hoc curiosities; word counts show no designed sizes.",
+ "frozen": true
 }

@@ -35,5 +35,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Blind to a common centre among 3 leads; weak for matching spacings."
+ "notes": "Blind to a common centre among 3 leads; weak for matching spacings.",
+ "frozen": true
 }

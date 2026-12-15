@@ -38,5 +38,6 @@
  "result": "FACT",
  "best": "7/9 open with a red 2-4 word title + drop cap + long sentence (22-80 words); sections 3 and 8 open with red running into a short sentence, title on the page before; 2, 4, 7 have a second red title on line 5-6; pictures sit on first/last pages; 5 commas in 5 different sections, each past the middle.",
  "confidence": "medium",
- "notes": "Described from LP2 only, no outside yardstick. TWO READINGS (T292): img 24 red line may be a closing line of section 2 instead of section 3 title; statements tied to the run-in reading flagged in T290/REPORT.md."
+ "notes": "Described from LP2 only, no outside yardstick. TWO READINGS (T292): img 24 red line may be a closing line of section 2 instead of section 3 title; statements tied to the run-in reading flagged in T290/REPORT.md.",
+ "frozen": true
 }

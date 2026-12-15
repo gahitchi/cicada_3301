@@ -10,7 +10,7 @@
   "memory": "silo/lp2-key-hypotheses-t25-t30.md"
  },
  "map_rows": [
-  "§7 rank 6"
+  "\u00a77 rank 6"
  ],
  "question": "Does the key restart at each of the 13 red runs?",
  "coverage": {
@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Inconclusive: underpowered (13 units). Exact alignment only, blind under drift (assumption ledger M4)."
+ "notes": "Inconclusive: underpowered (13 units). Exact alignment only, blind under drift (assumption ledger M4).",
+ "frozen": true
 }

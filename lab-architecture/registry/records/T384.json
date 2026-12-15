@@ -1,0 +1,28 @@
+{
+ "id": "T384",
+ "title": "Cicada official audio: structure",
+ "origin": "this project",
+ "thread": "Audio",
+ "date_local": "2026-12-02",
+ "files": {
+  "report": "audio-structure/REPORT_T384_audio_2026-12-02.md"
+ },
+ "question": "Cicada official audio: structure",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

@@ -36,5 +36,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Uninformative rather than negative: power close to zero by the stated F-noise estimate. T9b folded in here. Addendum Part 8 N."
+ "notes": "Uninformative rather than negative: power close to zero by the stated F-noise estimate. T9b folded in here. Addendum Part 8 N.",
+ "frozen": true
 }

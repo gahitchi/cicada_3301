@@ -70,5 +70,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "low",
- "notes": "Number collides with community-retry T33 (twisted periodicity): this record is the 'Mathematical analysis' T33, the other is T33-community. Controls not found in shared sources. Generator list inferred."
+ "notes": "Number collides with community-retry T33 (twisted periodicity): this record is the 'Mathematical analysis' T33, the other is T33-community. Controls not found in shared sources. Generator list inferred.",
+ "frozen": true
 }

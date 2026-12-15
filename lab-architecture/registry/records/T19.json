@@ -58,5 +58,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "Older stage 1. Same-generator coin not covered (T120 audit)."
+ "notes": "Older stage 1. Same-generator coin not covered (T120 audit).",
+ "frozen": true
 }

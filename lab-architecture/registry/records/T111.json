@@ -58,5 +58,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Power 1.0 holds for periods ~100-6,500 incl. 761/1033/1729/3301 with English-like or number-like plaintext and one seed restarted per page; open: single reused stretch (0/5) and substituted plaintext under drift (1/5)."
+ "notes": "Power 1.0 holds for periods ~100-6,500 incl. 761/1033/1729/3301 with English-like or number-like plaintext and one seed restarted per page; open: single reused stretch (0/5) and substituted plaintext under drift (1/5).",
+ "frozen": true
 }

@@ -41,5 +41,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Power holds for word and clause units; long units (section/page) have few columns and no stated control. No drift model: a restart with redraw drift would blur columns. Addendum Part 11 O."
+ "notes": "Power holds for word and clause units; long units (section/page) have few columns and no stated control. No drift model: a restart with redraw drift would blur columns. Addendum Part 11 O.",
+ "frozen": true
 }

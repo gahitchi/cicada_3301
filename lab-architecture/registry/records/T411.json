@@ -1,0 +1,36 @@
+{
+ "id": "T411",
+ "title": "Pipeline null: can T359's scramble test tell a fixed 12-block reorder from a book-wide shuffle?",
+ "origin": "this project",
+ "thread": "Reevaluate our research methodology",
+ "date_local": "2026-12-15 20:05",
+ "files": {
+  "prereg": "lab-architecture/tests/T411/prereg.md",
+  "report": "lab-architecture/tests/T411/REPORT.md",
+  "scripts": "lab-architecture/tests/T411/"
+ },
+ "question": "If T359 can see a local reorder, a fixed 12-block reorder of LP1 plaintext is flagged in >= 0.8 of runs.",
+ "coverage": {},
+ "instrument": [],
+ "null": "V1 book-wide shuffles of LP1 plaintext word lengths, LP1 clause frames fixed, 1,000 draws",
+ "controls": {
+  "planted": 300,
+  "recovered": 28,
+  "note": "V2 fixed 12-block order; V3 30/300; LP1 unscrambled not flagged"
+ },
+ "power": 0.093,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "V2 flagged 28/300; LP2 s1-s6 a 149/2000, b 70/2000",
+ "residues": [],
+ "supersedes": [
+  "T359"
+ ],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "high",
+ "frozen": true,
+ "family_size": 2,
+ "notes": "Instrument fact: T359 statistics have no power against a local reorder (or against no scramble) at LP1 size. T359 relabelled UNDERPOWERED."
+}

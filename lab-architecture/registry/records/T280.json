@@ -40,5 +40,6 @@
  "result": "NULL",
  "best": "LP2 max z 3.11 (len*54 backward) vs null max median 2.97, 99th pct 4.36; P 0.37. Mean z over rules 0.20.",
  "confidence": "medium",
- "notes": "v1 (position-gap decoder used intended slots, controls missed) kept in tests/T280/v1/; v2 reproduces the exact collision placement."
+ "notes": "v1 (position-gap decoder used intended slots, controls missed) kept in tests/T280/v1/; v2 reproduces the exact collision placement.",
+ "frozen": true
 }

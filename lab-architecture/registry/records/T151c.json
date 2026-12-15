@@ -38,5 +38,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Replaced T151b (no power, Amendment 2; never run on real data). Power 10/12 pooled; section level only 2/3."
+ "notes": "Replaced T151b (no power, Amendment 2; never run on real data). Power 10/12 pooled; section level only 2/3.",
+ "frozen": true
 }

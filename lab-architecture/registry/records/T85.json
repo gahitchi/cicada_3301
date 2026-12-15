@@ -44,5 +44,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Closed as 'no power': this statistic cannot separate double/triple cumulative keys from uniform at this length. Not an exclusion of those keys."
+ "notes": "Closed as 'no power': this statistic cannot separate double/triple cumulative keys from uniform at this length. Not an exclusion of those keys.",
+ "frozen": true
 }

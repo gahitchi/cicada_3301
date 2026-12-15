@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Single planted control type."
+ "notes": "Single planted control type.",
+ "frozen": true
 }

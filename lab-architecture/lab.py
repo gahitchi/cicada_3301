@@ -2,6 +2,7 @@
 """LP2 lab queries over the test registry and the belief tree.
 
   python3 lab.py check                      validate records against factors.json
+  python3 lab.py audit [--top 40]           method rules (15 Dec): underpowered NULLs, unfrozen positives, uncounted families
   python3 lab.py covered axis=value ...     tests covering a hypothesis (e.g. key_class=prng generator=glibc stream_start=red_headings)
   python3 lab.py odds [--who ours|user] [--mode max|indep]
                                             prior vs remaining belief per key class, testable share
@@ -181,6 +182,24 @@ def cmd_check():
     print(f'{len(nopow)} belief-moving records without a power figure (default {PRI["unknown_power_default"]} used)')
 
 
+def cmd_audit(top):
+    """Method rules of 15 Dec 2026 (method-review/): power before closing, freeze first, count the family."""
+    recs = load_records()
+    weak = [r for r in recs if r.get('result') == 'NULL' and (r.get('power') is None or float(r['power']) < 0.8)]
+    weak.sort(key=lambda r: (r.get('power') is not None, r.get('power') or 0, r['id']))
+    print(f'NULL without power >= 0.8 (closed lanes that are really UNDERPOWERED until a control curve exists): {len(weak)}')
+    for r in weak[:top]:
+        print(f"  {r['id']:<16} power {r.get('power')!s:<5} {r.get('title','')[:80]}")
+    pos = [r for r in recs if r.get('result') in ('STRUCTURE', 'PARTIAL', 'FACT', 'HIT')]
+    unfrozen = [r for r in pos if r.get('frozen') is not True]
+    nofam = [r for r in pos if r.get('result') != 'FACT' and r.get('family_size') is None]
+    print(f'positive results not confirmed with a frozen measure: {len(unfrozen)} of {len(pos)}')
+    print(f'STRUCTURE/PARTIAL/HIT without a family size (tries not counted): {len(nofam)}')
+    for lab in ('UNDERPOWERED', 'UNTESTABLE'):
+        ids = [r['id'] for r in recs if r.get('result') == lab]
+        print(f'{lab}: {len(ids)} {ids}')
+
+
 def cmd_covered(args):
     want = dict(a.split('=', 1) for a in args)
     cell = {'plaintext': 'english_ordered', **want}
@@ -240,6 +259,8 @@ if __name__ == '__main__':
     who, mode = opt('--who', 'ours'), opt('--mode', 'max')
     if not a or a[0] == 'check':
         cmd_check()
+    elif a[0] == 'audit':
+        cmd_audit(int(opt('--top', '40')))
     elif a[0] == 'covered':
         cmd_covered([x for x in a[1:] if '=' in x])
     elif a[0] == 'odds':

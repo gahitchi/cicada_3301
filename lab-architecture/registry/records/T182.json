@@ -58,5 +58,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Repeated phrase keys already excluded by periodicity/T111. T130 crypto streams: generator list not itemised here (see cipher-design/)."
+ "notes": "Repeated phrase keys already excluded by periodicity/T111. T130 crypto streams: generator list not itemised here (see cipher-design/).",
+ "frozen": true
 }

@@ -1,0 +1,28 @@
+{
+ "id": "T386",
+ "title": "Audio melody",
+ "origin": "this project",
+ "thread": "Audio",
+ "date_local": "2026-12-02",
+ "files": {
+  "report": "audio-structure/REPORT_T386_melody_2026-12-02.md"
+ },
+ "question": "Audio melody",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

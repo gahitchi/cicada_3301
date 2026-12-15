@@ -49,5 +49,6 @@
  ],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Partial run, superseded by the IoC mechanism argument (running key predicts IoC*29 1.067 vs 1.0000, ~100 sd) which excludes every natural-language running key. Addendum Part 13 V."
+ "notes": "Partial run, superseded by the IoC mechanism argument (running key predicts IoC*29 1.067 vs 1.0000, ~100 sd) which excludes every natural-language running key. Addendum Part 13 V.",
+ "frozen": true
 }

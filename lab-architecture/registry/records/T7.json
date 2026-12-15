@@ -33,5 +33,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Addendum Part 8 M. The p56/57 3301->1033 window (E2) stays isolated."
+ "notes": "Addendum Part 8 M. The p56/57 3301->1033 window (E2) stays isolated.",
+ "frozen": true
 }

@@ -35,5 +35,5 @@
  },
  "blind_spots": [],
  "best": "s2,s3,s4,s6 positive, s5 -0.035, s7-s9 ~0; change point near a section start in 317,297/362,879 orders, near s7 in 153,114: not extra evidence.",
- "notes": ""
+ "notes": "15 Dec: one section shuffle sd 0.05-0.08 vs effect 0.10, so per-section absence (s1, s5) is not established; only s1-s6 vs s7-s9 (~2.4 sd) stands"
 }

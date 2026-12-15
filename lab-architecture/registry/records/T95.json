@@ -42,5 +42,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Lag-5 in-word repeat pairs also uniform mod 5."
+ "notes": "Lag-5 in-word repeat pairs also uniform mod 5.",
+ "frozen": true
 }

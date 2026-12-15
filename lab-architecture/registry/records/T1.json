@@ -9,7 +9,7 @@
   "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
  },
  "map_rows": [
-  "§1 E1"
+  "\u00a71 E1"
  ],
  "question": "If authors engineered plaintext, clause ('.'-delimited) GP sums in the solved text would be prime more often than chance.",
  "coverage": {},
@@ -34,5 +34,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Established positive E1; basis of the prime-clause oracle (>=55/211 clauses, power ~0.39-1.0). Later: J11/T50c shows the habit is tied to LP1 spelling (G9). Addendum Part 7 (J, K)."
+ "notes": "Established positive E1; basis of the prime-clause oracle (>=55/211 clauses, power ~0.39-1.0). Later: J11/T50c shows the habit is tied to LP1 spelling (G9). Addendum Part 7 (J, K).",
+ "frozen": true
 }

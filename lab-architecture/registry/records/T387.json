@@ -1,0 +1,28 @@
+{
+ "id": "T387",
+ "title": "LP numbers as elliptic-curve parameters",
+ "origin": "this project",
+ "thread": "Elliptic",
+ "date_local": "2026-12-04",
+ "files": {
+  "report": "elliptic-check/REPORT_T387_elliptic_2026-12-04.md"
+ },
+ "question": "LP numbers as elliptic-curve parameters",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "0 conductor hits vs 6-49 for neighbour sets",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

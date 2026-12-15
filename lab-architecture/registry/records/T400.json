@@ -1,0 +1,29 @@
+{
+ "id": "T400",
+ "title": "Math coverage: doublet positions/gaps vs number families",
+ "origin": "this project",
+ "thread": "Math coverage",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "math-coverage/PREREG_T399-T401.md",
+  "report": "math-coverage/REPORT_T399-T401.md"
+ },
+ "question": "Math coverage: doublet positions/gaps vs number families",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

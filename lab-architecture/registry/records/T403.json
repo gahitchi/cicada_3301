@@ -1,0 +1,28 @@
+{
+ "id": "T403",
+ "title": "Word-length drift as local-vs-random scramble test",
+ "origin": "this project",
+ "thread": "Drift check",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "lab-architecture/tests/T403/REPORT.md"
+ },
+ "question": "Word-length drift as local-vs-random scramble test",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": 0.0,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "UNDERPOWERED",
+ "best": "control fails on LP1",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": "was NULL (control fails)"
+}

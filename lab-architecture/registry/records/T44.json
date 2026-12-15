@@ -50,5 +50,6 @@
  ],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Run inside the Mathematical analysis thread's per-page crib test (map J1, 'five page-15 grid key variants'), stage-2 best -3.87 null."
+ "notes": "Run inside the Mathematical analysis thread's per-page crib test (map J1, 'five page-15 grid key variants'), stage-2 best -3.87 null.",
+ "frozen": true
 }

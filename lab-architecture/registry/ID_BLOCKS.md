@@ -25,3 +25,4 @@ Used so far (back-filled 2026-10-03): numbers up to T193, with gaps. Earlier col
 | T350-T359 | Architecting the research lab (block 15: overnight 20 Oct, continued; FULL, T354-T359 Oct-Nov cipher-side checks) | 2026-10-20 04:22 |
 | T360-T369 | Architecting the research lab (block 16: six ranked traces from decision ledger s12, 10 Nov) | 2026-11-10 23:57 |
 | T370-T379 | Architecting the research lab (block 17: ledger s13 checks, s5 mirror, step-12 reorder, 10-11 Nov) | 2026-11-11 |
+| T411-T419 | Reevaluate our research methodology (method review follow-ups: pipeline null, T359 rerun, 15 Dec) | 2026-12-15 19:58 |

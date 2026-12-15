@@ -38,5 +38,6 @@
  "result": "NULL",
  "best": "(a) LLR -9.2 vs shuffle mean -13.6 (P 0.19; anchored English +5.1). (b) -1.7 vs -2.4 (P 0.40).",
  "confidence": "medium",
- "notes": "No anchors: sentence-first slots were shuffled too (T255 had the final slots); quotes undecided at low power."
+ "notes": "No anchors: sentence-first slots were shuffled too (T255 had the final slots); quotes undecided at low power.",
+ "frozen": true
 }

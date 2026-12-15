@@ -40,5 +40,6 @@
  "result": "NULL",
  "best": "tier1 z 4.94 (nulls 4.68-4.96); tier2 4.43 (4.46-4.90); tier3 5.84 vs bar 6.66, P 0.65; post-hoc no new best",
  "confidence": "medium",
- "notes": "Top tier-3 chains share no step or number; they raise length MI 0.020->0.026-0.033 (English ~0.055) but leave sentence-closing words short and put 7-13 sentence marks side by side (printed 2)."
+ "notes": "Top tier-3 chains share no step or number; they raise length MI 0.020->0.026-0.033 (English ~0.055) but leave sentence-closing words short and put 7-13 sentence marks side by side (printed 2).",
+ "frozen": true
 }

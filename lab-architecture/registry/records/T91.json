@@ -67,5 +67,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Includes T91b (Addendum A): in-word lag-5 differences flat off zero (chi2 23.2/27), key-repeat explanations of lag-5 disfavoured (z -2.4 to -5.5; control z 7.6). Output+1 collision rule excluded. Non-English plaintext and Beaufort conventions not modelled."
+ "notes": "Includes T91b (Addendum A): in-word lag-5 differences flat off zero (chi2 23.2/27), key-repeat explanations of lag-5 disfavoured (z -2.4 to -5.5; control z 7.6). Output+1 collision rule excluded. Non-English plaintext and Beaufort conventions not modelled.",
+ "frozen": true
 }

@@ -61,5 +61,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Post-hoc lead (chance of matching openings ~6e-4) remains open under a random-looking key. Power 0.79 is part A; B1 14/14. Key restarting at each quote excluded."
+ "notes": "Post-hoc lead (chance of matching openings ~6e-4) remains open under a random-looking key. Power 0.79 is part A; B1 14/14. Key restarting at each quote excluded.",
+ "frozen": true
 }

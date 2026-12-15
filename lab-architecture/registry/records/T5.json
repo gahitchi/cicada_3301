@@ -31,5 +31,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Addendum Part 7 table. Not listed as its own map row (F12 cites T2,T3,T6)."
+ "notes": "Addendum Part 7 table. Not listed as its own map row (F12 cites T2,T3,T6).",
+ "frozen": true
 }

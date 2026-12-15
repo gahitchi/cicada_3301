@@ -48,5 +48,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Power 1.0 if the redraw does not consume the linear stream (separate RNG / +1 bump), 0 under key-skip drift. Number collides with the 'Mathematical analysis' T33 (see T33-math)."
+ "notes": "Power 1.0 if the redraw does not consume the linear stream (separate RNG / +1 bump), 0 under key-skip drift. Number collides with the 'Mathematical analysis' T33 (see T33-math).",
+ "frozen": true
 }

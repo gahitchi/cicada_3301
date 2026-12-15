@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Map J15 labels this T67 and the reversed sequences T66; PREREG/REPORT number them T61 and T63. Lesson: word-shuffle null too weak for last-letter streams (English passes 14%)."
+ "notes": "Map J15 labels this T67 and the reversed sequences T66; PREREG/REPORT number them T61 and T63. Lesson: word-shuffle null too weak for last-letter streams (English passes 14%).",
+ "frozen": true
 }

@@ -63,5 +63,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Pre-registered as 42 sequences; list had 41. Map J15 calls this T66."
+ "notes": "Pre-registered as 42 sequences; list had 41. Map J15 calls this T66.",
+ "frozen": true
 }

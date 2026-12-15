@@ -1,0 +1,28 @@
+{
+ "id": "T404",
+ "title": "AN END value as reversible encoding (158 decoders)",
+ "origin": "this project",
+ "thread": "AN END reversible",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "anend-reversible/REPORT_T404_2026-12-08.md"
+ },
+ "question": "AN END value as reversible encoding (158 decoders)",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": 1.0,
+ "power_basis": "controls (9/9)",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

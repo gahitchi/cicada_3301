@@ -1,0 +1,28 @@
+{
+ "id": "T383",
+ "title": "Hermetic texts: word-length step 12",
+ "origin": "this project",
+ "thread": "Test hermetic texts",
+ "date_local": "2026-11-28",
+ "files": {
+  "scripts": "lab-architecture/tests/T383/"
+ },
+ "question": "Hermetic texts: word-length step 12",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "lag 12 0.009-0.021; 0 LP-size windows reach 0.103",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

@@ -59,5 +59,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Engine: C Viterbi vit.c stage 1 + decode3 stage 2. G6: weakest control -3.03 at stage 1 vs noise max -3.08. Dukotah R17 P0 also swept CicadaOS pads (best -6.77). | 2026-10-03 lab review: stage 1 (vit.c) is key-free about collisions: +1 and +2 drift steps allowed anywhere (penalties -2.5/-3.0), so a coin taken from the next pad unit (escape = +1, discard = +2) stays on a modelled path; coverage extended to same_generator_coin. Power there is somewhat below the independent-coin plants (extra penalties), not measured."
+ "notes": "Engine: C Viterbi vit.c stage 1 + decode3 stage 2. G6: weakest control -3.03 at stage 1 vs noise max -3.08. Dukotah R17 P0 also swept CicadaOS pads (best -6.77). | 2026-10-03 lab review: stage 1 (vit.c) is key-free about collisions: +1 and +2 drift steps allowed anywhere (penalties -2.5/-3.0), so a coin taken from the next pad unit (escape = +1, discard = +2) stays on a modelled path; coverage extended to same_generator_coin. Power there is somewhat below the independent-coin plants (extra penalties), not measured.",
+ "frozen": true
 }

@@ -1,0 +1,29 @@
+{
+ "id": "T399-dukotah",
+ "title": "Joint change point of in-word signals",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T399_joint_changepoint_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T399_joint_changepoint_2026-12-08.md"
+ },
+ "question": "Joint change point of in-word signals",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "agreement fails; joint max img 63 set by affine",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

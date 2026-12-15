@@ -61,5 +61,6 @@
  "best": "best of 32 cells (primes_concat 2d vig): 30.3 vs null mean 29.11, max 37.73, z 0.97, P 0.147 (gate 0.01/1)",
  "residues": [],
  "notes": "Null maxima (24): mean 25.8, max 29.4. Controls: champernowne 3d 100.3; e 2d_rej87 62.2; pi 2d 71.5; pow3301 2d_rej87 77.7; primes_concat 3d_rej986 49.1; sqrt2 2d 74.6. Top cells: primes_concat 2d 30.3; e 2d_rej87 30.2; sqrt2 3d_rej986 28.5; fib_concat 3d_rej986 28.1; pow3301 3d 27.7; pow3301 2d_rej87 27.6; primes_concat 3d 27.3; primes_concat 3d_rej986 27.3; phi 2d_rej87 26.8; pi 3d 26.8; phi 3d 26.5; phi 3d_rej986 26.5.",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

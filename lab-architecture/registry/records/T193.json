@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "low",
- "notes": "running 2026-10-03"
+ "notes": "running 2026-10-03",
+ "frozen": true
 }

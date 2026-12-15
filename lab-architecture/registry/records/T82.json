@@ -44,5 +44,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "Passed as registered but not independent of the discovery; sub-threshold, not promoted. Confirmatory extension is T82b (Addendum A). Pairs to check under any key candidate: BMRNM img39 l3/img65 l10, OUNWM img45 l9/img50 l3, I|MNGYA img60 l11/img71 l5. Coverage key_class is the reuse readings (PRNG with restarts, periodic) the statistic targets."
+ "notes": "Passed as registered but not independent of the discovery; sub-threshold, not promoted. Confirmatory extension is T82b (Addendum A). Pairs to check under any key candidate: BMRNM img39 l3/img65 l10, OUNWM img45 l9/img50 l3, I|MNGYA img60 l11/img71 l5. Coverage key_class is the reuse readings (PRNG with restarts, periodic) the statistic targets.",
+ "frozen": true
 }

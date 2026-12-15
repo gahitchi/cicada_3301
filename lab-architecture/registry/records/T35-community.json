@@ -41,5 +41,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Number shared with Mathematical analysis T35 (page-depth test), see T35-math. Covers ECB only."
+ "notes": "Number shared with Mathematical analysis T35 (page-depth test), see T35-math. Covers ECB only.",
+ "frozen": true
 }

@@ -39,5 +39,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Strong evidence, not proof (power 0.54 < registered 0.8; likelihood ratio ~2x toward global shuffle/decoy/no text). Primary statistic changed in Amendment 1 after English calibration, before LP2 was read. Thread also called 'Where to search now'. G10+: cannot separate global shuffle, decoy breaks and no plaintext."
+ "notes": "Strong evidence, not proof (power 0.54 < registered 0.8; likelihood ratio ~2x toward global shuffle/decoy/no text). Primary statistic changed in Amendment 1 after English calibration, before LP2 was read. Thread also called 'Where to search now'. G10+: cannot separate global shuffle, decoy breaks and no plaintext.",
+ "frozen": true
 }

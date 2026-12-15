@@ -1,0 +1,29 @@
+{
+ "id": "T394",
+ "title": "Title phase mod 12",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T394_title_phase_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T394_title_phase_2026-12-08.md"
+ },
+ "question": "Title phase mod 12",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "M=2 (98,466/100,000), D=8",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

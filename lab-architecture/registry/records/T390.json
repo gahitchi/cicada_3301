@@ -1,0 +1,28 @@
+{
+ "id": "T390",
+ "title": "Doublet gap correlation",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-07",
+ "files": {
+  "report": "dukotah-check/REPORT_T390_doublet_gaps_2026-12-07.md"
+ },
+ "question": "Doublet gap correlation",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "UNDERPOWERED",
+ "best": "+0.380 all; A +0.52 (4/5000), B +0.24 (242/5000)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": false,
+ "family_size": null,
+ "notes": "was PARTIAL (half A only); relabelled 15 Dec method review: per-half power not measured"
+}

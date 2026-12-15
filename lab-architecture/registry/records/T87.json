@@ -46,5 +46,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Closed for period 34 only; power at 55/89 not measured."
+ "notes": "Closed for period 34 only; power at 55/89 not measured.",
+ "frozen": true
 }

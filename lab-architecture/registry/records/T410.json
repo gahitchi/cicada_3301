@@ -1,0 +1,29 @@
+{
+ "id": "T410",
+ "title": "Lag-6 shortfall vs affine excess: same pairs?",
+ "origin": "this project",
+ "thread": "Lag-6 link",
+ "date_local": "2026-12-15",
+ "files": {
+  "report": "lag6-link/REPORT_T410_2026-12-15.md",
+  "scripts": "lag6-link/scripts/"
+ },
+ "question": "Lag-6 shortfall vs affine excess: same pairs?",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": 0.62,
+ "power_basis": "controls (31/50 planted relocations)",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "excess ~+34 vs deficit +6/+13",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": false,
+ "family_size": null,
+ "notes": ""
+}

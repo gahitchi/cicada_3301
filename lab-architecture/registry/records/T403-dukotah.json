@@ -1,0 +1,29 @@
+{
+ "id": "T403-dukotah",
+ "title": "s9 as continuation of s8",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T403_s9_continuation_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T403_s9_continuation_2026-12-08.md"
+ },
+ "question": "s9 as continuation of s8",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "UNDERPOWERED",
+ "best": "undecidable at 66 words",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

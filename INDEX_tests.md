@@ -478,3 +478,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-08 | T409 | Review of the owner's matrix follow-up bundle: eigenvalues, matrix orders and intertwiners of Cicada's magic squares mod 29 | NULL | [REPORT_T409](matrix-followup/REPORT_T409_2026-12-08.md) |
 | 2026-12-15 | T410 | Lag-6 equality shortfall vs affine excess c'=(24-2c): same pairs or relocation? | NULL | [REPORT_T410](lag6-link/REPORT_T410_2026-12-15.md) |
 | 2026-12-15 | review | Method review: what to keep, what to change, which results to rerun | REVIEW | [REVIEW_method](method-review/REVIEW_method_2026-12-15.md) |
+| 2026-12-15 | T411 | Pipeline null: can T359 tell a fixed 12-block reorder from a book-wide shuffle? | FACT (T359 unpowered: 28/300) | [REPORT](lab-architecture/tests/T411/REPORT.md) |

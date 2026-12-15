@@ -41,5 +41,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Excluded by construction (map: 'Excluded'). Number shared with Mathematical analysis T36 (in-word lag-5), see T36-math."
+ "notes": "Excluded by construction (map: 'Excluded'). Number shared with Mathematical analysis T36 (in-word lag-5), see T36-math.",
+ "frozen": true
 }

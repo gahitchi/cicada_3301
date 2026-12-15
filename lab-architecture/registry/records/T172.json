@@ -37,5 +37,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Covers unkeyed columnar of any width up to half the text and per-page columnar up to 40 rows only, not keyed column orders. Lag 17 forward logged sub-threshold (recurs in T175)."
+ "notes": "Covers unkeyed columnar of any width up to half the text and per-page columnar up to 40 rows only, not keyed column orders. Lag 17 forward logged sub-threshold (recurs in T175).",
+ "frozen": true
 }

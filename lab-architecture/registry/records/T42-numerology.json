@@ -39,5 +39,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Number collides with Mathematical analysis T42 (quotes)."
+ "notes": "Number collides with Mathematical analysis T42 (quotes).",
+ "frozen": true
 }

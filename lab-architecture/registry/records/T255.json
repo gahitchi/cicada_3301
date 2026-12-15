@@ -40,5 +40,6 @@
  "result": "FACT",
  "best": "A: Mahalanobis2 19.1 (7 df, P 0.008; prereg exclusion bar 0.001 not reached); E 5.4 (P 0.61), C 5.6, B/F 7.2. LP2 MI z -3.1, sentence-final z -2.8 vs A. Same with LP1 book-spelling rune lengths (A P 0.012).",
  "confidence": "high",
- "notes": "Confirms T170/T192 with sentence-edge statistics: LP2 sentence-final words are not long (+-0.24 vs English +1.13, LP1 +1.70). LP1 ordered: MI 0.10."
+ "notes": "Confirms T170/T192 with sentence-edge statistics: LP2 sentence-final words are not long (+-0.24 vs English +1.13, LP1 +1.70). LP1 ordered: MI 0.10.",
+ "frozen": true
 }

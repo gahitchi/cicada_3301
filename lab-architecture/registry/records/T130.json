@@ -75,5 +75,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Re-runs research-map D1/D3 (lockstep decoders lost the key at the first suppressed collision). Not closed: KDFs with salt/iterations (PBKDF2, bcrypt, scrypt), other counter formats, keys outside list. secret_order = plaintext substitution via IoC stage only."
+ "notes": "Re-runs research-map D1/D3 (lockstep decoders lost the key at the first suppressed collision). Not closed: KDFs with salt/iterations (PBKDF2, bcrypt, scrypt), other counter formats, keys outside list. secret_order = plaintext substitution via IoC stage only.",
+ "frozen": true
 }

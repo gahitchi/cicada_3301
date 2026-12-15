@@ -49,10 +49,10 @@
  },
  "power": 0.0,
  "power_basis": "controls",
- "result": "NULL",
+ "result": "UNTESTABLE",
  "best": "not run on LP2",
  "warmth": null,
  "residues": [],
- "notes": "Periods > 97 remain open; would need full-pass alignment (not just heads) or a crib.",
+ "notes": "Periods > 97 remain open; would need full-pass alignment (not just heads) or a crib. | 15 Dec method review: power 0 = untestable key-free, not a NULL (was NULL)",
  "runtime_s": 1500
 }

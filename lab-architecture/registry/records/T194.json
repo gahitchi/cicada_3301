@@ -34,5 +34,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "low",
- "notes": "Pre-registered ~13:05 local 3 Oct, queued after T193 in the same thread; not started at back-fill time. Recorded from the prereg only (rethink folder not modified)."
+ "notes": "Pre-registered ~13:05 local 3 Oct, queued after T193 in the same thread; not started at back-fill time. Recorded from the prereg only (rethink folder not modified).",
+ "frozen": true
 }

@@ -1,0 +1,28 @@
+{
+ "id": "T-RH",
+ "title": "Riemann objects on LP printed numbers",
+ "origin": "this project",
+ "thread": "Riemann check",
+ "date_local": "2026-11-27",
+ "files": {
+  "report": "riemann-check/REPORT_2026-11-27.md"
+ },
+ "question": "Riemann objects on LP printed numbers",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "25 hits vs neighbour median 42",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

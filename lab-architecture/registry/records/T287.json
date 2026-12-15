@@ -38,5 +38,6 @@
   "see report"
  ],
  "best": "Rune identity: only the reading-order neighbour gap (skip rule), reappearing at lag 12 on column/diagonal routes where they meet reading neighbours. Separators: 32 lines start with a separator vs 81-143 in shuffles (typesetting), number tables stack vertically. Word-length lag 12 in half A only.",
- "notes": "Line-start separator deficit is a layout fact, not a cipher structure."
+ "notes": "Line-start separator deficit is a layout fact, not a cipher structure.",
+ "frozen": true
 }

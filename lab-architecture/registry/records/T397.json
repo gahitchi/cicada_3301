@@ -1,0 +1,28 @@
+{
+ "id": "T397",
+ "title": "Dukotah P8 no-structure claim vs in-word lag 5",
+ "origin": "this project",
+ "thread": "Archy import review",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "archy-import-review/REPORT_T396_2026-12-08.md"
+ },
+ "question": "Dukotah P8 no-structure claim vs in-word lag 5",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "lag 5 104 vs model max 103 (0/2000); lag 6 32 vs 45, half A only",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": false,
+ "family_size": null,
+ "notes": ""
+}

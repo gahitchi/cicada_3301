@@ -33,5 +33,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Reasoning check, no decryption run. T192 later found no English word order in LP2, which reopens word-order readings at word level."
+ "notes": "Reasoning check, no decryption run. T192 later found no English word order in LP2, which reopens word-order readings at word level.",
+ "frozen": true
 }

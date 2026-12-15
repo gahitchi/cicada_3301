@@ -74,5 +74,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "With T140 B every engine has run both directions. non_english only for the T112 leg (Latin/German/digits detectors)."
+ "notes": "With T140 B every engine has run both directions. non_english only for the T112 leg (Latin/German/digits detectors).",
+ "frozen": true
 }

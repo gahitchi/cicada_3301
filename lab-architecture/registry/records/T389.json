@@ -1,0 +1,28 @@
+{
+ "id": "T389",
+ "title": "Dukotah #33 vine flowers img 57-72",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-07",
+ "files": {
+  "report": "dukotah-check/REPORT_T389_vine_flowers_2026-12-07.md"
+ },
+ "question": "Dukotah #33 vine flowers img 57-72",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

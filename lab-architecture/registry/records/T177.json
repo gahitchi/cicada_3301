@@ -33,5 +33,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Formal pass in part 2 read as chance post hoc; logged lead. Coverage empty: key-free length-channel test."
+ "notes": "Formal pass in part 2 read as chance post hoc; logged lead. Coverage empty: key-free length-channel test.",
+ "frozen": true
 }

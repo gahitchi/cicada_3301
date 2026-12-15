@@ -36,5 +36,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Number collides with Mathematical analysis T41 and drop-cap T41."
+ "notes": "Number collides with Mathematical analysis T41 and drop-cap T41.",
+ "frozen": true
 }

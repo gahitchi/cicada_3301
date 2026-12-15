@@ -64,5 +64,6 @@
  "best": "best 80-rune score over the sweep: 27.33 vs bar 30 (best [\"18\", \"sha256\", \"chain\", \"2h_rej232\", \"beau\", 5506, 57, 206])",
  "residues": [],
  "notes": "3 alignments >= 25 logged; top: [[27.328998565673828, \"18\", \"sha256\", \"chain\", \"2h_rej232\", \"beau\", 5506, 57, 206], [25.513437271118164, \"It Is The Duty Of\", \"md5\", \"ctr\", \"2h_rej232\", \"vig\", 8051, 74, 275], [25.392606735229492, \"WE CONSUME TOO MUCH BECAUSE\", \"sha512\", \"ctr\", \"2h\", \"beau\", 8051, 51, 218]]",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

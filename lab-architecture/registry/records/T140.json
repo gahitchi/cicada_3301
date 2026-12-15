@@ -87,5 +87,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Key material for B is the T120/T130 lists; A is payload only. Results: results/t140_*.json."
+ "notes": "Key material for B is the T120/T130 lists; A is payload only. Results: results/t140_*.json.",
+ "frozen": true
 }

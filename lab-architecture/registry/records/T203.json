@@ -60,5 +60,6 @@
  "best": "best of 8 streams (plain rev, a=20): 25.11 vs null mean 26.3, max 37.33, z -0.98, P 0.863 (gate 0.01/1)",
  "residues": [],
  "notes": "Null maxima (24): mean 24.3, max 28.7. Controls: cipher-prime fwd 45.4; cipher fwd 70.7; key fwd 66.1; plain rev 75.5. Per stream: plain rev 25.1; cipher-prime fwd 24.9; cipher fwd 24.5; plain fwd 24.5; key fwd 23.2; cipher-prime rev 23.0; cipher rev 22.8; key rev 22.3. Control note: see controls.",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

@@ -36,5 +36,6 @@
  "result": "FACT",
  "best": "8/8 red-opening pages follow a sentence end vs 4.3% of other pages (P 1e-11). All 16 red heading events start a sentence (base 5.8% of words) and 14/16 are a sentence of their own (1-4 words, one of 12), as LP1's headings are ('A WARNING.', 'SOME WISDOM.').",
  "confidence": "high",
- "notes": "The punctuation frame is a book layout with title sentences in red, like LP1's own; sections hold whole sentences. Not a plain prose passage's frame (fits T270: no Gutenberg sentence pattern)."
+ "notes": "The punctuation frame is a book layout with title sentences in red, like LP1's own; sections hold whole sentences. Not a plain prose passage's frame (fits T270: no Gutenberg sentence pattern).",
+ "frozen": true
 }
