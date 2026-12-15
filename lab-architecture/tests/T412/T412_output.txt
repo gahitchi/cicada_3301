@@ -1,0 +1,16 @@
+A. expected doublets at q=0.807: 88.6
+   null G median 7.70, 95th 16.04
+   LP2 doublets per run [4, 6, 9, 10, 11, 13, 12, 18, 3] G 5.75, null draws >= it 3489/5000
+   coin q 0.7 in s2,s4,s6,s8 (rate x1.5): flagged 578/2000
+   coin q 0.6 in s2,s4,s6,s8 (rate x2.1): flagged 1689/2000
+   coin q 0.5 in s2,s4,s6,s8 (rate x2.6): flagged 1978/2000
+   coin q 0.3 in s2,s4,s6,s8 (rate x3.6): flagged 2000/2000
+B. null M 95th 4.0 ; P(M>=5) 441/100000
+   k=3 titles share a phase: flagged 1701/20000
+   k=4 titles share a phase: flagged 6970/20000
+   k=5 titles share a phase: flagged 20000/20000
+   k=6 titles share a phase: flagged 20000/20000
+   k=7 titles share a phase: flagged 20000/20000
+   k=8 titles share a phase: flagged 20000/20000
+   k=9 titles share a phase: flagged 20000/20000
+C. LP1 clauses 94, ordered lag1-3 +0.111; permutations >= it 617/20000; null 95th +0.095

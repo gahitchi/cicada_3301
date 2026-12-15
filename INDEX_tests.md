@@ -479,3 +479,6 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-15 | T410 | Lag-6 equality shortfall vs affine excess c'=(24-2c): same pairs or relocation? | NULL | [REPORT_T410](lag6-link/REPORT_T410_2026-12-15.md) |
 | 2026-12-15 | review | Method review: what to keep, what to change, which results to rerun | REVIEW | [REVIEW_method](method-review/REVIEW_method_2026-12-15.md) |
 | 2026-12-15 | T411 | Pipeline null: can T359 tell a fixed 12-block reorder from a book-wide shuffle? | FACT (T359 unpowered: 28/300) | [REPORT](lab-architecture/tests/T411/REPORT.md) |
+| 2026-12-15 | T412 | Power of T261/T232 (restarts), T394 (title phase), T278 (sentence order) | FACT (T278 underpowered; restarts untestable) | [REPORT](lab-architecture/tests/T412/REPORT.md) |
+| 2026-12-15 | T413 | Section-table zero-exception rules vs chance | CHANCE | [REPORT](lab-architecture/tests/T412/REPORT.md) |
+| 2026-12-15 | T414 | s5 mirror vs chance (family of 2 pairings) | PARTIAL (17/1000) | [REPORT](lab-architecture/tests/T412/REPORT.md) |

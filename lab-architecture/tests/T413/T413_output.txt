@@ -1,0 +1,12 @@
+real: inclusions 35 partition matches 3
+   group G1 (s1-s5) = first five
+   group G3 (s7-s9) = first six
+   layout exception page = odd
+null inclusions median 32, 95th 41; tables >= real 1615/5000
+null partition matches: tables with >= 3: 14/5000
+ledger rule prime rune count -> lowered first line: holds True (antecedent 2 sections)
+ledger rule prime rune count -> not marked kind: holds True (antecedent 2 sections)
+ledger rule 10-dot ornament -> digits: holds True (antecedent 2 sections)
+ledger rule unframed -> grey ink (T346): holds True (antecedent 2 sections)
+partition matches without group columns: 1
+null tables with >= 1: 1046/5000

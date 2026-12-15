@@ -13,8 +13,8 @@
  "instrument": [],
  "null": "see report",
  "controls": {},
- "power": null,
- "power_basis": "unknown",
+ "power": 1.0,
+ "power_basis": "controls (T412: k>=5 titles sharing a phase 20000/20000; k=4 0.35)",
  "blind_spots": [],
  "result": "NULL",
  "best": "M=2 (98,466/100,000), D=8",
@@ -25,5 +25,5 @@
  "confidence": "medium",
  "frozen": true,
  "family_size": null,
- "notes": ""
+ "notes": " | 15 Dec: NULL scope = 5+ titles sharing a phase"
 }

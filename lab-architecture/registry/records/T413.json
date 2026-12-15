@@ -1,0 +1,30 @@
+{
+ "id": "T413",
+ "title": "Section-table zero-exception rules vs column-shuffled tables",
+ "origin": "this project",
+ "thread": "Reevaluate our research methodology",
+ "date_local": "2026-12-15 21:30",
+ "files": {
+  "prereg": "lab-architecture/tests/T413/prereg.md",
+  "report": "lab-architecture/tests/T412/REPORT.md",
+  "scripts": "lab-architecture/tests/T413/"
+ },
+ "question": "Section-table zero-exception rules vs column-shuffled tables",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "CHANCE",
+ "best": "inclusions 35 vs median 32 (1615/5000); odd match in 1046/5000 tables",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "high",
+ "frozen": true,
+ "family_size": 2,
+ "notes": "ledger 13 rules = chance-level descriptions"
+}
