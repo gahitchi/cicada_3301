@@ -53,7 +53,7 @@ Each top-level folder is one line of work, named as it was in the project. Most 
 2. **29-30 Sep, cipher and assumptions:** `assumption-audit/`, `book-seeded-prng/`, `cipher-design/`, `cipher-fingerprint/`, `directions/`, `dropcap-lines/`, `residue-retest/`, `short-word-cribs/`, `state-machine/`, `t37-t40/`, `t41/`.
 3. **1-5 Oct, structure and the lab:** `geometry/`, `image-key/`, `lp2-structure/`, `sacred-numbers/`, `next-move-2026-10-02/`, `rethink-2026-10-03/`, `lab-architecture/`, `cicada-official/`, `exact-originals/`, `warmth-signal/`, `quote-scan/`, `solved-template/`.
 4. **13-20 Oct, connections and layout:** `connected/`, `nature-math/`, `fourier/`, `sacred-geometry/`, `reviews/`.
-5. **Nov-Dec, step 12 and follow-ups:** `riemann-check/`, `audio-structure/`, `elliptic-check/`, `fabric-check/`, `lag6-affine/`, `prior-searches/`, `dukotah-check/`, `archy-import-2026-12-08/`, `archy-import-review/`, `math-coverage/`, `occult-biology/`, `anend-reversible/`, `last-page-and-message/`, `brainstorm-five/`, `matrix-followup/`.
+5. **Nov-Dec, step 12 and follow-ups:** `riemann-check/`, `audio-structure/`, `elliptic-check/`, `fabric-check/`, `lag6-affine/`, `prior-searches/`, `dukotah-check/`, `archy-import-2026-12-08/`, `archy-import-review/`, `math-coverage/`, `occult-biology/`, `anend-reversible/`, `last-page-and-message/`, `brainstorm-five/`, `matrix-followup/`, `lag6-link/`.
 
 Note that `lab-architecture/` was written to across the whole period (tests T200-T404); its date is when it was set up.
 
