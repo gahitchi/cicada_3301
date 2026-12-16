@@ -39,5 +39,6 @@
  "result": "FACT",
  "best": "LP2 sentences avg 21.4 words (median 17, max 141, 25% >= 30) on both halves (22.9 / 19.9), twice LP1's 10.2 (max 27; KS 0.39). Nearest profiles: Austen Sense and Sensibility (KS 0.048), Siddhartha, Moby-Dick, Chesterton, Persuasion. Lead (post hoc): the sentence right after a red heading is long, mean 40 vs 21 (P 0.0014; H1 P 0.03, H2 P 0.01); LP1 shows no such effect (P 0.72).",
  "confidence": "medium",
- "notes": "LP2's hidden text is not written like LP1's short aphoristic sentences; it is long-sentence narrative/essay prose; sections open with a long sentence."
+ "notes": "LP2's hidden text is not written like LP1's short aphoristic sentences; it is long-sentence narrative/essay prose; sections open with a long sentence.",
+ "frozen": true
 }

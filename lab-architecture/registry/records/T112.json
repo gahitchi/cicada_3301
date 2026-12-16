@@ -73,5 +73,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "secret_order covered only as a fixed letter substitution of the plaintext (IoC is substitution-proof), not a reordered key alphabet. Closes G1 for this family. 76-rune tail at 12,880 only covered by T92. T112b re-score of T92 lists: nothing."
+ "notes": "secret_order covered only as a fixed letter substitution of the plaintext (IoC is substitution-proof), not a reordered key alphabet. Closes G1 for this family. 76-rune tail at 12,880 only covered by T92. T112b re-score of T92 lists: nothing.",
+ "frozen": true
 }

@@ -84,5 +84,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Scorer: order-free letter unigram + short-word oracle (so word-order shuffles are covered; letter substitution is not). Audit: earlier sweeps T17-T33 recover 0-13% (T21) / 13-97% (T24 rescore) of true seeds with a same-generator coin, 0% with a coin at every loop test. ruby_mt covers Ruby 3.x and 1.9-2.x; py_mt covers CPython 3 and 2."
+ "notes": "Scorer: order-free letter unigram + short-word oracle (so word-order shuffles are covered; letter substitution is not). Audit: earlier sweeps T17-T33 recover 0-13% (T21) / 13-97% (T24 rescore) of true seeds with a same-generator coin, 0% with a coin at every loop test. ruby_mt covers Ruby 3.x and 1.9-2.x; py_mt covers CPython 3 and 2.",
+ "frozen": true
 }

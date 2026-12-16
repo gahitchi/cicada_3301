@@ -50,5 +50,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Index = rune index (no redraw drift); drift-following versions are T34b/T37/T92. Addendum Part 11 P; results/t11_*.txt."
+ "notes": "Index = rune index (no redraw drift); drift-following versions are T34b/T37/T92. Addendum Part 11 P; results/t11_*.txt.",
+ "frozen": true
 }

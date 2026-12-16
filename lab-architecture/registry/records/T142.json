@@ -60,5 +60,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Conditional on the crib guess. Not covered: MT languages (Python/PHP/Ruby), Java nextInt(29), glibc random()."
+ "notes": "Conditional on the crib guess. Not covered: MT languages (Python/PHP/Ruby), Java nextInt(29), glibc random().",
+ "frozen": true
 }

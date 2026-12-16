@@ -47,5 +47,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Addendum Part 13 W. Also progressive key (diff-IoC 1.0012 vs 1.0045 predicted, excluded ~5 sd) and double cumulative (~2.3 sd, R11) recorded there."
+ "notes": "Addendum Part 13 W. Also progressive key (diff-IoC 1.0012 vs 1.0045 predicted, excluded ~5 sd) and double cumulative (~2.3 sd, R11) recorded there.",
+ "frozen": true
 }

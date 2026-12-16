@@ -44,5 +44,6 @@
  ],
  "backfilled": true,
  "confidence": "medium",
- "notes": "The W=24 chain detector was replaced before use by the two-stage scan (T18b, then T18v). Kept for the id; see T18v for coverage."
+ "notes": "The W=24 chain detector was replaced before use by the two-stage scan (T18b, then T18v). Kept for the id; see T18v for coverage.",
+ "frozen": true
 }

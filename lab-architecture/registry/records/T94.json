@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Power 1.0 applies to H2 (escape only where key unchanged / plaintext doubled), which is excluded. H1 key-subset untested (power 1%). Coverage left empty: a property of the skip rule, not a key family."
+ "notes": "Power 1.0 applies to H2 (escape only where key unchanged / plaintext doubled), which is excluded. H1 key-subset untested (power 1%). Coverage left empty: a property of the skip rule, not a key family.",
+ "frozen": true
 }

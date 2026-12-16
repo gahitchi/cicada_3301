@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Date conflict: map and topic memory say 2026-10-02 23:25 local; MEMORY.md says user prompt 00:59 and result 01:03 on 3 Oct. Includes T191b."
+ "notes": "Date conflict: map and topic memory say 2026-10-02 23:25 local; MEMORY.md says user prompt 00:59 and result 01:03 on 3 Oct. Includes T191b.",
+ "frozen": true
 }

@@ -56,5 +56,6 @@
  ],
  "backfilled": true,
  "confidence": "medium",
- "notes": "No control stated for this run."
+ "notes": "No control stated for this run.",
+ "frozen": true
 }

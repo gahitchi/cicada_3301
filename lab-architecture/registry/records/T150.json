@@ -37,5 +37,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Key-free test of the escape mechanism, not of a key. No factor value for 'deterministic counting escape'; rigid_skip used as nearest (suggest a new coin_model value). An escape driven by a random-looking sequence is indistinguishable from the coin (stated limit). Amendment 1 fixed a PRIME(n+1) coding slip and re-simulated all rules."
+ "notes": "Key-free test of the escape mechanism, not of a key. No factor value for 'deterministic counting escape'; rigid_skip used as nearest (suggest a new coin_model value). An escape driven by a random-looking sequence is indistinguishable from the coin (stated limit). Amendment 1 fixed a PRIME(n+1) coding slip and re-simulated all rules.",
+ "frozen": true
 }

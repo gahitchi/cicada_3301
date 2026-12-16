@@ -1,0 +1,28 @@
+{
+ "id": "T388",
+ "title": "LP as fabric: 59 weave orders on s1-s6",
+ "origin": "this project",
+ "thread": "Fabric",
+ "date_local": "2026-12-04",
+ "files": {
+  "report": "fabric-check/REPORT_T388_fabric_2026-12-04.md"
+ },
+ "question": "LP as fabric: 59 weave orders on s1-s6",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": 1.0,
+ "power_basis": "controls (planted weave, tiled LP1, optimistic)",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "best -0.037, 103/1000 random reach",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

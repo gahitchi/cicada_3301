@@ -36,3 +36,9 @@ Rules
 - `power`: share of planted controls recovered at the stated range (power_basis "controls"), a measured curve, or a stated estimate. `null` if unknown. Never round a weak control up.
 - `blind_spots`: research-map §6 ids (G1-G9) that apply to this instrument, plus "G10+" for new ones described in notes.
 - A record is a summary with pointers, not a copy of the report.
+
+## Added 15 Dec 2026 (method review, user adopted all 5 changes)
+- `frozen`: true if the measure, null, control and verdict rule were written down (prereg) before LP2 was touched; false if chosen after looking; null if unknown. A positive with `frozen` false is a HINT until a frozen rerun.
+- `family_size`: how many measures / lags / strata / columns / variants were tried for this question. A positive must beat the best shuffle score over the whole family.
+- New results: `UNDERPOWERED` (nothing seen, but planted controls at LP2 size were recovered too rarely, or not measured, or a halves gate was applied where one half could not carry the signal); `UNTESTABLE` (power 0 by construction, e.g. key-free tests of key-reuse classes). Neither moves belief.
+- A NULL needs power >= 0.8 from a planted-control curve at LP2 size (per half if halves decide). `python3 lab.py audit` lists the records that fall short.

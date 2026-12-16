@@ -65,5 +65,6 @@
  "runtime_s": 12600,
  "map_rows": [],
  "supersedes": [],
- "superseded_by": []
+ "superseded_by": [],
+ "frozen": true
 }

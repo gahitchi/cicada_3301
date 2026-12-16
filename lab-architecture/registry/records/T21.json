@@ -64,5 +64,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "T120 audit: with the coin drawn from the same generator this decoder recovers only 3-13% of true seeds, 0% for a coin at every loop test."
+ "notes": "T120 audit: with the coin drawn from the same generator this decoder recovers only 3-13% of true seeds, 0% for a coin at every loop test.",
+ "frozen": true
 }

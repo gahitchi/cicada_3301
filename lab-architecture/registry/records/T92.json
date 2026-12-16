@@ -67,5 +67,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "First run of the exact skip rule in a decoder (skip only where rejected output equals previous rune; adv and adv2). Shifts cover phi(p)=p-1 and Atbash layers. 'arbitrary_offset' limited to offsets < 20,000. Order-free rerun: T112; reversed direction: T145."
+ "notes": "First run of the exact skip rule in a decoder (skip only where rejected output equals previous rune; adv and adv2). Shifts cover phi(p)=p-1 and Atbash layers. 'arbitrary_offset' limited to offsets < 20,000. Order-free rerun: T112; reversed direction: T145.",
+ "frozen": true
 }

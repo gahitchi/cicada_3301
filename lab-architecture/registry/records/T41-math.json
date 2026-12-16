@@ -44,5 +44,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Number collides with page-numerology T41 and drop-cap T41. With T37-math, all simple word-bound keys excluded."
+ "notes": "Number collides with page-numerology T41 and drop-cap T41. With T37-math, all simple word-bound keys excluded.",
+ "frozen": true
 }

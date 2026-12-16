@@ -49,5 +49,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Cribs: 1,251 unsolved 1-3-rune words (3,139 crib runes); priors from solved LP + KJV OT words, top 80 per length. Short-word cribs do not need word order."
+ "notes": "Cribs: 1,251 unsolved 1-3-rune words (3,139 crib runes); priors from solved LP + KJV OT words, top 80 per length. Short-word cribs do not need word order.",
+ "frozen": true
 }

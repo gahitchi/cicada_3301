@@ -62,5 +62,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Stopped by user choice 2026-09-30 21:00 ('Stop tonight'). Resume: remove results/t122/HOLD, cd scripts; nohup python3 t122.py run 4 &."
+ "notes": "Stopped by user choice 2026-09-30 21:00 ('Stop tonight'). Resume: remove results/t122/HOLD, cd scripts; nohup python3 t122.py run 4 &.",
+ "frozen": true
 }

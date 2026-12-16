@@ -31,10 +31,13 @@
  "result": "NULL",
  "best": "first word <= 3 runes in 10/16 (P 0.10); heading words mean 4.26 vs body 4.47 (z -0.65)",
  "confidence": "low",
- "notes": "Cannot tell whether headings took part in the shuffle.",
+ "notes": "Cannot tell whether headings took part in the shuffle. | 15 Dec: low-power NULL overturned by T391/T392 (titles short-then-long, frozen measure)",
  "map_rows": [],
  "residues": [],
  "supersedes": [],
- "superseded_by": [],
+ "superseded_by": [
+  "T391",
+  "T392"
+ ],
  "backfilled": false
 }

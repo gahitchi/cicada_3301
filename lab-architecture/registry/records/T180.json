@@ -56,5 +56,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Fact: raster pads are far from flat (top key value 14.5-72% vs 3.4%), so no drawing is the pad read directly. Short direct number lists from drawings already excluded as periodic/reused keys (T111). Only Ghostscript renders held. 61 starts from T120 assumed to include page, segment and red-heading starts."
+ "notes": "Fact: raster pads are far from flat (top key value 14.5-72% vs 3.4%), so no drawing is the pad read directly. Short direct number lists from drawings already excluded as periodic/reused keys (T111). Only Ghostscript renders held. 61 starts from T120 assumed to include page, segment and red-heading starts.",
+ "frozen": true
 }

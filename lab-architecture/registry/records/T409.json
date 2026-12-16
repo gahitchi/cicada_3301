@@ -1,0 +1,28 @@
+{
+ "id": "T409",
+ "title": "Magic-square eigenvalues mod 29",
+ "origin": "this project",
+ "thread": "Matrix follow-up",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "matrix-followup/REPORT_T409_2026-12-08.md"
+ },
+ "question": "Magic-square eigenvalues mod 29",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

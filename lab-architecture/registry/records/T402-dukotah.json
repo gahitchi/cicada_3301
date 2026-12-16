@@ -1,0 +1,29 @@
+{
+ "id": "T402-dukotah",
+ "title": "In-sentence punctuation in marked sections",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T402_punctuation_marked_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T402_punctuation_marked_2026-12-08.md"
+ },
+ "question": "In-sentence punctuation in marked sections",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "no bias by rule",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

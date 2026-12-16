@@ -39,5 +39,6 @@
  ],
  "result": "NULL",
  "best": "No length has a surplus near 7%: largest +2.3% at 3 runes (z 1.1). Seen instead: 2-rune words 15.5% vs 21.8-27.9% in every book and 24.1% in LP1 (z -5.2, H1 -5.2, H2 -5.1).",
- "notes": "Comma marks per decoded-pages inventory: LP2 images 22, 28, 37, 55, 63."
+ "notes": "Comma marks per decoded-pages inventory: LP2 images 22, 28, 37, 55, 63.",
+ "frozen": true
 }

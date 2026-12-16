@@ -60,5 +60,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Run jointly with T59 (836 keys)."
+ "notes": "Run jointly with T59 (836 keys).",
+ "frozen": true
 }

@@ -1,0 +1,28 @@
+{
+ "id": "T398",
+ "title": "Occult and cicada/mayfly cycle numbers as predictions",
+ "origin": "this project",
+ "thread": "Occult biology",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "occult-biology/REPORT_T398_2026-12-08.md"
+ },
+ "question": "Occult and cicada/mayfly cycle numbers as predictions",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

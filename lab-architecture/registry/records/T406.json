@@ -1,0 +1,28 @@
+{
+ "id": "T406",
+ "title": "Doublet rule as plaintext constraint; titles crib scan",
+ "origin": "this project",
+ "thread": "Brainstorm five",
+ "date_local": "2026-12-08",
+ "files": {
+  "scripts": "brainstorm-five/"
+ },
+ "question": "Doublet rule as plaintext constraint; titles crib scan",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": null,
+ "family_size": null,
+ "notes": ""
+}

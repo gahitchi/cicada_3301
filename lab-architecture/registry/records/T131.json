@@ -79,5 +79,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "secret_order here = keyword-mixed alphabets only, not arbitrary orders. Full 25,778-key list x layers not run (~3 days). Fact: any layer after the check must be a fixed rune substitution."
+ "notes": "secret_order here = keyword-mixed alphabets only, not arbitrary orders. Full 25,778-key list x layers not run (~3 days). Fact: any layer after the check must be a fixed rune substitution.",
+ "frozen": true
 }

@@ -1,0 +1,29 @@
+{
+ "id": "T393",
+ "title": "Does the 12-cycle restart at section starts?",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T393_step12_section_grid_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T393_step12_section_grid_2026-12-08.md"
+ },
+ "question": "Does the 12-cycle restart at section starts?",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "no restart at s2/s3 (3/10,000); s4-s6 undecided on 36 pairs",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

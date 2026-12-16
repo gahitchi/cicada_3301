@@ -37,5 +37,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Solved text only; no independent data without an LP2 key. Coverage not applicable (property of solved text)."
+ "notes": "Solved text only; no independent data without an LP2 key. Coverage not applicable (property of solved text).",
+ "frozen": true
 }

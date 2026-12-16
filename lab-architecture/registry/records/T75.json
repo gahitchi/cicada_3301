@@ -55,5 +55,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Fact: p33 figure opens a 1,460-rune section ending exactly at the p39 figure/IACS."
+ "notes": "Fact: p33 figure opens a 1,460-rune section ending exactly at the p39 figure/IACS.",
+ "frozen": true
 }

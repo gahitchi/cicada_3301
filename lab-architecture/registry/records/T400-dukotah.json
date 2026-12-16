@@ -1,0 +1,29 @@
+{
+ "id": "T400-dukotah",
+ "title": "Lag-5 echo and lag-6 affine co-location",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "dukotah-check/PREREG_T400_echo_affine_colocation_2026-12-08.md",
+  "report": "dukotah-check/REPORT_T400_echo_affine_colocation_2026-12-08.md"
+ },
+ "question": "Lag-5 echo and lag-6 affine co-location",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "independent",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

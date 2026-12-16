@@ -59,5 +59,6 @@
  "best": "best 300-rune decode over all 2^32 seeds x 6 programs: -4.268 vs bar -3 (bar from controls (true paths -2.2 to -2.4) and random tail; 91 stage-1 survivors, best 40-rune -2.893)",
  "residues": [],
  "notes": "0 decodes >= -3.0 over 300 runes. cm1/cm2 not re-run here (decode3 audit 0.87-0.97 for most programs).",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

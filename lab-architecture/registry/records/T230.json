@@ -50,9 +50,9 @@
  },
  "power": 0.0,
  "power_basis": "controls",
- "result": "NULL",
+ "result": "UNTESTABLE",
  "best": "LP2 9.8 vs null mean 9.3 (P 0.27); uninformative",
  "residues": [],
- "notes": "Key-free power is nil: English three-letter combinations carry only 0.0025 nats and every skip inside the span breaks the relation. Confirms gap G7: linear-recurrence keys can only be tested with a crib or a decryption attack, not key-free.",
+ "notes": "Key-free power is nil: English three-letter combinations carry only 0.0025 nats and every skip inside the span breaks the relation. Confirms gap G7: linear-recurrence keys can only be tested with a crib or a decryption attack, not key-free. | 15 Dec method review: power 0 = untestable key-free, not a NULL (was NULL)",
  "runtime_s": 900
 }

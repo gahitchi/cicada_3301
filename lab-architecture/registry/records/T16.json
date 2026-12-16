@@ -42,5 +42,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Lag 142 later CLOSED (chance) by residue retest (split halves z 1.71/1.62). Extended to orders 1-3 by D-04/T31. Addendum Part 15."
+ "notes": "Lag 142 later CLOSED (chance) by residue retest (split halves z 1.71/1.62). Extended to orders 1-3 by D-04/T31. Addendum Part 15.",
+ "frozen": true
 }

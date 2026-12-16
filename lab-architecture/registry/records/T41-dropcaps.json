@@ -53,5 +53,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Third test numbered T41 (also page-numerology T41, Mathematical analysis T41). Thread name inferred from memory decoded-pages-inventory. No skip-aware decoding (line-level)."
+ "notes": "Third test numbered T41 (also page-numerology T41, Mathematical analysis T41). Thread name inferred from memory decoded-pages-inventory. No skip-aware decoding (line-level).",
+ "frozen": true
 }

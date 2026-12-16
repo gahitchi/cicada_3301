@@ -1,0 +1,30 @@
+{
+ "id": "T412",
+ "title": "Power of T261/T232 (restarts), T394 (title phase), T278 (sentence order)",
+ "origin": "this project",
+ "thread": "Reevaluate our research methodology",
+ "date_local": "2026-12-15 21:30",
+ "files": {
+  "prereg": "lab-architecture/tests/T412/prereg.md",
+  "report": "lab-architecture/tests/T412/REPORT.md",
+  "scripts": "lab-architecture/tests/T412/"
+ },
+ "question": "Power of T261/T232 (restarts), T394 (title phase), T278 (sentence order)",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "coin x2.1 1689/2000; k=5 titles 20000/20000; LP1 order 617/20000",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "high",
+ "frozen": true,
+ "family_size": 3,
+ "notes": "instrument fact; relabels in T261, T232, T394, T278"
+}

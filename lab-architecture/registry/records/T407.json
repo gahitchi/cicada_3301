@@ -1,0 +1,28 @@
+{
+ "id": "T407",
+ "title": "P.S./cookies vs AN END; 541/19 pointers",
+ "origin": "this project",
+ "thread": "Brainstorm five",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "brainstorm-five/PREREG_T407_541_19_pointers.md"
+ },
+ "question": "P.S./cookies vs AN END; 541/19 pointers",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

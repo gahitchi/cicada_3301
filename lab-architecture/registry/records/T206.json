@@ -62,5 +62,6 @@
  "best": "best of 48 cells (pi 2h beau): 28.67 vs null mean 32.35, max 46.34, z -1.77, P 0.995 (gate 0.01/1)",
  "residues": [],
  "notes": "Null maxima (24): mean 26.1, max 31.7. Controls: e 2h_rej232 52.7; hash_3301_sha256 3h_rej4089 29.6; hash_anend_sha512 3h 72.7; phi 2h_rej232 79.9; pi 2h 73.3; sqrt2 2h 77.5. Top cells: pi 2h 28.7; hash_liberprimus_sha256 3h 27.5; hash_liberprimus_sha256 3h_rej4089 27.5; hash_anend_sha512 2h 27.3; phi 2h 27.0; pi 3h 26.1; pi 3h_rej4089 26.1; sqrt2 2h 26.0; sqrt2 3h 25.7; e 2h 25.6; e 3h 25.4; e 3h_rej4089 25.4.",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

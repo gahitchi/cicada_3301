@@ -35,8 +35,9 @@
  "blind_spots": [
   "power 0.5"
  ],
- "result": "NULL",
+ "result": "UNDERPOWERED",
  "best": "all sentences: lag1 -0.10 (P 0.90), lags 1-3 -0.01 (P 0.55; English ordered median +0.11, 10% of English as low). Without headings: +0.03 (P 0.20).",
  "confidence": "low",
- "notes": "Undecided: LP2 sits between shuffled sentences and ordered prose. Headings alone make the lag-1 value negative."
+ "notes": "Undecided: LP2 sits between shuffled sentences and ordered prose. Headings alone make the lag-1 value negative. | 15 Dec T412: LP1 stand-in order seen once (617/20000), no curve at LP2 size; sentence order stays open",
+ "frozen": true
 }

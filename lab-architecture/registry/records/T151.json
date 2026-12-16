@@ -41,5 +41,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "G10+: key-free power for a single-page or 1,500-rune mirror ~0 (2.5 nats/page). Power 0.44 = whole-stream controls only. Short-word oracle disagreed (z -1.9); T147 two-ended decoder found no decode (real z 0.7 vs controls 110-120): closed as chance. Per-page/section variant is T151c (separate record)."
+ "notes": "G10+: key-free power for a single-page or 1,500-rune mirror ~0 (2.5 nats/page). Power 0.44 = whole-stream controls only. Short-word oracle disagreed (z -1.9); T147 two-ended decoder found no decode (real z 0.7 vs controls 110-120): closed as chance. Per-page/section variant is T151c (separate record).",
+ "frozen": true
 }

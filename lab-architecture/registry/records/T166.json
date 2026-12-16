@@ -36,5 +36,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Explains R29 and A14 as greedy character-wrap typesetting (420/594 lines start mid-word); rules out line-by-line encipherment. Coverage left empty: key-free layout test."
+ "notes": "Explains R29 and A14 as greedy character-wrap typesetting (420/594 lines start mid-word); rules out line-by-line encipherment. Coverage left empty: key-free layout test.",
+ "frozen": true
 }

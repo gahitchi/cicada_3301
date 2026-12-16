@@ -1,0 +1,7 @@
+LP1 words 739 sentences 94 | LP2 s1-s6 words 1783 sentences 104
+LP1 unscrambled: a -0.159 b 5.351 lag1 -0.092 lag12 +0.161
+V1 book-wide: a median +0.005 97.5th +0.207; b median 4.789 97.5th 6.222
+LP1 unscrambled flagged: a False b False
+V2 fixed 12-block order: flagged by a 17/300, by b 14/300, by a or b 28/300; median a +0.025 b 5.181; lag1 +0.002 lag12 +0.155
+V3 new order per 12-block: flagged by a 10/300, by b 24/300, by a or b 30/300; median a +0.017 b 5.331; lag1 -0.003 lag12 +0.011
+LP2 s1-s6: a +0.145 (shuffles >= 149/2000), b 6.879 (shuffles >= 70/2000); lag1 +0.005 lag12 +0.103

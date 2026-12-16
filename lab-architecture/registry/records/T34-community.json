@@ -50,5 +50,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "Number shared with the Mathematical analysis thread's T34 (Marsaglia CD), see T34-math. Amendment in PREREG: no key-free drift-following test for arbitrary f can work (path noise z 17.6 vs true path 16.9). Replaced by T34b."
+ "notes": "Number shared with the Mathematical analysis thread's T34 (Marsaglia CD), see T34-math. Amendment in PREREG: no key-free drift-following test for arbitrary f can work (path noise z 17.6 vs true path 16.9). Replaced by T34b.",
+ "frozen": true
 }

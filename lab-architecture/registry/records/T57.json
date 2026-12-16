@@ -43,5 +43,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "Extended by T184 (126,456 hashes, controls 13/13)."
+ "notes": "Extended by T184 (126,456 hashes, controls 13/13).",
+ "frozen": true
 }

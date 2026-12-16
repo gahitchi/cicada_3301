@@ -3,16 +3,18 @@
  "map_rows": [],
  "residues": [],
  "supersedes": [],
- "superseded_by": [],
+ "superseded_by": [
+  "T411"
+ ],
  "backfilled": false,
  "instrument": [
   "structural_stat"
  ],
- "power_basis": "unknown",
- "power": null,
+ "power_basis": "controls (T411 pipeline null, LP1 stand-in)",
+ "power": 0.093,
  "date_local": "2026-11-10 14:12",
  "confidence": "medium",
- "result": "NULL",
+ "result": "UNDERPOWERED",
  "id": "T359",
  "title": "Reach of the word scramble (quotes, commas, list items, titles, sentences, paragraphs, sections)",
  "origin": "user approval via coordinator 10 Nov: three checks, #3",
@@ -35,5 +37,5 @@
  },
  "blind_spots": [],
  "best": "No unit keeps words together: inside-minus-edge adjacent length product and unit-mean spread inside 2,000 book-wide shuffles for all 7 unit types, both halves; most extreme 89-175/2,000 among ~20 tests. Scramble is book-wide down to quotes and comma pieces.",
- "notes": ""
+ "notes": "15 Dec method review: never run against a local fixed 12-block reorder and no power; rerun with the pipeline null pending (root cause 1 undecided until then)"
 }

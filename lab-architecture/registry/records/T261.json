@@ -29,13 +29,13 @@
   "recovered": 0,
   "note": "descriptive"
  },
- "power": 0.5,
- "power_basis": "default",
+ "power": 0.84,
+ "power_basis": "controls (T412: coin change x2.1 in 4 sections)",
  "blind_spots": [
   "a fresh random key per run with the same method is invisible here"
  ],
  "result": "NULL",
  "best": "doublet G P 0.88 (rates 0.005-0.011 per run, more uniform than random cuts); rune freq P 0.54; adjacent difference P 0.13; 0/8 doublets across boundaries",
  "confidence": "high",
- "notes": "Same method and coin across all 9 runs; a key change at red openings is possible only as a new key of the same kind."
+ "notes": "Same method and coin across all 9 runs; a key change at red openings is possible only as a new key of the same kind. | 15 Dec T412: NULL only for coin-rate changes >= ~2x; fresh-key restart UNTESTABLE key-free"
 }

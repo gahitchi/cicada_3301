@@ -42,5 +42,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "G10+: assumes a borrowed passage keeps its words within one clause; cross-clause reordering escapes it. Order-free redo of T143."
+ "notes": "G10+: assumes a borrowed passage keeps its words within one clause; cross-clause reordering escapes it. Order-free redo of T143.",
+ "frozen": true
 }

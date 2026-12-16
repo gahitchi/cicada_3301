@@ -52,5 +52,6 @@
  "best": "fwd diff/Pd best alignment: 18.8 vs null mean 15.61, max 19.13, z 2.69, P 0.0645 (gate 0.01/1)",
  "residues": [],
  "notes": "no control recovered: instrument has no power here. Calibration with the skip rule off: plants of 1500/3000/5000 runes score far above the null; with the rule on they vanish. A reused key stretch is invisible to unigram key-free statistics under LP2 drift (0.026 nats per aligned rune vs ~0.21 nats per rune of drift-path entropy). Only a joint running-key decoder could see it. All 8 scorings on LP2: fwd diff/Pd 18.8; fwd diff/Ps 14.9; fwd sum/Pd 17.6; fwd sum/Ps 14.8; rev diff/Pd 16.9; rev diff/Ps 14.0; rev sum/Pd 14.9; rev sum/Ps 16.9",
- "runtime_s": 25.8
+ "runtime_s": 25.8,
+ "frozen": true
 }

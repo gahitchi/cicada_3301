@@ -49,5 +49,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Decode without drift modelling along paths (skip rule handled only as noise); controls planted with q 0.81 still recovered."
+ "notes": "Decode without drift modelling along paths (skip rule handled only as noise); controls planted with q 0.81 still recovered.",
+ "frozen": true
 }

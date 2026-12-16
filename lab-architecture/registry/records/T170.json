@@ -39,5 +39,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "G10+: cannot separate words reordered before encryption from decoy breaks. A first run with a line-end loader bug is kept as t170_real_BUGGY_linebreaks.json; only the corrected run counts."
+ "notes": "G10+: cannot separate words reordered before encryption from decoy breaks. A first run with a line-end loader bug is kept as t170_real_BUGGY_linebreaks.json; only the corrected run counts.",
+ "frozen": true
 }

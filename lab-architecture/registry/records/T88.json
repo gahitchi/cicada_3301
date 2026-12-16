@@ -35,5 +35,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Seam came from the R5 review (original P 0.066); no R number."
+ "notes": "Seam came from the R5 review (original P 0.066); no R number.",
+ "frozen": true
 }

@@ -46,5 +46,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Power applies to passages of ~16+ words; 13-14-word quotes borderline. Weakened later by T170/T192 (no English word order in LP2), since it assumes word order. No report file; results are in the PREREG."
+ "notes": "Power applies to passages of ~16+ words; 13-14-word quotes borderline. Weakened later by T170/T192 (no English word order in LP2), since it assumes word order. No report file; results are in the PREREG.",
+ "frozen": true
 }

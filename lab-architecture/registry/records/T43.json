@@ -39,5 +39,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "low",
- "notes": "Descriptive only; the REPORT gives the catalogue but no gap statistic."
+ "notes": "Descriptive only; the REPORT gives the catalogue but no gap statistic.",
+ "frozen": true
 }

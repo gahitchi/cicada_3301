@@ -38,5 +38,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "NO POWER: verdict 'no decision' per prereg; do not retry composition stats."
+ "notes": "NO POWER: verdict 'no decision' per prereg; do not retry composition stats.",
+ "frozen": true
 }

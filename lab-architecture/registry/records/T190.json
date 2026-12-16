@@ -57,5 +57,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Amendment 1 written after the first real run (stated openly): uniform null gave fake z 10-23 on skewed streams. Redraw mode only offsets 0-15 at rune 0 and section starts."
+ "notes": "Amendment 1 written after the first real run (stated openly): uniform null gave fake z 10-23 on skewed streams. Redraw mode only offsets 0-15 at rune 0 and section starts.",
+ "frozen": true
 }

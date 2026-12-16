@@ -40,5 +40,6 @@
  "result": "NULL",
  "best": "LP2 max z 2.35 at W 7 (null q99 3.78, P 0.48)",
  "confidence": "medium",
- "notes": "Word-length MI is weak (~0.05 nats per pair), so only whole-book transpositions are within reach; T172 closed constant-lag reorders."
+ "notes": "Word-length MI is weak (~0.05 nats per pair), so only whole-book transpositions are within reach; T172 closed constant-lag reorders.",
+ "frozen": true
 }

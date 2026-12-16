@@ -9,7 +9,7 @@
   "report": "/tmp/claude-0/-home-claude/8fed55f4-3109-5b55-9d54-769a168a427f/scratchpad/lpc/lpc/checkpoints/cicada_handoff_v7_addendum_2026-09-24.md"
  },
  "map_rows": [
-  "§1 C8"
+  "\u00a71 C8"
  ],
  "question": "Each third of LP2 (pages 0-17, 18-36, 37-54) would exceed the V0-English 99th percentile of LLR(V1 vs V0).",
  "coverage": {},
@@ -35,5 +35,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Pre-registered confirmatory replication. Addendum Part 12 T."
+ "notes": "Pre-registered confirmatory replication. Addendum Part 12 T.",
+ "frozen": true
 }

@@ -40,5 +40,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Order-free, so the skip rule cannot hide it. Memory states controls 9/9 for T160-T164 together; per-test split inferred from the control list in the prereg."
+ "notes": "Order-free, so the skip rule cannot hide it. Memory states controls 9/9 for T160-T164 together; per-test split inferred from the control list in the prereg.",
+ "frozen": true
 }

@@ -56,5 +56,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "low",
- "notes": "No separate control stated; T17 pipeline control applies. Same-generator coin not covered (T120 audit)."
+ "notes": "No separate control stated; T17 pipeline control applies. Same-generator coin not covered (T120 audit).",
+ "frozen": true
 }

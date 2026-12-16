@@ -49,10 +49,10 @@
  },
  "power": 0.0,
  "power_basis": "controls",
- "result": "NULL",
+ "result": "UNTESTABLE",
  "best": "not run on LP2",
  "warmth": null,
  "residues": [],
- "notes": "Fitted noise beats the true key under a learned letter law, so this lane needs a crib or word-level constraint.",
+ "notes": "Fitted noise beats the true key under a learned letter law, so this lane needs a crib or word-level constraint. | 15 Dec method review: power 0 = untestable key-free, not a NULL (was NULL)",
  "runtime_s": 900
 }

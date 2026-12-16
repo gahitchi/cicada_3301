@@ -43,5 +43,6 @@
  ],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Stopped and superseded by T18v. No control stated."
+ "notes": "Stopped and superseded by T18v. No control stated.",
+ "frozen": true
 }

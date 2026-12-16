@@ -39,5 +39,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Oracle power: whole book 99% at rate >= 0.30; single page 4-31%."
+ "notes": "Oracle power: whole book 99% at rate >= 0.30; single page 4-31%.",
+ "frozen": true
 }

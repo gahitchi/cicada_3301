@@ -33,5 +33,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Addendum Part 7 table."
+ "notes": "Addendum Part 7 table.",
+ "frozen": true
 }

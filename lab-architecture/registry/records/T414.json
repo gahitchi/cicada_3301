@@ -1,0 +1,30 @@
+{
+ "id": "T414",
+ "title": "s5 mirror vs column-shuffled tables, family of 2 named pairings",
+ "origin": "this project",
+ "thread": "Reevaluate our research methodology",
+ "date_local": "2026-12-15 21:30",
+ "files": {
+  "prereg": "lab-architecture/tests/T413/prereg.md",
+  "report": "lab-architecture/tests/T412/REPORT.md",
+  "scripts": "lab-architecture/tests/T413/"
+ },
+ "question": "s5 mirror vs column-shuffled tables, family of 2 named pairings",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "17/1000 shuffled tables (8/1000 s5 alone)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "high",
+ "frozen": true,
+ "family_size": 2,
+ "notes": "survives family count on frozen T372 coding; weak hint"
+}

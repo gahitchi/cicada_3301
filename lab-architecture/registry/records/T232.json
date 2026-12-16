@@ -54,6 +54,6 @@
  "result": "NULL",
  "best": "sections chi2 7.4 on 12 df; pages 58.9 on 54 df",
  "residues": [],
- "notes": "One constant escape probability across the book; no stage-dependent coin.",
+ "notes": "One constant escape probability across the book; no stage-dependent coin. | 15 Dec T412: same scope as T261 (coin changes >= ~2x)",
  "runtime_s": 30
 }

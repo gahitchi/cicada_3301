@@ -65,5 +65,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Coverage tags describe the generator-sweep part only; the side checks are recorded as M-A8, M-C11, M-D4 and row B13. Same-generator coin caveat (T120 audit, T24/T31 rescoring 13-97%)."
+ "notes": "Coverage tags describe the generator-sweep part only; the side checks are recorded as M-A8, M-C11, M-D4 and row B13. Same-generator coin caveat (T120 audit, T24/T31 rescoring 13-97%).",
+ "frozen": true
 }

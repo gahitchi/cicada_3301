@@ -46,5 +46,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Mirrored key has no key_class value; 'hand_made' used as nearest (G10+: vocabulary gap). Closes the T151 mirror lead as chance."
+ "notes": "Mirrored key has no key_class value; 'hand_made' used as nearest (G10+: vocabulary gap). Closes the T151 mirror lead as chance.",
+ "frozen": true
 }

@@ -59,5 +59,6 @@
  "best": "best of 18 streams (e base-29 digits): 29.48 vs null mean 27.21, max 35.07, z 1.82, P 0.0529 (gate 0.01/1)",
  "residues": [],
  "notes": "Null maxima (24): mean 24.4, max 28.3. Controls: pi base-29 digits 41.9; prime gaps 67.7; primes 143.9; totient phi(n) 132.7. Per stream: e base-29 digits 29.5; sigma(n) 26.3; totient phi(n) 25.2; prime gaps 24.8; phi base-29 digits 24.8; pi base-29 digits 24.1; primes-1 (phi of primes) 23.9; primes 23.9; primes mod 1033 23.9; primes mod 3301 23.9; prime running sum 23.7; partitions p(n) 23.6; collatz steps 23.5; sqrt2 base-29 digits 22.3; prime index pi(n) 20.1; beatty n*phi 17.5; beatty n*e 15.1; beatty n*pi 14.5.",
- "runtime_s": 0.0
+ "runtime_s": 0.0,
+ "frozen": true
 }

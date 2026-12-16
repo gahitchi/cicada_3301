@@ -60,5 +60,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": ""
+ "notes": "",
+ "frozen": true
 }

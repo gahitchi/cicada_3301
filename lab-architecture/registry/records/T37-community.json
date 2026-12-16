@@ -61,5 +61,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "263,604 sequences with < 64 terms untested. Number shared with Mathematical analysis T37 (per-word period-5 key), see T37-math. Controls not run separately for T37 (inherited from T34b)."
+ "notes": "263,604 sequences with < 64 terms untested. Number shared with Mathematical analysis T37 (per-word period-5 key), see T37-math. Controls not run separately for T37 (inherited from T34b).",
+ "frozen": true
 }

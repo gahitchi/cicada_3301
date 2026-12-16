@@ -48,5 +48,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Addendum to T180 report; also checked fact: LP2 picture-run starts = drop caps 8/13 (P 1e-4, post hoc)."
+ "notes": "Addendum to T180 report; also checked fact: LP2 picture-run starts = drop caps 8/13 (P 1e-4, post hoc).",
+ "frozen": true
 }

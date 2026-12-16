@@ -38,5 +38,6 @@
  ],
  "result": "NULL",
  "best": "no LP2 sentence beats all 20 decoys; overall P 0.19 (LP2 53.1 vs decoys 50.8-64.8). 57/91 LP2 sentences have an exact match somewhere, as decoys do (chance).",
- "confidence": "high"
+ "confidence": "high",
+ "frozen": true
 }

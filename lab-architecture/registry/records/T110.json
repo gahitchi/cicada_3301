@@ -38,5 +38,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Consequence: any extra layer must keep word lengths (in-word anagram, substitution, reversal). Later T170/T192 add that word ORDER is not English."
+ "notes": "Consequence: any extra layer must keep word lengths (in-word anagram, substitution, reversal). Later T170/T192 add that word ORDER is not English.",
+ "frozen": true
 }

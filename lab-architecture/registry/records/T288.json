@@ -37,5 +37,6 @@
  "blind_spots": [
   "see report"
  ],
- "best": "Only the 188 px line pitch (same on all 55 pages) plus picture and table pages; each drawing harmonic belongs to one drawing; raster peaks equal scan row/column counts; nothing shared across drawings or halves."
+ "best": "Only the 188 px line pitch (same on all 55 pages) plus picture and table pages; each drawing harmonic belongs to one drawing; raster peaks equal scan row/column counts; nothing shared across drawings or halves.",
+ "frozen": true
 }

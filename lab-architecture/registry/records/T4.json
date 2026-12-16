@@ -35,5 +35,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Residue R5; residue-retest 2026-09-30 (T80-T90): rank among 120 prime targets P 0.025 -> CLOSED (chance). residue-retest/REPORT_residue_retest_2026-09-30.md"
+ "notes": "Residue R5; residue-retest 2026-09-30 (T80-T90): rank among 120 prime targets P 0.025 -> CLOSED (chance). residue-retest/REPORT_residue_retest_2026-09-30.md",
+ "frozen": true
 }

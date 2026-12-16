@@ -46,5 +46,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Excluded above ~3% of words. Number collides with community T37 (OEIS)."
+ "notes": "Excluded above ~3% of words. Number collides with community T37 (OEIS).",
+ "frozen": true
 }

@@ -61,5 +61,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "'an_end_page' tag = the AN END SHA-512 value used as key material, not the lost page. Re-run with exact skip rule as T130."
+ "notes": "'an_end_page' tag = the AN END SHA-512 value used as key material, not the lost page. Re-run with exact skip rule as T130.",
+ "frozen": true
 }

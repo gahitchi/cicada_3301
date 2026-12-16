@@ -62,5 +62,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "LP2 release time 1396428591 lies in range (J16). Same-generator coin not covered (T120 audit); T121 later covered 2012-2016 seconds coin-aware."
+ "notes": "LP2 release time 1396428591 lies in range (J16). Same-generator coin not covered (T120 audit); T121 later covered 2012-2016 seconds coin-aware.",
+ "frozen": true
 }

@@ -47,5 +47,6 @@
  ],
  "backfilled": true,
  "confidence": "high",
- "notes": "Passed the gate, then explained by T166 as greedy character-wrap typesetting (line-start glyph bias). G10+: layout nulls must use character wrap with right limit ~1800 px. Residual in-line column parity logged sub-threshold."
+ "notes": "Passed the gate, then explained by T166 as greedy character-wrap typesetting (line-start glyph bias). G10+: layout nulls must use character wrap with right limit ~1800 px. Residual in-line column parity logged sub-threshold.",
+ "frozen": true
 }

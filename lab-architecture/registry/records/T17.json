@@ -59,5 +59,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "Older decoder (score over first 150 runes). T120 audit: a coin drawn from the same generator would not be recovered (0-13%), so same_generator_coin is not covered. Addendum Part 16."
+ "notes": "Older decoder (score over first 150 runes). T120 audit: a coin drawn from the same generator would not be recovered (0-13%), so same_generator_coin is not covered. Addendum Part 16.",
+ "frozen": true
 }

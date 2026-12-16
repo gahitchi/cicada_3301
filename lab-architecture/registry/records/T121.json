@@ -75,5 +75,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "secret_order only in the sense of a plaintext letter substitution (IoC stage). Outside-coin programs were already swept at 2^32 by T24/T24b/T31. Remainder of 2^32 is T122 (not run)."
+ "notes": "secret_order only in the sense of a plaintext letter substitution (IoC stage). Outside-coin programs were already swept at 2^32 by T24/T24b/T31. Remainder of 2^32 is T122 (not run).",
+ "frozen": true
 }

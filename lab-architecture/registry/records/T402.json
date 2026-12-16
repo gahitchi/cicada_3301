@@ -1,0 +1,29 @@
+{
+ "id": "T402",
+ "title": "Base-60/hex number block as bytes (47 variants)",
+ "origin": "this project",
+ "thread": "Math coverage",
+ "date_local": "2026-12-08",
+ "files": {
+  "prereg": "math-coverage/PREREG_T402.md",
+  "report": "math-coverage/REPORT_T402.md"
+ },
+ "question": "Base-60/hex number block as bytes (47 variants)",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": null,
+ "notes": ""
+}

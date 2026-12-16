@@ -1,0 +1,2 @@
+V1 a 2.5th -0.222; LP1 unscrambled a -0.159: shuffles <= it 77/1000
+V2 below 2.5th: 11/300

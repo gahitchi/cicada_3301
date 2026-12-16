@@ -1,0 +1,28 @@
+{
+ "id": "T396",
+ "title": "Archy import: S rune in lag-5 echoes",
+ "origin": "this project",
+ "thread": "Archy import review",
+ "date_local": "2026-12-08",
+ "files": {
+  "report": "archy-import-review/REPORT_T396_2026-12-08.md"
+ },
+ "question": "Archy import: S rune in lag-5 echoes",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "UNDERPOWERED",
+ "best": "11 of 104; A 4, B 7",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": false,
+ "family_size": null,
+ "notes": "was NULL (fails halves); relabelled 15 Dec: per-half counts too small to carry a real signal"
+}

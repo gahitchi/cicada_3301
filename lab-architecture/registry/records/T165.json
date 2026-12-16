@@ -64,5 +64,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "medium",
- "notes": "stream_start: per-line restart has no factor value (every_page is the nearest; suggest 'every_line'). Greedy decode ignores redraws (drift to line end only). Generator 'py2' counted under py_mt."
+ "notes": "stream_start: per-line restart has no factor value (every_page is the nearest; suggest 'every_line'). Greedy decode ignores redraws (drift to line end only). Generator 'py2' counted under py_mt.",
+ "frozen": true
 }

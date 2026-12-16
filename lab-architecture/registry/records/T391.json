@@ -1,0 +1,30 @@
+{
+ "id": "T391",
+ "title": "Section titles: word 2 longer than word 1",
+ "origin": "this project",
+ "thread": "Dukotah check",
+ "date_local": "2026-12-07",
+ "files": {
+  "report": "dukotah-check/REPORT_T391_section_openings_2026-12-07.md"
+ },
+ "question": "Section titles: word 2 longer than word 1",
+ "coverage": {},
+ "instrument": [],
+ "null": "see report",
+ "controls": {},
+ "power": null,
+ "power_basis": "unknown",
+ "blind_spots": [],
+ "result": "STRUCTURE",
+ "best": "+4.1 runes avg, 9/100,000, both halves",
+ "residues": [],
+ "supersedes": [
+  "T273"
+ ],
+ "superseded_by": [],
+ "backfilled": true,
+ "confidence": "medium",
+ "frozen": false,
+ "family_size": null,
+ "notes": "post-hoc measure, 3 variants; confirmed frozen by T392"
+}

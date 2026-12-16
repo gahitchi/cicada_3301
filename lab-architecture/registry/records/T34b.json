@@ -64,5 +64,6 @@
  "superseded_by": [],
  "backfilled": true,
  "confidence": "high",
- "notes": "Only the sequence itself or its negative, not an arbitrary map f (G8). Reused by T63 (reversed)."
+ "notes": "Only the sequence itself or its negative, not an arbitrary map f (G8). Reused by T63 (reversed).",
+ "frozen": true
 }

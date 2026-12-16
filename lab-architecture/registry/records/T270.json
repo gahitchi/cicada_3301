@@ -39,5 +39,6 @@
  "result": "NULL",
  "best": "LP2 best run 6 sentences (Clayhanger); permuted sequences 6-8 (median 7). Chance level.",
  "confidence": "high",
- "notes": "Works under a book-wide word shuffle, unlike T266. With T247: LP2's text is not a Gutenberg passage, whole, per sentence, or by its sentence pattern."
+ "notes": "Works under a book-wide word shuffle, unlike T266. With T247: LP2's text is not a Gutenberg passage, whole, per sentence, or by its sentence pattern.",
+ "frozen": true
 }
