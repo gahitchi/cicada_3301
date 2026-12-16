@@ -1,0 +1,13 @@
+== planted power (detection = excess outside the pooled pipeline 95% band, in the planted direction)
+lag 4 all: planted +15 pairs -> detected 30/200
+lag 4 A  : planted +0 pairs -> detected 8/200
+lag 4 B  : planted +15 pairs -> detected 85/200
+lag 5 all: planted +29 pairs -> detected 176/200
+lag 5 A  : planted +20 pairs -> detected 169/200
+lag 5 B  : planted +9 pairs -> detected 58/200
+lag 6 all: planted -14 pairs -> detected 113/200
+lag 6 A  : planted -10 pairs -> detected 116/200
+lag 6 B  : planted -4 pairs -> detected 36/200
+lag 7 all: planted +4 pairs -> detected 21/200
+lag 7 A  : planted +4 pairs -> detected 34/200
+lag 7 B  : planted +0 pairs -> detected 3/200

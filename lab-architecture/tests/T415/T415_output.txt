@@ -1,0 +1,14 @@
+LP2 real: {'M1_s16': 0.10273498348539624, 'M2_s79': 0.011006035301053317, 'M1_halfA_s16': 0.09944323814533203, 'M1_img45_49': 0.09745013106351555, 'echo4_all': (131, np.float64(38.2)), 'echo4_A': (62, np.float64(12.0)), 'echo4_B': (69, np.float64(26.2)), 'echo5_all': (104, np.float64(42.5)), 'echo5_A': (60, np.float64(26.8)), 'echo5_B': (44, np.float64(15.7)), 'echo6_all': (32, np.float64(-5.9)), 'echo6_A': (14, np.float64(-6.1)), 'echo6_B': (18, np.float64(0.1)), 'echo7_all': (30, np.float64(7.7)), 'echo7_A': (18, np.float64(6.2)), 'echo7_B': (12, np.float64(1.5))}
+none M1 med +0.154 M2 med +0.157 15s
+book M1 med +0.000 M2 med -0.000 31s
+fixed2 M1 med +0.156 M2 med +0.154 48s
+fixed3 M1 med +0.156 M2 med +0.154 63s
+fixed4 M1 med +0.155 M2 med +0.157 79s
+fixed6 M1 med +0.156 M2 med +0.154 94s
+fixed12 M1 med +0.156 M2 med +0.154 109s
+new2 M1 med +0.059 M2 med +0.059 130s
+new3 M1 med +0.039 M2 med +0.038 149s
+new4 M1 med +0.030 M2 med +0.031 167s
+new6 M1 med +0.017 M2 med +0.015 184s
+new12 M1 med +0.010 M2 med +0.012 201s
+done 202

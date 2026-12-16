@@ -1,0 +1,47 @@
+LP2 real: {'M1_s16': 0.10273498348539624, 'M2_s79': 0.011006035301053317, 'M1_halfA_s16': 0.09944323814533203, 'M1_img45_49': 0.09745013106351555, 'echo4_all': (131, np.float64(38.2)), 'echo4_A': (62, np.float64(12.0)), 'echo4_B': (69, np.float64(26.2)), 'echo5_all': (104, np.float64(42.5)), 'echo5_A': (60, np.float64(26.8)), 'echo5_B': (44, np.float64(15.7)), 'echo6_all': (32, np.float64(-5.9)), 'echo6_A': (14, np.float64(-6.1)), 'echo6_B': (18, np.float64(0.1)), 'echo7_all': (30, np.float64(7.7)), 'echo7_A': (18, np.float64(6.2)), 'echo7_B': (12, np.float64(1.5))}
+== M1 s1-s6 lag12 real +0.103 | M2 s7-s9 +0.011 | M1 halfA s1-s6 +0.099
+none     M1 band +0.132..+0.178 out (draws >= real 1000/1000) | halfA out | M2 band +0.121..+0.189 out (draws <= real 0/1000)
+book     M1 band -0.047..+0.048 out (draws >= real 0/1000) | halfA out | M2 band -0.054..+0.059 IN  (draws <= real 659/1000)
+fixed2   M1 band +0.132..+0.178 out (draws >= real 1000/1000) | halfA out | M2 band +0.121..+0.190 out (draws <= real 0/1000)
+fixed3   M1 band +0.132..+0.177 out (draws >= real 1000/1000) | halfA out | M2 band +0.121..+0.190 out (draws <= real 0/1000)
+fixed4   M1 band +0.132..+0.178 out (draws >= real 1000/1000) | halfA out | M2 band +0.122..+0.189 out (draws <= real 0/1000)
+fixed6   M1 band +0.132..+0.178 out (draws >= real 1000/1000) | halfA out | M2 band +0.121..+0.190 out (draws <= real 0/1000)
+fixed12  M1 band +0.132..+0.177 out (draws >= real 1000/1000) | halfA out | M2 band +0.121..+0.191 out (draws <= real 0/1000)
+new2     M1 band +0.021..+0.096 out (draws >= real 8/1000) | halfA out | M2 band +0.011..+0.109 out (draws <= real 25/1000)
+new3     M1 band -0.004..+0.079 out (draws >= real 1/1000) | halfA out | M2 band -0.016..+0.096 IN  (draws <= real 180/1000)
+new4     M1 band -0.012..+0.071 out (draws >= real 0/1000) | halfA out | M2 band -0.027..+0.084 IN  (draws <= real 236/1000)
+new6     M1 band -0.025..+0.058 out (draws >= real 0/1000) | halfA out | M2 band -0.041..+0.068 IN  (draws <= real 454/1000)
+new12    M1 band -0.036..+0.055 out (draws >= real 0/1000) | halfA out | M2 band -0.045..+0.068 IN  (draws <= real 491/1000)
+== separation (share of draws of row outside column band), M1 size
+none     0.05 1.00 0.05 0.05 0.04 0.05 0.06 1.00 1.00 1.00 1.00 1.00
+book     1.00 0.05 1.00 1.00 1.00 1.00 1.00 0.82 0.44 0.32 0.17 0.09
+fixed2   0.05 1.00 0.05 0.06 0.05 0.05 0.08 1.00 1.00 1.00 1.00 1.00
+fixed3   0.04 1.00 0.05 0.05 0.04 0.04 0.06 1.00 1.00 1.00 1.00 1.00
+fixed4   0.05 1.00 0.05 0.06 0.05 0.05 0.06 1.00 1.00 1.00 1.00 1.00
+fixed6   0.05 1.00 0.05 0.06 0.05 0.05 0.07 1.00 1.00 1.00 1.00 1.00
+fixed12  0.04 1.00 0.04 0.04 0.04 0.04 0.05 1.00 1.00 1.00 1.00 1.00
+new2     1.00 0.72 1.00 1.00 1.00 1.00 1.00 0.05 0.15 0.28 0.52 0.58
+new3     1.00 0.33 1.00 1.00 1.00 1.00 1.00 0.22 0.05 0.07 0.19 0.23
+new4     1.00 0.21 1.00 1.00 1.00 1.00 1.00 0.35 0.08 0.05 0.10 0.12
+new6     1.00 0.07 1.00 1.00 1.00 1.00 1.00 0.57 0.18 0.13 0.05 0.05
+new12    1.00 0.05 1.00 1.00 1.00 1.00 1.00 0.70 0.28 0.18 0.07 0.05
+cols: ['none', 'book', 'fixed2', 'fixed3', 'fixed4', 'fixed6', 'fixed12', 'new2', 'new3', 'new4', 'new6', 'new12']
+== echo excess vs pipeline (book variant band; all variants listed by median)
+lag 4 all: LP2 count 131, excess +38.2; pipeline excess median +22.9 band +4.8..+43.0; variant medians +21.9..+24.1; pipeline draws >= LP2 384/6000, <= LP2 5616/6000
+lag 4 A  : LP2 count 62, excess +12.0; pipeline excess median +12.1 band -1.3..+26.0; variant medians +11.6..+12.5; pipeline draws >= LP2 3028/6000, <= LP2 2972/6000
+lag 4 B  : LP2 count 69, excess +26.2; pipeline excess median +10.8 band -2.0..+24.4; variant medians +10.6..+11.6; pipeline draws >= LP2 70/6000, <= LP2 5930/6000
+lag 5 all: LP2 count 104, excess +42.5; pipeline excess median +13.5 band -1.5..+29.5; variant medians +12.8..+14.3; pipeline draws >= LP2 1/6000, <= LP2 5999/6000
+lag 5 A  : LP2 count 60, excess +26.8; pipeline excess median +7.1 band -3.6..+19.0; variant medians +6.3..+7.5; pipeline draws >= LP2 7/6000, <= LP2 5993/6000
+lag 5 B  : LP2 count 44, excess +15.7; pipeline excess median +6.3 band -3.8..+17.1; variant medians +5.9..+6.6; pipeline draws >= LP2 253/6000, <= LP2 5747/6000
+lag 6 all: LP2 count 32, excess -5.9; pipeline excess median +7.7 band -4.2..+19.9; variant medians +7.3..+8.4; pipeline draws >= LP2 5930/6000, <= LP2 70/6000
+lag 6 A  : LP2 count 14, excess -6.1; pipeline excess median +4.0 band -4.5..+13.1; variant medians +3.6..+4.4; pipeline draws >= LP2 5940/6000, <= LP2 60/6000
+lag 6 B  : LP2 count 18, excess +0.1; pipeline excess median +3.6 band -4.3..+12.5; variant medians +3.2..+3.9; pipeline draws >= LP2 4774/6000, <= LP2 1226/6000
+lag 7 all: LP2 count 30, excess +7.7; pipeline excess median +3.8 band -5.0..+13.6; variant medians +3.7..+4.2; pipeline draws >= LP2 1282/6000, <= LP2 4718/6000
+lag 7 A  : LP2 count 18, excess +6.2; pipeline excess median +1.9 band -4.4..+9.2; variant medians +1.6..+2.2; pipeline draws >= LP2 733/6000, <= LP2 5267/6000
+lag 7 B  : LP2 count 12, excess +1.5; pipeline excess median +1.8 band -3.9..+8.6; variant medians +1.6..+1.9; pipeline draws >= LP2 3188/6000, <= LP2 2812/6000
+== planted power (detection = excess outside the pooled pipeline 95% band, in the planted direction)
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/lab-architecture/tests/T415/analyse.py", line 37, in <module>
+    c = sim().copy(); cand = np.where(m[wid] & (np.arange(len(c)) + k < len(c)))[0]
+                                      ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (12956,) (12102,) 
