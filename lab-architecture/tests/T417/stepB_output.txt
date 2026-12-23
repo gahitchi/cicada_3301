@@ -1,0 +1,15 @@
+LP2 all {'even-near': '471/11306', 'even-far': '1145/33264', 'odd-near': '375/11286', 'odd-far': '1166/33438'} even near-far permille 7.24
+LP2 halfA {'even-near': '223/5639', 'even-far': '525/16119', 'odd-near': '191/5897', 'odd-far': '588/17022'} even near-far permille 6.98
+LP2 halfB {'even-near': '248/5658', 'even-far': '615/16976', 'odd-near': '184/5373', 'odd-far': '575/16292'} even near-far permille 7.60
+LP2 by position even near ['163/3656', '134/3445', '109/2433', '45/1248', '20/524']
+LP2 by position even far ['385/10789', '347/10164', '242/7205', '132/3592', '39/1514']
+LP2 by position odd near ['100/3673', '129/3471', '76/2446', '52/1122', '18/574']
+LP2 by position odd far ['396/10838', '328/10236', '264/7209', '121/3407', '57/1748']
+null within-class shuffle band [-3.7, -0.08, 4.12] reach obs 0 / 1000
+planted share 0.0 band [-4.17, -0.32, 3.24] detected 4 / 200
+planted share 0.3 band [2.19, 6.67, 11.01] detected 165 / 200
+planted share 0.6 band [6.94, 12.33, 18.03] detected 200 / 200
+
+real	0m46.777s
+user	0m46.753s
+sys	0m0.064s

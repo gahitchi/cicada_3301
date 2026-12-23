@@ -1,0 +1,13 @@
+s 0.9 all z [1.74, 3.57, 5.11] odd shares [0.0, 2.0, 5.0] doublets [62.0, 80.0, 98.52]
+s 0.9 halfA z [0.86, 2.51, 4.02] odd shares [0.0, 1.0, 3.0] doublets [28.48, 40.0, 51.0]
+s 0.9 halfB z [0.78, 2.51, 4.08] odd shares [0.0, 1.0, 3.0] doublets [27.0, 40.0, 52.0]
+s 0.95 all z [1.56, 3.46, 5.16] odd shares [0.0, 1.0, 4.0] doublets [64.47, 79.0, 99.0]
+s 0.95 halfA z [0.63, 2.45, 4.15] odd shares [0.0, 0.0, 2.0] doublets [28.0, 40.0, 53.0]
+s 0.95 halfB z [0.77, 2.37, 3.99] odd shares [0.0, 0.0, 2.0] doublets [29.0, 41.0, 52.0]
+s 1.0 all z [1.65, 3.47, 4.93] odd shares [0.0, 0.0, 0.0] doublets [63.0, 80.0, 97.52]
+s 1.0 halfA z [0.61, 2.44, 3.99] odd shares [0.0, 0.0, 0.0] doublets [29.0, 41.0, 52.0]
+s 1.0 halfB z [0.62, 2.49, 4.11] odd shares [0.0, 0.0, 0.0] doublets [29.0, 40.0, 53.0]
+
+real	0m46.595s
+user	0m46.352s
+sys	0m0.232s
