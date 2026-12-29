@@ -1,0 +1,39 @@
+{
+ "id": "T418",
+ "title": "Review checks: confounds, shape and plaintext-difference profile of T417 key sharing; bitwise labels; lag profile by parity",
+ "origin": "this project",
+ "thread": "Review all work for missed leads",
+ "date_local": "2026-12-30 01:55",
+ "files": {
+  "prereg": null,
+  "report": "missed-leads-review/REVIEW_missed_leads_2026-12-30.md",
+  "scripts": "missed-leads-review/scripts/"
+ },
+ "question": "Is T417 key sharing a local-proximity artefact; does its shape fit the toy; is the parity split bit-0 only?",
+ "coverage": {},
+ "instrument": [],
+ "null": "T417 far pairs as baseline; R2 same-length label shuffle 2,000",
+ "controls": {
+  "planted": 1000,
+  "recovered": 999,
+  "note": "R5 synthetic: share 0.23 at LP2 pair counts, idealised null threshold; share 0.10 653/1000"
+ },
+ "power": 0.99,
+ "power_basis": "synthetic",
+ "blind_spots": [
+  "not frozen before looking (review checks)",
+  "rank profile has no planted control yet"
+ ],
+ "result": "STRUCTURE",
+ "best": "T417 equality excess is aligned and even-only (misaligned -0.3, cross-parity -3.3/0.0 permille) but carries NO plaintext-difference profile at d!=0 (r_add -0.02, null 152/300; power at the implied share 0.23: 999/1000 synthetic): not additive key sharing over English-like letters. Rank among even words: rank 1 weakest. Parity split is bit 0 only (bits 1-4 null). Only lag 5 differs between even and odd words (73 vs 31; lags 1-4, 6-9 alike).",
+ "residues": [
+  "near even words share aligned EQUAL runes, without the difference profile shared keys would give: mechanism unknown"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 16,
+ "notes": "R1-R4 descriptive (not frozen); R5 frozen in script header before the run. Stand-in assumption: LP1 plaintext letter mix. Supersedes T417's 'key sharing' reading (keeps its count)."
+}
