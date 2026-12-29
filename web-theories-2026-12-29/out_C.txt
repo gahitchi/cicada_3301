@@ -1,0 +1,8 @@
+all sum%4=0: 47/550 | sum%4=2: 26/504
+A sum%4=0: 28/264 | sum%4=2: 14/299
+B sum%4=0: 19/286 | sum%4=2: 12/205
+(0, 2): diff 33.9 permille, shuffle |diff| >= obs 110/2000, 99% band 45.3
+all sum%4=1: 11/497 | sum%4=3: 20/554
+A sum%4=1: 8/258 | sum%4=3: 10/302
+B sum%4=1: 3/239 | sum%4=3: 10/252
+(1, 3): diff -14.0 permille, shuffle |diff| >= obs 545/2000, 99% band 29.2

@@ -1,0 +1,5 @@
+LP2 clauses 168; prime GP sums 31; any = 1033: 1, = 3301: 0
+ half A prime 14 of 85
+ clause = 1033: clause_gid 134 img 30 runes 21 words 6 stream 3211 - 3231
+ null: any clause = 1033 or 3301 in 111/2000 shuffles
+null (runes shuffled, clause lengths kept): median 22.0, 99% 33.0, reach obs 58/2000

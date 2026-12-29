@@ -1,0 +1,9 @@
+all len 2-4: first==last 53/1681, expected from same-span stream windows 44.9
+all len 5-8: first==last 39/945, expected from same-span stream windows 33.7
+all len 9-99: first==last 1/187, expected from same-span stream windows 6.4
+A len 2-4: first==last 25/875, expected from same-span stream windows 23.4
+A len 5-8: first==last 17/487, expected from same-span stream windows 17.3
+A len 9-99: first==last 1/99, expected from same-span stream windows 3.5
+B len 2-4: first==last 28/806, expected from same-span stream windows 21.5
+B len 5-8: first==last 22/458, expected from same-span stream windows 16.4
+B len 9-99: first==last 0/88, expected from same-span stream windows 2.9
