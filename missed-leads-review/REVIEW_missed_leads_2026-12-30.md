@@ -2,7 +2,7 @@
 
 Asked: "fully review all the work done till now and check possible misses we hit."
 Read: project memory (all notes), registry (`lab.py audit`), method review (15 Dec), community survey (22 Dec), T415-T417 reports and scripts.
-Marking: **MEASURED HERE** = counted today on atomic/ (12,956 LP2 runes, 2,896 words). **READING** = interpretation. Halves = first and second half of the LP2 word list (img 17-44 / 45-72). Scripts: `scripts/r1`-`r5`. Registry: T416, T417 filed (were missing), T418 = this review.
+Marking: **MEASURED HERE** = counted today on atomic/ (12,956 LP2 runes, 2,896 words). **READING** = interpretation. Halves = first and second half of the LP2 word list (img 17-44 / 45-72). Scripts: `scripts/r1`-`r5`. Registry: T416, T417 filed (were missing), T419 = this review.
 
 ## 1. Verdict in four lines
 
@@ -63,7 +63,7 @@ If two words share an additive key, c1 - c2 = p1 - p2 at every aligned place. Th
 
 ## 4. Misses, ranked by what they could change
 
-1. **T417 key-sharing reading** (section 2, R5). Withdrawn today. Cost of the miss: the next planned step. Fix: done (T417 reading superseded by T418).
+1. **T417 key-sharing reading** (section 2, R5). Withdrawn today. Cost of the miss: the next planned step. Fix: done (T417 reading superseded by T419).
 2. **Residues never joined.** Proposed 22 Dec, never run: do the even/odd kind, the step-12 words, the lag-6 affine pairs (T410), the doublet-gap order (T390) and the 86 surviving doublets fall on the same words? If they share words, they are one mechanism. One script, a few minutes.
 3. **Output-side model of the near-pair equality.** The toy (T416/T417) only has key-side rules. A frozen toy run with "redraw picks among recently emitted runes" would say whether one output rule gives the equality excess, the parity split and the first-rune avoidance together. Under 30 minutes.
 4. **Transcription sensitivity never measured** (flagged 15 Dec, still open). Every count rests on one transcription (rtkd master, image-checked). The newest signals sit on small counts (2 of 529; 31 vs 73). One misread rune flips a word's parity class. Misreads would weaken, not create, these splits, so this is lower risk, but it is unmeasured.
