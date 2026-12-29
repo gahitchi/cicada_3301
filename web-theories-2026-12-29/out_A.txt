@@ -1,0 +1,5 @@
+all: burst 9/67 (base in-word lag-5 104/2105); words with >=2 hits 9, of them with adjacent hits 8
+A: burst 4/41 (base in-word lag-5 60/1123); words with >=2 hits 5, of them with adjacent hits 4
+B: burst 5/26 (base in-word lag-5 44/982); words with >=2 hits 4, of them with adjacent hits 4
+within-word shuffle: burst count median 1.0 97.5% 4.0 reach obs 0 /2000
+control (2-rune block copies at 0.4% per position): detected 184 /200

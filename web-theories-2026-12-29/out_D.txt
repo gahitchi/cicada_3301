@@ -1,0 +1,14 @@
+LP1 plaintext stand-in: 2977 runes, F 48 (16.1 per 1000); F at word start 17/48
+LP2 doublets 86 (per 1000 6.6); at word start 23/86; word starts are 2895/12955 of positions
+  half A: doublets 45, at word start 9
+  half B: doublets 41, at word start 14
+log-likelihood of the 86 doublet cells: F-map -291.9, uniform-coin map -247.2 (difference 44.7 nats in favour of uniform if positive)
+  cell ('inside', 6, 5) LP2 doublets 15 of 2105 positions; LP1 F 7 of 406
+  cell ('inside', 3, 2) LP2 doublets 7 of 720 positions; LP1 F 1 of 176
+  cell ('inside', 6, 4) LP2 doublets 7 of 815 positions; LP1 F 0 of 171
+  cell ('inside', 6, 2) LP2 doublets 6 of 815 positions; LP1 F 2 of 171
+  cell ('start', 3, 0) LP2 doublets 6 of 720 positions; LP1 F 4 of 176
+  cell ('start', 5, 0) LP2 doublets 6 of 317 positions; LP1 F 0 of 57
+  cell ('inside', 4, 2) LP2 doublets 5 of 513 positions; LP1 F 0 of 130
+  cell ('start', 4, 0) LP2 doublets 5 of 513 positions; LP1 F 7 of 130
+chain model predicts doublets = plaintext F: about 209 for LP2 length (observed 86)

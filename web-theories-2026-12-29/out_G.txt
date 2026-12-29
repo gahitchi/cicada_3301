@@ -1,0 +1,3 @@
+values 256
+16x16: horizontal r -0.051 (shuffles |r|>= 2153/5000), vertical r -0.003 (4806/5000)
+8x8x4: horizontal pixel r -0.036; channel means [135.2 130.2 130.7 119.5]

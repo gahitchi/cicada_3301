@@ -1,0 +1,2 @@
+doublets 86; GP sum of the doubled rune 4200 (prime: False); GP sum over both runes 8400
+doubled runes: [(25, 7), (14, 6), (7, 6), (6, 5), (2, 4), (11, 4)]
