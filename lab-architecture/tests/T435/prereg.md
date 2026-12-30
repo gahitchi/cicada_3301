@@ -1,0 +1,6 @@
+# T435 prereg (30 Dec 2026, written before measuring)
+1. Question: on each section's last page, was the closing picture sized to the room left under the text (Mira model), or does it keep its own size? Settled already and not repeated: img 43 and 56 have no closing picture because their 12 lines leave no room (T364, R11); pictures are centred (R11).
+2. Pages: img 19, 24, 31, 39, 49, 70, 72 (the seven LP2 last pages with something under the text). img 73, 74 listed apart, not counted.
+3. Measured: free height = last text line's ink bottom to the ink bottom of a full page's 12th line; picture height and width = ink box under the last line, side frames left out; gaps above and below.
+4. "Fitted" needs both: more room goes with a taller picture in at least 5 of the 6 steps when pages are ordered by room (equal room must give equal height within 10 px), and the gap above the picture stays about equal (range under one line, 188 px). Otherwise "not fitted". One measure, no variants.
+5. Known beforehand: the cicada is the same drawing on 19 and 70 at a 1.66 scale, both 9-line pages, and 70's is reused at the same size on 72. This already leans against. Seven cases with one drawing used three times: a lean at most, no key, stop after this.
