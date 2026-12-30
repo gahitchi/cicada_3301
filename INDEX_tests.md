@@ -486,3 +486,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-30 | T423 | Leftover weak hints vs the T422 machine | PARTIAL (3 made by the machine, 1 still a hint, 3 not made) | [REPORT](lab-architecture/tests/T423/REPORT.md) |
 | 2026-12-30 | T424 | Earlier Cicada puzzles as hints on the encoding (transpositions, bits, prime sums, Atbash, self-key) | NULL (resemblances only) | [REPORT](lab-architecture/tests/T424/REPORT.md) |
 | 2026-12-30 | T425 | Drifting redraw rule vs the long stretches without doublets | NULL (mild drift underpowered) | [REPORT](lab-architecture/tests/T425/REPORT.md) |
+| 2026-12-30 | T430 | One seeded program behind shuffle and key (T193 preparation, no sweep) | FACT (right seed not recognisable in s7-s9; full sweep not recommended) | [REPORT](lab-architecture/tests/T430/REPORT.md) |

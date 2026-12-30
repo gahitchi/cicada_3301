@@ -1,0 +1,40 @@
+{
+ "id": "T430",
+ "title": "One seeded program behind word shuffle and key: power and timing (T193 preparation)",
+ "origin": "this project",
+ "thread": "Test one program behind shuffle and key",
+ "date_local": "2026-12-30 14:00",
+ "files": {
+  "prereg": "lab-architecture/tests/T430/prereg.md",
+  "report": "lab-architecture/tests/T430/REPORT.md",
+  "scripts": "lab-architecture/tests/T430/"
+ },
+ "question": "Could undoing a seeded library shuffle be recognised from LP2 word lengths among 2^32 seeds?",
+ "coverage": {
+  "pre_encryption_reorder": [
+   "global_word_shuffle_same_prng"
+  ]
+ },
+ "range": "power only: 36 English chunks, LP1, 200,000 random orders; no seed sweep",
+ "instrument": [
+  "structural_stat"
+ ],
+ "null": "random orders of LP2's own lengths",
+ "controls": {
+  "planted": 36,
+  "recovered": 9,
+  "note": "English chunks over the full-sweep bar at s7-s9 size (36/36 whole book)"
+ },
+ "power": 0.25,
+ "power_basis": "controls",
+ "blind_spots": [],
+ "result": "FACT",
+ "best": "bar 7.08; s7-s9 English 9/36, LP1-like ~4.4; whole book 36/36 but excluded by step 12",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "notes": "T193 sweep not recommended; not run",
+ "frozen": true
+}
