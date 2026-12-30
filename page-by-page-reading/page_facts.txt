@@ -1,0 +1,73 @@
+img1 r184 w45 L9 y0=730 perline=[21, 20, 19, 22, 25, 24, 23, 23, 7] one=1 max=10:I-X-S-I-A-E-I-M-D-I(l3) carry_in=0 dbl=5 rep=[('ᚣᛖᛈ', 2), ('ᛄᚫᚫᛞ', 2), ('ᚦᚫᛡᚪ', 2)] stops=8 marks={'grid11': 2, 'tick': 2, 'big_dot': 4}
+img3 r251 w62 L12 y0=730 perline=[17, 15, 17, 22, 24, 22, 23, 22, 23, 23, 21, 22] one=1 max=10:J-NG-Y-M-F-J-P-EO-U-IA(l10) carry_in=0 dbl=8 rep=[('ᛡᛗᛁ', 2), ('ᛞᚣᛄᚳ', 2)] stops=3 marks={'grid11': 1, 'tick': 1}
+img4 r264 w62 L13 y0=730 perline=[20, 21, 23, 23, 23, 21, 12, 18, 17, 18, 20, 18, 30] one=2 max=12:Y-G-I-EA-NG-U-M-T-C-G-EA-EA(l10) carry_in=0 dbl=8 rep=[('ᛇᛄᛈ', 2)] stops=6 marks={'grid11': 3, 'tick': 1}
+img5 r157 w31 L10 y0=730 perline=[24, 23, 23, 4, 7, 7, 23, 17, 24, 5] one=0 max=9:E-N-C-R-Y-P-T-E-D(l2) carry_in=0 dbl=7 rep=[('ᛋᚪᚳᚱᛖᛞ', 2), ('ᚫᚦᛖᚱᛠᛚ', 2), ('ᚢᚩᛁᛞ', 2)] stops=2 marks={'grid11': 3}
+img6 r209 w61 L11 y0=730 perline=[18, 19, 15, 18, 20, 21, 21, 19, 20, 19, 19] one=3 max=7:H-P-Y-NG-H-P-H(l0) carry_in=0 dbl=4 rep=[('ᛏᛋᚢᚻᚳ', 3), ('ᛇᚹᛏᛋᛈᛡ', 4), ('ᚪᛞᛠ', 5), ('ᚹᛡᛈ', 4), ('ᚳᛠᚢ', 4), ('ᚪᛝᛏᛞᛈᛏ', 2), ('ᛞᛈᛡᛈ', 2), ('ᚹᛏᚣᛈᚻ', 2), ('ᚠᚹᛋ', 2)] stops=5 marks={'grid11': 1, 'tick': 8}
+img7 r210 w57 L11 y0=730 perline=[21, 20, 18, 17, 20, 19, 19, 20, 20, 18, 18] one=5 max=9:E-IA-EA-TH-P-T-T-EA-IA(l2) carry_in=1 dbl=3 rep=[('ᛇᚹᛟ', 2), ('ᚠᛠᚢᚫᛞᛋ', 2), ('ᛡᛈᛖᛄᛝᛈᚻ', 2), ('ᚠᚹᛋ', 2), ('ᚳᛠᚢ', 4), ('ᛟᛠᛋ', 2), ('ᚪᛞᛠ', 5), ('ᚹᛡᛈ', 3)] stops=7 marks={'tick': 18}
+img8 r218 w54 L11 y0=730 perline=[18, 21, 21, 20, 20, 22, 19, 18, 19, 21, 19] one=4 max=12:Y-EA-OE-T-Y-R-U-T-OE-P-T-T(l4) carry_in=1 dbl=5 rep=[('ᚹᛡᛈ', 4), ('ᚳᛠᚢ', 4), ('ᚪᛞᛠ', 4), ('ᚪᛝᛏᛞᛈᛏ', 2), ('ᛏᛋᚢᚻᚳ', 2), ('ᛞᛈᛡᛈ', 2)] stops=5 marks={'tick': 14}
+img9 r141 w36 L9 y0=730 perline=[19, 21, 21, 20, 20, 2, 18, 19, 1] one=1 max=11:U-OE-IA-O-T-EA-OE-W-X-J-P(l7) carry_in=0 dbl=2 rep=[] stops=1 marks={'grid11': 3, 'tick': 4}
+img10 r187 w40 L10 y0=730 perline=[23, 20, 20, 15, 22, 22, 26, 5, 17, 17] one=0 max=13:C-I-R-C-U-M-F-E-R-E-N-C-E(l0) carry_in=0 dbl=7 rep=[('ᛚᚩᛋᛋ', 2), ('ᛞᛁᚢᛁᚾᛁᛏᚣ', 2), ('ᚾᚩᛏ', 2), ('ᛖᚾᚩᚢᚷᚻ', 2)] stops=3 marks={'grid11': 1, 'grid10': 2, 'tick': 2, 'big_dot': 2}
+img11 r207 w55 L11 y0=730 perline=[17, 20, 19, 17, 23, 1, 21, 23, 23, 23, 20] one=0 max=11:P-R-E-S-E-R-U-A-T-IA-N(l6) carry_in=0 dbl=5 rep=[('ᚻᚪᚢᛖ', 2), ('ᚹᚻᚪᛏ', 2), ('ᚹᛁᛚᛚ', 2), ('ᚾᚩᛏ', 3), ('ᛋᛏᚱᚩᛝ', 2), ('ᛖᚾᚩᚢᚷᚻ', 2), ('ᚦᛝᛋ', 2), ('ᚪᚱᛖ', 2), ('ᚦᛖᛗ', 2)] stops=4 marks={'cluster3': 3, 'grid10': 3, 'big_dot': 2}
+img12 r192 w49 L10 y0=730 perline=[24, 1, 22, 24, 23, 15, 24, 12, 24, 23] one=0 max=11:P-R-E-S-E-R-U-A-T-IA-N(l9) carry_in=0 dbl=3 rep=[('ᚪᛞᚻᛖᚱᛖᚾᚳᛖ', 2), ('ᚠᚩᛚᛚᚩᚹ', 2), ('ᚳᚪᚾ', 2), ('ᛒᛖᛚᚩᛝ', 3), ('ᚪᚾᛞ', 3), ('ᚱᛁᚷᚻᛏ', 3)] stops=2 marks={'grid10': 4, 'grid5': 1, 'cluster3': 4, 'big_dot': 2}
+img13 r169 w37 L9 y0=730 perline=[24, 20, 20, 18, 18, 23, 6, 22, 18] one=0 max=10:I-N-S-T-R-U-C-T-IA-N(l7) carry_in=1 dbl=3 rep=[('ᚦᚪᛏ', 2), ('ᚩᚢᚱ', 2), ('ᚣᚩᚢ', 2), ('ᚩᚹᚾ', 2), ('ᛈᚱᚩᚷᚱᚪᛗ', 2)] stops=3 marks={'grid11': 5, 'cluster3': 3, 'pair': 2, 'big_dot': 2}
+img14 r226 w63 L11 y0=730 perline=[21, 17, 19, 20, 22, 21, 23, 18, 21, 22, 22] one=8 max=13:D-I-X-N-U-L-F-H-R-W-P-D-IA(l2) carry_in=0 dbl=6 rep=[('ᛗᛈᛗᚳᛡᚱ', 2)] stops=4 marks={'grid11': 1, 'cluster3': 1, 'tick': 13}
+img15 r93 w24 L5 y0=730 perline=[21, 22, 21, 21, 8] one=1 max=11:W-P-N-M-G-Y-T-EA-P-E-A(l3) carry_in=1 dbl=3 rep=[] stops=1 marks={'cluster3': 1, 'grid11': 1, 'tick': 6}
+img16 r89 w18 L10 y0=730 perline=[22, 21, 21, 18, 7, 0, 0, 0, 0, 0] one=0 max=10:I-N-S-T-R-U-C-T-IA-N(l0) carry_in=0 dbl=3 rep=[('ᛏᚱᚢᚦ', 2)] stops=3 marks={'grid11': 3}
+img17 r262 w59 L12 y0=730 perline=[20, 23, 19, 22, 24, 21, 21, 23, 23, 20, 23, 23] one=2 max=11:N-E-W-B-A-S-OE-EO-I-NG-U(l1) carry_in=0 dbl=2 rep=[] stops=1 marks={'grid13': 1}
+img18 r266 w62 L12 y0=730 perline=[24, 23, 23, 21, 23, 23, 22, 21, 21, 21, 21, 23] one=1 max=10:J-F-I-N-IA-C-Y-EA-I-IA(l5) carry_in=1 dbl=1 rep=[] stops=5 marks={}
+img19 r201 w37 L9 y0=730 perline=[21, 24, 22, 25, 23, 21, 24, 22, 19] one=2 max=10:NG-EA-F-N-I-E-D-IA-NG-R(l2) carry_in=1 dbl=1 rep=[] stops=1 marks={'grid13': 1}
+img20 r217 w44 L11 y0=730 perline=[20, 20, 21, 22, 22, 14, 17, 18, 20, 20, 23] one=1 max=12:R-L-L-E-B-W-N-H-M-F-OE-B(l2) carry_in=0 dbl=3 rep=[] stops=0 marks={'grid13': 3}
+img21 r261 w60 L12 y0=730 perline=[23, 20, 21, 23, 19, 20, 22, 23, 22, 22, 23, 23] one=3 max=10:R-L-R-B-A-P-T-X-L-T(l7) carry_in=1 dbl=2 rep=[] stops=4 marks={'tick': 1}
+img22 r263 w58 L12 y0=730 perline=[23, 21, 21, 24, 21, 22, 21, 23, 22, 22, 23, 20] one=2 max=10:H-EA-T-Y-D-Y-AE-F-H-O(l6) carry_in=1 dbl=0 rep=[] stops=2 marks={'cluster3': 1}
+img23 r196 w44 L10 y0=730 perline=[20, 24, 24, 3, 18, 19, 20, 24, 22, 22] one=1 max=10:W-I-IA-S-P-L-TH-A-S-J(l1) carry_in=1 dbl=1 rep=[] stops=1 marks={'grid13': 2, 'tick': 2}
+img24 r208 w49 L10 y0=730 perline=[20, 21, 21, 22, 22, 23, 21, 23, 21, 14] one=1 max=12:IA-AE-TH-W-H-P-EO-A-G-P-H-EA(l2) carry_in=1 dbl=0 rep=[] stops=3 marks={'grid13': 3, 'tick': 2}
+img25 r255 w51 L12 y0=730 perline=[17, 16, 17, 22, 22, 23, 21, 23, 22, 24, 24, 24] one=0 max=12:N-OE-OE-S-G-M-P-E-T-L-N-J(l7) carry_in=0 dbl=3 rep=[] stops=3 marks={}
+img26 r268 w56 L12 y0=730 perline=[21, 21, 23, 21, 22, 21, 22, 24, 22, 25, 23, 23] one=2 max=12:A-S-IA-TH-S-TH-S-F-M-G-D-EA(l9) carry_in=1 dbl=3 rep=[] stops=2 marks={}
+img27 r263 w64 L12 y0=730 perline=[20, 23, 20, 21, 22, 21, 24, 23, 21, 23, 21, 24] one=4 max=11:O-C-P-C-D-A-X-U-M-NG-OE(l10) carry_in=1 dbl=1 rep=[] stops=4 marks={}
+img28 r273 w55 L12 y0=730 perline=[24, 23, 22, 24, 23, 21, 23, 21, 25, 22, 22, 23] one=0 max=13:EO-P-S-U-L-A-P-U-C-E-F-D-X(l9) carry_in=0 dbl=1 rep=[] stops=5 marks={'cluster3': 1}
+img29 r261 w65 L12 y0=730 perline=[21, 22, 22, 20, 20, 22, 22, 23, 22, 21, 24, 22] one=2 max=10:X-EA-P-A-O-G-F-C-IA-J(l2) carry_in=0 dbl=1 rep=[] stops=6 marks={}
+img30 r272 w61 L12 y0=730 perline=[24, 21, 23, 23, 22, 23, 22, 25, 21, 22, 22, 24] one=3 max=14:B-G-D-X-M-B-X-C-NG-TH-Y-D-AE-EA(l9) carry_in=0 dbl=0 rep=[] stops=2 marks={}
+img31 r137 w31 L7 y0=730 perline=[21, 23, 20, 21, 20, 24, 8] one=0 max=9:EA-D-C-B-G-X-W-NG-U(l3) carry_in=0 dbl=0 rep=[] stops=3 marks={'grid13': 1}
+img32 r159 w37 L12 y0=730 perline=[9, 0, 0, 0, 0, 21, 17, 22, 23, 23, 22, 22] one=1 max=9:P-E-N-TH-O-U-I-IA-R(l7) carry_in=0 dbl=0 rep=[] stops=0 marks={'grid13': 3}
+img33 r267 w60 L12 y0=730 perline=[20, 25, 23, 23, 21, 21, 22, 21, 22, 24, 23, 22] one=3 max=13:E-D-A-AE-T-O-EA-E-EA-X-C-EA-T(l0) carry_in=0 dbl=1 rep=[] stops=3 marks={}
+img34 r273 w68 L12 y0=730 perline=[23, 23, 23, 22, 23, 22, 23, 21, 23, 23, 23, 24] one=5 max=8:C-N-E-IA-W-NG-T-R(l0) carry_in=1 dbl=0 rep=[] stops=5 marks={}
+img35 r260 w61 L12 y0=730 perline=[22, 23, 22, 21, 23, 21, 22, 22, 22, 20, 22, 20] one=2 max=10:Y-AE-G-E-O-OE-U-R-W-U(l6) carry_in=0 dbl=1 rep=[] stops=2 marks={}
+img36 r271 w65 L12 y0=730 perline=[24, 23, 20, 23, 22, 24, 24, 22, 22, 22, 23, 22] one=4 max=9:IA-O-T-D-N-S-E-C-H(l10) carry_in=1 dbl=5 rep=[] stops=3 marks={}
+img37 r269 w64 L12 y0=730 perline=[22, 22, 21, 23, 23, 23, 22, 23, 24, 24, 22, 20] one=0 max=8:P-OE-TH-D-R-EA-A-IA(l0) carry_in=1 dbl=1 rep=[] stops=0 marks={'cluster3': 1}
+img38 r273 w55 L12 y0=730 perline=[22, 23, 24, 24, 24, 22, 22, 24, 19, 22, 23, 24] one=3 max=11:H-U-H-N-T-AE-B-EO-O-I-P(l1) carry_in=0 dbl=1 rep=[] stops=1 marks={'tick': 1}
+img39 r131 w27 L6 y0=730 perline=[22, 24, 23, 23, 19, 20] one=0 max=12:B-A-O-E-U-IA-J-W-T-R-W-OE(l1) carry_in=1 dbl=1 rep=[] stops=3 marks={'grid13': 1, 'tick': 4, 'big_dot': 2}
+img40 r213 w46 L10 y0=1218 perline=[20, 17, 17, 23, 23, 23, 22, 22, 25, 21] one=2 max=10:F-A-O-IA-NG-B-EA-TH-C-A(l5) carry_in=0 dbl=1 rep=[] stops=0 marks={'grid13': 1}
+img41 r270 w63 L12 y0=730 perline=[22, 24, 21, 24, 23, 21, 22, 23, 23, 22, 22, 23] one=1 max=10:O-N-T-EA-B-OE-B-F-I-P(l3) carry_in=1 dbl=5 rep=[] stops=3 marks={}
+img42 r273 w57 L12 y0=730 perline=[22, 22, 24, 23, 23, 23, 24, 23, 21, 24, 23, 21] one=2 max=14:EA-I-IA-TH-NG-N-E-N-F-O-M-E-Y-A(l2) carry_in=1 dbl=3 rep=[] stops=2 marks={}
+img43 r265 w58 L12 y0=730 perline=[20, 22, 23, 22, 24, 23, 24, 21, 19, 24, 23, 20] one=0 max=10:NG-I-IA-L-NG-N-D-A-P-G(l2) carry_in=1 dbl=2 rep=[] stops=2 marks={'grid13': 1}
+img44 r234 w52 L11 y0=974 perline=[20, 17, 18, 22, 21, 22, 25, 21, 24, 22, 22] one=1 max=12:L-S-O-A-AE-H-L-E-EO-I-M-L(l0) carry_in=0 dbl=5 rep=[] stops=2 marks={'grid13': 1}
+img45 r269 w58 L12 y0=730 perline=[23, 23, 25, 23, 23, 23, 22, 25, 21, 21, 18, 22] one=4 max=11:EA-P-J-D-N-OE-O-U-N-W-M(l9) carry_in=1 dbl=0 rep=[] stops=3 marks={}
+img46 r277 w71 L12 y0=730 perline=[22, 26, 22, 23, 23, 23, 23, 23, 24, 22, 24, 22] one=2 max=11:P-OE-A-OE-D-G-OE-Y-X-G-L(l1) carry_in=0 dbl=4 rep=[] stops=4 marks={}
+img47 r263 w60 L12 y0=730 perline=[20, 22, 20, 22, 22, 24, 22, 23, 22, 19, 23, 24] one=3 max=11:Y-X-N-T-AE-X-S-TH-A-W-M(l10) carry_in=1 dbl=2 rep=[] stops=5 marks={}
+img48 r269 w64 L12 y0=730 perline=[23, 22, 24, 24, 22, 22, 21, 22, 21, 24, 22, 22] one=2 max=10:OE-IA-J-IA-OE-NG-J-X-L-J(l10) carry_in=0 dbl=0 rep=[] stops=6 marks={}
+img49 r121 w21 L6 y0=730 perline=[25, 23, 23, 21, 22, 7] one=0 max=11:W-NG-H-W-B-M-S-OE-E-I-IA(l0) carry_in=1 dbl=2 rep=[] stops=1 marks={'grid13': 1}
+img50 r214 w53 L11 y0=730 perline=[18, 16, 18, 23, 16, 19, 18, 18, 22, 22, 24] one=1 max=9:F-T-E-OE-EA-A-IA-S-G(l0) carry_in=0 dbl=2 rep=[] stops=0 marks={'grid13': 3}
+img51 r261 w60 L12 y0=730 perline=[22, 23, 24, 20, 21, 25, 21, 22, 22, 21, 21, 19] one=2 max=12:H-TH-W-L-D-EA-O-D-EA-U-OE-E(l10) carry_in=1 dbl=3 rep=[] stops=5 marks={}
+img52 r271 w61 L12 y0=730 perline=[23, 24, 21, 22, 22, 20, 23, 23, 24, 23, 24, 22] one=2 max=11:OE-AE-G-J-NG-IA-N-M-Y-OE-IA(l4) carry_in=0 dbl=3 rep=[] stops=2 marks={'tick': 1}
+img53 r238 w49 L11 y0=730 perline=[23, 24, 22, 22, 8, 21, 25, 22, 24, 26, 21] one=0 max=11:EO-NG-B-L-I-U-Y-F-OE-N-OE(l9) carry_in=1 dbl=3 rep=[] stops=1 marks={'grid10': 1}
+img54 r228 w53 L11 y0=730 perline=[20, 23, 24, 24, 22, 20, 24, 24, 8, 20, 19] one=1 max=10:A-I-J-S-R-A-T-S-NG-T(l0) carry_in=0 dbl=0 rep=[] stops=1 marks={}
+img55 r228 w47 L11 y0=730 perline=[23, 21, 13, 21, 23, 21, 23, 24, 17, 22, 20] one=1 max=12:NG-N-C-S-N-D-EO-N-S-I-C-IA(l6) carry_in=0 dbl=0 rep=[] stops=3 marks={'cluster3': 1, 'grid10': 1}
+img56 r240 w55 L12 y0=730 perline=[23, 22, 24, 22, 23, 5, 19, 18, 18, 26, 23, 17] one=2 max=10:U-P-S-TH-I-C-P-S-I-W(l9) carry_in=0 dbl=1 rep=[] stops=1 marks={'grid13': 3}
+img57 r231 w55 L11 y0=730 perline=[19, 18, 21, 20, 21, 23, 23, 24, 20, 23, 19] one=1 max=12:T-R-OE-G-EA-N-AE-B-U-E-B-U(l1) carry_in=0 dbl=0 rep=[] stops=5 marks={'tick': 8, 'big_dot': 8}
+img58 r273 w61 L12 y0=730 perline=[22, 22, 26, 24, 21, 23, 21, 22, 24, 21, 23, 24] one=1 max=10:X-T-OE-U-O-OE-TH-P-S-O(l3) carry_in=1 dbl=2 rep=[] stops=3 marks={'tick': 1, 'big_dot': 8}
+img59 r272 w57 L12 y0=730 perline=[24, 24, 22, 24, 22, 20, 24, 22, 23, 24, 20, 23] one=0 max=11:D-EA-U-N-NG-F-N-E-AE-H-J(l11) carry_in=1 dbl=1 rep=[] stops=3 marks={'tick': 6, 'big_dot': 8}
+img60 r274 w58 L12 y0=730 perline=[23, 24, 23, 22, 22, 25, 20, 23, 23, 25, 22, 22] one=0 max=14:T-F-J-R-W-F-S-N-W-J-E-B-U-TH(l1) carry_in=1 dbl=3 rep=[] stops=5 marks={'tick': 2, 'big_dot': 8}
+img61 r273 w56 L12 y0=730 perline=[23, 21, 25, 24, 23, 22, 24, 23, 22, 23, 22, 21] one=1 max=11:I-S-E-Y-TH-A-IA-NG-OE-EO-L(l0) carry_in=1 dbl=4 rep=[] stops=2 marks={'big_dot': 8}
+img62 r270 w63 L12 y0=730 perline=[22, 22, 23, 23, 23, 23, 22, 22, 21, 22, 24, 23] one=3 max=10:M-L-I-TH-T-EA-S-N-G-L(l5) carry_in=1 dbl=2 rep=[] stops=3 marks={'big_dot': 8}
+img63 r270 w60 L12 y0=730 perline=[22, 21, 22, 21, 25, 21, 21, 24, 23, 23, 24, 23] one=0 max=12:L-M-E-I-TH-AE-A-IA-J-I-A-R(l4) carry_in=1 dbl=1 rep=[] stops=2 marks={'cluster3': 1, 'big_dot': 8}
+img64 r274 w58 L12 y0=730 perline=[23, 25, 23, 23, 25, 21, 24, 23, 20, 22, 21, 24] one=2 max=11:IA-Y-E-O-E-IA-G-AE-F-N-W(l2) carry_in=1 dbl=2 rep=[] stops=4 marks={'big_dot': 8}
+img65 r271 w66 L12 y0=730 perline=[22, 24, 21, 25, 20, 25, 22, 20, 24, 21, 23, 24] one=2 max=9:T-A-J-C-TH-U-T-W-TH(l5) carry_in=1 dbl=1 rep=[] stops=7 marks={'big_dot': 8}
+img66 r66 w17 L13 y0=730 perline=[23, 22, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] one=0 max=6:M-S-AE-G-A-EA(l0) carry_in=1 dbl=0 rep=[] stops=0 marks={'grid10': 1, 'big_dot': 8}
+67 no words
+img68 r92 w20 L13 y0= perline=[0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 21, 23, 24] one=1 max=8:A-U-N-EA-E-D-M-A(l10) carry_in=0 dbl=1 rep=[] stops=0 marks={'big_dot': 8}
+img69 r263 w59 L12 y0=730 perline=[23, 22, 21, 22, 21, 24, 21, 21, 21, 22, 22, 23] one=2 max=13:P-C-EO-U-T-C-IA-EO-NG-N-U-H-TH(l3) carry_in=1 dbl=1 rep=[] stops=3 marks={'big_dot': 8}
+img70 r179 w39 L9 y0=730 perline=[22, 22, 20, 23, 23, 19, 24, 22, 4] one=0 max=11:R-IA-D-IA-TH-A-I-EO-AE-X-L(l6) carry_in=1 dbl=0 rep=[] stops=2 marks={'grid13': 1, 'tick': 4, 'big_dot': 8}
+img71 r232 w50 L11 y0=974 perline=[19, 21, 17, 23, 22, 22, 21, 23, 21, 22, 21] one=2 max=11:G-O-T-TH-X-E-EA-R-G-Y-NG(l10) carry_in=0 dbl=2 rep=[] stops=0 marks={'grid13': 1, 'big_dot': 8}
+img72 r76 w16 L4 y0=730 perline=[24, 22, 22, 8] one=0 max=13:B-EA-F-X-I-M-U-C-P-H-NG-L-EO(l0) carry_in=1 dbl=1 rep=[] stops=0 marks={'grid13': 1, 'big_dot': 8}
+img73 r85 w25 L10 y0=730 perline=[20, 19, 6, 0, 0, 0, 0, 0, 22, 18] one=1 max=7:S-Y-J-EA-U-NG-W(l8) carry_in=0 dbl=2 rep=[] stops=0 marks={'grid13': 2, 'cluster3': 1, 'grid10': 1}
+img74 r95 w20 L5 y0=974 perline=[20, 17, 17, 18, 23] one=0 max=14:C-I-R-C-U-M-F-E-R-E-N-C-E-S(l2) carry_in=0 dbl=1 rep=[] stops=2 marks={'grid13': 1, 'grid23': 1, 'pair': 6, 'cluster3': 1}
