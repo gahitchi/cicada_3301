@@ -1,0 +1,6 @@
+# T423 prereg: which leftover hints does the T422 machine make by itself? (30 Dec 2026, before any run)
+1. MEASURES (7): G1 first rune = last rune in words of 9+ runes (LP2 1/187, low side); G2 a clause summing to 1033 in prime values (any of 168); G3 clauses with prime sum (31/168); G4 odd-sum equal-length words <=5 apart sharing the first rune (2/529, low); G5 step 12 in s1-s6 (+0.103); G6 in-word lag-6 equal (32/1290, low); G7 correlation of neighbouring doublet gaps (+0.380).
+2. NULL: 2,000 machine books cut to LP2's own word and clause lengths, text = random runes (T422: fit unchanged), so counts compare directly. Machines: BARE (random key + doublet redraw) and FULL (T422 lean rules). G4 also FULL minus first-rune rule. G5 cannot use LP2's lengths: LP1 stand-in text (ASSUMPTION), 2,000 orders each of shuffle / fixed 12-block / fixed + 1 in 5 moved.
+3. CIRCULAR: G4 and G5 were built into FULL; for them only the machine WITHOUT the rule is a test.
+4. RULE: reached by >50 of 2,000 = MACHINE MAKES IT; 15-50 = STILL A HINT; <=14 (50/2,000 shared over 7 measures) = STAYS REAL, if both halves (img 17-44 / 45-72) lean the same way.
+5. Family 7. Power: G1, G4, G6 are low counts; expected counts are reported, a count near its floor cannot be ruled on. No key search; cap 10 min.

@@ -1,0 +1,66 @@
+LP2 {'G1': 1.0, 'G2': 1.0, 'G3': 31.0, 'G4': 2.0, 'G6': 32.0, 'G7': 0.38, 'G1a': 1.0, 'G2a': 1.0, 'G3a': 14.0, 'G4a': 1.0, 'G6a': 14.0, 'G7a': 0.518, 'G1b': 0.0, 'G2b': 0.0, 'G3b': 17.0, 'G4b': 1.0, 'G6b': 18.0, 'G7b': 0.236} | 9+ words 187 99 | clauses 168 85
+== BARE
+  G1   LP2   1.000 | machine median   6.000 mean   6.429 | as low : 13/2000
+  G2   LP2   1.000 | machine median   0.000 mean   0.041 | as high: 81/2000
+  G3   LP2  31.000 | machine median  22.000 mean  21.907 | as high: 55/2000
+  G4   LP2   2.000 | machine median  18.000 mean  18.365 | as low : 0/2000
+  G6   LP2  32.000 | machine median  44.000 mean  44.523 | as low : 68/2000
+  G7   LP2   0.380 | machine median  -0.016 mean  -0.012 | as high: 1/2000
+  G1a  LP2   1.000 | machine median   3.000 mean   3.396 | as low : 275/2000
+  G2a  LP2   1.000 | machine median   0.000 mean   0.026 | as high: 52/2000
+  G3a  LP2  14.000 | machine median  11.000 mean  11.232 | as high: 449/2000
+  G4a  LP2   1.000 | machine median   9.000 mean   9.504 | as low : 5/2000
+  G6a  LP2  14.000 | machine median  23.000 mean  23.600 | as low : 40/2000
+  G7a  LP2   0.518 | machine median  -0.035 mean  -0.026 | as high: 2/2000
+  G1b  LP2   0.000 | machine median   3.000 mean   3.034 | as low : 89/2000
+  G2b  LP2   0.000 | machine median   0.000 mean   0.015 | as high: 2000/2000
+  G3b  LP2  17.000 | machine median  10.000 mean  10.675 | as high: 56/2000
+  G4b  LP2   1.000 | machine median   9.000 mean   8.828 | as low : 2/2000
+  G6b  LP2  18.000 | machine median  21.000 mean  20.924 | as low : 612/2000
+  G7b  LP2   0.236 | machine median  -0.029 mean  -0.019 | as high: 95/2000
+== FULL
+  G1   LP2   1.000 | machine median   6.000 mean   6.455 | as low : 24/2000
+  G2   LP2   1.000 | machine median   0.000 mean   0.031 | as high: 61/2000
+  G3   LP2  31.000 | machine median  22.000 mean  21.759 | as high: 56/2000
+  G4   LP2   2.000 | machine median   2.000 mean   1.815 | as low : 1463/2000
+  G6   LP2  32.000 | machine median  43.000 mean  43.498 | as low : 86/2000
+  G7   LP2   0.380 | machine median  -0.019 mean  -0.013 | as high: 0/2000
+  G1a  LP2   1.000 | machine median   3.000 mean   3.419 | as low : 252/2000
+  G2a  LP2   1.000 | machine median   0.000 mean   0.021 | as high: 41/2000
+  G3a  LP2  14.000 | machine median  11.000 mean  11.165 | as high: 440/2000
+  G4a  LP2   1.000 | machine median   1.000 mean   0.934 | as low : 1530/2000
+  G6a  LP2  14.000 | machine median  23.000 mean  23.032 | as low : 56/2000
+  G7a  LP2   0.518 | machine median  -0.035 mean  -0.028 | as high: 1/2000
+  G1b  LP2   0.000 | machine median   3.000 mean   3.036 | as low : 103/2000
+  G2b  LP2   0.000 | machine median   0.000 mean   0.010 | as high: 2000/2000
+  G3b  LP2  17.000 | machine median  10.000 mean  10.595 | as high: 70/2000
+  G4b  LP2   1.000 | machine median   1.000 mean   0.876 | as low : 1568/2000
+  G6b  LP2  18.000 | machine median  20.000 mean  20.466 | as low : 664/2000
+  G7b  LP2   0.236 | machine median  -0.030 mean  -0.024 | as high: 87/2000
+== FULL minus first-rune
+  G1   LP2   1.000 | machine median   6.000 mean   6.407 | as low : 19/2000
+  G2   LP2   1.000 | machine median   0.000 mean   0.034 | as high: 67/2000
+  G3   LP2  31.000 | machine median  22.000 mean  22.024 | as high: 68/2000
+  G4   LP2   2.000 | machine median  18.000 mean  18.220 | as low : 0/2000
+  G6   LP2  32.000 | machine median  43.000 mean  43.398 | as low : 77/2000
+  G7   LP2   0.380 | machine median  -0.016 mean  -0.013 | as high: 1/2000
+  G1a  LP2   1.000 | machine median   3.000 mean   3.322 | as low : 296/2000
+  G2a  LP2   1.000 | machine median   0.000 mean   0.018 | as high: 36/2000
+  G3a  LP2  14.000 | machine median  11.000 mean  11.319 | as high: 450/2000
+  G4a  LP2   1.000 | machine median   9.000 mean   9.396 | as low : 2/2000
+  G6a  LP2  14.000 | machine median  23.000 mean  23.057 | as low : 62/2000
+  G7a  LP2   0.518 | machine median  -0.031 mean  -0.022 | as high: 0/2000
+  G1b  LP2   0.000 | machine median   3.000 mean   3.085 | as low : 77/2000
+  G2b  LP2   0.000 | machine median   0.000 mean   0.016 | as high: 2000/2000
+  G3b  LP2  17.000 | machine median  11.000 mean  10.706 | as high: 61/2000
+  G4b  LP2   1.000 | machine median   9.000 mean   8.790 | as low : 2/2000
+  G6b  LP2  18.000 | machine median  20.000 mean  20.341 | as low : 688/2000
+  G7b  LP2   0.236 | machine median  -0.044 mean  -0.032 | as high: 78/2000
+== G5 step 12, LP2 s1-s6 / img 17-44 / img 45-49: [0.103 0.099 0.097]
+  shuffle                median -0.002, as high 0, as low 2000 of 2000 | median -0.002, as high 0, as low 2000 of 2000 | median -0.009, as high 103, as low 1897 of 2000
+  fixed 12-block         median +0.154, as high 2000, as low 0 of 2000 | median +0.155, as high 2000, as low 0 of 2000 | median +0.150, as high 1330, as low 670 of 2000
+  fixed + 1 in 5 moved   median +0.098, as high 830, as low 1170 of 2000 | median +0.098, as high 957, as low 1043 of 2000 | median +0.094, as high 963, as low 1037 of 2000
+
+real	1m0.143s
+user	3m53.593s
+sys	0m0.104s

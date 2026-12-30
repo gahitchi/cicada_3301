@@ -1,0 +1,30 @@
+{
+ "id": "T423",
+ "title": "Leftover weak hints vs the T422 machine",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 13:10",
+ "files": {
+  "prereg": "lab-architecture/tests/T423/prereg.md",
+  "report": "lab-architecture/tests/T423/REPORT.md",
+  "scripts": "lab-architecture/tests/T423/"
+ },
+ "question": "Which leftover hints does the fitted toy encrypter produce by itself?",
+ "coverage": {},
+ "instrument": [],
+ "null": "2,000 machine books on LP2's own word/clause frames",
+ "controls": {},
+ "power": null,
+ "power_basis": "not measured; expected counts reported",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "made by machine: clause=1033 (61/2000), prime clauses (56), lag-6 shortfall (86); hint: first=last in 9+ words (24); not made: odd first-rune (0), step 12 (0), doublet-gap order (0)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 7,
+ "notes": "Doublet-gap order (T390) is the only residue the full machine misses; rests on ~5 gaps, half B weak, statistic picked after looking."
+}

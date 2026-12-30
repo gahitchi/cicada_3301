@@ -22,8 +22,10 @@ def order(ws, o, rng):
         s = np.where(rng.random(hi) < o['mix'])[0]; idx[s] = idx[rng.permutation(s)]
     return [ws[i] for i in idx]
 
-def build(o, rng):
-    st = rng.integers(len(P)); ws = order([P[(st + i) % len(P)] for i in range(NW)], o, rng)
+def build(o, rng, text=None):   # text= added for T423: encrypt these words as they stand; default path unchanged
+    if text is None:
+        st = rng.integers(len(P)); ws = order([P[(st + i) % len(P)] for i in range(NW)], o, rng)
+    else: ws = text
     R = rng.random; K = lambda: int(R() * 29); out = []; ev = []; prev = -1
     for p in ws:
         flag = o['echo'] is not None; m = flag and R() < 0.5; chk = R() < o['first']
