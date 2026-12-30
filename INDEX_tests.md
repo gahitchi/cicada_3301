@@ -482,3 +482,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-15 | T412 | Power of T261/T232 (restarts), T394 (title phase), T278 (sentence order) | FACT (T278 underpowered; restarts untestable) | [REPORT](lab-architecture/tests/T412/REPORT.md) |
 | 2026-12-15 | T413 | Section-table zero-exception rules vs chance | CHANCE | [REPORT](lab-architecture/tests/T412/REPORT.md) |
 | 2026-12-15 | T414 | s5 mirror vs chance (family of 2 pairings) | PARTIAL (17/1000) | [REPORT](lab-architecture/tests/T412/REPORT.md) |
+| 2026-12-30 | T422 | One toy encrypter against all 12 LP2 fingerprints (new standard null: bench/machine.py) | PARTIAL (32-33 of 33 cells; blind to the plaintext) | [REPORT](lab-architecture/tests/T422/REPORT.md) |
