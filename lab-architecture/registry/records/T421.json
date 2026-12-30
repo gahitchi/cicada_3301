@@ -1,0 +1,30 @@
+{
+ "id": "T421",
+ "title": "Output-side toy: cipher copy vs key pool for the near-even equality",
+ "origin": "this project",
+ "thread": "Review all work for missed leads",
+ "date_local": "2026-12-30 03:00",
+ "files": {
+  "prereg": "lab-architecture/tests/T421/prereg.md",
+  "report": "lab-architecture/tests/T421/REPORT.md",
+  "scripts": "lab-architecture/tests/T421/"
+ },
+ "question": "Does a rule that copies recent cipher runes fit the near-even equality and its missing difference pattern?",
+ "coverage": {},
+ "instrument": [],
+ "null": "200 toy draws per rule",
+ "controls": {},
+ "power": 0.99,
+ "power_basis": "synthetic",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "no frozen setting fits all 6; key pool O2 fails M5 (5/200) and M6 (0/200); post-hoc cipher copy x 0.02 fits 5/6, misses rank shape (3/200)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 30,
+ "notes": "HINT: near-even equality is output-side (encrypter reusing recent cipher runes); one post-hoc parameter."
+}

@@ -1,0 +1,12 @@
+J1 affine lag6 even-odd -0.0087 (38, 658, 42, 632) | half A +0.0138 half B -0.0341 | |null|>=|obs| 1104/2000
+J2 in-word doublets even-odd -0.0002 (31, 5017, 32, 5043) | half A -0.0014 half B +0.0012 | |null|>=|obs| 2000/2000
+J5 in-word lag6 equal even-odd +0.0021 (17, 658, 15, 632) | half A -0.0013 half B +0.0061 | |null|>=|obs| 1726/2000
+J2b boundary doublets by (left,right) class (0=even): {'(0, 0)': '7/731', '(0, 1)': '3/715', '(1, 0)': '7/714', '(1, 1)': '6/735'}
+J3 step12 s1-s6 EE-OO even-odd -0.0196 EE +0.116 n422 OO +0.136 n431 mixed +0.081 n918 all +0.103 | half A -0.0421 half B +0.0254 | |null|>=|obs| 1597/2000
+J3b POST-HOC same-class minus mixed even-odd +0.0456  | half A +0.0456 half B +0.0456 | |null|>=|obs| 762/2000
+J4 all even: near 471/11306 far 1145/33264  +7.2 permille
+J4 even, echo words removed: near 419/10054 far 1029/29700  +7.0 permille
+J4 even, echo words only: near 1/50 far 2/125  +4.0 permille
+J4 odd, echo removed (control): near 353/10719 far 1106/31809  -1.8 permille
+J4 null (echo-removed even, within-class shuffle) 97.5th 4.5, reach 0/300
+J4 echo-removed by half: ['+5.9', '+8.3']

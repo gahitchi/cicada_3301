@@ -1,0 +1,40 @@
+{
+ "id": "T417",
+ "title": "First-rune avoidance rule and key sharing between nearby even words",
+ "origin": "this project",
+ "thread": "Survey community work and ground LP afresh",
+ "date_local": "2026-12-23 21:55",
+ "files": {
+  "prereg": "lab-architecture/tests/T417/prereg.md",
+  "report": "lab-architecture/tests/T417/REPORT.md",
+  "scripts": "lab-architecture/tests/T417/"
+ },
+ "question": "Where does the odd-word first-rune avoidance live, and do nearby even words share key?",
+ "coverage": {},
+ "instrument": [],
+ "null": "within-parity-class word shuffle, 1,000",
+ "controls": {
+  "planted": 200,
+  "recovered": 165,
+  "note": "share 0.3 detected 165/200"
+ },
+ "power": 0.83,
+ "power_basis": "controls",
+ "blind_spots": [
+  "toy chain model (reuse previous even word's key) not checked against rank profile, see T419"
+ ],
+ "result": "STRUCTURE",
+ "best": "even words 1-5 apart aligned equality 471/11306 vs far 1145/33264 (+7.2 permille, halves +7.0/+7.6, 0/1000); avoidance = odd-odd same length within 5 words 2/529",
+ "residues": [
+  "5-value word key sometimes shared among nearby even words"
+ ],
+ "supersedes": [],
+ "superseded_by": [
+  "T419 (reading only)"
+ ],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 11,
+ "notes": "Filed in the 29 Dec review (was missing from registry). T419: the d!=0 difference profile that shared additive keys would leave is absent (power ~1), so the 'key sharing' reading is withdrawn; the equality count stands."
+}

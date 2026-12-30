@@ -1,0 +1,39 @@
+{
+ "id": "T416",
+ "title": "Toy per-word encrypters vs the word-sum parity split of the lag-5 echo",
+ "origin": "this project",
+ "thread": "Survey community work and ground LP afresh",
+ "date_local": "2026-12-23 21:50",
+ "files": {
+  "prereg": "lab-architecture/tests/T416/prereg.md",
+  "report": "lab-architecture/tests/T416/REPORT.md",
+  "scripts": "lab-architecture/tests/T416/"
+ },
+ "question": "Which simple per-word rule makes the lag-5 echo split by cipher word index-sum parity?",
+ "coverage": {},
+ "instrument": [],
+ "null": "5 toy rules on LP1 stand-in, 300 draws each",
+ "controls": {
+  "planted": 300,
+  "recovered": 216,
+  "note": "R4 label seen z>=3 whole book; 92 and 74 per half"
+ },
+ "power": 0.72,
+ "power_basis": "controls",
+ "blind_spots": [
+  "R4 is one member of the output-parity class",
+  "stand-in and period-5 assumptions"
+ ],
+ "result": "STRUCTURE",
+ "best": "only R4 (redraw until cipher sum parity = mode, even = period-5 key) fits split 4.21 and both halves; rules blind to cipher word give no split",
+ "residues": [
+  "encrypter inspected each finished cipher word's integer sum"
+ ],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 10,
+ "notes": "Filed in the 29 Dec review (was missing from registry)."
+}
