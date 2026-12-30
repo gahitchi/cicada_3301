@@ -1,0 +1,8 @@
+even words                           same-place equality by order 1st..5th: [ 89 107 148 143 146] | 1st minus 2nd-4th -43 | shuffles as low 1/1000
+odd words                            same-place equality by order 1st..5th: [ 61  85 118 101  61] | 1st minus 2nd-4th -40 | shuffles as low 8/1000
+all words                            same-place equality by order 1st..5th: [ 75  84 101  97  96] | 1st minus 2nd-4th -19 | shuffles as low 9/1000
+all, identical word pairs left out   same-place equality by order 1st..5th: [73 70 70 78 73] | 1st minus 2nd-4th +0 | shuffles as low 523/1000
+by section (all words): {0: [69, 47, 105, 98, 75], 1: [85, 66, 95, 61, 94], 2: [48, 47, 76, 62, 133], 3: [78, 74, 110, 117, 79], 4: [78, 89, 85, 104, 93], 5: [51, 156, 142, 97, 149]}
+Vigenere pages (seg 1, 5) doublets printed 25 plaintext 26 of 833 | 1 in 29 would be 29, LP2 rate 6 | doubled plaintext runes {0: 1, 4: 3, 6: 1, 9: 1, 10: 1, 13: 1, 15: 2, 16: 1, 18: 3, 19: 1, 20: 9, 26: 2}
+Atbash pages (seg 0, 3) doublets printed 19 plaintext 19 of 961 | 1 in 29 would be 33, LP2 rate 6 | doubled plaintext runes {0: 1, 3: 3, 4: 3, 15: 5, 16: 3, 20: 3, 26: 1}
+plain pages doublets printed 28 plaintext 28 of 1000 | 1 in 29 would be 34, LP2 rate 7 | doubled plaintext runes {0: 2, 3: 2, 4: 1, 5: 1, 15: 6, 16: 2, 18: 4, 19: 1, 20: 9}

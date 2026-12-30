@@ -1,0 +1,100 @@
+{
+ "LP1 printed M1": [
+  "73/2796",
+  0
+ ],
+ "LP1 printed M2": [
+  "21/382",
+  514
+ ],
+ "LP1 printed M3": [
+  "even 10/163 odd 11/219",
+  694
+ ],
+ "LP1 printed M4": [
+  "0/7",
+  2000
+ ],
+ "LP1 printed M5": [
+  "near 165/1961 far 487/5377",
+  1711
+ ],
+ "LP1 printed M6": [
+  "84 94 74 72 per 1,000",
+  1233
+ ],
+ "LP1 printed M7": [
+  "11/221",
+  216
+ ],
+ "LP1 printed M8": [
+  "11/221",
+  1187
+ ],
+ "LP1 printed M9": [
+  "42/218",
+  2000
+ ],
+ "LP1 printed M10": [
+  "+0.169",
+  0
+ ],
+ "LP1 plaintext M1": [
+  "73/2796",
+  0
+ ],
+ "LP1 plaintext M2": [
+  "29/382",
+  33
+ ],
+ "LP1 plaintext M3": [
+  "even 17/185 odd 12/197",
+  612
+ ],
+ "LP1 plaintext M4": [
+  "0/9",
+  2000
+ ],
+ "LP1 plaintext M5": [
+  "near 352/3047 far 984/8733",
+  703
+ ],
+ "LP1 plaintext M6": [
+  "89 107 148 143 per 1,000",
+  2
+ ],
+ "LP1 plaintext M7": [
+  "10/221",
+  183
+ ],
+ "LP1 plaintext M8": [
+  "12/221",
+  1027
+ ],
+ "LP1 plaintext M9": [
+  "25/125",
+  1942
+ ],
+ "LP1 plaintext M10": [
+  "+0.169",
+  0
+ ],
+ "power M1 0.25": 400,
+ "power M1 2.5": 400,
+ "power M2 0.25": 93,
+ "power M2 2.5": 169,
+ "power M3 0.25": 74,
+ "power M3 2.5": 161,
+ "power M4 0.25": 77,
+ "power M4 2.5": 244,
+ "power M5 0.25": 31,
+ "power M5 2.5": 123,
+ "power M6 0.25": 24,
+ "power M6 2.5": 85,
+ "power M7 0.25": 69,
+ "power M7 2.5": 162,
+ "power M8 0.25": 0,
+ "power M8 2.5": 7,
+ "power M9 0.25": 0,
+ "power M9 2.5": 341
+}

@@ -1,0 +1,30 @@
+{
+ "id": "T426",
+ "title": "LP2's fingerprints in the solved pages",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 14:30",
+ "files": {
+  "prereg": "lab-architecture/tests/T426/prereg.md",
+  "report": "lab-architecture/tests/T426/REPORT.md",
+  "scripts": "lab-architecture/tests/T426/"
+ },
+ "question": "Do LP2's fingerprints appear in LP1's printed runes or plaintext, and why?",
+ "coverage": {},
+ "instrument": [],
+ "null": "2,000 shuffles per measure",
+ "controls": {},
+ "power": null,
+ "power_basis": "LP2-rate books on LP1 frames: doublets 400/400; echo 93, split 74, pieces 77, near-even 31, rank 24, affine 69, lag-6 0 of 400",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "Vigenere pages 25/833 doublets (chance 29, LP2 rate 6): no redraw in LP1; rank shape in plaintext (2/2000) = whole-word repeats; first-rune share opposite 42/218; December fingerprints underpowered",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 20,
+ "notes": "LP1 too small for echo, split, pieces, near-even, affine, lag-6. Step 12 known (T373)."
+}
