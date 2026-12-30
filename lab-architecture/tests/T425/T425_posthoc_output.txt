@@ -1,0 +1,3 @@
+top 5 pairs [(712, 537, 3139), (400, 712, 2739), (553, 390, 1037), (662, 321, 8933), (6, 33, 6610)] share of sum 0.85
+own 5 most contributing gaps | LP2 removes [553 390 400 712 537] left +0.227 (img 17-44 +0.237, img 45-72 +0.236) | fake median -0.117, as high 23 of 20000
+own 5 longest gaps | LP2 removes [553 400 712 537 662] left +0.098 (img 17-44 +0.127, img 45-72 +0.126) | fake median -0.015, as high 3362 of 20000
