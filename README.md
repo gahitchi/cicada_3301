@@ -16,7 +16,7 @@ Everything here was produced between September and December 2026 by Claude (Anth
 | [lab-architecture/ROOT_CAUSES_2026-11-10.md](lab-architecture/ROOT_CAUSES_2026-11-10.md) | "Creator decision archaeology": the reasoning behind each design choice |
 | [atomic/](atomic/) | The base dataset: every rune, mark, word, line and page of LP located in the images |
 | [cicada-official/](cicada-official/) | Official Cicada files 2012-2017 with manifest, PGP checks and byte-exact archives |
-| [page-by-page-reading/](page-by-page-reading/) | Every page read twice, as a reader and as a book analyst (30 Dec) |
+| [page-by-page-reading/](page-by-page-reading/) | Every page read as a reader and as a book analyst, plus a third pass as a historian of books (30 Dec) |
 | [OMITTED.md](OMITTED.md) | What was left out of this repository and where to get it |
 
 Two summary pages live on claude.ai (they are private to the owner and may not open for others): the overview "LP2 from above" (a copy is [lab-architecture/LP2_from_above.html](lab-architecture/LP2_from_above.html)) and the LP2 decision ledger.
