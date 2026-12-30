@@ -1,0 +1,2 @@
+FLAG even words median 1447.5 | as low as 1446: 971 | as high: 1064 of 2000
+KEEP even words median 1498.0 | as low as 1446: 59 | as high: 1946 of 2000
