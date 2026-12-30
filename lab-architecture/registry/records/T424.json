@@ -1,0 +1,30 @@
+{
+ "id": "T424",
+ "title": "Earlier Cicada puzzles as hints on the encoding of LP2",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 13:20",
+ "files": {
+  "prereg": "lab-architecture/tests/T424/prereg.md",
+  "report": "lab-architecture/tests/T424/REPORT.md",
+  "scripts": "lab-architecture/tests/T424/"
+ },
+ "question": "Does a technique from the 2012-2014 puzzles or LP1 supply one of the machine's rules?",
+ "coverage": {},
+ "instrument": [],
+ "null": "2,000 machine books / coin strings / label shuffles",
+ "controls": {},
+ "power": 0.95,
+ "power_basis": "planted: bit text 200/200, self-key 190/200; A, B, D not planted",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "7- and 14-column word orders miss step 12; prime sums do not label the echo (1581/2000); flags are not a bit message (525+/2000); LP1 letter rules (908/2000); in-word self-key (1932/2000)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 45,
+ "notes": "Resemblances only: key skip at bare F, order-5 squares / groups of 5, prime line sums. Bits test reads words in print order."
+}

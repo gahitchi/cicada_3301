@@ -484,3 +484,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-15 | T414 | s5 mirror vs chance (family of 2 pairings) | PARTIAL (17/1000) | [REPORT](lab-architecture/tests/T412/REPORT.md) |
 | 2026-12-30 | T422 | One toy encrypter against all 12 LP2 fingerprints (new standard null: bench/machine.py) | PARTIAL (32-33 of 33 cells; blind to the plaintext) | [REPORT](lab-architecture/tests/T422/REPORT.md) |
 | 2026-12-30 | T423 | Leftover weak hints vs the T422 machine | PARTIAL (3 made by the machine, 1 still a hint, 3 not made) | [REPORT](lab-architecture/tests/T423/REPORT.md) |
+| 2026-12-30 | T424 | Earlier Cicada puzzles as hints on the encoding (transpositions, bits, prime sums, Atbash, self-key) | NULL (resemblances only) | [REPORT](lab-architecture/tests/T424/REPORT.md) |
