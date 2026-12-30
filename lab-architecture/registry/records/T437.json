@@ -1,0 +1,33 @@
+{
+ "origin": "CicadaSolvers (bb, 7 Dec 2026) via user summary",
+ "thread": "Check the CicadaSolvers reused-key claims",
+ "date_local": "2026-12-30 15:40",
+ "coverage": {},
+ "instrument": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "frozen": true,
+ "id": "T437",
+ "title": "PDD153 operator on rune differences",
+ "files": {
+  "report": "lab-architecture/tests/T436/REPORT.md",
+  "scripts": "lab-architecture/tests/T437/"
+ },
+ "question": "Does PDTH stand out among all 3-rune keys when PDD153 runs on first differences?",
+ "null": "all 24,389 three-rune keys",
+ "controls": {
+  "plain_runes": "PDTH 4 words as in T71"
+ },
+ "power": null,
+ "power_basis": "key-rank control only",
+ "blind_spots": [
+  "other operators"
+ ],
+ "result": "NULL",
+ "best": "index 1 word (21,423 keys >=); prime 3 words (6,720 keys >=)",
+ "confidence": "medium",
+ "family_size": 2,
+ "notes": ""
+}

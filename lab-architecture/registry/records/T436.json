@@ -1,0 +1,37 @@
+{
+ "origin": "CicadaSolvers (bb, 7 Dec 2026) via user summary",
+ "thread": "Check the CicadaSolvers reused-key claims",
+ "date_local": "2026-12-30 15:40",
+ "coverage": {},
+ "instrument": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "frozen": true,
+ "id": "T436",
+ "title": "Key copy or mirror counted from a red-heading end (bb's reused-key zones)",
+ "files": {
+  "prereg": "lab-architecture/tests/T436/prereg.md",
+  "report": "lab-architecture/tests/T436/REPORT.md",
+  "scripts": "lab-architecture/tests/T436/"
+ },
+ "question": "Does the key copy or mirror itself from the end of a red heading (claimed zones img 17-24, 35-41, 56-57)?",
+ "null": "200 machine books (bench/machine.py) + 200 rune shuffles + all LP2 starts",
+ "controls": {
+  "plant500": "6/10 index, 10/10 prime",
+  "plant1000": "10/10",
+  "plant2000": "10/10"
+ },
+ "power": "copies >=1000 runes found 10/10",
+ "power_basis": "planted key copies after a heading",
+ "blind_spots": [
+  "copies under 500 runes",
+  "copies with key-index slips at redraws (T210)"
+ ],
+ "result": "NULL",
+ "best": "img 50 heading z 5.18; machine books reach LP2's best 123/200",
+ "confidence": "medium",
+ "family_size": 24,
+ "notes": "Claim rebuilt from summary; Discord unreachable."
+}
