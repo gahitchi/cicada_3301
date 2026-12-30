@@ -1,0 +1,18 @@
+{
+ "index": {
+  "pdth": 1,
+  "keys_ge": 21423,
+  "n_keys": 24389,
+  "key_mean": 2.0638812579441552,
+  "key_max": 9,
+  "plain_runes_pdth": 4
+ },
+ "prime": {
+  "pdth": 3,
+  "keys_ge": 6720,
+  "n_keys": 24389,
+  "key_mean": 1.8398868342285457,
+  "key_max": 8,
+  "plain_runes_pdth": 1
+ }
+}

@@ -490,3 +490,5 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-30 | T426 | LP2's fingerprints in the solved pages | PARTIAL (no redraw in LP1; December fingerprints underpowered) | [REPORT](lab-architecture/tests/T426/REPORT.md) |
 | 2026-12-30 | T427 | What decides a word's even/odd class; is the flag needed? | NULL for 8 of 9 predictors; flag not needed, final check is | [REPORT](lab-architecture/tests/T427/REPORT.md) |
 | 2026-12-30 | T435 | Closing pictures vs the room left under the text on section last pages | NULL (not fitted; seven cases, a lean) | [REPORT](lab-architecture/tests/T435/REPORT.md) |
+| 2026-12-30 | T436 | CicadaSolvers claim: key copied or mirrored from red-heading ends (zones img 17-24, 35-41, 56-57) | NULL (heading ends ordinary; 1,000-rune plants found 10/10) | [REPORT](lab-architecture/tests/T436/REPORT.md) |
+| 2026-12-30 | T437 | PDD153 operator on rune differences (index and prime forms) vs all 3-rune keys | NULL | [REPORT](lab-architecture/tests/T436/REPORT.md) |
