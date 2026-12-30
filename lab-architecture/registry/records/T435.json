@@ -1,0 +1,32 @@
+{
+ "id": "T435",
+ "title": "Were closing pictures sized to the room under the text?",
+ "origin": "this project",
+ "thread": "Read every LP page as reader and analyst",
+ "date_local": "2026-12-30 14:55",
+ "files": {
+  "prereg": "lab-architecture/tests/T435/prereg.md",
+  "report": "lab-architecture/tests/T435/REPORT.md",
+  "scripts": "lab-architecture/tests/T435/"
+ },
+ "question": "On section last pages, does picture height follow the free height under the text (picture fitted to space) or not?",
+ "coverage": {},
+ "instrument": [],
+ "null": "none; fixed two-part rule set before measuring",
+ "controls": {},
+ "power": null,
+ "power_basis": "seven cases only",
+ "blind_spots": [
+  "page design intent"
+ ],
+ "result": "NULL",
+ "best": "4 of 6 steps up (5 needed); gap above 120-509 px (spread under 188 needed)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "low",
+ "frozen": true,
+ "family_size": 1,
+ "notes": "Seven cases: a lean. Cicada on img 19 and img 70 are different drawings (corrects LAYOUT_RULES R12 'scaled 1.66')."
+}
