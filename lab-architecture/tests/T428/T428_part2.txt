@@ -1,0 +1,4 @@
+counts 30 | even words FLAG 1448 KEEP 1497 sd 27
+largest single separations in spreads: [(0, np.float64(1.82)), (22, np.float64(1.49)), (23, np.float64(-1.48)), (24, np.float64(1.25)), (12, np.float64(1.23)), (13, np.float64(1.15))]
+trained count     separation 2.35 spreads | KEEP caught 0.772 at 1 in 20 FLAG | FLAG caught 0.745 at 1 in 20 KEEP
+even words alone  separation 1.88 spreads | KEEP caught 0.594 at 1 in 20 FLAG | FLAG caught 0.603 at 1 in 20 KEEP

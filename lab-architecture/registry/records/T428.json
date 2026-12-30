@@ -1,0 +1,30 @@
+{
+ "id": "T428",
+ "title": "Fewest rules that still fit; FLAG vs KEEP",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-31 01:10",
+ "files": {
+  "prereg": "lab-architecture/tests/T428/prereg.md",
+  "report": "lab-architecture/tests/T428/REPORT.md",
+  "scripts": "lab-architecture/tests/T428/"
+ },
+ "question": "Which machine rules can be dropped or merged, and does any count separate FLAG from KEEP at LP2's size?",
+ "coverage": {},
+ "instrument": [],
+ "null": "300 books per variant; 3,000 per version for the separating count",
+ "controls": {},
+ "power": 0.77,
+ "power_basis": "trained count: KEEP caught 0.772, FLAG 0.745 at 1 in 20 (line 0.8)",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "no rule droppable; one-copy merge fits (94/300); write-twice-keep-better fits with 4 rules (26/300, misses echo pieces); single look-and-redo step fails narrowly (9/300); FLAG/KEEP not separable",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 397,
+ "notes": "LP2 not measured in part 2. Even count 1446 (already printed) leans FLAG: KEEP 59/2000 as low."
+}

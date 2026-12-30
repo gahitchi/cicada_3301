@@ -1,0 +1,10 @@
+# T428 prereg: the fewest rules, and a count that separates FLAG from KEEP (31 Dec 2026 local, before any run)
+Covered before: T422 took out word order, near copy, first-rune check, affine, doublet redraw and parity forcing from the FLAG machine. Not done: the 5-back copy alone, any removal from KEEP (T427), any merge.
+1. PART 1, 13 settings x 300 books, T422's 33 cells (12 fingerprints), KEEP as the base. Removals (7): redraw, 5-back copy, even-sum check, near reuse, first-rune check, 24-2c, word order. Merges (5):
+ LOOK one word-level step for redraw + even check + first-rune check: write the word with its copies, look, and if it holds a doublet, or is odd with a copy in it, or is odd and opens like a recent odd word of its length, redo it 8 times in 10 (one strength).
+ ONE-COPY-1 5-back copy and near reuse as one habit: at 3 in 100 places copy one rune (place 1-5 from a recent even word, later places from 5 back). ONE-COPY-2 same with 2-rune pieces, start 2 in 100.
+ DRAFTS no copying from 5 back, no 24-2c rule, no even check: write each word twice, keep the draft with more repeats (5 back, counted only if even; or 24-2c).
+ LOOK + ONE-COPY-1 together.
+ Fits = at most 4 cells out AND at least 15 of 300 of its books odder than LP2. H1 (near equality followed by another, LP2 19/321, known since T422) is reported beside it.
+2. PART 2, fake books only, LP2's own word lengths. Counts that could differ (about 30): even words, by length, by number of even words among the last five, words with / without a 5-back repeat per class, doublets, 24-2c and first-rune shares per class. A linear rule is trained on 1,500 books of each version and scored on 1,500 others. A usable count exists only if it catches >=0.8 of KEEP books while flagging 1 in 20 FLAG books, and the reverse. Only then: freeze it, measure LP2 once, whole and halves. CAUTION fixed now: LP2's even count overall and by length was already printed in T427, so such a measure would not be blind.
+3. Family: 12 variants x 33 cells; 1 trained count. No key search. Cap 10 min. Stop after this.
