@@ -1,0 +1,30 @@
+{
+ "id": "T427",
+ "title": "What decides a word's even/odd class; is the flag needed?",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 14:45",
+ "files": {
+  "prereg": "lab-architecture/tests/T427/prereg.md",
+  "report": "lab-architecture/tests/T427/REPORT.md",
+  "scripts": "lab-architecture/tests/T427/"
+ },
+ "question": "Does the class or the copying strength depend on anything visible, and must the class be chosen before the sum is forced?",
+ "coverage": {},
+ "instrument": [],
+ "null": "2,000 machine books on LP2 frames; 300 books per rule order",
+ "controls": {},
+ "power": 0.94,
+ "power_basis": "class plants 377-400/400 for 8 of 9 predictors, comma/quote 127; strength mostly underpowered",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "class: lowest 147/2000 (page third); rule order: KEEP (copy kept only if word ends even) fits as well as FLAG, AFTER (no recheck) misses the echo split",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 27,
+ "notes": "Class = by-product of the random key under KEEP. Copy strength vs place not excluded (underpowered)."
+}
