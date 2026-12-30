@@ -1,0 +1,30 @@
+{
+ "id": "T422",
+ "title": "One toy encrypter against all 12 LP2 fingerprints",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 02:55",
+ "files": {
+  "prereg": "lab-architecture/tests/T422/prereg.md",
+  "report": "lab-architecture/tests/T422/REPORT.md",
+  "scripts": "lab-architecture/tests/T422/"
+ },
+ "question": "Can one generative machine give every measured LP2 fingerprint at once, on both halves?",
+ "coverage": {},
+ "instrument": [],
+ "null": "300 toy books per setting",
+ "controls": {},
+ "power": null,
+ "power_basis": "ablations: each removed rule leaves LP2 an outlier (0-2/300 odder)",
+ "blind_spots": [],
+ "result": "PARTIAL",
+ "best": "full machine 32-33 of 33 cells, 210-251/300 machine books odder than LP2; held-out: near copy is single runes (2-rune 0/300), repeating 5-key fails (0/300; half A alone fits)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 660,
+ "notes": "Sufficiency only: knobs set from the same counts. Same fit with random plaintext, so fingerprints carry nothing about the text. bench/machine.py = new standard synthetic null."
+}

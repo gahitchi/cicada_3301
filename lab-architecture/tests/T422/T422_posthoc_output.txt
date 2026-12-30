@@ -1,0 +1,11 @@
+lean machine (2-rune echo, no lag-6 avoidance) cells 32 /33 out ['F4'] joint 9.3 odder 209/300
+same, plaintext = random runes cells 32 /33 out ['F4'] joint 11.8 odder 133/300
+same, parity not forced cells 25 /33 out ['F2', 'F3', 'F5', 'F12', 'F12a', 'F3b', 'F5b', 'F12b'] joint 48.9 odder 0/300
+near_2-rune_pieces H1 LP2 0.059 as low 0 /300
+S6_avoid6_FULL H1 LP2 0.059 as high 33 /300
+echo_key5 H2 LP2 0.344 as low 0 /300
+  key5 half a LP2 0.518 as low 126 /300; copy2 as high 9
+  key5 half b LP2 0.049 as low 0 /300; copy2 as high 121
+S6_avoid6_FULL H2 LP2 0.344 as high 38 /300
+echo_copy2 H2 LP2 0.344 as high 31 /300
+rune choices that ignored the plaintext (copy/affine): 4715 of 467885 = 1 in 99 (discarded attempts included)
