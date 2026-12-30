@@ -1,0 +1,30 @@
+{
+ "id": "T420",
+ "title": "Join the residues: parity class vs affine lag 6, doublets, lag-6 shortfall, step 12, near-even equality",
+ "origin": "this project",
+ "thread": "Review all work for missed leads",
+ "date_local": "2026-12-30 03:00",
+ "files": {
+  "prereg": "lab-architecture/tests/T420/prereg.md",
+  "report": "lab-architecture/tests/T420/REPORT.md",
+  "scripts": "lab-architecture/tests/T420/"
+ },
+ "question": "Do the residues fall on the same words as the even/odd class?",
+ "coverage": {},
+ "instrument": [],
+ "null": "same-length parity label shuffle 2000; within-class 300",
+ "controls": {},
+ "power": null,
+ "power_basis": "null spread",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "class carries only lag-5 echo and near-even equality (equality survives echo-word removal +7.0, 0/300); affine 1104/2000, doublets 2000/2000, lag-6 eq 1726/2000, step 12 EE-OO 1597/2000",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 5,
+ "notes": "Residues come from >=3 separate places: word-kind seams, stream, word order. Power rough from null spread (affine ~4 spreads, step 12 ~3)."
+}
