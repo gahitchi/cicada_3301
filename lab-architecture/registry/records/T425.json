@@ -1,0 +1,30 @@
+{
+ "id": "T425",
+ "title": "Drifting redraw rule vs the doublet-gap order",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2026-12-30 13:20",
+ "files": {
+  "prereg": "lab-architecture/tests/T425/prereg.md",
+  "report": "lab-architecture/tests/T425/REPORT.md",
+  "scripts": "lab-architecture/tests/T425/"
+ },
+ "question": "Does a slowly drifting escape rate give LP2's gap order while keeping section rates even?",
+ "coverage": {},
+ "instrument": [],
+ "null": "20,000 flat and drifting doublet books per setting",
+ "controls": {},
+ "power": 0.93,
+ "power_basis": "planted drift s>=1.0 found 465-500/500; s 0.5 only 116-250/500",
+ "blind_spots": [],
+ "result": "NULL",
+ "best": "joint gap order + even sections 0-2/20000 in all 15 settings; likelihood ratio best 0.91; leave-out +0.227 (23/20000) by contribution, +0.098 (3362/20000) by length",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 15,
+ "notes": "Mild drift underpowered. Redraw stays a steady coin (T232, T412). Gap order = weak hint, picked after looking."
+}

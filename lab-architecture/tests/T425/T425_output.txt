@@ -1,0 +1,58 @@
+LP2: G7 +0.380, img 17-44 +0.518, img 45-72 +0.236, section G 5.70 | per section [ 4  6  9 10 11 13 12 18  3] | doublets A/B 45 41
+flat               G7 median -0.016, as high    14 | A    11 | B  1033 | section rates as even  5974 | JOINT    1 of 20000
+s 0.5 tau 150      G7 median +0.029, as high    34 | A    21 | B  1816 | section rates as even  2658 | JOINT    0 of 20000
+s 0.5 tau 300      G7 median +0.060, as high   114 | A    49 | B  2537 | section rates as even  1649 | JOINT    0 of 20000
+s 0.5 tau 600      G7 median +0.078, as high   252 | A   101 | B  3036 | section rates as even  1107 | JOINT    0 of 20000
+s 0.5 tau 1200     G7 median +0.089, as high   443 | A   123 | B  3154 | section rates as even   836 | JOINT    1 of 20000
+s 0.5 tau 2400     G7 median +0.081, as high   470 | A   103 | B  2737 | section rates as even  1050 | JOINT    2 of 20000
+s 1.0 tau 150      G7 median +0.099, as high   324 | A   133 | B  3843 | section rates as even   385 | JOINT    0 of 20000
+s 1.0 tau 300      G7 median +0.142, as high   903 | A   373 | B  5198 | section rates as even   147 | JOINT    0 of 20000
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3028: RuntimeWarning: Degrees of freedom <= 0 for slice
+  c = cov(x, y, rowvar, dtype=dtype)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2901: RuntimeWarning: divide by zero encountered in divide
+  c *= np.true_divide(1, fact)
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:2901: RuntimeWarning: invalid value encountered in multiply
+  c *= np.true_divide(1, fact)
+s 1.0 tau 600      G7 median +0.180, as high  1906 | A   650 | B  6435 | section rates as even    68 | JOINT    0 of 20000
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:587: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+  ret = um.true_divide(
+s 1.0 tau 1200     G7 median +0.207, as high  2948 | A   933 | B  6742 | section rates as even    49 | JOINT    0 of 20000
+s 1.0 tau 2400     G7 median +0.205, as high  3281 | A   908 | B  6071 | section rates as even    69 | JOINT    0 of 20000
+s 1.5 tau 150      G7 median +0.138, as high   861 | A   361 | B  5090 | section rates as even    48 | JOINT    0 of 20000
+s 1.5 tau 300      G7 median +0.173, as high  1756 | A   762 | B  6417 | section rates as even    15 | JOINT    0 of 20000
+s 1.5 tau 600      G7 median +0.206, as high  3024 | A  1253 | B  7505 | section rates as even     7 | JOINT    0 of 20000
+s 1.5 tau 1200     G7 median +0.238, as high  4402 | A  1723 | B  8176 | section rates as even     6 | JOINT    0 of 20000
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3036: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+s 1.5 tau 2400     G7 median +0.255, as high  5146 | A  1794 | B  7913 | section rates as even    12 | JOINT    0 of 20000
+== whole-pattern likelihood ratio, drift over flat
+s 0.5 tau 150   ratio for LP2 0.874 | flat books with a ratio as high 91/500 | books made with this drift found 116/500
+s 0.5 tau 300   ratio for LP2 0.539 | flat books with a ratio as high 141/500 | books made with this drift found 212/500
+s 0.5 tau 600   ratio for LP2 0.639 | flat books with a ratio as high 97/500 | books made with this drift found 248/500
+s 0.5 tau 1200  ratio for LP2 0.908 | flat books with a ratio as high 66/500 | books made with this drift found 250/500
+s 0.5 tau 2400  ratio for LP2 0.659 | flat books with a ratio as high 112/500 | books made with this drift found 247/500
+s 1.0 tau 150   ratio for LP2 0.000 | flat books with a ratio as high 51/500 | books made with this drift found 465/500
+s 1.0 tau 300   ratio for LP2 0.004 | flat books with a ratio as high 32/500 | books made with this drift found 484/500
+s 1.0 tau 600   ratio for LP2 0.000 | flat books with a ratio as high 229/500 | books made with this drift found 486/500
+s 1.0 tau 1200  ratio for LP2 0.013 | flat books with a ratio as high 116/500 | books made with this drift found 477/500
+s 1.0 tau 2400  ratio for LP2 0.064 | flat books with a ratio as high 94/500 | books made with this drift found 471/500
+s 1.5 tau 150   ratio for LP2 0.000 | flat books with a ratio as high 38/500 | books made with this drift found 500/500
+s 1.5 tau 300   ratio for LP2 0.000 | flat books with a ratio as high 316/500 | books made with this drift found 498/500
+s 1.5 tau 600   ratio for LP2 0.000 | flat books with a ratio as high 201/500 | books made with this drift found 499/500
+s 1.5 tau 1200  ratio for LP2 0.000 | flat books with a ratio as high 242/500 | books made with this drift found 500/500
+s 1.5 tau 2400  ratio for LP2 0.007 | flat books with a ratio as high 32/500 | books made with this drift found 500/500
+best of 15: LP2 0.908, flat 99th point 10.59, flat books as high 141/500
+== leave-out
+gaps removed [553 390 400 712 537] at [1037 1590 2739 3139 3851]
+LP2 without them +0.227 on 77 pairs (was +0.380 on 84)
+   img 17-44 +0.237 on 37 pairs
+   img 45-72 +0.236 on 39 pairs
+flat books losing their own 5: median -0.117, as high as LP2 31 of 20000
+
+real	4m45.699s
+user	12m5.173s
+sys	1m16.005s

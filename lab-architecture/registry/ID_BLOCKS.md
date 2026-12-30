@@ -27,3 +27,4 @@ Used so far (back-filled 2026-10-03): numbers up to T193, with gaps. Earlier col
 | T370-T379 | Architecting the research lab (block 17: ledger s13 checks, s5 mirror, step-12 reorder, 10-11 Nov) | 2026-11-11 |
 | T411-T419 | Reevaluate our research methodology (method review follow-ups: pipeline null, T359 rerun, 15 Dec) | 2026-12-15 19:58 |
 | T422-T424 | Build a machine that mimics LP2's encrypter (one toy vs all fingerprints) | 2026-12-30 02:50 |
+| T425-T429 | Build a machine that mimics LP2's encrypter (follow-ups: drifting redraw) | 2026-12-30 13:10 |
