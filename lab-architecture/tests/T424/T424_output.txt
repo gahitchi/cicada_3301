@@ -1,0 +1,26 @@
+== A word order
+LP2 step 12 s1-s6 +0.103
+  block7     key as read band +0.015..+0.047 median +0.033 -> out
+  block7     key read the other way band +0.016..+0.065 median +0.038 -> out
+  block14    key as read band -0.041..+0.058 median +0.005 -> out
+  block14    key read the other way band -0.042..+0.057 median +0.006 -> out
+  columns7   key as read band -0.074..-0.051 median -0.062 -> out
+  columns7   key read the other way band -0.064..-0.010 median -0.034 -> out
+  columns14  key as read band -0.001..+0.032 median +0.014 -> out
+  columns14  key read the other way band -0.051..+0.051 median -0.001 -> out
+== B prime word sums
+  sum prime                17/370 vs 87/1735 | A 12/228 vs 48/895 | B 5/142 vs 39/840 | reached 1581/2000
+  index sum even (known)   73/1054 vs 31/1051 | A 42/563 vs 18/560 | B 31/491 vs 13/491 | reached 0/2000
+== C flags as bits
+  all even words 1446 of 2896 | C1 lag LP2 0.046 coin median 0.043 reached 725 | C2 8-bit LP2 84.000 coin median 90.000 reached 1882 | C3 7-bit LP2 187.000 coin median 189.000 reached 1456 | C4 5-bit LP2 1.019 coin median 1.011 reached 525
+  control 8-bit text, 1 bit in 10 flipped: found 200/200
+  control 7-bit text, 1 bit in 10 flipped: found 200/200
+  A   even words 753 of 1509 | C1 lag LP2 0.062 coin median 0.059 reached 800 | C2 8-bit LP2 46.000 coin median 50.000 reached 1851 | C3 7-bit LP2 102.000 coin median 102.000 reached 1190 | C4 5-bit LP2 1.037 coin median 1.020 reached 529
+  B   even words 693 of 1387 | C1 lag LP2 0.063 coin median 0.062 reached 925 | C2 8-bit LP2 45.000 coin median 46.000 reached 1401 | C3 7-bit LP2 97.000 coin median 94.000 reached 588 | C4 5-bit LP2 1.020 coin median 1.024 reached 1109
+== D printed letter rules / E self-key
+  D top 3: [('c+3 at 2 back', 283, 'expected 249.4', 'halves z 1.9 1.1'), ('28-c at 3 back', 188, 'expected 168.5', 'halves z 1.7 0.5'), ('c-3 at 7 back', 32, 'expected 25.2', 'halves z 0.5 1.6')] | best of 32 reached 908 / 2000
+  E r {'+': np.float64(-0.198), '-': np.float64(-0.026), '+atb': np.float64(-0.269), '-atb': np.float64(-0.102)} A [-0.39   0.223 -0.064 -0.328] B [ 0.086 -0.208 -0.257  0.146] | best reached 1932 / 2000 | planted found 190 /200
+
+real	0m58.687s
+user	3m6.270s
+sys	0m0.169s
