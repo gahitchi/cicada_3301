@@ -28,3 +28,4 @@ Used so far (back-filled 2026-10-03): numbers up to T193, with gaps. Earlier col
 | T411-T419 | Reevaluate our research methodology (method review follow-ups: pipeline null, T359 rerun, 15 Dec) | 2026-12-15 19:58 |
 | T422-T424 | Build a machine that mimics LP2's encrypter (one toy vs all fingerprints) | 2026-12-30 02:50 |
 | T425-T429 | Build a machine that mimics LP2's encrypter (follow-ups: drifting redraw) | 2026-12-30 13:10 |
+| T430-T434 | Test one program behind shuffle and key (T193 preparation: power, timing, prereg) | 2026-12-30 14:00 |
