@@ -488,3 +488,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-30 | T425 | Drifting redraw rule vs the long stretches without doublets | NULL (mild drift underpowered) | [REPORT](lab-architecture/tests/T425/REPORT.md) |
 | 2026-12-30 | T430 | One seeded program behind shuffle and key (T193 preparation, no sweep) | FACT (right seed not recognisable in s7-s9; full sweep not recommended) | [REPORT](lab-architecture/tests/T430/REPORT.md) |
 | 2026-12-30 | T426 | LP2's fingerprints in the solved pages | PARTIAL (no redraw in LP1; December fingerprints underpowered) | [REPORT](lab-architecture/tests/T426/REPORT.md) |
+| 2026-12-30 | T427 | What decides a word's even/odd class; is the flag needed? | NULL for 8 of 9 predictors; flag not needed, final check is | [REPORT](lab-architecture/tests/T427/REPORT.md) |
