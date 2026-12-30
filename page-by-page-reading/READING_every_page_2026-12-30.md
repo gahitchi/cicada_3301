@@ -16,7 +16,7 @@ Asked by the owner: "read each page of LP and read it both as interested reader 
 2. **The bare trees of section 3 change sides on every page.** Left on img 25, 27, 29, 31, right on img 26, 28, 30, with no ink on the other side (measured). Every other frame in the book is the same on each page of its run. That is what a designer does for facing pages. If img 0 is a right-hand page, as a book's first page is, the trees stand on the outer margins, and AN END and PARABLE face each other. Inferred from one section only: LP2 was also released with its own numbering from 0, which would put the trees on the inner margins. A plain left-right alternation without spreads fits too.
 3. **The same figures lose substance as the book goes on.** The tree is a blurred black mass on img 49 and only a pale outline on img 72. The three-tailed insect is grey and soft on img 41-43 and only scattered dots on img 74. The shared drawings are *(known)*; read in order, both go from body to trace. The last words of the book are "shed our own circumferences ... and emerge" (interpretation).
 4. **LP1 teaches the page types that LP2 uses.** Closing red words: img 1 ("for all is sacred") and img 70. A centred red line between ornaments: img 4 ("An instruction: command your own self") and img 24, 32. Numbered lists with small ornaments: img 10-11 and img 53-55. Dialogue in quotes: img 6-9 and img 57-60. A titled number square: img 5, 16 and img 32. A reader who has finished LP1 can say what *kind* of page nearly every special LP2 page is, without reading a word of it. The kinds are inferred from form.
-5. **No long word ever comes back.** LP2 has 1,645 words of four runes or more and all 1,645 are different as written. In LP1 the 335 such words are only 255 different ones as written, and 194 in plaintext. This follows from the kind of cipher already established. For a reader it is the strongest difference between the halves: LP1 can be felt to repeat itself even before it is solved, LP2 never does.
+5. **No long word ever comes back.** LP2 has 1,645 words of four runes or more and all 1,645 are different as written. In LP1 the 335 such words are only 255 different ones as written, and 194 in plaintext. This follows from the kind of cipher already established. For a reader it is the strongest difference between the halves: LP1 can be felt to repeat itself even before it is solved, LP2 never does. (Rechecked: no single word of four or more runes repeats. One **two-word phrase** does, ᛞᛄᚢ·ᛒᛖᛁ, "DJU BEI", 3 + 3 runes with a word dot between them on both pages: img 44, second line, and img 72, the last two words of the unsolved text; stream positions 6,555 and 12,950, 6,395 apart. It is the only repeated two-word phrase and the only repeated run of six runes *(known, T82: probably chance)*.)
 6. **The book is quiet in the middle and speaks at the edges.** Sections 4 and 6 have 10 pages (img 33-38, 45-48) with no drawing, no red and no frame at all. Every other LP2 page carries at least one of these.
 
 ---
@@ -185,7 +185,7 @@ Asked by the owner: "read each page of LP and read it both as interested reader 
 
 **img 71 (p54).** R: The garden continues, but this is a new voice. A: The title is one rune and then 8 runes, the form of A WARNING and A KOAN (inferred). After the title there is not a single stop on this page or the next: one sentence of 64 words *(known)*.
 
-**img 72 (p55).** R: A single sentence ends over an empty tree, drawn only in outline, with the cicada spread beneath. Everything the section showed is here at once: roots, tree, wings. A: Four lines of text; the picture has more room than the words. The tree is the blurred one from img 49, now hollow *(known)*. Community name: "hollow tree".
+**img 72 (p55).** R: A single sentence ends over an empty tree, drawn only in outline, with the cicada spread beneath. Everything the section showed is here at once: roots, tree, wings. A: Four lines of text; the picture has more room than the words. The tree is the blurred one from img 49, now hollow *(known)*. Its last two words, ᛞᛄᚢ·ᛒᛖᛁ, already stood together on img 44 *(known)*.
 
 ## End pages, img 73-74 (pages 56-57)
 
@@ -214,7 +214,7 @@ Asked by the owner: "read each page of LP and read it both as interested reader 
 
 What the table does not do: it gives no plaintext. It is a map of likely genres, inferred from form.
 
-**What would be worth doing next.** Carry the 1033 / 3301 reading into the decision ledger: "why base-60" now has a stated candidate answer, and "why does section 7 have cuneiform" is answered. No test is needed for either.
+**What would be worth doing next.** The 1033 / 3301 reading is now in the decision ledger (section 17). It meets the deciding observation the ledger had already set for "why base-60". What the 256 values are for stays open.
 
 ## Limits
 - The cuneiform reading rests on counting wedges in a freehand, partly blotted drawing. The counts 1-7-1-3 and 5-5-1 are clear except the group of five tens, whose strokes merge. The fact that both rows land exactly on Cicada's two numbers is what makes the reading safe.
