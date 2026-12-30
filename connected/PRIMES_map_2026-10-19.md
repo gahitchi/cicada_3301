@@ -1,5 +1,7 @@
 # Primes across the whole work (2026-10-19, leads round 3)
 
+> **Correction, 30 Dec 2026:** the statement here that LP2 has no 3301 / 1033 pair covers digits only. The cuneiform on img 50-56 (LP2 pages 33-39) reads 17,13 and 55,1 in base 60, which is 1033 and 3301. See `page-by-page-reading/READING_every_page_2026-12-30.md`.
+
 User 19 Oct: "primes are sacred and are the base of the whole work." This file maps every prime operation we already hold by place, then turns each one missing from LP2 into a lead with one quick observation. No old test was redone. Raw counts and positions only.
 Sources: research map (closed lanes; R14, R18, R23, R27, E1, F12, F16, J8, J10, J16), operations catalogue, cicada-official/ISO_PATTERNS_2026-10-19.md, research-map/LP_release_2014.md, connected/LEADS_round2_2026-10-19.md. Checks: inline python on atomic/chars.csv, which took seconds.
 

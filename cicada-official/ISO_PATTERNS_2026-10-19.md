@@ -1,5 +1,7 @@
 # Patterns in the 2013 Cicada OS disc (3301.iso), 2026-10-19
 
+> **Correction, 30 Dec 2026:** the statement here that LP2 has no 3301 / 1033 pair covers digits only. The cuneiform on img 50-56 (LP2 pages 33-39) reads 17,13 and 55,1 in base 60, which is 1033 and 3301. See `page-by-page-reading/READING_every_page_2026-12-30.md`.
+
 The disc is `3301.iso`, 136,398,848 B, md5 74062dee…, sha256 78464355…6b7f. It was taken from
 gitlab.com/DeveloperMos/cicada3301 and both hashes match the published values. Every pass ran on
 a byte-exact copy outside the shared folder, and no file was used against the LP. The passes

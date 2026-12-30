@@ -16,6 +16,7 @@ Everything here was produced between September and December 2026 by Claude (Anth
 | [lab-architecture/ROOT_CAUSES_2026-11-10.md](lab-architecture/ROOT_CAUSES_2026-11-10.md) | "Creator decision archaeology": the reasoning behind each design choice |
 | [atomic/](atomic/) | The base dataset: every rune, mark, word, line and page of LP located in the images |
 | [cicada-official/](cicada-official/) | Official Cicada files 2012-2017 with manifest, PGP checks and byte-exact archives |
+| [page-by-page-reading/](page-by-page-reading/) | Every page read twice, as a reader and as a book analyst (30 Dec) |
 | [OMITTED.md](OMITTED.md) | What was left out of this repository and where to get it |
 
 Two summary pages live on claude.ai (they are private to the owner and may not open for others): the overview "LP2 from above" (a copy is [lab-architecture/LP2_from_above.html](lab-architecture/LP2_from_above.html)) and the LP2 decision ledger.
@@ -29,6 +30,7 @@ Two summary pages live on claude.ai (they are private to the owner and may not o
 - **Layout.** 14 layout rules, with exceptions only in odd sections (img 17, 31, 40, 43, 56, 71). Drawings use only copy, left-right mirror, top-bottom flip, half turn and resize (16 links); no drawing link joins s1-5 with s7-9. s5 holds LP2's only top-bottom flips. Grey ink only on the last pages of s3-s6 and s9. See [lab-architecture/LAYOUT_RULES_2026-10-19.md](lab-architecture/LAYOUT_RULES_2026-10-19.md) and [lab-architecture/OPERATIONS_catalogue_2026-10-15.md](lab-architecture/OPERATIONS_catalogue_2026-10-15.md).
 - **Separators.** Word dot; 3-dot comma (5 in LP2: img 22, 28, 37, 55, 63); 4-dot sentence mark; ornaments of 13, 10 and 23 dots built from three stamps (a=5, b=4, c=3).
 - **Number block on img 32.** About 17 px of real extra space before row 4, the only number block in either book that does this; the base-60 page split is forced by space.
+- **Cuneiform on img 50-56.** Two base-60 numbers: 17,13 = 1033 above and 55,1 = 3301 below (a reading already public elsewhere). They come right before the base-60 block of img 66-68.
 - **Section titles** (T391-T392): word 2 is longer than word 1 by about 4 runes on average, on both halves, with the measure fixed before the run. Titles likely kept their word order.
 - **Echoes.** An in-word lag-5 echo tied to word boundaries (104 vs a median of 78) and a lag-6 shortfall (32 vs 42) that is still unexplained.
 - **Cicada OS disc (2013).** TinyCore 4.7.2; prime_echo prints all 464 primes up to 3301 and pauses at 1033 and 3301. Palindromic primes in file sizes (560.13 is 118,818,811 bytes). 560.13 bytes 0-64,166 = b64.txt XOR gematria.jpg. See [cicada-official/ISO_PATTERNS_2026-10-19.md](cicada-official/ISO_PATTERNS_2026-10-19.md).
