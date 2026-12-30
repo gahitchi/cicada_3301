@@ -1,0 +1,14 @@
+odd-odd equal len <=5 words  all/halfA/halfB ['2/529(exp 18.2)', '1/284(exp 9.8)', '1/245(exp 8.4)']
+odd-odd unequal len <=5 words  all/halfA/halfB ['98/3144(exp 108.4)', '57/1612(exp 55.6)', '41/1527(exp 52.7)']
+odd-even equal len <=5 words  all/halfA/halfB ['38/1033(exp 35.6)', '9/469(exp 16.2)', '29/564(exp 19.4)']
+even-even equal len <=5 words  all/halfA/halfB ['24/543(exp 18.7)', '8/281(exp 9.7)', '16/260(exp 9.0)']
+odd-odd equal, rune dist 1-24 ['2/548(exp 18.9)', '1/302(exp 10.4)', '1/246(exp 8.5)']
+odd-odd equal, rune dist 25-48 ['23/603(exp 20.8)', '14/303(exp 10.4)', '9/298(exp 10.3)']
+odd-odd equal, word dist 1 0 110
+odd-odd equal, word dist 2 2 100
+odd-odd equal, word dist 3 0 114
+odd-odd equal, word dist 4 0 93
+odd-odd equal, word dist 5 0 112
+odd-odd equal, word dist 6 4 104
+odd-odd equal, word dist 7 7 107
+odd-odd equal, word dist 8 3 119
