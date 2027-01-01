@@ -1,0 +1,37 @@
+{
+ "origin": "this project (user question)",
+ "thread": "Check grand unified theory against LP",
+ "date_local": "2027-01-01 17:30",
+ "coverage": {},
+ "instrument": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "frozen": true,
+ "id": "T439",
+ "title": "Multiplicative characters mod 29 on LP2 runes",
+ "files": {
+  "prereg": "gut-check/PREREG_T438-T439.md",
+  "report": "gut-check/REPORT_T438-T439_2027-01-01.md",
+  "scripts": "gut-check/"
+ },
+ "question": "Do runes carry multiplicative (GL(1) character) structure, alone, across lags 1-12, or with prime position symbols?",
+ "null": "200 machine books (bench/machine.py)",
+ "controls": {
+  "lag-3 link 2%": "2/20",
+  "3%": "15/20",
+  "4%": "20/20"
+ },
+ "power": "multiplicative lag link on 4% of runes found 20/20; D1, D3, D4 no control",
+ "power_basis": "planted c[i+3]=2c[i]",
+ "blind_spots": [
+  "links under 4%",
+  "D1/D3/D4 power unmeasured"
+ ],
+ "result": "NULL",
+ "best": "D2 character 14 lag 3: 74 of 200 books reach it",
+ "confidence": "medium",
+ "family_size": 8,
+ "notes": ""
+}
