@@ -1,0 +1,13 @@
+runes 12956 images 17 72 half A runes 6761
+D1 real 1.59 null median 1.725 range 1.072 2.734 >=real 138 of 200
+   at ('D1', 11, 0) half A 1.11 rank 5 half B 1.32 rank 1 of 14
+D2 real 5.912 null median 5.813 range 5.203 7.313 >=real 74 of 200
+   at ('D2', 14, 3) half A 4.64 rank 3 half B 3.73 rank 22 of 168
+D3 real 2.234 null median 2.388 range 1.879 3.424 >=real 151 of 200
+   at ('D3', 5, 11) half A 2.13 rank 4 half B 1.09 rank 48 of 168
+D4 real 1.963 null median 2.033 range 1.592 2.965 >=real 120 of 200
+   at ('D4', 5, 3301) half A 1.69 rank 2 half B 1.07 rank 15 of 42
+control 0.02 caught 2 of 20
+control 0.03 caught 15 of 20
+control 0.04 caught 20 of 20
+control 0.06 caught 20 of 20

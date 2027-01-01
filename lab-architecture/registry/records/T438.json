@@ -1,0 +1,33 @@
+{
+ "origin": "this project (user question)",
+ "thread": "Check grand unified theory against LP",
+ "date_local": "2027-01-01 17:30",
+ "coverage": {},
+ "instrument": [],
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "frozen": true,
+ "id": "T438",
+ "title": "GUT dimensions and Langlands objects on LP's printed numbers",
+ "files": {
+  "prereg": "gut-check/PREREG_T438-T439.md",
+  "report": "gut-check/REPORT_T438-T439_2027-01-01.md",
+  "scripts": "gut-check/"
+ },
+ "question": "Do LP's numbers land on GUT dimensions, modular-curve values or reciprocity patterns more than their neighbours?",
+ "null": "2,000 sets of neighbour numbers (+-20%)",
+ "controls": {},
+ "power": null,
+ "power_basis": "none",
+ "blind_spots": [
+  "base-60/hex blocks",
+  "other Lie groups"
+ ],
+ "result": "NULL",
+ "best": "residue pairs 53 vs median 50",
+ "confidence": "medium",
+ "family_size": 8,
+ "notes": ""
+}

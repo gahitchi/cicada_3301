@@ -1,0 +1,10 @@
+A hits [10, 16, 75]
+B hits [(10, 'psi', 18), (131, 'genus', 11), (131, 'new', 11), (168, 'cusps', 16), (199, 'genus', 16), (199, 'new', 16), (245, 'cusps', 16), (245, 'new', 13), (280, 'cusps', 16), (312, 'cusps', 16), (620, 'genus', 91), (620, 'new', 10), (708, 'new', 10), (966, 'cusps', 16), (1071, 'cusps', 16), (1206, 'cusps', 16), (2472, 'cusps', 16), (2838, 'cusps', 16), (3222, 'cusps', 16), (3222, 'new', 75), (3258, 'cusps', 16), (3258, 'new', 75), (3288, 'cusps', 16), (3296, 'cusps', 16)]
+A real 3 null median 4 range 0 11 >=real 1474 of 2000
+B real 24 null median 37 range 12 73 >=real 1894 of 2000
+C primes [11, 13, 19, 23, 29, 131, 151, 199, 541, 809, 1021, 1033, 1433, 3299, 3301] 15
+C1 residue pairs real 53 null median 50 range 36 68 >=real 615 of 2000
+C2 1 mod 4 real 8 null median 7 range 2 12 >=real 675 of 2000
+29 mod4 1 psi,cusps,genus (30, 2, 2) [(1033, False), (3301, True)]
+1033 mod4 1 psi,cusps,genus (1034, 2, 85) [(29, False), (3301, True)]
+3301 mod4 1 psi,cusps,genus (3302, 2, 274) [(29, True), (1033, True)]

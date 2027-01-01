@@ -492,4 +492,6 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2026-12-30 | T435 | Closing pictures vs the room left under the text on section last pages | NULL (not fitted; seven cases, a lean) | [REPORT](lab-architecture/tests/T435/REPORT.md) |
 | 2026-12-30 | T436 | CicadaSolvers claim: key copied or mirrored from red-heading ends (zones img 17-24, 35-41, 56-57) | NULL (heading ends ordinary; 1,000-rune plants found 10/10) | [REPORT](lab-architecture/tests/T436/REPORT.md) |
 | 2026-12-30 | T437 | PDD153 operator on rune differences (index and prime forms) vs all 3-rune keys | NULL | [REPORT](lab-architecture/tests/T436/REPORT.md) |
+| 2027-01-01 | T438 | Grand unified theory dimensions and Langlands objects on LP's printed numbers | NULL | [REPORT](gut-check/REPORT_T438-T439_2027-01-01.md) |
+| 2027-01-01 | T439 | Multiplicative characters mod 29 on LP2 runes | NULL (lag links on 4% of runes found 20/20; other measures without control) | [REPORT](gut-check/REPORT_T438-T439_2027-01-01.md) |
 | 2026-12-31 | T428 | Fewest rules that still fit; can FLAG and KEEP be told apart? | PARTIAL (4-rule version fits; FLAG/KEEP not separable) | [REPORT](lab-architecture/tests/T428/REPORT.md) |

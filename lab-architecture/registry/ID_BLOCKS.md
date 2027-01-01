@@ -31,3 +31,4 @@ Used so far (back-filled 2026-10-03): numbers up to T193, with gaps. Earlier col
 | T430-T434 | Test one program behind shuffle and key (T193 preparation: power, timing, prereg) | 2026-12-30 14:00 |
 | T435 | Read every LP page as reader and analyst (closing pictures vs room under the text) | 2026-12-30 14:55 |
 | T436-T437 | Check the CicadaSolvers reused-key claims (heading-anchored key copy/mirror; PDD153 on differences) | 2026-12-30 15:10 |
+| T438-T439 | Check grand unified theory against LP (GUT dimensions, Langlands objects on printed numbers; multiplicative characters on runes) | 2027-01-01 17:25 |
