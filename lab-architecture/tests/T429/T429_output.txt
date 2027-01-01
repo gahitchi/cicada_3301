@@ -1,0 +1,35 @@
+fit COPY-1    cells out 1 ['F4b'] | odder books 165/300
+fit COPY-MIX  cells out 0 [] | odder books 291/300
+means 
+  piece share                COPY-1 0.074 COPY-MIX 0.244 COPY-2 0.340 DRAFTS 0.037 
+  2+ side by side            COPY-1 0.526 COPY-MIX 0.868 COPY-2 0.934 DRAFTS 0.477 
+  first slot                 COPY-1 0.383 COPY-MIX 0.340 COPY-2 0.320 DRAFTS 0.397 
+  last slot                  COPY-1 0.383 COPY-MIX 0.389 COPY-2 0.392 DRAFTS 0.395 
+  9+ runes                   COPY-1 0.457 COPY-MIX 0.476 COPY-2 0.479 DRAFTS 0.437 
+  10 back                    COPY-1 0.035 COPY-MIX 0.036 COPY-2 0.035 DRAFTS 0.035 
+  runs of 3                  COPY-1 0.163 COPY-MIX 0.677 COPY-2 0.844 DRAFTS 0.033 
+  2 apart                    COPY-1 0.044 COPY-MIX 0.026 COPY-2 0.018 DRAFTS 0.024 
+  24-2c in echo words, even  COPY-1 -0.004 COPY-MIX -0.005 COPY-2 -0.006 DRAFTS -0.029 
+  same, odd                  COPY-1 -0.000 COPY-MIX -0.001 COPY-2 -0.000 DRAFTS -0.002 
+  echo in 24-2c words 7-8    COPY-1 0.066 COPY-MIX 0.056 COPY-2 0.055 DRAFTS 0.036 
+  same 9+                    COPY-1 0.067 COPY-MIX 0.066 COPY-2 0.062 DRAFTS 0.038 
+  piece opens word           COPY-1 0.053 COPY-MIX 0.187 COPY-2 0.278 DRAFTS 0.026
+PIECES (seen)        DRAFTS vs COPY-1    copy caught 0.362, drafts caught 0.237 (at 1 in 20)
+PIECES (seen)        DRAFTS vs COPY-MIX  copy caught 0.994, drafts caught 0.999 (at 1 in 20)
+PIECES (seen)        DRAFTS vs COPY-2    copy caught 1.000, drafts caught 1.000 (at 1 in 20)
+PLACE (partly seen)  DRAFTS vs COPY-1    copy caught 0.070, drafts caught 0.149 (at 1 in 20)
+PLACE (partly seen)  DRAFTS vs COPY-MIX  copy caught 0.282, drafts caught 0.305 (at 1 in 20)
+PLACE (partly seen)  DRAFTS vs COPY-2    copy caught 0.375, drafts caught 0.490 (at 1 in 20)
+FRESH                DRAFTS vs COPY-1    copy caught 0.627, drafts caught 0.579 (at 1 in 20)
+FRESH                DRAFTS vs COPY-MIX  copy caught 0.931, drafts caught 0.917 (at 1 in 20)
+FRESH                DRAFTS vs COPY-2    copy caught 0.986, drafts caught 0.995 (at 1 in 20)
+ALL                  DRAFTS vs COPY-1    copy caught 0.675, drafts caught 0.632 (at 1 in 20)
+ALL                  DRAFTS vs COPY-MIX  copy caught 0.996, drafts caught 0.999 (at 1 in 20)
+ALL                  DRAFTS vs COPY-2    copy caught 1.000, drafts caught 1.000 (at 1 in 20)
+seen whole 9/67 | COPY-1: count as high 78, share as high 28, share within 0.02 82 of 1600 | COPY-MIX: count as high 1357, share as high 1367, share within 0.02 329 of 1600 | COPY-2: count as high 1555, share as high 1580, share within 0.02 46 of 1600 | DRAFTS: count as high 0, share as high 1, share within 0.02 9 of 1600
+seen img 17-44 4/41 | COPY-1: count as high 370, share as high 324, share within 0.02 396 of 1600 | COPY-MIX: count as high 1387, share as high 1454, share within 0.02 174 of 1600 | COPY-2: count as high 1537, share as high 1567, share within 0.02 38 of 1600 | DRAFTS: count as high 66, share as high 84, share within 0.02 144 of 1600
+seen img 45-72 5/26 | COPY-1: count as high 115, share as high 4, share within 0.02 15 of 1600 | COPY-MIX: count as high 1066, share as high 660, share within 0.02 386 of 1600 | COPY-2: count as high 1372, share as high 1239, share within 0.02 291 of 1600 | DRAFTS: count as high 8, share as high 2, share within 0.02 2 of 1600
+
+real	1m0.057s
+user	3m47.967s
+sys	0m1.131s
