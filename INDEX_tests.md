@@ -495,3 +495,4 @@ Test ids from T399 on were claimed by more than one thread on 8 Dec, so the same
 | 2027-01-01 | T438 | Grand unified theory dimensions and Langlands objects on LP's printed numbers | NULL | [REPORT](gut-check/REPORT_T438-T439_2027-01-01.md) |
 | 2027-01-01 | T439 | Multiplicative characters mod 29 on LP2 runes | NULL (lag links on 4% of runes found 20/20; other measures without control) | [REPORT](gut-check/REPORT_T438-T439_2027-01-01.md) |
 | 2026-12-31 | T428 | Fewest rules that still fit; can FLAG and KEEP be told apart? | PARTIAL (4-rule version fits; FLAG/KEEP not separable) | [REPORT](lab-architecture/tests/T428/REPORT.md) |
+| 2027-01-01 | T429 | Copied from 5 back, or better of two drafts? (closes the machine work) | UNTESTABLE blind; seen count leans to copying | [REPORT](lab-architecture/tests/T429/REPORT.md) |

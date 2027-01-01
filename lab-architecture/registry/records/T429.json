@@ -1,0 +1,30 @@
+{
+ "id": "T429",
+ "title": "Copied from 5 back vs better of two drafts",
+ "origin": "this project",
+ "thread": "Build a machine that mimics LP2's encrypter",
+ "date_local": "2027-01-01 18:10",
+ "files": {
+  "prereg": "lab-architecture/tests/T429/prereg.md",
+  "report": "lab-architecture/tests/T429/REPORT.md",
+  "scripts": "lab-architecture/tests/T429/"
+ },
+ "question": "Can a fresh count separate copying from write-twice-keep-better at LP2's size?",
+ "coverage": {},
+ "instrument": [],
+ "null": "1,600 books per version",
+ "controls": {},
+ "power": 0.58,
+ "power_basis": "fresh set vs single-rune copying 0.627 / 0.579 at 1 in 20 (line 0.8)",
+ "blind_spots": [],
+ "result": "UNTESTABLE",
+ "best": "not separable blind; already seen 9/67 reached by 1/1600 draft books, 28 single-rune, 1367 mixed-piece; COPY-MIX fits 33/33 cells (291/300)",
+ "residues": [],
+ "supersedes": [],
+ "superseded_by": [],
+ "backfilled": false,
+ "confidence": "medium",
+ "frozen": true,
+ "family_size": 9,
+ "notes": "LP2 not measured. Closes the machine refinement (T422-T429); closing can/can't list in the report."
+}
